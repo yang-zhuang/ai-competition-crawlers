@@ -1,0 +1,70 @@
+{
+  "id": 648,
+  "matchName": "IEEE  UV2022 Mathematical Modeling for Smart City",
+  "matchAbs": "IEEE UV2022智慧城市数学建模大赛是第六届IEEE UV国际会议的一部分。寻求基于UV理念的智慧城市方案，期望参赛者用数学建模方法解决今天城市发展中的实际问题，实现更和谐、可持续的经济社会发展。",
+  "statusCode": 1,
+  "createTime": "2022-09-30 10:45:47",
+  "updateTime": "2022-12-22 21:22:51",
+  "matchKey": "",
+  "processId": 1843,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n  <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/10fd3d224d0a457f9ad4de14ea6af1e1b4ef8cd27c0f4d19852bed8319eec973?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-11-29T11%3A44%3A14Z%2F-1%2F%2F2bfc258762c68e6b392d7b77ab36fcaba06efcfdbbb6650b3ccbae7b24a39858\" width = \"800\" alt=\"未标题-2.png\" align=center /><br>   \n      \n\n## **Universal Village**     \n\nUniversal Village（UV）是麻省理工学院的UV计划提出的新概念。UV代表着理想的未来社会，它通过明智地使用技术来追求人与自然之间的和谐。UV体现了一种，我们应该遵循宇宙定律，保护环境和生态系统，深入了解人类的需求并开发创新的生活方式的理念，以促进人类未来的可持续幸福的理念。UV一直在探索当前智慧城市子系统之间的相互作用，并寻求集成、系统、协调的解决方案，最终实现全新的可持续性的完美生活模式。    \n  \n    \n第六届IEEE UV国际会议（IEEE UV2022）于2022年10月22日至25日举行，主会场位于美国波士顿。IEEE UV2022持续呼吁世界知名专家跨多学科领域共同努力，超越传统领域的界限进行合作。之前的IEEE UV会议（UV2013、UV2014、UV2016、UV2018和UV2020）是开创性的国际会议，促进了了政府、学术界、行业和民间社会之间的成功合作。   \n         \nIEEE UV2022的主题是: “Post-Pandemic Reflection on Health, Harmony, and Sustainability: Mobility and Virtual Connection; Diversity and System Efficiency; Responsiveness and Resilience; Inclusiveness and Integration.”      \n     \n  \nIEEE UV2022官方网站是[https://universalvillage.org/.](https://universalvillage.org/.)   \n   \n## **IEEE UV2022智慧城市数学建模大赛**\n\n随着信息科技革命和产业变革蓬勃发展，互联网、大数据、人工智能等技术加速创新，日益融入经济社会发展各领域全过程。在后疫情时代，如何利用新兴技术，促进城市高质量和可持续发展，提升市民幸福感，解决后疫情时代城市建设和管理中存在的问题。数学建模，即根据实际问题来建立数学模型，并对数学模型来进行求解，再根据结果去解决实际问题。 当需要从定量的角度分析和研究一个实际问题时，人们就要在深入调查研究、了解对象信息、作出简化假设、分析内在规律等工作的基础上，用数学的符号和语言作表述来建立数学模型。   \n      \nIEEE UV2022智慧城市数学建模大赛是第六届IEEE UV国际会议的一部分。寻求基于UV理念的智慧城市方案，期望参赛者用数学建模方法解决今天城市发展中的实际问题，实现更和谐、可持续的经济社会发展。    \n      \n比赛的主题通常来自于科学和工程技术、人文和社会科学（包括经济管理）领域中经过适当简化和处理的实际问题，参赛者不需要事先掌握深入的专业知识，只需要学习大学的基础数学课程。这些题目对参赛者发挥创造力具有更大的灵活性。参赛者应根据主题要求完成一篇论文（即答卷），包括模型假设、建立和求解、计算方法设计和计算机实现、结果分析和测试以及模型改进。\n    \n# **比赛规则**\n\n1.\t比赛为团队赛事，每个团队由三名成员组成；团队自主分工，成员们分工完成分析、建模、编程、写作等工作。     \n2.\t在比赛截止日期前，每个团队需要提交一份完整的技术报告，包含Background, Problem Statement, Methods, Strength and Weekness, Conclusion等内容，具体可参考MCM/ICM数学建模竞赛技术报告所包含的内容[https://www.comap.com/contests/mcm-icm](https://www.comap.com/contests/mcm-icm)     \n3.\t论文需用英语完成，不得少于4页，不得多于20页，需要遵循IEEE会议论文格式。    \n论文模板下载：    \n\nMicrosoft Word format:\n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx)\n\nLaTeX format:\n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip)\n\n4.\t论文提交通过Easychair平台，提交地址为：\n[https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs](https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs)\n\n5.\t论文提交时，需在论文标题处注明在百度AI Studio注册的团队名称如下图所示。\n\n![WechatIMG582.png](https://bj.bcebos.com/v1/ai-studio-match/file/49bddd469be24bbb9e7bf6643937a5845e7e6c553ea44888802219356215f62c?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-11-27T15%3A35%3A34Z%2F-1%2F%2F18fb4a7a6a6fa08a53a9d0ca23e8f247d72bc00ab427c5b8e81f9da8cfb1a8d0)\n\n# **赛程赛制**      \n\n| 时间 | 进程| \n| -------- | -------- | \n| 2022.11.29 18:00:00    | 报名通道开启，开始报名    |\n| 2022.12.15 17:00:00    | 公布数学建模3个比赛问题  |\n| 2022.12.22 23:59:59    | 报名通道关闭，截止报名 ；解决方案截止提交  | \n| 2023. 1.10 18:00:00     | 最终结果公布   | \n      \n**注意：**      \n每支队伍（包括队长和所有队员）需要在12月22日23:59:59前完成实名认证（认证入口：百度官网个人中心右上角认证-实名认证），未完成认证的队伍将无法参加后续比赛。    \n      \n# **奖项设置**\n\n只有在2022年12月22日23:59（UTC+8）之前报名提交论文的团队才会获得奖励。         \n论文提交通过Easychair平台，提交地址为：\n[https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs](https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs)\n       \n| 奖项名称 | 数量 | 奖品 | \n| -------- | -------- | -------- | \n| 最佳论文奖奖 | 1队 | 官方权威证书（会议主席签字）+其他| \n| 一等奖     | 5队   | 官方权威证书（会议主席签字）+其他| \n| 二等奖     | 10队| 官方权威证书（会议主席签字）+其他| \n| 三等奖     | 20队 |   官方权威证书（会议主席签字）+其他| \n\n备注：获奖团队成员每人可获得一张证书，证书统一邮寄给队长，由队长自行分配。     \n       \n**其他福利**：\n1. **推荐信**  ：此外赛事委员会将为获奖团队提供推荐信、研究机会和其他职业帮助。    \n2. **出版物** ：优秀作品的作者将被邀请进行口头陈述。被接受的论文将通过IEEE UV2022论文集出版。\n\n# 赛事组织      \n## **大赛组委会委员**     \n \n刘会波      \n常春藤创业联盟会长、中国科协特聘海智专家     \n      \n苏丽娟，博士       \n深圳市喜悦智慧数据有限公司联合创始人兼CEO、深圳市人工智能行业协会委员      \n     \n段小曼, 博士     \nUV联合主席、 IEEE UV2022国际主席     \n     \n方亚隽, 博士   \nUV联合主席、 IEEE UV2022国际主席    \n   \n## **主办单位**      \n杭州数字经济联合会      \nIEEE智能交通系统协会     \nUniversal Village Society      \n常春藤创业联盟会    \n深圳市喜悦智慧数据\n     \n## **协办单位**      \n百度飞桨      \n   \n\n# 参赛方式    \n## 参赛对象   \n本次比赛面向全社会开放，个人、高校、科研单位、企业、创业团队等人员均可报名参赛。\n      \n## 参赛要求          \n（1）每个队伍参赛人数不超过3个人，每个参赛者只能加入一个团队；        \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效；           \n（3）本次比赛推荐选手使用 **飞桨PaddlePaddle2.0 及以上版本** 生成端到端深度学习模型，使用飞桨获胜的团队有机会获得飞桨提供的价值千元算力礼包；     \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**            \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“飞桨大赛”—“赛题” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）扫描二维码加入qq群：            \n    \n![WechatIMG589.jpeg](https://bj.bcebos.com/v1/ai-studio-match/file/34ebbb15e0a14ddd8bf1a32285d3a9cd567eeae3100a4643bfc15848a2f526f8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-11-28T01%3A59%3A03Z%2F-1%2F%2F4c389668e2678cc6a7f9e84bb0c3422d1476878ba3d9f3ae1e83d310489b9e45)\n                           \n\n# **参赛须知补充**\n1. 公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；     \n2. 组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。     \n    \n# **反作弊声明**\n1. 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；      \n2. 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；    \n3. 可以接触到赛题相关赛题的人员，其提交作品将不计入排行榜及评奖。    \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛题：**\n赛题已于2022年12月15日下午5:00正式发布。\n\n请各位参赛选手通过如下链接下载赛题：链接: https://pan.baidu.com/s/1rODIBvcwkgBWszHkYNGYfQ \n\n提取码: fjdn\n\n\n## **要求引用：** \n\nhttps://arxiv.org/abs/2212.07903\n\n\n@misc{jiang2022ieee,\n      \n\t  title={The First IEEE UV2022 Mathematical Modelling Competition: Backgrounds and Problems}, \n      \n\t  author={Juntao Jiang and Yuan Niu and Yi Tao},\n      \n\t   year={2022},\n      \n\t  eprint={2212.07903},\n      \n\t  archivePrefix={arXiv},\n      \n\t   primaryClass={cs.CY}\n\n}\n\n请仔细阅读赛题的背景和任务，选择一道赛题进行分析、建模、编程和写作。\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "IEEE UV2022官方网站：  \n[https://universalvillage.org/.](https://universalvillage.org/.)\n   \n可参考MCM/ICM数学建模竞赛技术报告所包含的内容   \n[https://www.comap.com/contests/mcm-icm](https://www.comap.com/contests/mcm-icm)\n    \nMicrosoft Word format:   \n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx)\n    \nLaTeX format:   \n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "1.\t在比赛截止日期前，每个团队需要提交一份完整的技术报告，包含Background, Problem Statement, Methods, Strength and Weekness, Conclusion等内容，具体可参考MCM/ICM数学建模竞赛技术报告所包含的内容[https://www.comap.com/contests/mcm-icm](https://www.comap.com/contests/mcm-icm)     \n      \n2.\t论文需用英语完成， 不得少于4页，不得多于20页，需要遵循IEEE会议论文格式。      \n论文模板下载：       \n\nMicrosoft Word format:    \n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/conferences/conference-template-letter.docx)\n\nLaTeX format:   \n[https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip](https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/conference-latex-template_10-17-19.zip)\n\n3.\t论文提交通过Easychair平台，提交地址为：   \n[https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs](https://easychair.org/account/signin?l=r5FpXpoloND4veoCSPIsSs)     \n    \n4.\t论文提交时，需在论文标题处注明在百度AI Studio注册的团队名称如下图所示。   \n  \n![WechatIMG582.png](https://bj.bcebos.com/v1/ai-studio-match/file/49bddd469be24bbb9e7bf6643937a5845e7e6c553ea44888802219356215f62c?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-11-27T15%3A35%3A34Z%2F-1%2F%2F18fb4a7a6a6fa08a53a9d0ca23e8f247d72bc00ab427c5b8e81f9da8cfb1a8d0)"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "数学建模",
+  "reward": "学术礼包",
+  "signupCount": 343,
+  "startTime": "2022/11/29",
+  "endTime": "2022/12/22",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e0f73feec35143d290fad09290689cdeccd75fba39394324a48044f29c03adc1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A21Z%2F-1%2F%2Fbf973e5e32d8689eb92ed48b24914cec7af34b7c5670d7f6954a53135b967cec",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/adef13fe386d46e88b711f850b19427f4f4892b65ec0464783b1b2a8f58ac768?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A26Z%2F-1%2F%2F8ce76e8256c4071a4aa0507db22188e558baf3ea2e1844a870be3b04c38ac967",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,228 @@
+{
+  "id": 276,
+  "title": "AlphaGo之后“人机大战”Round 2 ——机器写作与人类写作的巅峰对决",
+  "titleEn": "",
+  "totalBonus": "100000",
+  "icon": "https://competition-oss.datafountain.cn/wid/image/360搜索.jpg",
+  "rewardType": 1,
+  "reward": "100000",
+  "cmptDescription": "<p><b>大赛介绍：</b></p><p>          在数据已经成为战略资源及经济资产的今天，通过数据挖掘和机器学习方法来分析海量数据，鼓励学科交叉跨界合作，探索以大数据为基础，涉及政府治理、产业升级等的计算方法及解决方案已经成为时代的发展的迫切需求。</p><p>         CCF 大数据与计算智能大赛（BDCI）由中国计算机学会主办，已成功举办四届（BDCI 2016回顾：http://www.datafountain.cn/projects/ccfbdci-review/），是目前国内最权威的大数据类赛事之一。</p><p>         BDCI 2017 共开放12道赛题，期待天才的你在众多珍贵的数据中徜徉探索，豪取百万奖金。</p><p><br></p><p><b>【赛题四】360搜索-<span style=\"font-size: 14px;\">AlphaGo之后“人机大战”Round 2 ——机器写作与人类写作的巅峰对决</span></b></p><p><span style=\"font-size: 14px;\"><b><br></b></span></p><p><span style=\"font-size: 14px;\"><b>赛事背景：</b> </span></p><p>          如果说AlphaGo和人类棋手的对决拉响了“人机大战”的序曲，在人类更为通识的写作领域，即将上演更为精彩的机器写作和人类写作的对决。人类拥有数万年的书写历史，人类写作蕴藏无穷的信息、情感和思想。但随着深度学习、自然语言处理等人工智能技术发展，机器写作在语言组织、语法和逻辑处理方面几乎可以接近人类水平。360搜索智能写作助手也在此背景下应运而生。</p><p>          本次CCF大数据和人工智能大赛上，360搜索智能写作助手（机器写作）和人类写作将狭路相逢，如何辨别出一篇文章是通过庞大数据算法训练出来的机器写作的，还是浸染漫长书写历史的人类创作的？我们拭目以待！</p><p>          本次赛题任务：挑战者能够设计出优良的算法模型从海量的文章中区分出文章是机器写作还是人类写作。</p><p><br></p><p><b>思路示例</b>：<a href=\"https://mp.weixin.qq.com/s/dLuT49hyPSzJp8tISk0DBw\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); font-size: 14px;\">https://mp.weixin.qq.com/s/dLuT49hyPSzJp8tISk0DBw</a></p><p><br></p><p><b>交流QQ群：</b></p><p>          BDCI 2017 参赛总群：415803898</p><p>          “人机大战”专属交流群：552714108</p><p><br></p><p><br></p>",
+  "cmptDataDescription": "<h2><font size=\"3\" color=\"#ff0000\">数据更新日志（请务必以最新发布数据作为训练依据）</font></h2><p>1.【数据下载-10.10版】BDCI 2017-360搜索-机器写作与人类写作的巅峰对决，更新时间2017.10.10,22:00</p><p>更新内容：训练数据上线</p><p>1.【数据下载-10.12版】BDCI 2017-360搜索-机器写作与人类写作的巅峰对决，更新时间2017.10.12,15:30</p><p>更新内容：数据内容未做调整，仅做下载方式更改</p><p>3.【数据下载-10.25版】BDCI 2017-360-机器写作与人类写作的巅峰对决</p><p>更新内容：<span style=\"font-size: 14px;\"> 根据参赛选手的反馈和赛事方的建议，本次赛题的热身数据总体规模相对较少，大家在分析数据和调研策略时，采用的算法和模型容易有偏；为了让大家对本赛题有一个更加整体和宏观的理解，同时让广大参赛队伍能在赛事过程中将自然语言理解的技能发挥的淋漓尽致。初赛赛题的正式数据在原有基础上进行了一次扩容，训练集从20万扩充到50万（原初赛一期数据保留），测试集从15万扩充到40万（原初赛一期数据保留）。本周我们也会同步发布一个深度学习的baseline 解决方法给大家参考。希望大家再接再厉，发挥自己的专业特长，并预祝大家在本次人机大战中最终取得好成绩。</span></p><p><span style=\"font-size: 14px;\">4.</span>【复赛数据下载-11.21版】BDCI 2017-360-机器写作与人类写作的巅峰对决，更新时间2017.11.21，19:00</p><p>更新内容：复赛训练数据上线</p><p>---------------------------------------------------</p><p><br></p><p>本赛题提供了三份数据</p><p>* 数据一：训练集,规模50万条样例（有标签答案），数据格式如下：</p><table><tbody><tr><td><p>Field<o:p></o:p></p></td><td><p>Type<o:p></o:p></p></td><td><p>Description<o:p></o:p></p></td><td><p>Note<o:p></o:p></p></td></tr><tr><td><p>文章ID<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章ID<o:p></o:p></p></td><td><p><o:p> </o:p></p></td></tr><tr><td><p>文章标题<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的标题，字数在100字之内<o:p></o:p></p></td><td><p>已脱敏。去掉了换行符号。<o:p></o:p></p></td></tr><tr><td><p>文章内容<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的内容<o:p></o:p></p></td><td><p>已脱敏。文章内容是一个长字符串，去掉了换行符号。<o:p></o:p></p></td></tr><tr><td><p>标签答案<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>人类写作是POSITIVE, 机器人写作是NEGATIVE<o:p></o:p></p></td><td><p>机器人写手和人类撰写的文章，参赛者训练数据，可以选择本集合的全量数据，也可以选择部分数据。但是参赛者不能自行寻找额外的数据加入训练集。<o:p></o:p></p></td></tr></tbody></table><p> </p><p>l*数据二：测试集A，规模10万条样例（无标签答案），数据格式如下：</p><table><tbody><tr><td><p>Field<o:p></o:p></p></td><td><p>Type<o:p></o:p></p></td><td><p>Description<o:p></o:p></p></td><td><p>Note<o:p></o:p></p></td></tr><tr><td><p>文章ID<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章ID<o:p></o:p></p></td><td><p><o:p> </o:p></p></td></tr><tr><td><p>文章标题<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的标题，字数在100字之内<o:p></o:p></p></td><td><p>已脱敏。去掉了换行符号。<o:p></o:p></p></td></tr><tr><td><p>文章内容<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的内容<o:p></o:p></p></td><td><p>已脱敏。文章内容是一个长字符串，去掉了换行符号。<o:p></o:p></p></td></tr></tbody></table><p> </p><p>l*数据三：测试集B，规模30万条样例（无标签答案），数据格式如下：</p><table><tbody><tr><td><p>Field<o:p></o:p></p></td><td><p>Type<o:p></o:p></p></td><td><p>Description<o:p></o:p></p></td><td><p>Note<o:p></o:p></p></td></tr><tr><td><p>文章ID<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章ID<o:p></o:p></p></td><td><p><o:p> </o:p></p></td></tr><tr><td><p>文章标题<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的标题，字数在100字之内<o:p></o:p></p></td><td><p>已脱敏。去掉了换行符号。<o:p></o:p></p></td></tr><tr><td><p>文章内容<o:p></o:p></p></td><td><p>String<o:p></o:p></p></td><td><p>文章的内容<o:p></o:p></p></td><td><p>已脱敏。文章内容是一个长字符串，去掉了换行符号。<o:p></o:p></p></td></tr></tbody></table><p> </p><p>上述三份数据中，都同时包含了机器人写手和人类撰写的文章数据。一条样例主要包括文章ID、文章标题、文章内容和标签信息（人类写作是POSITIVE, 机器人写作是NEGATIVE）。选手需要在训练集上得到模型，然后使用模型在测试集上判定一篇文章是真人写作还是机器生成。如果这篇文章是由机器人写作生成的，则标签为NEGATIVE，否则为POSITIVE。仅在训练集上提供标签特征，参赛选手需要在测试集上对该标签进行预测。</p><p><br></p>",
+  "cmptFaq": "<p><b>1.<span style=\"font-size: 14px;\">是否可以用jieba分词一类的开源分词软件？是否可以使用外部语料预训练好的词向量？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">可以开源分词&nbsp;train的data都要用大赛数据</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">2.</span><span style=\"font-size: 14px;\">b榜的时候可以用a榜的测试集当做训练集吗</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">可以，但不能依赖于外部数据。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">3.</span><span style=\"font-size: 14px;\">文件打开出现乱码，如何解决？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">个别文章可能是噪音，辛苦各位比赛者做下适配即可。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">4.</span><span style=\"font-size: 14px;\">提交后结果一直是计算中，如何解决？</span></b></p><p><span style=\"font-size: 14px;\">A.</span><span style=\"font-size: 14px;\">如果一段时间内平台收到大量的提交作业会采用排队的计算机制，&nbsp;请耐心等待计算结果&nbsp;</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">5.</span><span style=\"font-size: 14px;\">为什么我在数据中发现了很多阅读推荐混在里面？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">对新闻去噪的时候没有对阅读推荐进行过滤，也是对原始新闻网页的完整的呈现。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">6.</span><span style=\"font-size: 14px;\">cut的时候内存不够用怎么办？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">看一下cut的使用方式，或者换一个内存较大的机器。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">7.</span><span style=\"font-size: 14px;\">自己写的文章好还是机器写的文章好？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">机器尽量模拟人类写作的风格与方式。现阶段机器还达不到人类对于文字的组织和归纳能力。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">8.</span><span style=\"font-size: 14px;\">机器写作在360中的应用？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">主要分为三类：基于结构化数据与知识库的直接生成的文章；在已有稿件基础上通过聚合以及技术分析形成的新文章；端到端的机器写作技术，利用原始图像以及真实的场景形成诗句、片段、摘要等。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">9.</span><span style=\"font-size: 14px;\">复赛数据要大改吗？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">复赛题目难度会更大。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">10.</span><span style=\"font-size: 14px;\">线下cv指标是看loss，accuracy，还是F1呢？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">正常来看是f1，但是看loss也可以的，可能换模型的时候用loss来参照会更好一点&nbsp;图像是这么来的&nbsp;所以我猜nlp也差不多</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><b><span style=\"font-size: 14px;\">11.</span><span style=\"font-size: 14px;\">换新数据后，目前给的数据（包括训练集和测试集），是否还可以合法使用？</span></b></p><p><span style=\"font-size: 14px;\">A:</span><span style=\"font-size: 14px;\">&nbsp;仍然可以使用。</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><br></p>",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2017-09-24T06:00:00.000Z",
+  "endTime": "2017-12-24T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 94,
+  "teams": 591,
+  "users": 1171,
+  "submits": 3151,
+  "race": {
+    "id": 94,
+    "title": "2017 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2017-12-24T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1315,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2017-11-19T23:59:59+08:00",
+        "startTime": "2017-10-11T14:00:00+08:00",
+        "scheduleId": 1315,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2017-11-16T23:59:59+08:00",
+        "listBEndTime": "2017-11-19T23:59:59+08:00",
+        "maxSubmitCount": 5,
+        "listAStartTime": "2017-10-11T14:00:00+08:00",
+        "listBStartTime": "2017-11-17T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      },
+      {
+        "id": 1252,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2017-12-11T23:59:59+08:00",
+        "startTime": "2017-11-21T22:00:00+08:00",
+        "scheduleId": 1252,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2017-12-04T23:59:59+08:00",
+        "listBEndTime": "2017-12-11T23:59:59+08:00",
+        "maxSubmitCount": 5,
+        "listAStartTime": "2017-11-21T22:00:00+08:00",
+        "listBStartTime": "2017-12-05T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/image/360搜索.jpg",
+    "organizers": [
+      {
+        "id": 57,
+        "name": "360搜索",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2017-09-24T14:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 2,
+      "code": "a02",
+      "nameCn": "自然语言处理",
+      "nameEn": "Natural language processing"
+    },
+    {
+      "id": 9,
+      "code": "a0201",
+      "nameCn": "文本预处理",
+      "nameEn": "Text preprocessing"
+    },
+    {
+      "id": 14,
+      "code": "a0206",
+      "nameCn": "知识图谱",
+      "nameEn": "Knowledge Graph"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    },
+    {
+      "id": 110,
+      "code": "b06",
+      "nameCn": "娱乐",
+      "nameEn": "Entertainment"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 57,
+      "from": "race",
+      "name": "360搜索",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1187,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2017-11-19T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2017-10-11T14:00:00+08:00",
+      "scheduleId": 1187,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2017-11-16T23:59:59+08:00",
+      "listBEndTime": "2017-11-19T23:59:59+08:00",
+      "maxSubmitCount": 5,
+      "listAStartTime": "2017-10-11T14:00:00+08:00",
+      "listBStartTime": "2017-11-17T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 1221,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2017-12-11T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2017-11-21T22:00:00+08:00",
+      "scheduleId": 1221,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2017-12-04T23:59:59+08:00",
+      "listBEndTime": "2017-12-11T23:59:59+08:00",
+      "maxSubmitCount": 5,
+      "listAStartTime": "2017-11-21T22:00:00+08:00",
+      "listBStartTime": "2017-12-05T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 26421,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 276,
+      "userId": 7591499
+    },
+    {
+      "id": 26424,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 276,
+      "userId": 7590763
+    },
+    {
+      "id": 26469,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 276,
+      "userId": 7590845
+    },
+    {
+      "id": 26683,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/vwYRIhr615xWcWJxhCY5opBurdRMtrAksQI6AC84.jpeg",
+      "cmptId": 276,
+      "userId": 7604239
+    },
+    {
+      "id": 26820,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/3d601366-f8cb-43af-a871-dfcd8ad94dfa.jpg",
+      "cmptId": 276,
+      "userId": 7585537
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

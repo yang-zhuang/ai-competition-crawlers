@@ -1,0 +1,65 @@
+{
+  "id": 1251,
+  "matchName": "飞桨星河社区 ERNIE Hackathon",
+  "matchAbs": "基于文心大模型结合实际应用场景搭建AI搜索、长篇网文小说生成等LLM应用。",
+  "statusCode": 1,
+  "createTime": "2024-10-11 14:36:36",
+  "updateTime": "2024-12-16 12:44:32",
+  "matchKey": "",
+  "processId": 4236,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "本活动为飞桨星河社区六周年系列Hackathon之一，完成全部Hackathon任务，瓜分额外奖金。\n\n### 一、任务说明\n要求选手依托文心大模型能力，应用RAG技术，自由选择一个或多个方向，洞察不同场景的实际问题，在飞桨星河社区[项目板块](https://aistudio.baidu.com/projectoverview)，完成具备创新性、实用性的LLM应用搭建。<br /> \n您可以通过OpenAI SDK或 OpenAl兼容的HTTP方式调用文心大模型，体验相关功能，使用手册：[https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns](https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns)， 在配置文件中把调用模型的API接口换成自己的（API_KEY替换为自己AI Studio的Acesstoken），并可以选择更改模型、搜索参数等更多配置。AcessToken获取链接：[https://aistudio.baidu.com/account/accessToken](https://aistudio.baidu.com/account/accessToken)。\n\n### 二、应用方向推荐\n**1、AI搜索类应用**<br /> \n**赛题要求**：完成一个AI搜索（类Perplexity、秘塔等）项目搭建，可选：在Notebook使用Gradio展示，项目参考：[https://aistudio.baidu.com/projectdetail/8402590](https://aistudio.baidu.com/projectdetail/8402590)。<br /> \n**评分标准**：能够完成用户的AI搜索基本功能，如总结回复能满足用户需求，有明确的信息索引来源，有区别市面AI搜索产品的创新，不限功能、交互体验等为加分项。<br /> \n**2、编程解决方案类应用**<br /> \n**赛题要求**：类 [https://devv.ai/ ](https://devv.ai/ )功能，可基于GitHub的codebase完成（如加载[PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP)的Repo）；<br /> \n**评分标准**：能够提供快速、精准的编程解决方案搜索，显著提高用户开发效率，有功能创新点为加分项。<br /> \n**3、内容生成类应用**<br /> \n**赛题要求**：完成类似长篇网文小说生成类内容生成类应用，突破想象力的边界，为内容生成带来全新的可能性，拓展LLM的创作能力，推动AIGC在文学创作中的应用与发展。<br /> \n**评分标准**：能够稳定生成内容，有功能创新点为加分项。<br /> \n**4、其他方向**<br /> \n**赛题要求**：自行挖掘用户需求并进行应用搭建，需要有明确的解决场景。<br /> \n**评分标准**：能够稳定生成内容，有功能创新点为加分项。<br /> \n<br /> \n* 提交内容：在飞桨星河社区[项目板块](https://aistudio.baidu.com/projectoverview)公开发布，可在notebook使用gradio展示，命名为【ERINE Hackathon】+项目名称（示例：【ERINE Hackathon】AI搜索），**申请项目加精**并提交【项目链接】至本页面。<br /> \n精品项目投递入口：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/4eff703868c64264a1178e8fcb4b2ec734ce02dccc60423095af389f886ea625?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-11-07T03%3A01%3A21Z%2F-1%2F%2F800d7d9052748fb9a1dbadd5c161f4b01756b0cb7071e1f8bb60bec03ac5ca8d\" width=\"50%\">\n\n* 评分标准：实用性与可行性—— 基线标准，能够完成基本功能搭建（70%）， 创新性—— 考察功能、交互性创新点（30%）。\n<br /> \n<br /> \n\n\n\n### 三、奖金设置\n| 名次 |奖金金额 | 数量 |\n| -------- | -------- | -------- |\n| 一等奖   | 5,000元    | 1  |\n| 二等奖   | 3,000元    | 2   |\n| 三等奖   | 1,000元    | 3   |\n| 项目加精   | 200京东卡    | 不限   |\n\n<br /> \n<br /> \n赛事群：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e0e9c96c3c3c4d95ad3e7f65a86a276547b5cdd06c544ca19031e3713ae6c1d6?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-10-28T05%3A38%3A46Z%2F-1%2F%2Fc77d7a8139e4a5b9d6927f4a6803d7438f8e1cdd885c236738697293f4755a91\" width=\"30%\">\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型应用",
+  "reward": "100000",
+  "signupCount": 320,
+  "startTime": "2024/10/22",
+  "endTime": "2024/11/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/f4e16dbe1b024599b24208c160f8bd1ff2158cd57ee74dc28d7393c56f97de57?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A02Z%2F-1%2F%2F7ca4245144e5a02cc028b7bd29ffe081de934d338a04a9ceb3c9d7f39b7f750e",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/95042c024fc9465ea7764578e5ccde9b3e3de92843cd49babb4bb631bceb17dd?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A03Z%2F-1%2F%2Fa05b325d45c126a1dc73304c49bfb16518f06d86340ce44810677e3e6b41a42f",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

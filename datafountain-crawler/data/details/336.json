@@ -1,0 +1,265 @@
+{
+  "id": 336,
+  "title": "混凝土泵车砼活塞故障预警",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-01-17/%E4%B8%AD%E7%A7%91%E4%BA%91%E8%B0%B7-396986.jpg",
+  "rewardType": 1,
+  "reward": "1000000",
+  "cmptDescription": "\n#### 大赛介绍\n2019数字中国创新大赛（Digital China Innovation Contest, DCIC 2019）由福建省数字福建建设领导小组办公室、福建省工业和信息化厅、福州市人民政府、中国电子信息产业发展研究院、数字中国研究院和中国互联网投资基金联合主办，第十二届全国政协副主席王钦敏担任大赛总顾问。作为第二届数字中国建设峰会的重要组成部分，本届赛事分为大数据、人工智能、工业互联网三大类算法题，旨在解决数字经济建设发展中的痛点、难点，推动新一代信息技术和传统产业的深入融合，助力数字中国建设。\n\n**建设“数字中国”已成为国家战略**  \n中共中央总书记习近平在主持中共中央政治局第二次集体学习时曾强调，推动实施国家大数据战略，加快完善数字基础设施，推进数据资源整合和开放共享，保障数据安全，加快建设数字中国，更好服务我国经济社会发展和人民生活改善。“数字中国”的建设和发展，涵盖了国民经济以及社会运行的方方面面，将会对我国未来的发展带来深远的影响。\n**数字经济成为经济增长新动能**\n当今，数字经济正深刻改变着人类的生产和生活方式，发展数字经济已经成为全球共识，我国在数字经济发展方面已经取得优异成绩。习近平主席曾指出，中国数字经济发展将进入快车道，中国要加大投入，推动互联网和实体经济深度融合，加快传统产业数字化、智能化，做大做强数字经济，拓展经济发展新空间。\n**新一代信息技术的创新应用，将会成为推进数字中国战略顺利实施的关键驱动力**\n作为建设数字中国和推动数字经济发展的核心技术，大数据、人工智能、工业互联网等新一代信息技术的创新应用，特别是与工业、金融、农业、零售业、医疗等传统行业的深度融合，将成为传统产业转型升级、商业模式创新的关键因素。\n**高端专业核心赛事推动“数字中国”建设**\n作为数字中国建设峰会的高端专业核心赛事，“2019数字中国创新大赛”将有力推动新一代信息技术和传统产业的深度融合，加速“数字中国”建设的进程。\n\n#### 赛题名称\n\n混凝土泵车砼活塞故障预警\n（Failure Prediction of Concrete Piston for Concrete Pump Vehicles）\n\n#### 赛题背景\n\n对生产设备的维护，传统的做法主要有两类，一种是等故障发生后再维修，但这会导致非计划性的停产，经济损失大；第二种是以固定计划进行维护，但维修成本高，停机时间长。预测性维护，则通过分析故障历史数据和实时监测数据，对设备关键部件的剩余寿命或故障进行提前预测预警，并据此进行维护维修，从而减少设备非计划停机时间、降低维护成本。\n（Traditional approaches to production equipment maintenance remain mainly in corrective maintenance and routine-based maintenance. Corrective maintenance, which is no fail no repair, implies unscheduled downtime of equipment, severe security risk and unacceptable economic loss, while routine or time-based maintenance is time consuming and costly. By data analysis and modeling, predictive maintenance forecasts the residual life or possible failure of key components, and schedules maintenance accordingly，in order to avoid unscheduled downtime and to save cost.）\n\n砼活塞是混凝土泵车的关键部件，也是消耗性部件，活塞故障将导致泵车无法正常工作，同时可能导致整个工地其他配套设备无法正常施工，从而带来相当大的经济损失。活塞寿命与设备的具体工况等密切相关，通过物联网将泵车的实时工况数据等上传至工业互联网云平台，基于积累的数据建立合适的模型，有望对砼活塞在未来一定工作任务期间内可能出现的故障做出有效的预测预警，从而提醒作业人员在施工前进行必要的维护，避免因计划外停机而带来的经济损失。\n（Concrete pistons are key and consumptive components of concrete pump vehicles. Failure of the piston will cause malfunction of the pump vehicle, which may even halt the whole construction site and bring unacceptable economic loss. Piston life is closely related to the specific operation conditions of the equipment. First, we upload floor data of pump vehicles through Industrial Internet of Things (IIoT) to the cloud platform. Second, we train appropriate models based on the accumulated data. And then we predict the possible failure of the concrete piston, and accordingly remind the operators to carry out necessary maintenance before construction, which is promising to avoid economic loss caused by unscheduled downtime.）\n\n### 赛题任务\n\n本赛题由中科云谷科技有限公司提供某类混凝土泵车砼活塞故障有关的数据，包括工作时间、发动机转速、油温、压力等多类工况数据，以及对应情况下，在未来完成给定工作量（混凝土泵送方量）的过程中，活塞是否故障的标识信息。希望参赛者利用大数据分析、机器学习、深度学习等方法，提取合适的特征、建立合适的故障预测模型，再根据测试数据预测该活塞在未来给定工作量内（泵送方量），是否会发生故障。\n（Provided by ZVALLEY，data samples are extracted from floor data related to the concrete piston of some types of concrete pump vehicles, including worktime, engine rotation speed, hydraulic oil temperature, hydraulic pressure, etc. Sample labels indicate whether or not the piston will malfunction in the future on the given workload (pump volume). Contestants are expected to combine big data analysis and machine learning/deep learning techniques to extract features, establish failure prediction models， and forecast whether the piston will malfunction or not.）\n\n#### 大赛赛程\n\n2018年11月-12月中旬 筹备工作启动\n> 成立大赛组委会、筹备工作启动\n\n2018年12月20日 召开新闻发布会\n> 召开新闻发布会、大赛启动仪式\n\n2018年12月 赛题确认\n> 确认赛题\n\n2019年1月10日 第一批赛题发布，大赛报名启动\n> 发布第一批两道赛题，大赛正式启动报名、下载数据\n\n2019年1月22日 第二批赛题发布\n> 发布第二批四道赛题，第二批赛题正式启动报名、下载数据\n\n2019年1月22号00:00:00 - 3月21号23:59:59  初赛A榜\n> 可持续报名，作品实时评测\n\n2019年3月22号00:00:00 - 3月24号23:59:59  初赛B榜\n> 报名截止，作品定时评测\n\n2019年4月上旬  分区决赛\n> 北区：北京 （大数据A赛题、人工智能A赛题、）\n东区：上海（工业互联网A赛题、人工智能B赛题）\n南区：福州（大数据B赛题 ）\n西区：西安（工业互联网B赛题）\n\n2019年4月中旬 专家辅导、作品优化\n\n2019年4月下旬 总决赛及颁奖典礼\n\n#### 晋级规则\n单赛题前十名经过反作弊审核及代码复现后进入分区决赛。\n单赛题分区决赛前三名进入全国总决赛。\n\n#### 奖池奖项\n\n（1）单赛题奖\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | 每支队伍8万元 |\n| 二等奖 | 本赛题1支团队 | 每支队伍5万元 |\n| 三等奖 | 本赛题1支团队 | 每支队伍3万元 |\n| 周冠军 | 本赛题每周榜冠军团队 | 精美礼品一份|\n\n\n（2）DCIC单项奖\n 2019数字中国创新大赛（DCIC）将从6道赛题的优秀参赛者中选出4支优秀队伍颁发 “DCIC单项奖”。\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 单项奖 | 4支团队 | 每支队伍1万元 |\n\n（3）权威证书\n单赛题一二三等奖，及DCIC单项奖获奖团队，都可以获得由组委会颁发的权威纸质证书。\n\n（4）人才激励\n\n - 实习OFFER：所有进入半决赛成员，均提供中科云谷实习OFFER，实习期结束，优先转为公司正式员工；\n - 免笔试：所有获奖团队成员，获得中科云谷校园招聘免笔试资格；\n - 面试绿色通道：获得一/二/三等奖团队，获得中科云谷核心团队成员、高管直接面试与推荐资格。\n\n#### 交流QQ群\n\nDCIC2019-混凝土泵车砼活塞故障预警 赛事交流群：632650365\n最新最全的赛事信息、竞赛分享，敬请关注DataFountain官方公众号：一碗数据汤\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-03-11/image-655695.png)\n\n#### 周榜激励\n【 周榜单激励计划 】\n\n【活动时间】\n\n2月4号00:00:00 - 3月17日23:59:59（初赛A榜期间）\n\n【活动规则】\n\n（1）A榜开榜两周后，开启周榜单激励计划。本赛题周榜单开启时间为：2月4号- 3月17号，每周一上午，公布本周一0点时排行榜信息。\n \n（2）本赛题周榜单共计6周，分别为：\n第一周：2月4日-10日，2月12日公布周榜单。\n第二周：2月11日-2月17日，2月18日公布周榜单。\n第三周：2月18日-2月24日，2月25日公布周榜单。\n第四周：2月25日-3月3日，3月4日公布周榜单\n第五周：3月4日-3月10日，3月11日公布周榜单。\n第六周：3月11日-3月17日，3月18日公布周榜单\n \n（3）排行榜Top1团队即为“周冠军团队”，经代码及方案审核后，每周“周冠军团队”可获得由出题企业提供的精美礼品一份（具体名单待定）。\n\n（4）本赛题周榜奖品为：大赛纪念品一套（电脑包、移动电源、护颈枕、马克杯）。\n\n#### 大赛活动\n\n2018年12月20日 召开新闻发布会\n\n> 在北京召开的“2018中国软件大会”上正式对外进行大赛新闻发布，拟邀请工业和信息化部领导、院士专家，指导单位、主办单位、承办单位、协办单位代表，投融资机构代表，大数据、人工智能、工业互联网主导企业，主流及专业新闻媒体等参加。\n\n2019年1月 赛题发布，大赛报名启动\n\n> 大赛报名启动，同期大赛官网公布赛题。符合参赛条件的企业和高校登录大赛官方网站统一注册报名。报名企业和团队应提交完整报名材料，并对所填信息的准确性和真实性负责。大赛官方网站是报名参赛的唯一渠道，其他报名渠道均无效。比赛将通过参赛作品方案在线提交结合现场演示答辩方式进行。\n\n2019年3月 分区决赛\n\n> 参赛选手以组报名，每组1-5人，按赛题进行筛选，大赛初赛阶段，每道赛题在线竞技前10名赛队在四个城市进行分区决赛，各分赛区决赛阶段采用作品讲解和作品现场演示两个环节，评审专家现场打分，并按分数高低决定分\n\n2019年4月下旬 总决赛及颁奖典礼\n\n> 全国总决赛的名称为“2019数字中国创新大赛 (Digital China Innovation Contest, DCIC 2019) ”总决赛，在“2019数字中国建设峰会上”举办总决赛及颁奖典礼。由大赛组委会组织的现场集中式的竞赛，采用作品讲解和作品现场演示两个环节，评审专家现场打分，并按分数高低决定奖项归属。\n\n#### 参赛对象\n秉承开放、共享的精神，本次大赛面向社会各界开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及有志于大数据、人工智能、工业互联网技术与研究者，均可以个人身份组队报名参加，海外参赛者亦可报名参与。 \n备注：通常因数据来自企业内部,为避免公平性问题，禁止企业自身员工参加本企业赛题，其他赛题可自由参赛。\n\n#### 报名规则\n1.比赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性，组委会承诺会对其中涉及个人隐私的内容予以保密； \n2.参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导； \n3.参赛人员的年龄、国籍不限，但每位参赛者仅能参与一支团队； \n4.参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案； \n5.大赛组委会成员和其他直接参与大赛策划、组织、技术服务提供、评审的工作人员、专家及其直系亲属不得参加大赛，组织单位相关人员可以参与大赛但无获奖资格； \n6.参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但入围分区决赛之后，不允许再变更成员； \n7.所有团队成员成功报名并组建队伍后，创新方案赛可以提交作品方案，大赛期间可以不限次数提交，但最新提交的方案将作为最终评审作品。\n\n#### 报名办法\n统一使用大赛竞赛平台（www.datafountain.cn）进行网上报名，报名前需注册平台，填写基础信息并通过实名认证，报名并组建队伍（单人参赛也需要建立单人队伍）后即可下载数据用于比赛。\n\n#### 赛题规则\n大赛全程皆设A、B榜，A榜期间为实时评测，每天有3次评测机会，提交作品文件后，系统将在特定时间内给出结果；B榜期间为定时评测，每天有3次提交机会，但仅对最后一次作品进行评测。\n组委会将构建参赛团队和企业的沟通渠道，参赛者对于题目有任何疑惑，或对数据有任何建议，可与组委会、企业进行实时交流。在题目磋商期，题目描述将越来越清晰，DF平台也将会定期更新常见问题解答（FAQ）以提高赛题质量与可参与度。 \n\n#### 组织单位\n\n大赛主办单位：福建省数字福建建设领导小组办公室、福建省工业和信息化厅、福州市人民政府、中国电子信息产业发展研究院、数字中国研究院\n大赛承办单位：数字中国创新大赛组委会\n官方竞赛平台：DataFountain\n大赛协办单位：深交所创新创业投融资服务平台（V-Next）、中国联通东南研究院、中国大数据产业生态联盟、中国开源软件推进联盟、人工智能产业创新联盟 、中国工业软件产业发展联盟\n\n#### 企业介绍\n中科云谷科技有限公司（简称“中科云谷”）于2018年9月17日在上海成立。中科云谷诞生于中国改革开放40周年之际，落户于全球科技创新中心上海之滨，是中国装备制造标杆企业——中联重科拥抱新技术、新业态、新经济，倾力打造的跨行业、产融结合的国家级工业互联网平台和全球领先的工业互联网独角兽公司。\n“中科”象征着恪守科技创新之道，是对中国改革开放和科技体制改革的纪念，是创业创新精神的传承和弘扬。\n“云谷”象征着永续海纳百川之势，以山海胸怀汇聚全球人才与智慧，吐故纳新，打造万物互联、共享的创新地。\n中科云谷秉持中联重科“思想构筑未来”的理念，以推动中国传统制造业向数字化与智能化转型为己任，屹立黄浦江畔，服务全球工业行业，承载推动中国工业互联网发展的重要使命。基于云计算、物联网、大数据、人工智能和区块链等新兴技术，中科云谷以工业互联网高科技公司为定位，赋能传统产业领域，驱动传统商业模式变革。\n中科云谷管理团队成员除来自中联重科外，还囊括了全球顶尖科技公司、知名院校以及大型央企的高管、教授、技术和运营人才，是工程机械行业最早开展物联网应用研究实践的团队之一，具备深厚的工业背景、丰富的工业互联网平台及应用落地经验和全球化的工业互联网视野。现有工业互联网产品、工业互联网平台、大数据、企业数字化转型、运营等5大团队，员工近200人，其中80%以上为技术研发人员，30%以上具有硕士、博士研究生学历。\n基于中联重科十余年的探索与积累，中科云谷工业互联网平台已经连接超过20万台套价值千亿级别的设备资产，采集超过9000余种数据参数，存量数据已达PB级别，具备了为设备制造商、政府监管部门、金融机构、设备使用者、维修服务商等提供设备连接、工业互联平台、大数据分析、微服务应用APP等多层次工业互联网价值服务的能力。\n未来，中科云谷将以应用场景为核心，聚焦智能制造、智慧城市、智慧农业、产业金融等重点领域，全面发力，为客户提供自主、领先的垂直领域工业互联网平台与解决方案，通过大数据分析和工业APP解决企业经营、政府监管、城市建设、农业种植、应急救灾等典型业务场景中的关键痛点，实现客户价值最大化，助力客户重构与创新商业模式。\n“根之茂者其实遂，膏之沃者其光晔”，中科云谷扎根中国装备制造产业沃土，承载“产业报国”宏伟使命，致力于成为驱动中国传统产业转型升级、推动中国工业互联网发展的中坚力量，中国乃至世界新一轮科技创新浪潮中的翘楚。",
+  "cmptDataDescription": " #### 数据下载\n如报名后数据仍显示“暂不支持下载”，请选手检查个人资料页并**完善个人信息**，**绑定手机及邮箱**以及**完成实名认证**后方可下载数据。\n\n#### 数据背景\n本赛题的数据来源，主要是通过安装在混凝土泵车上的工业物联网边缘计算盒子，采集上传至云端的工况数据。\n\n#### 数据规则\n鼓励参赛团队扩大数据，可以使用外部数据进行更深入的研究，但须说明数据获取方式。对于特别需要的数据，参赛团队可以向组委会申请获取。\n\n#### 文件清单和使用说明\n\n文件中包含以下内容：\n\n - 1.train：本文件夹中存放用于训练的采集数据，每个csv文件为泵车工作n小时内采样得到的一个数据样本。\n - 2.test：本文件夹中存放用于测试的采集数据，每个csv文件为泵车工作n小时内采样得到的一个数据样本。\n - 3.train_labels.csv：用于训练的标注信息。\n\n#### 训练数据说明\n\n训练数据集包括：\n\n - 1.train文件夹下的训练特征数据，每个csv文件为一个样本，utf-8编码格式；\n - 2.train_labels.csv文件包含的标注信息，utf-8编码格式，其中每一行对应train文件下的一个训练特征数据文件。train_labels.csv文件内容格式为：\n - \n |ID\t |Label|\n| :----: | :----:  |\n |XXXXXXXX |\t0|\n |XXXXXXXX |\t1|\n\n注：\n\n- sample_file_name为train文件夹下csv样本文件的名称，label为该文件对应的标注信息，0表示该样本对应活塞在未来泵送2000方混凝土任务期间内未发生故障，1表示该样本对应的活塞在未来泵送2000方混凝土任务期间内发生了故障。\n- 特征数据字段包括：活塞工作时长，发动机转速，油泵转速，泵送压力，液压油温，流量档位，分配压力，排量电流，低压开关，高压开关，搅拌超压信号，正泵，反泵，设备类型。其中：\n\n\n     - 活塞工作时长：新换活塞后，累积工作时长，数值型。\n     - 发动机转速、油泵转速、泵送压力、液压油温、流量档位、分配压力、排量电流：均为泵车的对应工况值，数值型。\n     - 低压开关、高压开关、搅拌超压信号、正泵、反泵：开关量。\n     - 设备类型：该泵车的类型，类别型。\n     \n- 除了开关量以外，上述设备类型、工况数据的具体值都经过了一定的脱敏处理，即不完全是实际测量值，但已考虑尽量不影响数据蕴含的关系等信息。\n\n#### 提交方式\n\n参赛者以csv/json等文件格式，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。\n\n#### 作品要求 \n线上提交的测试结果作品为utf8编码的csv文件。列之间用“，”分割，每行由样本文件名sample_file_name及预测信息label组成，如下表所示:\n\n |ID\t |Label|\n| :----: | :----:  |\n |XXXXXXXX |\t0|\n |XXXXXXXX |\t1|\n注：label只能为1或0，1表示该样本对应的活塞在未来2000方工作量内，会出现故障；0标识在未来2000方工作量内不会故障。具体参考提交样例。\n\n#### 评分方式\n评分算法采用Macro-F1-Score的计算方式，计算方式如下：\n\n计算作品的召回率（recall）和准确率（precision）：\n\n$$R（召回率）=\\frac{检测正确的目标数量}{检测正确的目标数量+漏检的目标数量}$$\n$$P（准确率）=\\frac{检测正确的目标数量}{检测正确的目标数量+检测错误的目标数量}$$\n\n计算F1-Score：\n$$F1=\\frac{2PR}{P+R}$$\n\n线上Score得分为：\n$$Score=\\frac{分类0的F1Score+分类1的F1Score}{2}$$\n\n排名：Score值越高，排名越靠前。",
+  "cmptFaq": " #### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；\nDCIC2019-混凝土泵车砼活塞故障预警 赛事交流群：632650365\n\n",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2019-01-21T16:00:00.000Z",
+  "endTime": "2019-03-24T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 117,
+  "teams": 940,
+  "users": 998,
+  "submits": 7699,
+  "race": {
+    "id": 117,
+    "title": "2019数字中国创新大赛 （DCIC 2019）",
+    "reward": " ",
+    "endTime": "2019-04-30T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1412,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-03-16T23:59:59+08:00",
+        "startTime": "2019-01-10T00:00:00+08:00",
+        "scheduleId": 1412,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-03-13T23:59:59+08:00",
+        "listBEndTime": "2019-03-16T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-01-10T00:00:00+08:00",
+        "listBStartTime": "2019-03-14T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-01-09/%E8%BD%AF%E4%BB%B6%E5%A4%A7%E8%B5%9Bbanner-917691.jpg",
+    "organizers": [
+      {
+        "id": 94,
+        "name": "福建省数字福建建设领导小组办公室",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 95,
+        "name": "福建省工业和信息化厅",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 96,
+        "name": "福州市人民政府",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 97,
+        "name": "中国电子信息产业发展研究院",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 98,
+        "name": "数字中国研究院",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 100,
+        "name": "中国互联网投资基金",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 93,
+        "name": "数字中国创新大赛组委会",
+        "role": 3,
+        "roleName": "承办单位",
+        "roleNameEn": "cheng-ban organizer"
+      }
+    ],
+    "startTime": "2019-01-09T23:45:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 114,
+      "code": "b10",
+      "nameCn": "工业",
+      "nameEn": "Industry"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 94,
+      "from": "race",
+      "name": "福建省数字福建建设领导小组办公室",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 95,
+      "from": "race",
+      "name": "福建省工业和信息化厅",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 96,
+      "from": "race",
+      "name": "福州市人民政府",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 97,
+      "from": "race",
+      "name": "中国电子信息产业发展研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 98,
+      "from": "race",
+      "name": "数字中国研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 100,
+      "from": "race",
+      "name": "中国互联网投资基金",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 93,
+      "from": "race",
+      "name": "数字中国创新大赛组委会",
+      "role": 3,
+      "roleName": "承办单位",
+      "roleNameEn": "cheng-ban organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1424,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2019-03-24T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-01-22T00:00:00+08:00",
+      "scheduleId": 1424,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-03-21T23:59:59+08:00",
+      "listBEndTime": "2019-03-24T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-01-22T00:00:00+08:00",
+      "listBStartTime": "2019-03-22T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 207,
+    "cmptId": 336,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2023-03-06T12:12:27.000Z"
+  },
+  "avatar": [
+    {
+      "id": 84042,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 336,
+      "userId": 7591042
+    },
+    {
+      "id": 84079,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/ab4feaf2-d49d-478a-b85a-e759081be2e6.jpg",
+      "cmptId": 336,
+      "userId": 7632514
+    },
+    {
+      "id": 84117,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/WCx9K1LJyC4qAcpcugeqjgQO8bJELRGbrJXdIYUk.jpeg",
+      "cmptId": 336,
+      "userId": 7612631
+    },
+    {
+      "id": 84274,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/17e8e42d-914b-4b85-9564-82e6e444fe92.jpg",
+      "cmptId": 336,
+      "userId": 7609463
+    },
+    {
+      "id": 292916,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 336,
+      "userId": 7584208
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

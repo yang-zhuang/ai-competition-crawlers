@@ -1,0 +1,196 @@
+{
+  "id": 449,
+  "title": "用户逾期行为预测",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-05-15/%E7%94%A8%E6%88%B7%E9%80%BE%E6%9C%9F%E8%A1%8C%E4%B8%BA%E9%A2%84%E6%B5%8B-939992.png",
+  "rewardType": 2,
+  "reward": "0",
+  "cmptDescription": "#### 大赛介绍\n【训练赛】是DataFountain平台推出的全新概念赛事，旨在帮助平台用户了解竞赛参与流程，用户报名参赛后不限制作品总提交次数，利用平台自动评测功能，帮助用户自我检验，自我提升。\n#### 赛题名称\n用户逾期行为预测\n\n#### 赛题背景\n信贷用户逾期预测是新手入门必备的一个练习课题，每个银行都有大量的信用贷款客户，随着近年来银行面向个人的小额贷款业务的不断发展，防范个人信贷欺诈，降低贷款不良率，提高银行回款率是银行开展相关业务的首要目标。\n\n#### 赛题任务\n本赛题旨在通过信贷用户的其他行为，利用大数据、人工智能、机器学习等方法，预测用户是否逾期。\n\n#### 赛题赛程\n\n本赛题为训练赛，如无特别通知，永久开放\n\n#### 奖池奖金\n\n本赛题为训练赛，如无特别通知不设置奖金\n\n#### 参赛交流\n- 大赛QQ交流群：![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-09-28/image-582835.png)\n  群名称：DataFountain训练赛交流群\n  群  号：622011254\n- 官方公众号：一碗数据汤（持续发布赛事相关信息）\n\n![qrcode_for_gh_50f30e80aeb1_258.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-769962.jpg)\n\n#### 出题人介绍\n乔石：\n乔大大\n单身未婚 划水萌新\n没体会过前排的滋味\n热衷于与大佬交流和萌新组队\n求一位大佬带带我doge\n\n#### 出题人寄语\n希望你们能从这个比赛中学习到一些学校学不到的东西\n\n#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题实时自动评测；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，鼓励参赛选手进行开源分享；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n\n#### 致谢\n\n感谢乔石对本赛题的大力支持。",
+  "cmptDataDescription": "#### 数据简介\n数据来源于某银行公布的网上公开数据集，为该银行真实信贷用户信息（已脱敏），应用于信用逾期预测、信用卡评分等业务场景。\n\n#### 数据说明\n文件包含训练集(train.csv)、测试集(test.csv)、提交样例(submission.csv)，包含627个字段(附字段说明.xlsx)。\n\n#### 提交要求\n参赛者以csv文件格式提交，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；submission.csv文件字段如下：\n|字段名|类型|字段解释|字段解释|\n|:-----:|:-----:|:-----:|:-----:|\n|CUST_ID|Int|-|用户ID|\n|bad_good|Int|0.1|信贷用户是否逾期|\n#### 提交示例\n示例如下：\nCUST_ID,bad_good\n1000000024,0\n1000000025,1\n……\n\n#### 评测标准\n本赛题采用Macro-F1值进行评价。详细评分算法如下：\n$$ 精准率（P)=\\frac{TP}{TP+FP} \\quad$$\n$$ 召回率（R)=\\frac{TP}{TP+FN} \\quad$$\n$$ F1值=\\frac{2*P*R}{P+R} \\quad$$\n其中，TP是真样例，FP是假阳例，FN是假阴例，通过以上公式得到该类F1值，将每一类F1值求平均，即得到Macro-F1值。",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ:如何组队？组队需要注意什么？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。\n",
+  "typeId": 11,
+  "cmptAgreement": "#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题实时自动评测；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，鼓励参赛选手进行开源分享；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。",
+  "startTime": "2020-04-17T16:00:00.000Z",
+  "endTime": "2030-04-18T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 1,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 129,
+  "teams": 1342,
+  "users": 1406,
+  "submits": 931,
+  "race": {
+    "id": 129,
+    "title": "训练赛",
+    "reward": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+    "endTime": "2030-04-18T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1642,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2030-04-18T23:59:59+08:00",
+        "startTime": "2020-04-18T00:00:00+08:00",
+        "scheduleId": 1642,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2030-04-18T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 10,
+        "listAStartTime": "2020-05-14T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-04-17/%E8%AE%AD%E7%BB%83%E8%B5%9B%E5%9B%BE-295489.png",
+    "organizers": [
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 7,
+        "roleName": "官方竞赛平台",
+        "roleNameEn": "jing-sai organizer"
+      }
+    ],
+    "startTime": "2020-04-18T00:00:00+08:00",
+    "description": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 105,
+      "code": "b01",
+      "nameCn": "金融",
+      "nameEn": "Finance"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 7,
+      "roleName": "官方竞赛平台",
+      "roleNameEn": "jing-sai organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1653,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2030-04-18T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2020-05-15T00:00:00+08:00",
+      "scheduleId": 1653,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2030-04-18T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2020-05-15T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 3
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 157,
+    "cmptId": 449,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2022-11-30T02:47:01.000Z"
+  },
+  "avatar": [
+    {
+      "id": 328275,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 449,
+      "userId": 7583900
+    },
+    {
+      "id": 335757,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/71a21fae-3349-471f-b7d1-2050f60f2ebc.jfif",
+      "cmptId": 449,
+      "userId": 13296301
+    },
+    {
+      "id": 357195,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/e0a7a177-f4de-4e66-9294-3ae3d4ac022f.jpg",
+      "cmptId": 449,
+      "userId": 13232164
+    },
+    {
+      "id": 357696,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/e94940f0-4c11-470a-8f7f-658257ec312a.gif",
+      "cmptId": 449,
+      "userId": 13320919
+    },
+    {
+      "id": 358446,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 449,
+      "userId": 7591227
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 42,
+      "tabName": "技术讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

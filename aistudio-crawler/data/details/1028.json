@@ -1,0 +1,97 @@
+{
+  "id": 1028,
+  "matchName": "2023年全国大学生智能汽车竞赛安徽理工大学校内选拔赛-百度智慧交通组",
+  "matchAbs": "2023年全国大学生智能汽车竞赛安徽理工大学校内选拔赛-百度智慧交通组",
+  "statusCode": 1,
+  "createTime": "2023-06-20 18:05:05",
+  "updateTime": "2023-07-09 22:18:25",
+  "matchKey": "",
+  "processId": 2772,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n## **竞赛背景**\n\n为进一步提高安徽理工大学学生智能技术在各学科中的运用能力、基本工程实践能力和开发创新能力，激发学生从事科学研究的兴趣，发掘探索的潜能，塑造团队合作意识，同时搭建高校智能技术教育经验与成果的交流平台，提高人才培养质量，经研究，决定举办2023年全国大学生智能汽车竞赛安徽理工大学校内选拔赛-百度智慧交通组\n\n** 参赛学生必须在规定时间内使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。AI Studio作为本次线上选拔赛的唯一指定训练平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。\n\n\n##  **赛程安排**\n\n（1）比赛时间为2023年6月20日—2023年7月10日；    \n（2）比赛期间选手每天最多可提交3次结果，系统自动选取最高成绩作为榜单记录；   \n（3）本次竞赛拟设一等奖(10%参赛总数)，二等奖(20%参赛总数)，三等奖(30%参赛总数)和优秀奖若干、优秀指导教师奖等奖项。优秀团队择优推选参加全国大学生智能汽车竞赛-百度创意组\n\n# **参赛方式**  \n## 参赛对象   \n安徽理工大学在校生均可报名参赛\n      \n## 参赛要求          \n（1）每个队伍参赛人数为1-4人；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.2 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—搜索“安徽理工大学” ；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100/A100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) \n                           \n                     \n# **赛项负责人**\n安徽理工大学 孙老师\n百度飞桨李老师\n\n# **反作弊声明 ** \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## **比赛任务**\n\n要求参赛者利用提供的训练数据，在统一的计算资源下，实现一个能够识别虚车道线、实车道线和斑马线具体位置和类别的深度学习模型，不限制深度学习任务。 样例示范：\n\n![示意图.png](https://bj.bcebos.com/ai-studio-match/file/21b27164efa64b3bb2f5efed6d956730fc61e11be86849f1ae35ab44c4ba580d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fdd144fb5461d0f16b8b2114e7002ff69004174f6897c540d92b176bfa9cf44f0)\n\n\n## **算力卡申请与Baseline**\n\n选手报名之后，可在「数据集介绍」tab中查看算力申请链接、比赛Baseline地址及后台任务运行教程链接。\n\n\n## **数据集描述**\n\n本届赛题数据集包括16000张可以直接用于训练的车载影像数据，官方采用分割连通域标注方法，对这些图片数据标注了虚车道线、实车道线和斑马线的区域和类别，其中标注数据以灰度图的方式存储。 标注数据是与原图尺寸相同的单通道灰度图，其中背景像素的灰度值为0，不同类别的目标像素分别为不同的灰度值。实车道线、虚车道线和斑马线类别编号分别为1、2和3，0为背景编号。选手报名之后，可在「数据集介绍」tab中下载数据集。\n\n图像与标注数据依文件名编号对应，组织结构如下：\n\n```\n| -- train\n| | -- image\n| | |-- 00001.jpg\n| | |-- …\n| | |-- 08000.jpg\n| | -- label\n| | |-- 00001.png\n| | |-- …\n| | | -- 08000.png \n```\n\n需注意的是，灰度值较低仅影响肉眼可见性，并不影响深度学习训练。如需要观测标注图像，可以将其拉伸至0~255的RGB图像。\n\n\n## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- xxx.lib\n| |…\n| -- predict.py\n| -- …\n```\n\n每支团队每天可以提交3次。\n\n## **评分规则**\n\nFPS：模型预测速度在v100显卡需达到30FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n\nmIoU：与通常的图像分割任务一样，我们采用 mIoU 来评估结果，mIoU 可以计算如下：\n\n<img height=\"271\" width=\"240\" alt=\"图\" src=\"https://bj.bcebos.com/ai-studio-match/file/208409e2568347148e2ce6a053a39d2fec7a36f8bd764ff3b9cb92e2261d2534?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fecee8234644edc9885a1ed50d05fab8daa139cb5a23d03eb048d7064ac7d5507\"> \n\n其中，C是分类数，在本任务中是类别数，TP, FP 和TN 表示true positive, false positive and false negative。详细的计算信息请参考 Cityscapes 数据集的评估方法。\n\n\n## **提交后平台评测说明**\n\n### 平台将于4月1日开放提交和评测\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行.\n\n### **平台自动评测过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"segmentation\": [polygon] },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~20000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "## **AI Studio操作指南**\n\nAI Studio操作指南：\n[https://blog.csdn.net/weixin_41450123/category_10707833.html](https://blog.csdn.net/weixin_41450123/category_10707833.html)\n\nnotebook使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/39212](https://aistudio.baidu.com/aistudio/projectdetail/39212)\n\n后台任务使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/1173726](https://aistudio.baidu.com/aistudio/projectdetail/1173726)\n\n脚本任务使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/98453](https://aistudio.baidu.com/aistudio/projectdetail/98453)\n\n## **学习资料**\n\n广收好评的顶会审稿人带你玩转图像分割7日打卡营链接：\n[https://aistudio.baidu.com/aistudio/course/introduce/1767](https://aistudio.baidu.com/aistudio/course/introduce/1767)\n\n火爆全网的PaddleSeg套件Github链接：\n[https://github.com/PaddlePaddle/PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg)\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n\n### **训练+提交的保姆级全流程Baseline**\n\n往年参考：\n\n余志良：[官方baseline](https://aistudio.baidu.com/aistudio/projectdetail/3415566?channelType=0&channel=0)\n\nMr.郑先生_：【第十七届智能车竞赛】线上赛推理代码撰写及结果提交教程[https://aistudio.baidu.com/aistudio/projectdetail/3489163](https://aistudio.baidu.com/aistudio/projectdetail/3489163)\n\n### **选手需要提交的数据**\n\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- xxx.lib\n| |…\n| -- predict.py\n| -- …\n```\n\n## **评分规则**\n\nFPS：模型预测速度在v100显卡需达到30FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n\nmIoU：与通常的图像分割任务一样，我们采用 mIoU 来评估结果，mIoU 可以计算如下：\n\n<img height=\"271\" width=\"240\" alt=\"图\" src=\"https://bj.bcebos.com/ai-studio-match/file/208409e2568347148e2ce6a053a39d2fec7a36f8bd764ff3b9cb92e2261d2534?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fecee8234644edc9885a1ed50d05fab8daa139cb5a23d03eb048d7064ac7d5507\"> \n\n其中，C是分类数，在本任务中是类别数，TP, FP 和TN 表示true positive, false positive and false negative。详细的计算信息请参考 Cityscapes 数据集的评估方法。\n\n\n## **提交后平台评测说明**\n\n### **平台将于4月1日开放评测**\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行.\n\n### **平台评测主要过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"segmentation\": [polygon] },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~20000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2772,
+      "matchId": 1028,
+      "processName": "校赛",
+      "startTime": "2023-06-20 18:03:37",
+      "endTime": "2023-07-10 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-06-20 18:03:52",
+      "signupDeadline": "2023-07-10 23:59:59",
+      "columns": "{\"en\":[\"score\",\"MIou\",\"FPS\"],\"zh\":[\"score\",\"MIou\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "敬请期待",
+  "reward": "院赛证书",
+  "signupCount": 8,
+  "startTime": "2023/06/20",
+  "endTime": "2023/07/10",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/4d706fc847294339b2d191f745acd7e4f135a0b640b74d8c8f3c4ea5628002b0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A49Z%2F-1%2F%2Fc2dcc0df810072666cb3e576d9ca63c2743d6b54c4648462fa635586da3ef7a4",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/af81498a8cf74fb5a619a58d4aee8ecd8209753c17164890862407c893351a02?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A50Z%2F-1%2F%2Ff6ccb9287dac4c455374c7acd434b0cc98ed8e9d751f8202dfc7fc2a5dfd81af",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=286",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 4,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

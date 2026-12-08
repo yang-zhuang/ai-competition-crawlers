@@ -1,0 +1,231 @@
+{
+  "id": 346,
+  "title": "基于OCR的身份证要素提取",
+  "titleEn": "",
+  "totalBonus": "￥100,000",
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-19/%E5%85%B4%E4%B8%9A%E9%93%B6%E8%A1%8C-280473.png",
+  "rewardType": 1,
+  "reward": "100000",
+  "cmptDescription": "#### 关于经典赛\n**每位报名本经典赛题的选手，均可获得本赛题TOP1方案作为参考，大家可以通过添加DF运营领取（***微信：dfxzl02或dfxzl01***，添加后请告知你的平台ID号码，并注明来意）。同时选手们可根据实际需要自行下载赛题数据，并提交作品进行自动评测，评测成功后会在经典赛排行榜中展示比赛分数。**\n\n-参赛人群：未曾参与正式赛的用户，可开放报名本经典赛题，下载数据、提交作品并自动评测；\n-关于组队：赛题仅限个人参与，无法组队与更改队名。 \n-作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n-赛题信息：本专题所涉及的赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n-数据使用：赛题数据仅可用于本比赛。\n\n#### 经典赛奖励\n\n为了帮助选手们更好的参与经典赛题，体验经典场景，凡是在任意赛题对应的经典赛排行榜获取名次的选手，均可获得历年CCF BDCI赛题优秀方案汇编合集电子版一份。\n\n![2019 CCF BDCI 成果汇编.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-06-28/2019%20CCF%20BDCI%20%E6%88%90%E6%9E%9C%E6%B1%87%E7%BC%96-695186.jpg)\n\n**电子版汇编领取方式：请添加DF平台工作人员微信：dfxzl01，提供用户ID号与本经典赛排行榜截图，即可获取电子版汇编网盘链接。**\n\n#### 大赛介绍\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）是由中国计算机学会大数据专家委员会于2013年创办的国际化智能算法、创新应用和大数据系统大型挑战赛事，是全球大数据与人工智能领域最具影响力的活动之一。2019 CCF大数据与计算智能大赛由教育部高等学校计算机类专业教学指导委员会、国家自然科学基金委员会信息科学部及郑州市人民政府指导，中国计算机学会主办，郑州市郑东新区管理委员会、教育部易班发展中心、CCF大数据专家委员会、大洋洲计算机研究与教育协会、数联众创承办。\n\n自2013年创办以来，大赛已成功举办六届，连续获得教育部、工信部、国家基金委等多个国家部委指导，受到北京、青岛、常熟、沈阳、郑州等多地地方政府支持，在梅宏院士、李国杰院士等百余位国内顶尖专家的参与下，共吸引了来自全球25个国家，1500余所高校及科研院所，1800余所企事业单位的60000余人参加。CCF BDCI大赛权威度高，专业性强，创新成果突出，产学研结合紧密，已经成为中国大数据及人工智能赛事旗帜。\n\n2019年CCF BDCI大赛不忘初心，以“数据驱动，智创未来”为主题，以前沿技术与应用问题为导向，立足国际化、规模化，创造公平竞技环境，打磨赛练同擂模式，致力提升技术应用水平，为社会发现和培养高质量数据人才，推动大数据产学研生态发展。\n\n#### 赛题名称\n基于OCR的身份证要素提取\n\n#### 赛题背景\n光学字符识别（OCR）技术在商业银行的影像数据解析中有着广泛应用,其中一个重要领域就是身份证影像识别。\n身份证影像文件包含姓名、地址等多项个人基本信息，信息准确度和权威性高，在商业银行中被广泛应用于身份认证、信息采集等领域。\n然而，商业银行的影像数据来源渠道复杂，时间跨度很大，质量层次不齐，目前市面上的身份证识别模型尚不能满足银行质量参差的影像识别需求。因此，一个具备强抗噪声干扰能力的OCR模型有着极高的商业价值。\n以下列举两个实际应用中的挑战：\n1.图像质量参差：黑白复印件与彩色照片混杂，影像清晰度不尽相同，使得寻找具有普适性的图像处理手段和模型成为困难。\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-19/image-267051.png)\n2.文字重叠：商业银行为保护客户信息时常在保存影像件时叠加水印，尤其是深色的文字水印，例如“仅供xxx使用，复印无效”，这些水印与身份证上的文字重叠，给文字识别带来困难。\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-19/image-210295.png)\n\n\n####  赛题任务\n设计针对商业银行身份证识别的OCR系统，识别身份证中姓名、地址、身份证号码和身份证有效日期等信息。\n\t输入身份证影像示例：\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-19/image-679901.png)\t\n\n身份证输出结果示例（结果字符串为csv格式，字符编码为UTF-8格式）：\n0a1c9d6658e3417491f898a3602a0581,李岩宏,阿昌,男,1960,11,25,广西壮族自治区南宁市横县平马镇快龙村,45012719601125584X,南宁市横县公安局,2009.10.17-长期\n\n探索对上述挑战中的任意一项设计解决方案，并验证其可行性\n\n#### 大赛赛程\n\n线下决赛嘉年华，具体赛程如下：\n\n<center>\n\n<ul class=\"timeline\">\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/17\t启动仪式，发布赛题，开放报名</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/17-2019/10/30\t大赛初赛，可持续报名</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/23\t开放数据下载及作品评测</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/10/31-2019/11/4\t截止报名，复赛入围资格审核</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/11/5-2019/11/18\t大赛复赛，更换数据或调整赛题，可持续参与评测</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/11/19-2019/12/13\t作品提交截止，决赛入围资格审核</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/12/14-2019/12/15\t大赛决赛，答辩评审及颁奖典礼</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\n</ul>\n\n</center>\n\n#### 奖池奖项\n\n（1）单赛题奖（奖金特指本赛题）\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | 每支队伍4万元 |\n| 二等奖 | 本赛题2支团队 | 每支队伍2万元 |\n| 三等奖 | 本赛题2支团队 | 每支队伍1万元 |\n| 复赛入围奖 | 本赛题TOP50团队 | 每支队伍1份精美礼品 |\n| 周冠军 | 本赛题每周榜冠军团队 | 每支队伍1个硬盘 / kindle |\n| 幸运星 | 本赛题每周幸运团队 | 每个队伍1个智能音响+1件纪念polo衫 |\n\n（2）CCF特别奖\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 综合特等奖 | 1支团队 | 每支队伍3万元 |\n| 最佳算法能力奖 | 1支团队 | 每支队伍1万元 |\n| 最佳商业价值奖 | 1支团队 | 每支队伍1万元 |\n| 最佳创新探索奖 | 1支团队 | 每支队伍1万元 |\n| 优秀指导老师奖 | / | 每位老师5千元 |\n| 特别贡献奖 | / | / |\n\n（3）权威证书\n单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由教育部计算机类教学指导委员会、中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。\n\n（4）绿色通道\n每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。\n\n（5）创投孵化\n每道赛题决赛入围团队，经评审考核后，可获得大赛创业投资委员会创投孵化机会。\n\n#### 参赛交流\n\n- 大赛QQ交流群：![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-19/image-996252.png)\n              群名称：身份证要素提取\n              群   号：812243173（持续答疑沟通）\n\n- 复活赛交流群：![15822792821_meitu_4.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2020-02-21/1582279282%281%29_meitu_4-266580.jpg)\n\n- 官方公众号：一碗数据汤（持续发布赛事相关信息）\n\n![qrcode_for_gh_50f30e80aeb1_258.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-769962.jpg)\n\n#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题初复赛A榜实时自动评测，B榜定时自动评测，方案题及系统题专家组定时统一评审；\n- 晋级规则：如赛题无特别说明，则初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，赛后决赛非方案类入围作品将对公众开源；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n\n\n#### 组织单位\n\n**指导单位**：教育部高等学校计算机类专业教学指导委员会、国家自然科学基金委员会信息科学部、郑州市人民政府\n**主办单位**：中国计算机学会\n**承办单位**：郑州市郑东新区管理委员会、教育部易班发展中心、CCF大数据专家委员会、大洋洲计算机研究与教育协会、数联众创\n**独家战略合作**：中原银行\n**赛题合作**：兴业银行、西门子、阿里云、深瞳云涂、国家互联网应急中心、爱奇艺、八六三软件、虹软、蚂蚁金服、中移软件、滴滴出行、奇安信、基金会中心网\n**协办单位**：信息技术新工科产学研联盟、CSIAM大数据与人工智能专委会、CCF中文信息技术专业委员会、 CCF数据库专业委员会、CCF高性能计算专业委员会、CCF人工智能与模式识别专业委员会、CCF区块链专业委员会、中科院计算所大数据研究院、中关村大数据产业联盟\n**合作媒体**：中央广播电视总台、人民日报、新华社、中新社、科技日报、凤凰网、香港卫视、中国国际教育电视台、郑州日报、腾讯媒体、搜狐媒体、网易媒体、Datawhale\n**官方竞赛平台**：DataFountain\n\n#### 单位简介\n\n兴业银行股份有限公司1988年诞生于福建省福州市，是经国务院、中国人民银行批准成立的首批股份制商业银行之一，也是中国首家赤道银行。目前已成长为以银行为主体，涵盖信托、金融租赁、基金、期货、资产管理、消费金融、研究咨询、数字金融等多个领域的中国主流商业银行集团，稳居全球银行30强、世界500强。 \n兴业银行始终坚定奉行“科技兴行”战略，是目前国内少数具备核心系统自主研发能力和自主知识产权的银行之一，也是国内最大的商业银行信息系统提供商和流程机器人服务商之一，在业内率先成立金融科技子公司。兴业银行致力于构建“连接一切”的科技能力，聚焦产业互联网金融服务，积极连接F（金融机构）、G（政府）、B（企业）和C（客户）端场景，赋能场景拓展与生态互联，加快开放银行建设，打造即时、无所不在的“未来银行”服务体验。 ",
+  "cmptDataDescription": "#### 文件清单和使用说明\n\n提供训练数据集标注结果Train_Label.csv和训练集打包文件Train.zip，数据集包含多列，分别为训练数据图像文件名称和身份证上识别的文字；\n提供测试数据集打包文件Test.zip，测试数据集包含待识别的图像文件；\n\n#### 数据格式\n\n每一张图片，都会有标注结果文件中的（.csv）（UTF-8编码）一行。文本文件每行对应于图像中的一个识别结果，以“，”分割不同的识别字段，具体描述具体格式如下：\n\n| 字段位置 | 类型   | 描述                                                         |\n| -------- | ------ | ------------------------------------------------------------ |\n| 第一列   | string | 图片名称，不包含后缀，例如：bd8bdfdd01864659b6e7e2da209ff837 |\n| 第二列   | string | 姓名，例如：张三                                             |\n| 第三列   | string | 民族，例如：汉                                               |\n| 第四列   | string | 性别，例如：男                                               |\n| 第五列   | string | 出生年份，例如：2018                                         |\n| 第六列   | string | 出生月份，例如：8                                            |\n| 第七列   | string | 出生日，例如：22                                             |\n| 第八列   | string | 地址，例如：北京市海淀区中关村XXX社区                        |\n| 第九列   | string | 身份证号码， 例如：671523197407114412                        |\n| 第十列   | string | 发证机关，例如：北京市怀柔区公安局                           |\n| 第十一列 | string | 有效日期，例如：2014.02.08-长期                              |\n\n\n#### 评测方法\n\n本次比赛采用的评价方法为准确率(accuracy) \n\n$$\nP（准确率）= \\frac{检测正确的目标数量}{所有待检测位置的目标数量}\n$$\n\n\n\n#### 作品要求\n1. 提交文件的格式为UTF-8编码的CSV文件；\n\n2. 所有图片预测的结果保存在csv格式文件中，缺失行会导致评测失败；\n\n3. 文件内容要求严格按照列的排布格式，提交文件无csv头部信息，直接是识别的结果内容；\n\n   >  具体可以参考训练数据。\n\n#### 提交示例\n请提交zip压缩格式压缩包，命名为“taskid_name_date.zip”，压缩包中应包含三个部分：\n\n- 1.代码文件\n\n请合理使用注释展示您的代码思路\n若使用开源代码，请于代码起始位置注明出处\n\n- 2.训练好的模型\n\n请保存训练好的模型\n\n- 3.README\n\n请在说明文档的开头简述方案构思，如有引用文献及开源项目，请注明\n请申明环境设置，路径设置，代码文件运行顺序等，确保结果可复现\n\n#### 评测标准\n\n我们会从四个方面进行评价：\n- 1.方案构思\n\n能够解决问题有可操作性的方案、清晰准确的描述和正确的引用\n\n- 2.项目完成度\n\n与解决方案匹配的完整代码，根据README可以复现结果\n\n- 3.内部测试集验证准确率\n\n在兴业银行内部测试集中验证得到的准确率\n\n- 4.代码的可理解度\n\n优雅的代码、清晰的注释和正确的引用",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；\n",
+  "typeId": 1,
+  "cmptAgreement": "\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题初复赛A榜实时自动评测，B榜定时自动评测，方案题及系统题专家组定时统一评审；\n- 晋级规则：如赛题无特别说明，则初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，赛后决赛非方案类入围作品将对公众开源；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。",
+  "startTime": "2019-08-16T16:00:00.000Z",
+  "endTime": "2019-12-15T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 1,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 120,
+  "teams": 2393,
+  "users": 2642,
+  "submits": 2053,
+  "race": {
+    "id": 120,
+    "title": "2019 CCF 大数据与计算智能竞赛",
+    "reward": " ",
+    "endTime": "2019-12-15T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1432,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-10-30T23:59:59+08:00",
+        "startTime": "2019-08-17T00:00:00+08:00",
+        "scheduleId": 1432,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-10-28T23:59:59+08:00",
+        "listBEndTime": "2019-10-30T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-08-17T00:00:00+08:00",
+        "listBStartTime": "2019-10-30T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      },
+      {
+        "id": 1433,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2019-11-18T23:59:59+08:00",
+        "startTime": "2019-11-05T00:00:00+08:00",
+        "scheduleId": 1433,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-11-16T23:59:59+08:00",
+        "listBEndTime": "2019-11-18T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-11-05T00:00:00+08:00",
+        "listBStartTime": "2019-11-18T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-13/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190813003610-226229.png",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2019-08-17T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 19,
+      "code": "a0301",
+      "nameCn": "图像分类",
+      "nameEn": "image classification"
+    },
+    {
+      "id": 20,
+      "code": "a0302",
+      "nameCn": "目标检测",
+      "nameEn": "Target Detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 105,
+      "code": "b01",
+      "nameCn": "金融",
+      "nameEn": "Finance"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 80,
+      "from": "competition",
+      "name": "兴业银行股份有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1447,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2019-10-30T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-08-17T00:00:00+08:00",
+      "scheduleId": 1447,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-10-28T23:59:59+08:00",
+      "listBEndTime": "2019-10-30T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-08-17T00:00:00+08:00",
+      "listBStartTime": "2019-10-30T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 20
+    },
+    {
+      "id": 1448,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2019-11-18T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-11-05T00:00:00+08:00",
+      "scheduleId": 1448,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-11-16T23:59:59+08:00",
+      "listBEndTime": "2019-11-18T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-11-05T00:00:00+08:00",
+      "listBStartTime": "2019-11-18T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 20
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 179,
+    "cmptId": 346,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2022-12-17T02:54:55.000Z"
+  },
+  "avatar": [
+    {
+      "id": 324232,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/f9da5831-a347-41e4-83f6-92c1f5fd57fa.jpg",
+      "cmptId": 346,
+      "userId": 13172389
+    },
+    {
+      "id": 326601,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/16f17c40-4310-4372-b7fa-4a564e64cbf0.jpg",
+      "cmptId": 346,
+      "userId": 13278067
+    },
+    {
+      "id": 328414,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/836c5918-d09d-45ce-8f85-945b456952ed.jpg",
+      "cmptId": 346,
+      "userId": 7587661
+    },
+    {
+      "id": 351110,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/quB9WA779BXhn3RczmfC4ENRzPznYGiXAkK84bPy.jpeg",
+      "cmptId": 346,
+      "userId": 7592419
+    },
+    {
+      "id": 358135,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/f89550ac-c0ea-4a1d-a080-cb7b1b64157b.png",
+      "cmptId": 346,
+      "userId": 13230947
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 16,
+      "tabName": "赛题讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

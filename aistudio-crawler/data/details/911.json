@@ -1,0 +1,87 @@
+{
+  "id": 911,
+  "matchName": "中国软件开源创新大赛：飞桨框架任务挑战赛",
+  "matchAbs": "第六届“中国软件开源创新大赛”在国家自然科学基金委信息科学部的指导下，由中国计算机学会（CCF）主办，西北工业大学、绿色计算产业联盟、CCF开源发展委员会联合承办，联合百度、清华大学等企业单位以及多所高校共同设置赛题。",
+  "statusCode": 1,
+  "createTime": "2023-04-07 13:59:16",
+  "updateTime": "2023-10-29 07:52:42",
+  "matchKey": "",
+  "processId": 2531,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 大赛简介\n中国软件开源创新大赛已成功举办五届，大赛面向国家“十四五”开源生态发展战略布局，聚焦“卡脖子”软件领域以及人工智能、大数据、芯片设计、物联网等前沿技术领域的开源软件，旨在为国内开源社区提供展示、交流、合作的平台，激发开源创新活力，培养开源实践人才，助力开源生态建设的高质量发展。\n第六届“中国软件开源创新大赛”在国家自然科学基金委信息科学部的指导下，由中国计算机学会（CCF）主办，西北工业大学、绿色计算产业联盟、CCF开源发展委员会联合承办。联合百度、清华大学等企业单位以及多所高校共同设置赛题，大赛分为“开源项目贡献赛”、“开源任务挑战赛”、“开源案例教学赛”和“开源代码评注赛”四个赛道。<br />\n<font color=blue>**第六届“中国软件开源创新大赛”开源任务挑战赛赛道——飞桨框架任务挑战赛**</font> 全新上线，通过比赛机制，鼓励选手了解与参与深度学习开源项目，为中国开源生态建设贡献力量。<br />\n本次飞桨框架开源贡献赛以线上比赛的形式进行，参赛选手在规定时间内自由组队选择合适的开发任务，**以 Pull Requests 的形式完成贡献**，获得相应奖励（开发中遇到问题可以提 Issues），快来组队参赛吧！<br />\n飞桨是中国首个自主研发、功能丰富、开源开放的产业级深度学习平台，以百度多年的深度学习技术研究和业务应用为基础。飞桨深度学习平台集核心框架、基础模型库、端到端开发套件、丰富的工具组件于一体，还包括了飞桨企业版零门槛AI开发平台EasyDL和全功能AI开发平台BML，以及飞桨AI Studio学习与实训社区。飞桨助力开发者快速实现AI想法，创新AI应用，作为基础平台支撑越来越多行业实现产业智能化升级。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。<br />\n\n# 赛事流程\n1、活动报名：根据不同阶段的比赛时间，登陆[AI Studio](https://aistudio.baidu.com/aistudio/competition)报名，并同时登录[GitLink](https://www.gitlink.org.cn/competitions/index/track2_2023_paddle)开源任务挑战赛道同步报名；<br />\n2、任务拆解：在GitHub Issue [【中国软件开源创新大赛：飞桨框架任务挑战赛】](https://github.com/PaddlePaddle/Paddle/issues/55663)中发布的开源任务是需要团队协作的，你可以主动进行任务拆解并提交 RFC（Request for Comments），参考 [RFC 设计文档模板](https://github.com/PaddlePaddle/community/blob/master/rfcs/APIs/api_design_template.md)，对任务进行技术方案设计，并与飞桨社区维护者共同讨论任务细节与分工，RFC 通过后形成 Tracking Issue，启动队员公开招募，完成 RFC 的开发者会成为该任务的 leader，带领队员协作完成任务（任务 leader 优先获得参与决赛答辩的机会）；<br />\n3、任务认领 ： 如果你想作为队员参与，你可以选择感兴趣的开源任务，并在对应的 <font color=red>Tracking Issue</font> 下认领子任务，按格式回复【认领：GitHub ID+子任务名称】；<br />\n4、签署开源协议：对于你贡献的源代码，你将拥有合法的知识产权，为了保护你的权益，你需要签署一份[贡献者许可协议](https://cla-assistant.io/PaddlePaddle/Paddle)；<br />\n5、任务开发：根据任务描述进行开发，每一项开源任务均有对应群组，认领子任务后联系运营同学加群（ QQ群中联系运营同学），可在群组中和任务导师 & 队员沟通开发细节；<br />\n6、提交作品：确保开发内容完整后，以 Pull Requests（PR）形式提交至指定的代码仓库，待 CI 大部分通过后，启动技术评审，技术评审启动后，你的 PR 会由任务导师 & 队员进行技术层面的评审与交流，你需要时刻关注反馈并与任务导师沟通作品细节，如果修改完毕，需要在 PR 下回复「修改完毕」；<br />\n7、作品验收：在通过技术评审后，你会获得技术 approve，PR 被 merge 表示你完成了一次开源贡献，可继续选择其他未完成的子任务进行开发，依据活动节点，获得相应的奖励以及参与决赛答辩的机会。<br />\n\n官方交流群<br />\n* 答疑群：各任务方向都有专属群，资深算法工程师贴身指导答疑。<br />\n扫描下方二维码进入QQ群，获取专属群二维码<br />\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/95ad79426c0043a7b9d3c722e25768fecacfb452f385439d8ba0c849e1f084d5?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-04-21T11%3A08%3A54Z%2F-1%2F%2F6e4f2d3603ae0e87309fcf540417f7f70c01e774631f1dd2ecbd13ac375d1f96\" width=\"30%\">\n</p>\n\n## 第一阶段\n### 1、时间安排\n本次活动分为三个阶段，第一阶段与第二阶段分别选出10位优秀开发者进入半决赛，通过预答辩，进行阶段性礼品发放，20位开发者有机会参与决赛答辩并获得终极现金奖励。\n\n| 赛事阶段 | 时间 |\n| --- | --- |\n| 第一阶段 | 4月22日至7月15日 |\n| 第二阶段 | 7月16日至9月20日|\n| 决赛阶段 | 10月底（具体日期待更新） |\n\n<br />\n\n### 2、奖励安排\n有PR合入就有机会获得礼品，优秀奖不可指定礼品，为盲盒礼品，会综合PR质量进行发放。\n### 第一阶段\n| 名称 | 数量     |奖励    |\n| -------- | -------- | -------- |\n| 一等奖         | 1  |Ipad  |\n| 二等奖         | 2  |Apple Watch SE  |\n| 三等奖         | 4  |500京东卡|\n| 优秀奖         | 不限  |倍轻松护眼仪、富士拍立得、小度智能屏、<br />罗技机械键盘、usmile电动牙刷、小度移动硬盘、<br />小度智能台灯、小度随身音箱、小度智能耳机、<br />小度熊、周边马克杯、其他礼品等  |\n\n\n### 第二阶段\n| 名称 | 数量     |奖励    |\n| -------- | -------- | -------- |\n| 一等奖         | 1  |500京东卡  |\n| 二等奖         | 2  |200京东卡 |\n| 三等奖         | 4  |小度音箱|\n| 优秀奖         | 不限  |周边礼品  |\n\n<br />\n    \n### 决赛阶段\n最后通过答辩14支队伍分获一、二、三等奖。\n| 名称 | 数量 | 奖金（税前） |\n| -------- | -------- | -------- |\n| 一等奖 | 1  | 5万元人民币+获奖证书|\n| 二等奖 | 3 | 2万元人民币+获奖证书 |\n| 三等奖 | 10 | 5千元人民币+获奖证书 |\n  \n## 特别注意    \n1.以上所有提及金额均为税前金额；<br />\n2.获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）；<br />\n3.本次比赛共分3个赛段，每个赛段比赛时间、赛题与规则会随着不同阶段比赛的开始逐步更新，请选手及时关注“赛题说明”。\n\n# 参赛方式\n1. 参赛对象\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。<br />\n特别注意：<br />（1）大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛<br />（2）百度飞桨员工可参与比赛，但不得领取奖金\n2. 参赛要求<br />\n（1）支持以个人或团队（线下自由组队）的形式参赛，允许跨单位自由组队。<br />\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效，AI Studio报名的队伍名称需与Github认领的队伍名称一致，如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\n\n# 反作弊声明\n* 参与者禁止注册多账户报名，一经发现将取消成绩\n* 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\n# 其他\n百度在法律法规许可范围内对本比赛规程享有解释权。\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2531,
+      "matchId": 911,
+      "processName": "第二赛段",
+      "startTime": "2023-04-07 13:58:37",
+      "endTime": "2023-10-31 13:58:37",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-07 13:58:37",
+      "signupDeadline": "2023-10-31 13:58:37",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "框架开发",
+  "reward": "¥160,000",
+  "signupCount": 570,
+  "startTime": "2023/04/23",
+  "endTime": "2023/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/2f6fe408dd7049ebabb813fb42f82713ef381814381344b1a3ecd4d254d21006?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A41Z%2F-1%2F%2F6b50c49fd583c629a20bd424d8d2e828a44923d5e14600d73b1aef6f80e4b150",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/680f7132aa744695aa616186ffc976a80d3c79f12c3d46a8adecb94512735950?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A42Z%2F-1%2F%2Fb86a96d165b83bf53086283ad2f7bd2245e80a4d5c6ed7348bf5c95c5a086f7b",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,186 @@
+{
+  "id": 971,
+  "title": "锂电池健康状态识别",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-09-19/%E8%B5%9B%E9%A2%98%E5%9B%BE-587030.png",
+  "rewardType": 2,
+  "reward": "无奖励",
+  "cmptDescription": "## 赛题背景\n国家和社会的快速发展离不开能源的消耗，传统能源有着未来走向枯竭以及给环境带来严重污染等问题；为了使用新能源逐步取代传统能源，因此新能源技术是国家重点扶持的发展方向。比亚迪，宁德时代等巨头在这个方向上的发展也是蒸蒸日上，使得国内的新能源市场越来越欣欣向荣。新能源技术包括了核能技术、太阳能技术、燃煤、磁流体发电技术、地热能技术、海洋能技术等。\n新能源技术中，新能源电池已经成为新能源市场的主流产品，在电子，汽车产品中得到了广泛的应用。当下主流的新能源电池是锂电池，锂离子电池因其能量密度高、自放电小、可循环利用等特点被广泛运用到航天、电动汽车、储能等各个领域。我国在锂电池研究方面已经走在世界前列。随着国家能源汽车等产品的不断普及，电池的安全性和可靠性检测也变得越来越重要，而锂电池在高低温、高倍率充电和放电等状态下，使用寿命会受到影响，电池内部会释放更多的热量，因而会产生安全隐患。因此，准确地对锂电池健康状态（SoH）做好评估和预测有利于对锂电池使用寿命和工况的掌握，从而保证锂电池的安全性和可靠性。\n由于当前市面上主流预测锂电池健康状态（SoH）的方法大多基于数据驱动，但是电池数据中非线性和不确定性较多，单纯通过发现规律和挖掘规则，或多或少存在局限性；而深度学习建模可以很好的拟合各种非线性因素，也是目前国家重点投入的研究方向。\n\n## 赛题任务\n本次任务是通过设计算法对现有数据集中每个类型的电池健康状态（SoH）进行建模预测，在当前数据集中，每种电池待预测数据使用-100进行遮掩。\n本次赛题中，选手可根据自身想法自行选择模型，相关数据已经根据对应数据处理方法，已经生成了训练集，测试集以及验证集，因此，如果涉及到时序数据建模，建议选手采用时序单步预测模式。\n**说明：赛题可能会涉及到有关电池能源计算方面的内容，因此选手可能需要参考锂电池计算方面的公式和知识点。**\n\n## 赛题说明\n1、SoH：健康状态：State of Health。\n2、本次竞赛中，主要使用CS2电池，CS2电池的标准容量为1.1Ah。\n\n## 评分标准\n比赛要求提交：\n1、 使用所提供的数据，建立电池健康状态预测模型，基于已有的电池数据特征，对电池健康状体（SoH）进行预测。\n2、 参赛选手需提供预测模型以及生成的结果文件（submission.csv）。\n3、 参赛选手需给出模型结果的评价指标：RMSE。",
+  "cmptDataDescription": "## 数据评测\n新能源电池数据集CALCE，属于公开数据集，由马里兰大学发布，适用于电池健康状态（SoH）判断。\n赛题中的数据集主要分为Raw_data和Data两部分\n1、Raw_data: CALCE中的原数据集，CALCE 原始数据集的数据格式是 xlsx 形式，属于时序数据，每个文件表示该电池每一天的电池工作状态数据，文件命名格式为{主编号}_{子编号}_{月份}_{天}_{年份}，每个文件的数据有 17 列属性信息，关键信息需要通过进一步的做特征筛选；本次竞赛任务采用对该原始数据特征提取后的数据。\n2、训练集(train_data.csv)，测试集(test_data.csv)和验证集(dev_data.csv)是基于Raw_data文件夹下的原数据集做进一步处理后得到的，并且也已经过异常值处理步骤，方便参赛者进行建模；待预测的SoH数据在test_data.csv中，用-100表示。经过处理后的数据集所留下的特征属性有：\n● cycle：周期数\n● capacity：电池容量\n● SoH: 电池健康状态（test_data.csv, dev_data.csv中待预测SoH数据用-100表示）\n● resistance：电池内阻（由于电池的内阻作用，使得电池在放电时端电压低于电动势和开路电压，在充电时端电高于电动势和开路电压。）\n● CCCT：恒定电流充电时间\n● CVCT：恒定电压充电时间\n● CS_Name: CS电池编号信息\n\n**注明：通过以上特征属性对目标锂电池健康状态（SoH）进行预测**\n\n## 评测说明\n由于是预测具体结果，因此评测标准方法采用均方根差 (Root Mean Square Error，缩写 RMSE)。\n\n\n## 提交要求\n● 以csv文件格式提交，文件名定为：submission.csv，预测不同编号电池的健康状态值（SoH）,生成的结果用result字段表示并添加在原数据集后面。如下所示：\n| 字段名 | 类型 | 字段解释 |\n| :-----: | :----:  | :----: |\n| cycle | float | 周期数 |\n| CS_Name | string | 电池编号信息 |\n| result | float | 预测的电池健康状态（SoH）的结果 |\n\n● 提交的结果可以不用和参考的test_data长度相同，但cycle数需要和test_data.csv中的cycle数对应上（对应不上，则会导致提交失败）。\n● 训练集用于数据训练，测试集用于生成结果。\n\n## 赛题规则\n**参赛人群**：大赛面向社会各界开放，不限年龄国籍，高校，科研院所，企业从业人员均可登录报名。\n**作品提交**：参赛者每日每道赛题最多在竞赛平台上提交5次，线上自动评审。\n**结果说明**：A榜成绩以所提交的最佳评分为准，B榜成绩在比赛结束前发布，需在规定时间内提交比赛结果。参赛队伍每个阶段的评分按A榜：B榜=1：2的方式加权计算，并公布加权后的评分与排名。",
+  "cmptFaq": "",
+  "typeId": 11,
+  "cmptAgreement": "## 参赛规则\n参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录www.datafountain.cn报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n作品提交：参赛者每日每道赛题最多在竞赛平台提交5次作品（部分赛题较特殊另通知），系统自动评测。\n公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。\n组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n作品产权：参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛相关组织单位享有优先合作权利；",
+  "startTime": "2023-08-31T16:00:00.000Z",
+  "endTime": "2099-12-31T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 1,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isSyncData": 0,
+  "raceId": 213,
+  "teams": 306,
+  "users": 323,
+  "submits": 427,
+  "race": {
+    "id": 213,
+    "title": "训练赛题-锂电池健康状态识别",
+    "reward": " 训练赛题-锂电池健康状态识别",
+    "endTime": "2099-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2225,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2023-10-18T23:59:59+08:00",
+        "startTime": "2023-09-01T00:00:00+08:00",
+        "scheduleId": 2225,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2023-10-11T23:59:59+08:00",
+        "listBEndTime": "2023-10-18T23:59:59+08:00",
+        "maxSubmitCount": 5,
+        "listAStartTime": "2023-09-01T00:00:00+08:00",
+        "listBStartTime": "2023-10-17T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      },
+      {
+        "id": 2226,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2023-10-31T23:59:59+08:00",
+        "startTime": "2023-10-19T00:00:00+08:00",
+        "scheduleId": 2226,
+        "isShowRank": 1,
+        "mustEducation": 0,
+        "mustIdVerify": 1,
+        "listAEndTime": "2023-10-31T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2023-10-19T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-09-14/%E8%B5%9B%E9%A2%98%E5%9B%BE-922741.png",
+    "organizers": [
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2023-09-21T00:00:00+08:00",
+    "description": " 训练赛题-锂电池健康状态识别",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 424,
+      "code": "a0107",
+      "nameCn": "聚类问题",
+      "nameEn": "Cluster"
+    }
+  ],
+  "industries": [
+    {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2239,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2099-12-31T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2023-09-01T00:00:00+08:00",
+      "scheduleId": 2239,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2099-12-31T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2023-09-01T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 274,
+    "cmptId": 971,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2023-09-19T07:23:34.000Z"
+  },
+  "avatar": [
+    {
+      "id": 329811,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/31eb4d35-4f24-40eb-84f8-a6d06449fa97.jpg",
+      "cmptId": 971,
+      "userId": 13289197
+    },
+    {
+      "id": 330364,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 971,
+      "userId": 7587133
+    },
+    {
+      "id": 330665,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/459aad4a-e9da-4ac6-afda-ad38c90724c8.jpg",
+      "cmptId": 971,
+      "userId": 13183852
+    },
+    {
+      "id": 349165,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/e04a8a4a-4796-4748-b968-8e0bd9f8954b.jpg",
+      "cmptId": 971,
+      "userId": 13212050
+    },
+    {
+      "id": 359028,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/e8e658f0-f523-4718-a8d9-7a7d752a59bf.png",
+      "cmptId": 971,
+      "userId": 13336995
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

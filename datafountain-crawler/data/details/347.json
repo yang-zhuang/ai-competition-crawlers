@@ -1,0 +1,209 @@
+{
+  "id": 347,
+  "title": "云计算时代的大数据查询分析优化",
+  "titleEn": "",
+  "totalBonus": "￥210,000",
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-23/%E9%98%BF%E9%87%8C%E4%BA%91-134352.jpg",
+  "rewardType": 1,
+  "reward": "210000",
+  "cmptDescription": " #### 大赛介绍\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）是由中国计算机学会大数据专家委员会于2013年创办的国际化智能算法、创新应用和大数据系统大型挑战赛事，是全球大数据与人工智能领域最具影响力的活动之一。2019 CCF大数据与计算智能大赛由教育部高等学校计算机类专业教学指导委员会、国家自然科学基金委员会信息科学部及郑州市人民政府指导，中国计算机学会主办，郑州市郑东新区管理委员会、教育部易班发展中心、CCF大数据专家委员会、大洋洲计算机研究与教育协会、数联众创承办。\n\n自2013年创办以来，大赛已成功举办六届，连续获得教育部、工信部、国家基金委等多个国家部委指导，受到北京、青岛、常熟、沈阳、郑州等多地地方政府支持，在梅宏院士、李国杰院士等百余位国内顶尖专家的参与下，共吸引了来自全球25个国家，1500余所高校及科研院所，1800余所企事业单位的60000余人参加。CCF BDCI大赛权威度高，专业性强，创新成果突出，产学研结合紧密，已经成为中国大数据及人工智能赛事旗帜。\n\n2019年CCF BDCI大赛不忘初心，以“数据驱动，智创未来”为主题，以前沿技术与应用问题为导向，立足国际化、规模化，创造公平竞技环境，打磨赛练同擂模式，致力提升技术应用水平，为社会发现和培养高质量数据人才，推动大数据产学研生态发展。\n\n#### 赛题名称\n云计算时代的大数据查询分析优化\n\n#### 赛题背景\n大数据时代，各行各业的数据不断爆炸性增长，数据分析需求和复杂度不断增加，如何提升数据分析的性能在学术界和工业界都受到很大的重视。在查询分析系统中，IO和执行是两个最大的性能瓶颈，随着新硬件近几年的蓬勃发展，使用新硬件来解决这两个问题逐渐引起重视。使用CPU的新指令或GPU、FPGA等新硬件对数据进行处理并在执行层加速SQL的执行。本赛题旨在基于海量数据场景下，借助于CPU新指令或新硬件，提升复杂计算的效率。\n\n点击 [赛题社区](https://developer.aliyun.com/special/ccf) 获取赛题更多补充信息\n\n#### 赛题任务\n\n本赛题的数据是一个模拟商业决策查询的数据集（基于TPC-H设计），它由3张表组成，分别为customer，orders和lineitem。数据集的schema如下表所示：\n![image.png-22.4kB][1]\n每一个顾客在customer表中有一个唯一的顾客编号c_custkey，和对应的某个市场部门c_mkgsegment。每个顾客可能会有任意多个历史订单，每个订单在orders表中有一行，它有一个唯一的订单号o_orderkey和下单顾客编号o_custkey和一个下单时间c_orderdate。每个订单又由多件商品组成，每件商品在lineitem中有一行，记录了它所属的订单号l_orderkey、价格l_extendedprice及发货时间l_shipdate。\n赛题任务由TPC-H中Q3演化而来，目标是找出每个订单延迟发货的商品的总销售额，以供销售方有针对性地分析优化。如下图所示，我们将Q3的语义抽象为以下的一个计算问题：每张表看作一个multi-set，对customer、orders和lineitem三张表建立笛卡尔集合，得到一个m*n*l行的一个集合（其中m,n,l分别是三张表的行数），然后对该集合按以下条件做过滤：\nc_mktsegment = ？ and c_custkey=o_custkey and o_orderkey=l_orderkey and o_orderdate < ? and l_shipdate > ? ：其中？是动态变参\n对满足过滤条件的结果，按照l_orderkey列的值进行分组，并对l_orderkey相同的记录的l_extendedprice做求和，最后结果按照l_extendedprice求和值排序，并返回topn的结果，其中topn值也是动态变参。\n该计算过程，也可以使用以下SQL来描述：\nselect\n  l_orderkey,\n  o_orderdate,\n  sum(l_extendedprice) as revenue\nfrom\n  customer,\n  orders,\n  lineitem\nwhere\n  c_mktsegment = ？\n  and l_orderkey = o_orderkey\n  and  c_custkey = o_custkey\n  and o_orderdate <  ？\n  and l_shipdate > ？\ngroup by\n  l_orderkey,\n  o_orderdate\norder by\n  revenue desc\nLIMIT ？\n![image.png-94.2kB][2]\n要求：给定数据集，三张表 customer、lineitem和orders，分别行数为150000，600037902和150000000。输入参数为多个变参组合，要求对每个组合，都能给出正确的结果。\n难度与挑战：\n1.建议预先对原始数据集过滤，减少计算数据量。\n2.建议动态计算数据集的关联关系，避免全数据计算笛卡尔积。\n3.推荐使用CPU SIMD指令、或GPU等新硬件来提升性能。\n\n#### 赛题赛程\n\n线下决赛嘉年华，具体赛程如下：\n\n<center>\n\n<ul class=\"timeline\">\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/17\t启动仪式，发布赛题，开放报名</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/17-2019/10/30\t大赛初赛，可持续报名</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/23\t开放数据下载及作品评测</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/10/31-2019/11/4\t截止报名，复赛入围资格审核</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/11/5-2019/11/18\t大赛复赛，更换数据或调整赛题，可持续参与评测</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/11/19-2019/12/13\t作品提交截止，决赛入围资格审核</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/12/14-2019/12/15\t大赛决赛，答辩评审及颁奖典礼</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\n</ul>\n\n</center>\n\n#### 奖池奖项\n\n（1）单赛题奖（奖金特指本赛题）\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | 每支队伍10万元 |\n| 二等奖 | 本赛题2支团队 | 每支队伍3万元 |\n| 三等奖 | 本赛题3支团队 | 每支队伍1万元 |\n| 优秀奖 | 本赛题4支团队 | 每支队伍5000元 |\n| 复赛入围奖 | 本赛题TOP50团队 | 每支队伍1份精美礼品 |\n| 周冠军 | 本赛题每周榜冠军团队 | 每支队伍1个硬盘 / kindle |\n| 幸运星 | 本赛题每周幸运团队 | 每个队伍1个智能音响+1件纪念polo衫 |\n\n（2）CCF特别奖\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 综合特等奖 | 1支团队 | 每支队伍3万元 |\n| 最佳算法能力奖 | 1支团队 | 每支队伍1万元 |\n| 最佳商业价值奖 | 1支团队 | 每支队伍1万元 |\n| 最佳创新探索奖 | 1支团队 | 每支队伍1万元 |\n| 优秀指导老师奖 | / | 每位老师5千元 |\n| 特别贡献奖 | / | / |\n\n（3）权威证书\n单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由教育部计算机类教学指导委员会、中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。\n\n（4）绿色通道\n每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。\n\n（5）创投孵化\n每道赛题决赛入围团队，经评审考核后，可获得大赛创业投资委员会创投孵化机会。\n\n#### 参赛交流\n\n- 大赛钉钉交流群：\n![钉钉群.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-19/%E9%92%89%E9%92%89%E7%BE%A4-486591.jpg)\n（持续答疑沟通）\n\n- 官方公众号：一碗数据汤（持续发布赛事相关信息）\n![qrcode_for_gh_50f30e80aeb1_258.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-436804.jpg)\n\n#### 免费领取计算资源\n\n凡年龄大于16岁，毕业时间晚于2019年8月31日的在校学生（DF平台内个人信息中身份为“学生”），且成功报名2019 CCF大数据与计算智能大赛（CCF BDCI）任意一道赛题，每人即送价值125美元的AWS云计算资源。\n\n请登录 [计算资源领取页面](https://www.datafountain.cn/welfare) ,经审核后即可领取。\n\n\n#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题初复赛A榜实时自动评测，B榜定时自动评测，方案题及系统题专家组定时统一评审；\n- 晋级规则：如赛题无特别说明，则初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，赛后决赛非方案类入围作品将对公众开源；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n\n\n#### 组织单位\n**指导单位**：教育部高等学校计算机类专业教学指导委员会、国家自然科学基金委员会信息科学部、郑州市人民政府\n**主办单位**：中国计算机学会\n**承办单位**：郑州市郑东新区管理委员会、教育部易班发展中心、CCF大数据专家委员会、大洋洲计算机研究与教育协会、数联众创\n**独家战略合作**：中原银行\n**赛题合作**：兴业银行、西门子、阿里云、深瞳云涂、国家互联网应急中心、爱奇艺、八六三软件、虹软、蚂蚁金服、中移软件、滴滴出行、奇安信、基金会中心网\n**协办单位**：信息技术新工科产学研联盟、CSIAM大数据与人工智能专委会、CCF中文信息技术专业委员会、 CCF数据库专业委员会、CCF高性能计算专业委员会、CCF人工智能与模式识别专业委员会、CCF区块链专业委员会、中科院计算所大数据研究院、中关村大数据产业联盟\n**合作媒体**：中央广播电视总台、人民日报、新华社、中新社、科技日报、凤凰网、香港卫视、中国国际教育电视台、郑州日报、腾讯媒体、搜狐媒体、网易媒体、Datawhale\n**官方竞赛平台**：DataFountain \n\n\n  [1]: http://static.zybuluo.com/nxzyq123/9vpwu8wydn2yjzonzrwn6waq/image.png\n  [2]: http://static.zybuluo.com/nxzyq123/69zf1luky0m23h3dab933zgi/image.png\n\n####  单位介绍\n阿里云（www.aliyun.com）创立于2009年，是全球领先的云计算及人工智能科技公司，为200多个国家和地区的企业、开发者和政府机构提供服务。2017年1月阿里云成为奥运会全球指定云服务商。2017年8月阿里巴巴财报数据显示，阿里云付费云计算用户超过100万。阿里云致力于以在线公共服务的方式，提供安全、可靠的计算和数据处理能力，让计算和人工智能成为普惠科技。阿里云在全球18个地域开放了49个可用区，为全球数十亿用户提供可靠的计算支持。此外，阿里云为全球客户部署200多个飞天数据中心，通过底层统一的飞天操作系统，为客户提供全球独有的混合云体验。 \n",
+  "cmptDataDescription": "#### 数据简介\nTPC-H 基准测试是由 TPC-D(由 TPC 组织于 1994 年指定的标准,用于决策支持系统方面的测试基准)发展而来的.TPC-H 用 3NF 实现了一个数据仓库,共包含 8 个基本关系,其数据量可以设定从 1G~3T 不等。TPC-H 基准测试包括 22 个查询(Q1~Q22),其主要评价指标是各个查询的响应时间,即从提交查询到结果返回所需时间。本赛题测试数据来自TPC-H 基准测试数据集，并做了一些无关列数据删减。\n\n#### 数据说明\n\n总共包括3个数据文件：customer.txt, lineitem.txt和orders.txt。初赛数据集分别行数为15000000，600037902和150000000，复赛数据集是初赛的5倍，分别行数为75000000，3000028242\t和750000000，列和列之间使用|来分隔。所有文件均为文本文件。\n\n#### 提交要求\n\n程序运行环境：\n操作系统： ubuntu 16.04\n软件环境： Autoconf 2.69, Automake 1.15, Boost 1.62, CMake 3.9.1, OpenJDK 8，gcc/g++ 7.2.0\nGPU环境： CUDA 9.2，NVIDIA P100\n服务器配置：\n\n|实例规格|vCPU|\t内存|\t本地存储|\tGPU|\n| :----:  | :----:  | :----:  | :----:  | :----:  |\n|ecs.gn5-c8g1.4xlarge|\t16x Intel Xeon E5-2682v4(2.4 GHz)|\t120GB|\t880GB SSD|\t2x NVIDIA P100|\n\n提交方式：\n\n初赛采用方案压缩包提交方式：参赛者将所需要的各类文档、源代码等压缩打包后，通过大数据竞赛平台提交，主办方进行下载后评审。\n复赛采用计算平台提交：参赛者通过DF计算平台，获取云上服务器环境，在云上部署自己的代码和运行环境进行测试。复赛计算资源由阿里云提供。复赛的题目与初赛完全相同，但采用不同的数据集。测试评分会综合考虑机器资源和计算性能因素综合评分。\n\n#### 提交示例\n\n参赛者需要提供5个文件（夹）\nReadme.txt：编译和运行方式\nCompile.sh：编译脚本\nRun.sh:  执行脚本\nSourcecode 文件夹：包括所有source code和配置文件\n可执行文件：可执行文件\n\n程序执行方式：\n选手需要提前将3个数据文件放到run.sh 相同目录，提交的程序将会以如下格式的命令运行、进行评测。\n./run.sh customer.txt orders.txt lineitem.txt n n*4个参数\n第四个参数表示总共计算的次数\n第5~8个参数为第一次计算时的4个参数\n第9~12个参数为第二次计算时的4个参数\n…\n第1+4*n~4+4*n 个参数为第n次计算时的4个参数\n四个参数分别对应以下的条件值：\nc_mktsegment = ？\no_orderdate <  ？\nl_shipdate > ？\nLIMIT ？\n执行示例：\n示例1：\n./run.sh customer.txt orders.txt lineitem.txt 1 BUILDING 1995-03-29 1995-03-27 5 \n\n示例2：\n./run.sh customer.txt orders.txt lineitem.txt 3 BUILDING 1995-03-29 1995-03-27 5 BUILDING 1995-02-29 1995-04-27 10 BUILDING 1995-03-28 1995-04-27 2\n\n程序输出：所有结果按行输出，多列结果使用|分割\n输出示例：\n示例1：\nl_orderkey|o_orderdate|revenue\n249739810|1995-02-28|513890.13\n180639074|1995-03-20|502044.66\n202071367|1995-03-12|499760.62\n31617348|1995-03-27|498949.38\n461984355|1995-03-13|491959.42\n示例2：\nl_orderkey|o_orderdate|revenue\n249739810|1995-02-28|513890.13\n180639074|1995-03-20|502044.66\n202071367|1995-03-12|499760.62\n31617348|1995-03-27|498949.38\n461984355|1995-03-13|491959.42\nl_orderkey|o_orderdate|revenue\n594317283|1995-02-11|457168.01\n328093060|1995-02-03|453863.74\n322499142|1995-02-25|427615.4\n319693698|1995-02-05|425802.97\n323689092|1995-02-23|416615.42\n128919045|1995-02-28|414996.73\n540656743|1995-02-23|411107.69\n311469825|1995-02-21|402946.11\n164796770|1995-02-27|401863.1\n131043138|1995-02-20|399884.41\nl_orderkey|o_orderdate|revenue\n31617348|1995-03-27|498949.38\n461984355|1995-03-13|491959.42\n\n#### 评分标准\n\n1.测评标准\n评测时将综合考虑输出的正确性，计算速度、成本等因素，原则上选手结果正确才可以得分。在结果正确的前提下，按计算耗费时间和消耗资源来综合排名打分。\n\n2.测评软件环境\n本赛题在测评时将会在阿里云所提供的服务器上运行参赛队所提交的作品（配置及环境以阿里云提供的为准）。\n\n#### 复赛说明\n复赛赛题与初赛相同，但测试数据集不同，数据量是初赛的5倍，其中customer.txt, lineitem.txt和orders.txt三个文件的行数分别为75000000，3000028242\t和750000000，列和列之间使用|来分隔。所有文件均为文本文件。\n\n复赛计算资源由阿里云提供，每位选手将获得一台云上服务器，选手可自由设置系统参数和测试。所有数据文件已经预先下载到机器的/data目录下。评测时将综合考虑输出的正确性，计算速度、成本等因素，原则上选手结果正确才可以得分。在结果正确的前提下，按计算耗费时间和消耗资源来综合排名打分。\n",
+  "cmptFaq": " #### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈钉钉群中管理员；\n",
+  "typeId": 1,
+  "cmptAgreement": "\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题初复赛A榜实时自动评测，B榜定时自动评测，方案题及系统题专家组定时统一评审；\n- 晋级规则：如赛题无特别说明，则初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，赛后决赛非方案类入围作品将对公众开源；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。",
+  "startTime": "2019-08-16T16:00:00.000Z",
+  "endTime": "2019-11-24T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "-参赛人群：未曾参与正式赛的用户，可开放报名本专题下各个经典赛题，下载数据、提交作品并自动评测；\n\n-关于组队：赛题仅限个人参与，无法组队与更改队名。\n\n-作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n-赛题信息：本专题所涉及的赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n-数据使用：赛题数据仅可用于本比赛。",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 120,
+  "teams": 578,
+  "users": 673,
+  "submits": 277,
+  "race": {
+    "id": 120,
+    "title": "2019 CCF 大数据与计算智能竞赛",
+    "reward": " ",
+    "endTime": "2019-12-15T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1432,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-10-30T23:59:59+08:00",
+        "startTime": "2019-08-17T00:00:00+08:00",
+        "scheduleId": 1432,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-10-28T23:59:59+08:00",
+        "listBEndTime": "2019-10-30T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-08-17T00:00:00+08:00",
+        "listBStartTime": "2019-10-30T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      },
+      {
+        "id": 1433,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2019-11-18T23:59:59+08:00",
+        "startTime": "2019-11-05T00:00:00+08:00",
+        "scheduleId": 1433,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-11-16T23:59:59+08:00",
+        "listBEndTime": "2019-11-18T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-11-05T00:00:00+08:00",
+        "listBStartTime": "2019-11-18T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-13/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20190813003610-226229.png",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2019-08-17T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 408,
+      "code": "a04",
+      "nameCn": "AI其他",
+      "nameEn": "Others"
+    },
+    {
+      "id": 412,
+      "code": "a0404",
+      "nameCn": "性能优化",
+      "nameEn": "Performance optimization"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 109,
+      "from": "competition",
+      "name": "阿里云",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1455,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2019-10-30T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-08-17T00:00:00+08:00",
+      "scheduleId": 1455,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-10-30T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-08-17T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 20
+    },
+    {
+      "id": 1456,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2019-11-18T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-11-05T00:00:00+08:00",
+      "scheduleId": 1456,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-11-18T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2019-11-05T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 117311,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 347,
+      "userId": 7588328
+    },
+    {
+      "id": 117410,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/b2928a2b-c360-4909-9c1d-74d7b60b5c46.jpg",
+      "cmptId": 347,
+      "userId": 7645400
+    },
+    {
+      "id": 127136,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/e2d31140-3ac3-4750-82ee-bc7f4034e60e.jpg",
+      "cmptId": 347,
+      "userId": 7612704
+    },
+    {
+      "id": 127144,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/b851494f-bb72-458d-b04d-3df36f586b21.jpg",
+      "cmptId": 347,
+      "userId": 7661773
+    },
+    {
+      "id": 255117,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/31bbd6e6-43aa-4606-bbab-e716aa5783e9.jpg",
+      "cmptId": 347,
+      "userId": 13167332
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

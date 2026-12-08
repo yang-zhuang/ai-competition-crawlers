@@ -1,0 +1,225 @@
+{
+  "id": 1064,
+  "title": "基于航片的玉米异常情况识别",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/c04f5a5c74ff9d088a5546a9f4d561cb49dc7838.jpg",
+  "icon2": null,
+  "rewardType": 1,
+  "reward": "50000",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n\n## 赛题介绍\n\n**• 赛题简介**\n\n本赛题聚焦于运用无人机航拍技术（航片）对玉米全生育期进行监测，通过图像处理与机器学习算法，精准识别玉米生长过程中的异常情况。这些异常可能包括病虫害、营养缺乏、环境压力等，它们对玉米的生长和产量有着直接影响。赛题的挑战在于如何利用先进的遥感技术和人工智能算法，从航拍图像中提取有价值的信息，以实现对玉米生长状况的实时监控和精准管理。\n\n**• 赛题背景**\n\n随着农业科技的迅猛发展，无人机在农业监测领域中的应用日益广泛。玉米作为重要的粮食作物，其生长状况直接影响农业产出和经济效益。然而，传统的人工监测方式往往耗时且覆盖范围有限。因此，通过无人机航片来识别和提取玉米生长过程中的异常情况，不仅可以大幅提升监测效率，还能实现精准农业的目标。此外，这种技术还能科学评估灾害对作物的影响程度及其分布，为农民提供决策支持和政策指导。\n\n**• 赛题任务**\n\n参赛者需要设计并实现一套完备的图像识别系统，该系统能够自动地从无人机航片中检测出玉米生长过程中的异常情况，并进行深入的数据分析与直观的可视化展示。具体任务包括但不限于以下几个方面：\n1.图像数据的预处理与增强。\n2.利用深度学习技术训练先进的模型，以识别不同类型的玉米灾害。\n3.提供详尽的可视化结果，清晰展示灾害的位置、损失程度和分类信息。\n4.运用人工智能技术进行科学的数据分析，为准确掌握粮食生产状况和合理规划农事活动提供技术支撑。\n\n## 赛题合作\n\n**• 吉林农业大学-中农阳光数智化农业新质生产力研发中心**\n\n吉林农业大学与吉林省中农阳光数据有限公司携手共建的“数智化农业新质生产力研发中心”致力于整合双方资源，汇聚学术界与产业界的精英力量，共同探索数智化农业领域的创新研究。通过这一合作平台，高校的科研成果能够迅速转化为实际应用，同时企业也为学生提供了宝贵的实践机会，从而提升他们的实践技能和创新思维。该中心不仅促进了产学研的深度融合，还致力于培养具有扎实理论基础和对农业产业需求深刻理解的高素质专业人才，以满足现代农业发展的人才需求。此外，中心紧密结合地方农业的特色和需求，开展定制化的研发和服务，为地方农业产业的发展提供强有力的技术支持和解决方案。中心旨在推动农业相关产业的发展，促进地方经济多元化发展，为地区经济注入新的活力。\n\n## 赛程规划\n\n该赛题采用初赛、决赛的“二级赛制”，具体赛程安排如下：\n\n> **2024/10/18-11/27，初赛阶段**\n ▪ 2024/10/18（12:00），发布大赛赛题，选手可登录大赛官网报名；\n ▪ 2024/10/25，开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜。排行榜上将记录选手的最高成绩，相关团队必须自行保存最高成绩作品的源代码以备审核；\n ▪ 2024/11/18（12:00），截止报名组队；\n ▪ 2024/11/19（24:00），截止初赛A榜作品提交；\n ▪ 2024/11/20，公布B榜测试集，本赛题所有参赛选手务必在11月20日24:00前，在本赛题“赛题数据”页下载B榜测试集；\n ▪ 2024/11/21（00:00-24:00），初赛B榜作品提交，参赛者可在B榜当天提交3次，但仅以每支团队当天最后一次提交进行评测，决赛入围资格以B榜线上最终成绩为准（B榜排行榜展示的成绩），若团队没有进行B榜提交，则无法晋级后续比赛；\n ▪ 2024/11/22-11/27，对B榜TOP5团队进行代码复现审核，若前5团队审核不通过或放弃复现，将按照B榜排名顺延联系后面队伍进行复现，最终确认5支通过审核的队伍入围决赛。\n\n> **2024/12/09-12/29，决赛阶段**\n ▪ 2024/12/09-12/13，各赛题线上决赛评审；\n ▪ 2024/12/28-12/29，大赛总决赛线下评审、颁奖典礼。\n\n\n\n## 获奖名单\n\n|奖项|获奖团队|\n|:----:|:----:|\n|一等奖|AI创新队（ID:342453）<br>拟入围总决赛|\n|二等奖|Destiny（ID:343228）<br>小白One（ID:345887）|\n|三等奖|会飞的蜡笔小新（ID:348341）<br>树蛙玉米（ID:350477）|\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|奖金（税前）|证书/奖杯|\n|:----:|:----:|:----:|:----:|\n|一等奖|本赛题1支团队|人民币20,000元|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|二等奖|本赛题2支团队|人民币10,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|三等奖|本赛题2支团队|人民币5,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n\n ▪ 比赛中获得有效成绩的参赛者，比赛结束后可获得电子证书。\n\n**• 赛事奖项**\n\n|奖项|详情|说明|\n|:----:|:----:|:----:|\n|CCF BDCI综合奖项|综合特等奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）<br>最佳算法能力奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳商业价值奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳创新探索奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>可参与该奖项的评审|\n|CCF BDCI优秀指导老师|CCF BDCI优秀指导老师奖（由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>指导老师可获得该奖项|\n|参赛特别奖|参赛过程中将根据参赛团队周榜、邀请等活动可获得特别奖项。|/|\n|落地与孵化机会|创业孵化：优秀团队可获得由政府、投资机构投提供的融资、孵化支持；<br/>落地应用：优秀团队可获得由大赛各合作单位提供的项目成果应用、试点机会。|/|\n|特别贡献奖|在大赛组织工作中做出突出贡献的个人或单位可获得。|/|\n|优秀合作伙伴奖|对大赛组织做出重要支持的合作单位可获得。|/|\n\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n\n",
+  "cmptDataDescription": "## 赛题任务\n\n参赛者需要设计并实现一套完备的图像识别系统，该系统能够自动地从无人机航片中检测出玉米生长过程中的异常情况，并进行深入的数据分析与直观的可视化展示。具体任务包括但不限于以下几个方面：\n ▪ 图像数据的预处理与增强。\n ▪ 利用深度学习技术训练先进的模型，以识别不同类型的玉米灾害。\n ▪ 提供详尽的可视化结果，清晰展示灾害的位置、损失程度和分类信息。\n ▪ 运用人工智能技术进行科学的数据分析，为准确掌握粮食生产状况和合理规划农事活动提供技术支撑。\n\n\n\n## 数据简介\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           \n ▪ 本赛题提供的训练数据集为玉米地块无人机航拍图像以及多光谱数据等，数据多样且具有代表性，适用于模型的训练和测试。\n ▪ 本赛题所提供的数据集包含来自无人机航拍的玉米田块图像以及相应的多光谱数据。这些数据不仅种类繁多，而且具有很好的代表性，非常适合用于深度学习模型的训练与评估阶段。\n\n## 数据说明\n\n数据的可见范围：\n上：4518292.67016758  \n左：258121.027018591 \n下：4515734.82606758 \n右：260962.056118591\n数据集包含以下文件：\n<table>\n    <tr>\n        <th><center> 文件名称 <center></td>\n        <th><center> 文件大小 <center></td>\n        <th><center> 描述 <center></td>\n    </tr>\n    <tr>\n        <td><center> dsm.tif <center></td>\n        <td><center> 559MB <center></td>\n        <td><center> 数字表面模型，任务区域的高程文件(DSM)，每个像素均包含经纬度和高程。 <center></td>\n    </tr>\n    <tr>\n        <td><center> gsddsm.tif <center></td>\n        <td><center> 35.6MB <center></td>\n        <td><center> 降采样为 5m 分辨率的 dsm，可在 M300 或 P4R 仿地飞行时导入使用。 <center></td>\n    </tr>\n    <tr>\n        <td><center> result.tif <center></td>\n        <td><center> 2.40GB <center></td>\n        <td><center> 正射影像成果文件(DOM)，二维重建最主要的成果。 <center></td>\n    </tr>\n    <tr>\n        <td><center> result_Green.tif <center></td>\n        <td><center> 0.99GB <center></td>\n        <td rowspan=\"4\"><center> 各波段影像的正射镶嵌结果。 <center></td>\n    </tr>\n    <tr>\n        <td><center> result_NIR.tif <center></td>\n        <td><center> 0.98GB <center></td>\n    </tr>\n    <tr>\n        <td><center> result_Red.tif <center></td>\n        <td><center> 0.99GB <center></td>\n    </tr>\n    <tr>\n        <td><center> result_RedEdge.tif <center></td>\n        <td><center> 0.99GB <center></td>\n    </tr>\n</table>\n\n## 提交要求\n\n**• 初赛期间线上客观评测阶段提交要求**\n ▪ 选手需提交模型预测后的结果文件，格式为.tif，结果文件的坐标系、空间范围（四至）应与提供的数据result.tif保持一致，且只有0、1、2（0代表非玉米、1代表玉米未受灾、2代表玉米受灾）三种数值的单波段数据。\n\n**• 代码复现审核阶段提交要求**\n1. 提交文件格式要求：\n参赛者需将所有提交的文件打包成一个压缩文件，格式为.zip或.tar.gz。压缩包中应包含以下内容：\n ▪ 源代码文件：主程序代码和相关依赖文件。代码文件格式一般为.py（Python文件）或根据具体使用的编程语言选择相应的文件格式。\n ▪ 模型文件：训练好的模型文件，格式通常为.h5、.pth（适用于TensorFlow或PyTorch）等。\n ▪ 说明文档：一份包含代码说明、模型结构、运行环境配置及如何运行程序的详细说明文档，格式为.txt或.md。\n ▪ 依赖配置文件：列出项目所需依赖库和版本的配置文件，如requirements.txt（Python）或environment.yml（用于Conda环境的依赖文件）。\n\n2. 文件目录结构参考示例：\n提交的压缩包应参考以下目录结构进行组织：\n\n```\n/submission.zip\n    ├── /code/\n    │     ├── main.py                   # 主程序入口\n    │     ├── utils.py                  # 辅助工具文件\n    │     ├── model.py                  # 模型定义文件\n    │     └── preprocess.py             # 数据预处理脚本\n    ├── /model/\n    │     └── corn_disaster_model.pth    # 训练好的模型文件\n    ├── /data/\n    │     └── sample_input_image.jpg    # 示例输入图像（可选）\n    ├── /results/\n    │     └── predicted_results.csv     # 预测结果文件\n    ├── README.md                       # 说明文档\n    └── requirements.txt                # 依赖库列表文件\n```\n\n3. 文件命名要求：\n所有文件应按照以下规范进行命名：\n ▪ 压缩包命名：<公司名称名称>_<参赛队伍名称>_<提交日期>.zip\n示例：company_teamX_20241011.zip\n ▪ 源代码及结果文件命名：根据功能明确命名，便于理解。主程序文件应为main.py，结果文件为result.tif等。\n ▪ 模型文件命名：应包含模型功能描述，如corn_disaster_model.pth。\n\n4. 文件编码要求：\n所有提交文件应使用UTF-8编码，以确保跨平台兼容性。\n\n## 提交示例\n\n请使用PC端访问本页面，在页面顶部下载示例文件。\n\n## 评测标准\n\n**• 初赛评分方式**\n总分=作物识别精度分值*40%+受灾识别精度分值*60%。作物识别精度为玉米地块分类正确率（0 为非玉米，1、2为玉米地块），受灾识别精度为总分类正确率（所有像元值匹配情况）。\n\n**• 决赛评分维度**\n1. 线上效果分：参考各团队线上成绩进行分段梯度打分。\n2. 技术创新性：考察所采用的方法或思路的独特性。参赛者需要展示如何通过新技术或独特的算法解决玉米灾害识别问题，进而推动该领域的技术进步。\n3. 鲁棒性：评估模型在面对不同数据分布、环境变化或噪声干扰下的稳定性和表现能力。一个高鲁棒性的模型应能在多变的实际情况下维持稳定的性能，确保识别结果的可靠性。\n4. 实际应用价值：评估模型在现实农业监测场景中的适用性和有效性。模型应证明其在实际应用中的潜力，确保能够为农业生产提供切实可行的决策支持。\n5. 程序稳定性：程序在任何情况下都应保持稳定运行，能够妥善处理所有可能的异常情况，确保程序的健壮性。同时，程序必须能够正确处理非法输入，如编码错误、预测结果缺失或超出预设范围等，以保障用户体验的连续性和准确性。\n\n",
+  "cmptFaq": "## 赛题要求\n> **提交的代码需要在特定环境下运行吗？**\n> 是的，请确保代码在Python 3.x及常用的深度学习库（如TensorFlow、PyTorch或PaddlePaddle等）环境下可正常运行。\n> **可以使用其他数据集来源吗？**\n>  仅限于使用提供的数据集，禁止使用外部数据集。\n> **本赛题的解决方案应该具备扩展性吗？**\n>  是的，参赛者可以根据实际需求扩展模型的功能。考虑到农业监测的多样性，参赛者可以将模型应用于其他作物的灾害识别，如小麦、大豆等，或进一步整合其他类型的数据（如气象数据、土壤湿度等），提升模型的准确性和实用性。\n> **该项目的潜在应用场景有哪些？**\n> 本项目的解决方案可广泛应用于精准农业监测、农业灾害管理、农业保险评估、政策制定与指导。\n\n\n\n\n",
+  "typeId": 1,
+  "cmptAgreement": "",
+  "startTime": "2024-10-17T16:00:00.000Z",
+  "subTitle": "本赛题聚焦于运用无人机航拍技术（航片）对玉米全生育期进行监测，通过图像处理与机器学习算法，精准识别玉米生长过程中的异常情况。",
+  "endTime": "2024-12-30T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 1,
+  "raceId": 235,
+  "teams": 1234,
+  "users": 1326,
+  "submits": 247,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2472,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-11-24T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-10-18T00:00:00+08:00",
+      "scheduleId": 2472,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2024-11-19T23:59:59+08:00",
+      "listBEndTime": "2024-11-24T23:59:59+08:00",
+      "maxSubmitCount": 0,
+      "listAStartTime": "2024-10-18T00:00:00+08:00",
+      "listBStartTime": "2024-11-21T00:00:00+08:00",
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 10
+    },
+    {
+      "id": 2481,
+      "sort": 1,
+      "title": "决赛",
+      "endTime": "2024-12-29T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-12-09T00:00:00+08:00",
+      "scheduleId": 2481,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

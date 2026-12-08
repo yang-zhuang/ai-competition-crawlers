@@ -1,0 +1,87 @@
+{
+  "id": 724,
+  "matchName": "知识抽取公开榜",
+  "matchAbs": "DuIE数据集是一个大规模的人类注释数据集，在超过21万个现实世界的中文句子中，有超过45万个SPO三元组，由预先指定的模式约束，有49种谓语。DuIE数据集中的所有句子都是从百度百科和百度新闻源中提取的。DuIE数据集是用来评估基于模式的知识提取算法的。",
+  "statusCode": 1,
+  "createTime": "2022-11-18 17:18:21",
+  "updateTime": "2022-11-18 17:18:21",
+  "matchKey": "",
+  "processId": 1817,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "DuIE数据集是一个大规模的人类注释数据集，在超过21万个现实世界的中文句子中，有超过45万个SPO三元组，由预先指定的模式约束，有49种谓语。DuIE数据集中的所有句子都是从百度百科和百度新闻源中提取的。DuIE数据集是用来评估基于模式的知识提取算法的。       \nSPO以（主语，谓语，宾语，subject_type，object_type）的形式表达，其中谓语是一种关系或属性，主语和宾语是谓语的两个参数，subject_type是主语的模式类型，object_type是宾语的模式类型。     \n有两种模式类型：原始类型和实体类型。原始类型是指基本的数据类型，如Number和Date。实体类型，也叫类，是在模式中定义的代表实体类型的类型，如人、地点、组织等。在我们的数据集中，主体类型总是一个类，而对象类型可以是一个类或一个原始类型。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1817,
+      "matchId": 724,
+      "processName": "知识抽取公开榜",
+      "startTime": "2022-11-18 17:13:03",
+      "endTime": "2022-11-18 17:20:03",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-18 17:13:03",
+      "signupDeadline": "2022-11-18 17:13:03",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "特别礼包",
+  "signupCount": 0,
+  "startTime": "2022/11/18",
+  "endTime": "2022/11/18",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/a5d60aea21924b10af6edc6a8dd252ba2b82f573ace84df1b84427cf33c1d847?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A27Z%2F-1%2F%2F91c09f27285b5d94cc629e98e476a19fdd57308c659322272cf7e0b85a52a4a9",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,157 @@
+{
+  "id": 573,
+  "title": "基于金融财报中的混合表格与文本数据的问答",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2022-07-15/%E8%B5%9B%E9%A2%98%E4%BA%8Cv6-268879.jpg",
+  "rewardType": 1,
+  "reward": "40000",
+  "cmptDescription": "#### 大赛背景\n全国信息检索挑战杯（CCIR Cup）是由全国信息检索学术会议（CCIR）发起的技术评测比赛。全国信息检索学术会议（CCIR)由中国中文信息学会主办，一路伴随着中国互联网产业的成长，迄今已成功举办二十八届，是信息检索领域的旗舰会议。CCIR旨在推动信息检索领域的发展，满足人类在互联网上快速准确地获取信息与知识的需求，支撑国家战略决策，推动互联网和人工智能领域的发展。CCIR从2009年起，开始组织系列评测比赛，致力于围绕实际问题探索解决方案，并为信息检索领域科研人员提供必需的研究数据支持。\n2022全国信息检索挑战杯（CCIR Cup2022）专题赛共设置两大赛题，获得了科大讯飞股份有限公司的大力支持。\n有关更多CCIR 2022（第二十八届全国信息检索学术会议）信息请进入官网进行了解。[官方链接](https://ccir2022.cqut.edu.cn/)\n\n\n\n\n#### 赛题介绍\n**赛题名称**：\n基于金融财报中的混合表格与文本数据的问答\n\n**赛题背景**：\n金融财报是一个公司按照季度或者年度向其股东或者投资者发布的公司经营及财务状况的报告书。金融财报能帮助股东或者投资者了解企业在上一个财务时间段的经营状况，并能进一步帮助他们做出经济决策。金融财报中一般会包含大量的半结构化的表格和非结构化的文本数据。为了能够从金融财报中筛选出有价值的信息，金融行业从业人员往往需要花费大量的时间来阅读和理解这些数据。为了减轻这一环节的工作量，我们希望构建智能的Hybrid QA模型，以辅助金融从业者更快的理解混合有表格和文本内容的金融财报数据。理想的Hybrid QA模型需要能同时理解金融财报中的半结构化的表格数据和非结构化的文本数据，并基于这些数据以自然语言的形式回答一些专业问题。因为金融财报中包含有丰富的数字（如金额，时间等），为了能够回答这些专业的问题，所设计的QA模型往往还需要具备离散推理的能力。\n\n**赛题任务**：\n给定从金融财报中筛选的一个半结构化的表格和几个与该表格相关的段落（一般不少于2个），当收到一个与之相关的自然语言形式的问题后，要求模型能够根据表格和段落给出该问题的相应的答案。\n在该任务中，半结构化的表格存储为一个二维数组，与该表格相关的文本段落以及问题都以字符串形式存储。问题分为两种类型：事实类的问题和假设性的问题。其中，事实类的问题是可以基于给定的表格和段落来回答的，如：“What is the net profit in 2019?”。而假设性的问题是通过在事实类的问题中添加一个假设而来，如：“What would the net profit in 2019 be if the revenue in 2019 were $38,473 instead?”\n　　在该任务中，根据答案得到或者计算的过程可以分为四种类型，分别是： \n　　　•Span：给定的表格和段落数据中的一段连续的字符串；\n　　　•Multi-span：给定的表格和段落数据中的多段字符串；\n　　　•Counting：计数后得到的数字；\n　　　•Arithmetic：进行数学计算（一般包括加、减、乘、除）得到数值答案。\n\n**举例说明**\n![1举例说明11.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-15/1%E4%B8%BE%E4%BE%8B%E8%AF%B4%E6%98%8E1-1-606580.png)\n　　上图展示了一些事实类问题的例子。左边是从金融财报中筛选出来的内容，包括一个表格和与该表格相关的两个文本段落，描述了微软从2017到2019年的营业数据。右边展示了几种代表性的问题，包括从左侧原文中直接抽取一个或者多个字符串，进行数值的比较，加减乘除等运算，和对抽取的字符串数量进行计数等。QA模型需要在输入左边的文本，表格和问题后，返回相应的答案。\n![2举例说明2.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/2%E4%B8%BE%E4%BE%8B%E8%AF%B4%E6%98%8E2-603827.png)\n　　上图展示了一个假设型问题的例子。原问题询问的是2018和2019年相比，哪年在外购件和组件的库存更多，通过比较$134,298<$137,566得出答案为2018年。假设型问题问的是，如果2019年的外购件和组件的库存变成¥138,298，那么2018和2019年哪一年的外购件和组件库存更多，答案为2019. 回答假设型问题需要模型理解问题中的假设对原表格和文本作出的修改，并在修改后的反事实表格和文本上进行推理作答，考察了模型对假设信息的理解和反事实思考的能力。\n\n**难点分析**\n1.所设计的QA模型需要能同时理解半结构化的表格以及非结构化的文本数据。\n2.因为金融财报中经常包含大量数值内容，所设计的QA模型需要能够具备数值理解和数值推理的能力， 从而能够回答相应的问题。\n3.所设计的QA模型需要能够针对不同的问题产生不同类别的答案，例如区分哪些是可以从原文中直接抽取，哪些问题需要数值计算才能得到答案。\n\n**出题单位**：\nNExT Research Center\nNational University of Singapore\n中国科学技术大学\n四川大学\n6Estates Pte Ltd, Singapore\nMegaTech.AI（北京麦伽智能科技有限公司）\n\n\n#### 大赛赛程\n初赛阶段：\n2022年7月16日  【大赛启动】第二届全国信息检索挑战杯（CCIR Cup）大赛启动，公布赛题，开放报名；\n\n2022年7月16日0点-2022年8月26日24点  【开放报名】此时间段内开放线上初赛报名组队；\n\n2022年7月16日0点-2022年9月1日24点  【初赛A榜】此时间段内选手可提交作品，平台开放实时评测，3次/队/天。同时平台会实时监测作弊行为；\n\n2022年9月2日0点-24点  【休赛1天】此时间段休赛1天，供选手准备B榜提交工作；\n\n2022年9月3日2点-24点  【初赛B榜】此时间段内选手可提交作品，平台定时评测；\n\n2022年9月4日-2022年9月7日  【晋级联系】此时间段内工作人员会与B榜TOP4进行复现联系，如遇弃权、作弊等行为将顺延名次进行联系；被联系的队伍在此时间段需要按照主办方复现工作小组要求提交相关复现文件；\n\n2022年9月8日-2022年9月11日  【成绩复现】主办方复现工作小组进行代码复现、资格审核；\n\n2022年9月12日  【线上答辩】各晋级队伍进行决赛答辩（具体待通知）；\n\n2022年9月16日-2022年9月18日  【颁奖典礼】获奖队伍出席2022年CCIR大会，进行颁奖典礼（具体待通知）。\n\n\n\n\n#### 奖池奖项\n奖金特指本赛题\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | ￥20,000.00元 |\n| 二等奖 | 本赛题1支团队 | ￥10,000.00元 |\n| 三等奖 | 本赛题2支团队 | ￥5,000.00元 |\n\n\n#### 参赛交流\n赛题交流群：申请加入，进行赛事交流\n![2022 CCIR Cup金融财报中的问答01.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/2022%20CCIR%20Cup-%E9%87%91%E8%9E%8D%E8%B4%A2%E6%8A%A5%E4%B8%AD%E7%9A%84%E9%97%AE%E7%AD%9401-643103.png)\n官方公众号：持续发布赛事相关信息\n![一碗数据汤.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-07-13/%E4%B8%80%E7%A2%97%E6%95%B0%E6%8D%AE%E6%B1%A4-367241.jpg)\n\n\n#### 参赛规则 \n参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录[www.datafountain.cn](www.datafountain.cn)报名参赛。参与大赛组织工作的有关团队和人员可参赛但不可获奖；\n报名要求：每道赛题每人仅能参加一支团队（1-5人），可同时选择多道赛题进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数*3；\n作品提交：参赛者每日每道赛题最多在竞赛平台提交3次作品（部分赛题较特殊另通知），其中涉及客观评审A榜实时自动评测，B榜定时自动评测，涉及主观评审由专家组定时统一评审。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；\n赛段晋级：初赛阶段每道赛题经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证；\n公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。\n组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归出题单位、参赛者、官方竞赛平台三方共享。如无特殊情况，赛后决赛非方案类入围作品将对公众开源；\n\n\n\n#### 组织结构\n**主办单位**：中国中文信息学会\n**承办单位**：中国中文信息学会信息检索专业委员会\n**联合承办**：中国移动研究院、中国移动技术能力评测中心、NExT Research Center、National University of Singapore、中国科学技术大学、四川大学、6Estates Pte Ltd, Singapore、MegaTech.AI（北京麦伽智能科技有限公司）\n**协办单位**：DataFountain数联众创\n**赞助单位**：科大讯飞\n**官方竞赛平台**：DataFountain\n\n####  CCIR Cup 组委会\n**CCIR大会主席**\n文继荣　人民大学\n王国胤　重庆邮电大学\n刘小康　重庆理工大学\n\n**CCIR大会程序委员会主席**\n常　毅　吉林大学\n朱小飞　重庆理工大学\n\n**CCIR大会评测主席**\n刘伟东　中国移动通信研究院\n马为之　清华大学",
+  "cmptDataDescription": "#### 数据简介\n我们从[Annual Reports 网站 (请点击)](https://www.annualreports.com/) 下载了近年的金融财报数据，经过筛选处理，筛选出符合要求的表格和文本部分。\n具体的数据采集，处理及标注过程可参见:\n[1] Zhu, Fengbin, et al. \"TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance.\" Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.\n[2] Li, Moxin, et al. \"Learning to Imagine: Integrating Counterfactual Thinking in Neural Discrete Reasoning.\" Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2022.\n[3] Zhu, Fengbin, et al. \"Towards Complex Document Understanding By Discrete Reasoning.\" Proceedings of the 30th ACM International Conference on Multimedia. 2022.\n\n\n\n\n#### 数据说明\n训练数据在tatqa_and_hqa_dataset_train.json 文件中，包含了2,207个表格，共19,878个问题，有13,251个事实类问题和6,621个假设型问题。每个问题都标注了正确答案。\n打开方式：\n>>>  import json\n>>>  with open('tatqa_and_hqa_dataset_train.json','r') as f:\n...     data = json.load(f)\n\nA榜的测试数据在tatqa_and_hqa_dataset_A.json中，包含了274个表格，共2,468个问题，有1,644个事实类问题和824个假设型问题。问题不含有正确答案，选手可以多次提交答案在平台中评测模型的效果。\nB榜的测试数据在tatqa_and_hqa_dataset_B.json中，包含了277个表格，共2,495个问题，有1,663个事实类问题和832个假设型问题。问题不含有正确答案。采取选手最后一次提交的B榜答案作为最终决定排名的结果。\n\n\n\n#### 数据内容\ntatqa_and_hqa_dataset_train.json读入后是长度为2207的列表，每个列表元素为一个字典。每个字典中包含三个字段：表格(‘table’)，文本段落(‘paragraphs’)和问题(‘questions’). \n![3数据说明1.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/3%E6%95%B0%E6%8D%AE%E8%AF%B4%E6%98%8E1-314650.png)\ntable字段包括每个表格唯一的id(‘uid’), 和一个二维列表的表格内容(‘table’).\n![4数据说明2.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/4%E6%95%B0%E6%8D%AE%E8%AF%B4%E6%98%8E2-425789.png)\nparagraphs字段为一个列表，每个列表元素代表一个跟随表格的文本段落，每个表格至少有2个相关的文本段落。每个列表元素包含文本段落唯一的id(‘uid’)，顺序(‘order’，从1开始)，和文本段落的字符串内容(‘text’).\n![5数据说明3.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/5%E6%95%B0%E6%8D%AE%E8%AF%B4%E6%98%8E3-935538.png)\nquestion字段是一个列表，每个列表元素是一个问题，包括：\n　　•每个问题唯一的id(‘uid’)，\n　　•问题的顺序(‘order’，从1开始), \n　　•问题的内容(‘question’)，\n　　•答案(‘answer’)，\n　　•答案的算式推导(‘derivation’)，\n　　•答案的类别(‘answer_type’, 取值为span/multi-span/arithmetic/count)，\n　　•答案的来源(‘answer_from’, 取值为table/text/table-text，表示答案来自表格/文本/表格和文本)，\n　　•答案来自的文本(‘rel_paragraph’，为对应的paragraph order)，\n　　•是否需要比较(‘req_comparison’, 取值为True/False)，\n　　•数值答案的单位(‘scale’, 取值为\"\"/thousand/million/billion/percent). \n其中‘req_comparison’ 仅为span和multi-span类问题标注。\n\n\n\n\n\n#### 提交示例\n【提交内容】\n在A榜评测阶段，选手需提交含有A榜测试数据答案的json文件，命名为predictions_A.json. 提交内容的格式在下方有详细介绍。\n在B榜评测阶段，选手同样需提交含有B榜测试数据答案的json文件，命名为predictions_B.json，格式与A榜相同。\n最终在B榜评测排名靠前的队伍需要提交全部代码和模型，由大赛主办方进行代码评审，并将择优组织答辩。主办方将综合B榜排名及评审、答辩结果认定参赛队伍最终的名次。\n\n【提交格式】\n提交每个测试集中问题对应的答案。格式为一个json文件，内容为一个字典。字典中的key是每个测试问题的uid，为字符串，value是一个列表，包含两个元素。第一个元素是所预测的答案，为数字（arithmetic或者counting问题）或字符串的列表（span或multi-span类问题），第二个元素是答案的scale，字符串，取值为[\"\", \"thousand\", \"million\", \"billion\", \"percent\"]之一。\n![6提交样例.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-14/6%E6%8F%90%E4%BA%A4%E6%A0%B7%E4%BE%8B-977192.png)\n上图展示了需提交的答案样例，每个测试问题的uid跟随一个列表存储答案。对于multi-span和span类问题，抽取的一个或多个字符串答案放在一个列表当中以及他们对应的scale。对arithmetic和counting问题，答案是数字，以及他们相应的scale。\n\n\n\n\n#### 评测标准\n我们采用QA任务常用的Exact Match(EM)和numeracy-focused F1(F1) 作为评价指标。EM和F1的取值都在[0,1]范围内, 越高则为模型预测效果越好。\n具体来说，我们对每条测试数据的结果计算EM和F1值，再对全部预测数据取平均得到最终的结果。排序的时候优先按照EM更高来排，如果EM得分一样，则再按照F1排序。\n在该任务中，已知预测结果可能是一个数字，一个字符串或多个字符串。\n【EM】\n预测结果和真实结果完全相同时，EM值为1，否则为0。对于数字结果，预测结果需要乘上预测的单位以后，若与真实结果一致则EM为1，反之为0. 注意数字的正负号也需要一致。\n【F1】\n对于数字结果，F1与EM相同。对于预测为一个或者多个字符串的情况，首先将预测的和真实的所有字符串分别处理成单词的集合，假设预测的单词集合为$A=\\left\\{a_{1}, \\cdots a_{n}\\right\\}$，真实的单词集合为$B=\\left\\{b_{1}, \\cdots, b_{m}\\right\\}$。用bag of word计算Precision和Recall，然后计算F1。\n$$\\text { Precision }=\\frac{|A \\cap B|}{|A|}$$\n$$\\operatorname{Recall}=\\frac{|A \\cap B|}{|B|}$$\n$$F_{1}=\\frac{2 \\times \\text { Precision } \\times \\text { Recall }}{(\\text { Precision }+\\text { Recall })}$$\n例如，预测结果为[\"Ghana, India, Ireland, Italy, the UK, the United\"，\"in Greece and Turkey.\"]，真实结果为[\"Greece and Turkey.\"]，首先将所有预测的字符串处理为单词集合, A={'ghana', 'italy', 'in', 'turkey', 'india', 'ireland', 'uk', 'greece', 'united', 'and'}, B={'greece', 'turkey', 'and'}.\n重合部分为3个词，{'greece', 'turkey', 'and'}。\nPrecision=3/10=0.3;Recall=3/3=1.0;F1=2x0.3x1.0/(0.3+1.0)=0.4615\n再例如，预测结果为-12.1399999999999，单位是percent，真实结果为-12.14，percent，分别处理为保留四位小数，-0.1214和-0.1214，EM和F1都是1。\n\n\n\n#### 官方BASELINE\n为使各位参赛者对赛题便于理解，本题出题单位提供了baseline代码和训好的模型，供参赛人员参考，详情请点击[官方BASELINE](https://github.com/NExTplusplus/L2I)，有任何问题可在赛题交流群提问，官方老师为大家解答。\nPS:请各位参赛者不要直接提交BASELINE。",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。\n     报名之后，默认自己为一队。在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请。\n>* 我的队伍 ：可查看及编辑队伍名，查看队友信息；\n>* 参赛队伍 ：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n>* 组队申请 ：可以查看并处理其它队伍发送给本队伍的组队申请。\n>* 每队1-5人，不可重复组队，一旦组队不可撤销。\n>* 为保证每支参赛团队享有相对平等的提交机会，组队需满足组队成员在该赛题中的提交总次数≤开赛天数*赛题每日最高提交次数。\n\n*注：请加入赛题交流群关注有关参赛及赛题答疑交流。",
+  "typeId": 1,
+  "cmptAgreement": "#### 参赛规则 \n\n参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录www.datafountain.cn报名参赛。参与大赛组织工作的有关团队和人员可参赛但不可获奖；\n报名要求：每道赛题每人仅能参加一支团队（1-5人），可同时选择多道赛题进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数*3；\n作品提交：参赛者每日每道赛题最多在竞赛平台提交3次作品（部分赛题较特殊另通知），其中涉及客观评审A榜实时自动评测，B榜定时自动评测，涉及主观评审由专家组定时统一评审。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；\n赛段晋级：初赛阶段每道赛题经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证；\n公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。\n组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归出题单位、参赛者、官方竞赛平台三方共享。如无特殊情况，赛后决赛非方案类入围作品将对公众开源；",
+  "startTime": "2022-07-14T16:00:00.000Z",
+  "endTime": "2022-09-18T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 178,
+  "teams": 175,
+  "users": 185,
+  "submits": 213,
+  "race": {
+    "id": 178,
+    "title": "2022 第二届信息检索挑战杯（CCIR Cup）",
+    "reward": " ",
+    "endTime": "2022-09-30T23:59:59+08:00",
+    "schedules": null,
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2022-07-21/%E4%B8%BB%E8%A7%86%E8%A7%89v6-805353.jpg",
+    "organizers": [
+      {
+        "id": 179,
+        "name": "中国中文信息学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2022-07-15T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 17,
+      "code": "a0209",
+      "nameCn": "对话系统",
+      "nameEn": "Dialogue system"
+    }
+  ],
+  "industries": [
+    {
+      "id": 105,
+      "code": "b01",
+      "nameCn": "金融",
+      "nameEn": "Finance"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 179,
+      "from": "race",
+      "name": "中国中文信息学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1950,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2022-09-03T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2022-07-16T00:00:00+08:00",
+      "scheduleId": 1950,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2022-09-01T23:59:59+08:00",
+      "listBEndTime": "2022-09-03T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2022-07-16T00:00:00+08:00",
+      "listBStartTime": "2022-09-03T00:00:00+08:00",
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 3
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 111,
+    "cmptId": 573,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2022-07-13T13:50:23.000Z"
+  },
+  "avatar": [
+    {
+      "id": 253149,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/6343ba5a-dc07-43b2-966e-e015f89b4414.jpg",
+      "cmptId": 573,
+      "userId": 7633776
+    },
+    {
+      "id": 254008,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/a199756a-d80f-4c32-9d54-e12d555d37f6.jpg",
+      "cmptId": 573,
+      "userId": 13163229
+    },
+    {
+      "id": 254017,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/f687a13a-386b-4c60-bf2b-1c9629e85a24.jpg",
+      "cmptId": 573,
+      "userId": 7665318
+    },
+    {
+      "id": 254114,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/b8f68fae-8fa0-4ed7-9124-cdb5e49267e7.jpg",
+      "cmptId": 573,
+      "userId": 7614567
+    },
+    {
+      "id": 256201,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/52888ffc-f51f-4c6d-8cc4-a2285c14b745.jpg",
+      "cmptId": 573,
+      "userId": 7688873
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 116,
+      "tabName": "交流讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

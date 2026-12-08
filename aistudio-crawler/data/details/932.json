@@ -1,0 +1,97 @@
+{
+  "id": 932,
+  "matchName": "安徽工程大学大数据与人工智能应用竞赛-大数据与人工智能创意赛",
+  "matchAbs": "推动安徽工程大学计算机科学与技术、大数据与人工智能领域人才培养，以适应大数据与人工智能技术应用领域快速增长的人才需求，安徽工程大学联合百度飞桨举办安徽工程大学2023年大数据与人工智能应用竞赛校赛暨2023年安徽省大数据与人工智能应用竞赛选拔赛",
+  "statusCode": 1,
+  "createTime": "2023-04-12 21:36:32",
+  "updateTime": "2023-05-31 16:12:59",
+  "matchKey": "",
+  "processId": 2486,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题介绍**     \n参赛作品须围绕大数据与人工智能核心技术，探索有具体落地场景的技术应用创意方案，如大数据与人工智能技术在工业、农业、医疗、文化、教育、金融、交通、公共安全、日常生活、公益等行业领域的应用探索。\n竞赛采用开放命题，参赛作品须使用大数据与人工智能相关技术和百度飞桨相关技术和平台并遵循相关设计、开发指南与规范。参赛者应充分发挥创新能力，自由探索应用场景并自行获取相关数据，最终提交具有原创性并能够进行可视化应用展示的参赛作品。\n\n   \n# **赛程赛制**  \n（1）比赛时间为2023年4月12日—2023年5月中旬；    \n（2）比赛期间选手可提交1次作品，作为最终评价依据；   \n\n\n# **赛程赛制**  \n（1）评分标准如下：\n\n![截屏2023-04-13 上午11.29.59.png](https://bj.bcebos.com/v1/ai-studio-match/file/e12f39f7b7104663b23440cb4166cb03485036d0d9704b259336f411bd2f659b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-04-13T03%3A30%3A10Z%2F-1%2F%2F19a03bdb71da3faad99e6dbd288f9344dfa82f123016183014fb138b12b5e2d3)\n\n（2）比赛期间选手可提交1次作品，作为最终评价依据；  \n\n（3）以团队数为基数，按参赛队成绩排序，分别设置一等奖（不超过基数10%）、二等奖（不超过基数20%）、三等奖（不超过基数30%）。根据比赛成绩，择优推荐参赛队参加安徽省大数据与人工智能应用竞赛。\n\n# **大赛组委会及联系方式**  \n安徽工程大学：修老师                                                                                                               \n百度飞桨：李老师\n\n# **参赛方式**  \n## 参赛对象   \n安徽工程大学全日制在校本科生均可报名。单人或自由组队参赛均可，每支参赛队伍人数最多不超过3人，允许跨年级、跨专业组队\n      \n## 参赛要求          \n（1）比赛以队为参赛基础，每支参赛队由1-3名参赛学生和1-2名指导教师组成；                                                                  \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.2 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，比赛以队为参赛基础，每支参赛队由1-3名参赛学生和1-2名指导教师组成。“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—搜索“安徽工程大学大数据与人工智能应用竞赛-大数据与人工智能创意赛” ；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100/A100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n                           \n\n# **反作弊声明** \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n   \n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **竞赛采用开放命题，参赛作品须基于PaddlePaddle，充分发挥创新能力，自由探索应用场景并自行获取相关数据，最终提交具有原创性并能够进行可视化应用展示的参赛作品。**"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# **创意项目参考**\n\n**全国计算机设计大赛人工智能创意赛2021年部分优秀作品[合集](https://aistudio.baidu.com/aistudio/projectdetail/3993566?channelType=0&channel=0)\n\n**全国计算机设计大赛人工智能创意赛2020年部分优秀作品[合集](https://aistudio.baidu.com/aistudio/projectdetail/1322738?channelType=0&channel=0)\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "作品提交要求：包括但不限于以下内容\n\n（1）作品创意书\n\n（2）核心测试代码\n\n（3）样例测试数据集\n\n（4）AIstudio项目链接\n\n（5）必要的相关注释或说明文档\n# 必要的相关注释或说明文档\n\n\n**以上均打包为ZIP格式的压缩包，文件大小在200M以内。**"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2486,
+      "matchId": 932,
+      "processName": "1",
+      "startTime": "2023-04-14 00:00:00",
+      "endTime": "2023-05-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-14 00:00:00",
+      "signupDeadline": "2023-05-31 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Score\",\"NLPCC14-SC\"],\"zh\":[\"score\",\"Score\",\"NLPCC14-SC\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "人工智能创意",
+  "reward": "盖章证书",
+  "signupCount": 50,
+  "startTime": "2023/04/13",
+  "endTime": "2023/05/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e531887ad6374d22bdfd90c3cb84c156e82ad8a9e6934badab3dc54e3759824e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A42Z%2F-1%2F%2Ffd884248296168335bb0a3588fbfe18cce67603c86981fd7bd3b2c7b983723c9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/99d13c796abe45f0b58c4627b0e9eadab79eec9724194801848c10f5582ca15a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A43Z%2F-1%2F%2F6c553bca3f0bcf16038b70107831d90378b49cb790aec03e6e05c89d248c132e",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1627,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

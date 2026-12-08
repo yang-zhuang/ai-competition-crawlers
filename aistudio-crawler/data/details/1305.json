@@ -1,0 +1,113 @@
+{
+  "id": 1305,
+  "matchName": "百度商业AI技术创新大赛赛道一：生成式广告推荐算法优化",
+  "matchAbs": "生成式技术的飞速发展有效推动了推荐系统从传统IR向GR（Generative Retrieval）的革新。在过去几年里，业界通过双塔、图等深度学习技术建模用户在平台沉淀的历史行为，取得了巨大的成功；而GR通过生成式范式对序列进行建模，基于前序序列生成用户下一个兴趣点，突破传统度量检索等传统方式的上限，已是当下推荐领域最火热的方向。",
+  "statusCode": 1,
+  "createTime": "2025-03-28 13:53:09",
+  "updateTime": "2025-08-12 17:27:23",
+  "matchKey": "",
+  "processId": 4732,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 竞赛背景\n百度商业AI技术创新大赛（简称CTI），首届创办于2023年，是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。    \n2025年大赛聚焦“生成式广告推荐算法优化”、“视频广告生成推理性能优化”、“搜索场景视频广告AIGC产品优化”三大议题，为参赛团队提供海量百度商业脱敏业务数据进行训练及测试，促进业内交流、产教融合，推动算法和技术应用创新。    \n大赛分为初赛、复赛、决赛三个阶段，各赛段将依据总排名进行选拔和评比。本次大赛的获奖团队不仅可获得丰厚奖金，也将有机会获得百度校招实习直通机会。   \n大赛官网：[http://cti.baidu.com](http://cti.baidu.com)  \n\n## 参赛阶段\n本届大赛分为初赛、复赛、决赛三个阶段。\n\n### 各赛段时间安排：\n\n初赛：4月17日官网上线起-6月27日11:59:59   \n复赛：7月4日12:00:00-7月25日11:59:59   \n总决赛：待定8月\n\n### 各赛段评分机制\n\n**初赛**\n\n◆ 初赛阶段，赛道一、二各参赛队每天（北京时间中午12点开始的24小时内）限提交10次结果，AI Studio将实时计算得到此次结果的评分。赛道三详情请见赛道三报名页面），Al Studio将根据赛题测试集对各队伍提交的作品进行打分，并于提交问卷后定期将成绩展示在排行榜上。\n\n◆ 最终成绩排行榜将以各参赛队伍的历史最好成绩进行排名。最终结果提交时间为北京时间6月27日11:59:59。\n\n◆ 初赛结束时，各赛道成绩总排名前20名的队伍进入复赛并进行代码复核。（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n\n**复赛**\n\n◆ 复赛阶段，赛道一将更换测试数据集。同时，各参赛队每天（北京时间中午12点开始的24小时内）限提交 5次结果。赛道三各参赛队伍的作品将沿用初赛最后一次提交的文档及生产视频，可以在此基础上持续调优，最终评分机制包含机器打分和人工打分。\n\n◆ 最终成绩排行榜将以各参赛队伍的复赛阶段最好成绩进行排名。最终结果提交时间为北京时间7月25日11:59:59。\n\n◆ 复赛结束时，按照 AI Studio 成绩排名顺序向参赛队伍发起代码提交请求，对代码进行检查和复现后，确认进入决赛的队伍。【不可对测试集进行训练,测评环境不支持联网】\n\n**总决赛**\n\n◆ 各赛道成绩排名在各自赛道复赛前6强的队伍，（大赛举办方有权根据复赛情况等确定最终数量）进入总决赛，参与最终现场答辩环节（需准备PPT，答辩时间15min）。\n\n◆ 评委将对复赛阶段成绩、答辩成绩和代码质量进行综合评估，作为最终的比赛成绩。\n\n◆ 最终成绩在决赛活动中公布，如不能参加决赛活动的队伍成绩将取消。\n\n◆ 对于 AI Studio 打榜成绩相同的选手，按提交时间早晚排序。\n\n## 参赛方式\n\n### 参赛对象\n\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍，每位选手仅可选择一条赛道）。\n\n为鼓励在校生参加，社会人员获奖占比不超过20%（决赛每赛道不超过1支社会队伍获奖，初赛每赛道不超过4支社会队伍获奖）。\n\n**报名规则**\n\n使用参赛者拥有合法使用权并实名认证的ai studio 帐号登入官网，完成个人信息注册、签署参赛协议、实名认证流程后即可参赛。\n\n请在6月27日前完成实名认证，否则无法继续后续比赛。\n\n注：参赛选手须保证报名信息合法、准确、有效、及时、唯一，不得重复注册账号或使用个人小号，一经查实，主办方有权取消该团队参赛资格并撤销相关奖项。\n\n**组队规则**\n\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每人只能参加一支队伍：\n\n团队规模：团队最多不超过 5 人；    \n队长职责：团队组建及管理，作品进度把控，提交比赛结果；     \n队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；    \n队伍变更截止：初赛截止后将不能加入、变更、退出队伍，修改队名。    \n\nPS：学生队伍需要成员队长为学生、队员为学生（允许一名高校指导老师，占用队伍总人数），社会队伍不做限制。\n\n**其他**\n\n大赛设置有答疑群，赛事若有变动会在答疑群更新，务必加群。此外：如您在参赛过程中有任何疑问，可发送邮件至[cti@baidu.com](https://cti@baidu.com)获取帮助。\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/9b995bff59b14595b9aab3bffccc49f56c96937a1e054dae9a9734b305e52910?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-03-28T09%3A51%3A44Z%2F-1%2F%2F7a0c75c4a8f58202c00cfb5225096c4268a8fd8a41148d298dbcd13c6d39ab91\" alt=\"2.jpg\" width=\"300\"/>\n\n本次大赛由百度商业主办，全国高等院校计算机基础教育研究会作为指导单位，百度飞桨承办，NVIDIA为技术合作伙伴。 \n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 任务描述\n本次比赛提供了百度的广告数据集，包含了海量的行为序列数据与广告特征。参赛者需要使用序列化建模的范式，完成相关广告的召回。任务的目标是给定前序行为，筛选出接下来最可能发生交互的广告集合，评估采用召回率与NDCG作为指标；选手需要平衡模型策略效果与性能，得分标准见“评估指标”一节。\n* 为了方便使用AI Studio，仅允许使用飞桨PaddlePaddle深度学习框架\n* 参赛队员请使用飞桨AI Studio配置的NVIDIA GPU完成参赛作品  \n\n\n## 数据集介绍\n### 简介\n本次比赛提供的数据集包含两种形式的数据：\n1.  点击行为序列集：按从远期到近期的时间序排列的点击广告序列，广告采用ID表示（注意：序列已经过脱敏处理）；\n2.  广告信息集：包含广告描述信息的特征。包括\n\t1. 对广告文本描述token化后的ID序列；\n\t2. 使用预训练模型嵌入的广告稠密表示；\n\n\n**注1：初赛与复赛选手均基于同样的数据集训练模型，但评估集会有所不同。**  \n**注2：评测使用的数据基于随机抽样得到，与提供的训练数据同分布。**  \n\n\n### 数据集目录结构\n```\n.  \n| --2025-gti-contest-track1-data    # 数据集根目录  \n| |--sequence_data          # 点击行为序列集  \n| |--ad_data                # 广告信息集\n| |--README                 # 数据集说明  \n| |--code.zip               # 实现demo\n```\n\n\n### 数据样例\n\n1. sequence_data 点击行为序列集\n* 每行两列, Tab分割\n第一列为标识用户的id，第二列为交互的广告ID序列（序列元素通过空格分割) ）\n\n| 字段 | 说明 | 数据样例 |\n| - | - | - |\n| 用户id | 用户的唯一标识 | 1 |\n| 用户行为序列 | 每一位代表一个ad_id，空格分割 | 12132 12133 12182 15125 23133... |  \n\n**注：** 假定序列长度为L，给定前L-1个元素形成的序列，推理第L个item即为本次比赛的目标。\n\n2. ad_data 广告内容集\n每行三列，Tab分割\n\n| 字段 | 说明 | 数据样例 |\n| - | - | - |\n| ad_id | 广告的唯一标识符 | 12132 |\n| content | 广告的描述信息，已tokenize成id形式。每个token使用逗号分割 | 21,32,12,98,101,200 | \n| ad_emb | 广告的预训练向量。向量的每个维度使用逗号分割 | 1.0231,1.7017,2.0594,-0.1968,-1.7533,-1.0083,-1.0436,-0.1506,-0.6201,1.1442,0.4997,0.7109,... |\n\n**注：** 数据集保证序列中出现的所有广告ID均由对应的广告特征描述\n\n3. 评测数据：选手提供的脚本文件第一个参数$1接受评测数据集目录路径，后台评测会读取目录下的\"test_data\"文件用于结果评测，\"test_data\"文件是一个与**点击行为序列集**格式一致的文本文件；\n\n\n### 评估指标\n本次赛题从策略效果和推理效率两个维度综合评估模型效果。  \n\n**策略效果评估**： \n采用Recall@10和NDCG@10进行评估\n$$\n\\mathrm{Recall@10} = \\frac{\\sum_{u \\in U}\\#\\{{\\mathrm{click}(u)\\cap \\mathrm{predict}(u)}\\}}{\\sum_{{u \\in U}}\\mathrm\\#\\{\\mathrm{click}(u)\\}}\n$$\n在这个公式中\n* #{ } 表示集合的基数（元素个数）\n* click( ) 表示针对一个行为序列，最后一个真实发生交互的广告\n* predict( ) 表示针对一个行为序列，选手预测的可能会发生交互的广告\n\n$$\n\\mathrm{NDCG@10} = \\frac{1}{Z}\\cdot\\sum_{u\\in U}\\sum_{i=1}^{10}\\frac{2^{rel_{u_i}}-1}{\\log_2(i+1)}\n$$\n在这个公式中\n* rel取值仅有0和1，1表示用户确实与模型预估的广告发生了交互\n* Z为归一化引子\n\n最终整体评分为\n$$\nscore_{model} = 0.6 * \\mathrm{NDCG@10} + 0.4 * \\mathrm{Recall@10}\n$$\n\n**推理效率评估**  \n参赛者提交inference脚本后，会通过统计inference脚本的运行时间，来计算在测试集上单条样本的平均推理时间。推理效率打分采用如下公式\n$$\nscore_{perf} = 1 -k * \\max( {latency_{predict}} - {latency_{min}} , 0 )\n$$  \n其中，$k$ 和 $latency_{min}$为常数\n\n**比赛总分**  \n比赛总分兼顾了策略指标和推理效率的打分\n$$\nscore_{all} = 1000 * score_{model} * score_{perf}\n$$\n\n1. 结果评估使用统一的NVIDIA V100 32GB GPU环境；\n2. 评估容器有整体运行时间限制，如果超出则无法计入成绩；\n3. 任何作弊行为将会取消队伍成绩。  \n\n**结果提交**  \n参赛选手需要提交一个命名为code.zip的压缩包，解压后仅包含一个code目录，内部含有完整的可推理代码，且包含名为 `infer.py` 的脚本，脚本需要提供一个函数签名为 `run(input_path, output_path)` 的函数，其中 `input_path` 为输入文件的绝对路径， `output_path` 为输出文件的绝对路径。\n评测器会以类似如下方式回调选手的代码：\n```python\nimport sys\nsys.path.append(\"code\")\nimport infer\ninfer.run(input_path, output_path)\n```\n输出结果需要按序排列，即将你的模型认为用户感兴趣概率最大的item放置于前面，顺序会影响NDCG指标的结果。如果你的输出大于10个，会自动截取前10进行评估。    \n\n**评测器伪代码**  \n```\ntimer_start()\nunzip gti_results.zip && cd code\npython3 evaluation.py # 内部会按1.4节说明的方式import选手的infer.py脚本，并调用其中的run(input_path, output_path)函数\ntimer_end()\ncalc_score\n```\n\n\n**评测器环境**  \nPython 3.10，软件包如下：  \n```\nPackage                           Version\n--------------------------------- ------------\nastor                             0.8.1\nBabel                             2.13.0\nbackports.entry-points-selectable 1.2.0\nbce-python-sdk                    0.8.90\nblinker                           1.6.3\ncertifi                           2023.7.22\ncfgv                              3.4.0\ncharset-normalizer                3.3.0\nclick                             8.1.7\ncontourpy                         1.1.1\ncycler                            0.12.1\ndecorator                         5.1.1\ndistlib                           0.3.7\nfilelock                          3.12.4\nflake8                            6.1.0\nFlask                             3.0.0\nflask-babel                       4.0.0\nfonttools                         4.43.1\nfuture                            0.18.3\ngast                              0.5.4\nidentify                          2.5.30\nidna                              3.4\nimageio                           2.31.5\nimportlib-metadata                6.8.0\nitsdangerous                      2.1.2\nJinja2                            3.1.2\njoblib                            1.3.2\nkiwisolver                        1.4.5\nlazy_loader                       0.3\nlightgbm                          4.1.0\nMarkupSafe                        2.1.3\nmatplotlib                        3.8.0\nmccabe                            0.7.0\nnetworkx                          3.1\nnodeenv                           1.8.0\nnumpy                             1.26.0\nopencv-python                     4.8.1.78\nopt-einsum                        3.3.0\npackaging                         23.2\npaddle-bfloat                     0.1.7\npaddlepaddle-gpu                  2.3.2\npandas                            2.1.1\nPillow                            10.0.1\npip                               23.2.1\nplatformdirs                      3.11.0\npre-commit                        3.4.0\nprotobuf                          3.20.0\npsutil                            5.9.5\npycodestyle                       2.11.0\npycryptodome                      3.19.0\npyflakes                          3.1.0\npyparsing                         3.1.1\npython-dateutil                   2.8.2\npytz                              2023.3.post1\nPyWavelets                        1.4.1\nPyYAML                            6.0.1\nrarfile                           4.1\nrequests                          2.31.0\nscikit-image                      0.22.0\nscikit-learn                      1.3.1\nscipy                             1.11.3\nseaborn                           0.13.0\nsetuptools                        68.0.0\nshellcheck-py                     0.9.0.6\nsix                               1.16.0\nthreadpoolctl                     3.2.0\ntifffile                          2023.9.26\ntoml                              0.10.2\ntyping_extensions                 4.8.0\ntzdata                            2023.3\nurllib3                           2.0.6\nvirtualenv                        20.24.5\nvisualdl                          2.5.3\nWerkzeug                          3.0.0\nwheel                             0.41.2\nxgboost                           2.0.0\nzipp                              3.17.0\npaddlenlp                         2.3.4\n```\n\n### 数据集和相关 demo  \n[aistudio 数据集链接（内含提交样例包code.zip）](https://aistudio.baidu.com/datasetdetail/324803)  \n[aistudio 项目链接](https://aistudio.baidu.com/projectdetail/8952726)  \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 4732,
+      "matchId": 1305,
+      "processName": "复赛",
+      "startTime": "2025-07-04 12:00:00",
+      "endTime": "2025-08-02 12:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-07-04 12:00:00",
+      "signupDeadline": "2025-06-27 12:00:00",
+      "columns": "{\"en\":[\"score_perf\",\"ndcg@10\",\"score\",\"score_model\",\"recall@10\"],\"zh\":[\"score_perf\",\"ndcg@10\",\"score\",\"score_model\",\"recall@10\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    },
+    {
+      "id": 4731,
+      "matchId": 1305,
+      "processName": "初赛",
+      "startTime": "2025-04-15 12:00:00",
+      "endTime": "2025-06-27 12:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-04-15 12:00:00",
+      "signupDeadline": "2025-06-27 12:00:00",
+      "columns": "{\"en\":[\"score_perf\",\"ndcg@10\",\"score\",\"score_model\",\"recall@10\"],\"zh\":[\"score_perf\",\"ndcg@10\",\"score\",\"score_model\",\"recall@10\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "推荐算法",
+  "reward": "三赛道共计: ￥42万",
+  "signupCount": 1311,
+  "startTime": "2025/04/15",
+  "endTime": "2025/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7622b456e514441a8fd3745a843cf6ca917eda864af142bf8ca04a852e0cd082?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A05Z%2F-1%2F%2Ffff23fa37a36771ad743392affd1d75528d3d34175c1c4de415cda548314843c",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/ac7bd47cab644d7496954564d9ae75105d449f916eaf4cb09435db2921c561a0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A05Z%2F-1%2F%2F434960ca5638746be0749bab7520300c9ea0fef410181d9c217d38850a9dcf9e",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

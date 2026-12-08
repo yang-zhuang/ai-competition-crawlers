@@ -1,0 +1,206 @@
+{
+  "id": 1070,
+  "title": "乘用车细分市场销量预测",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/f8f5f45f7df83033f9ced2a776bffe035821f5f1.jpg",
+  "icon2": null,
+  "rewardType": 2,
+  "reward": "CCF权威证书",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n## 赛题介绍\n\n**• 赛题背景**\n\n近几年来，国内汽车市场由增量市场逐步进入存量市场阶段，2018年整体市场销量首次同比下降。\t在市场整体趋势逐步改变的环境下，消费者购车决策的过程也正在从线下向线上转移，我们希望能在销量数据自身趋势规律的基础上，找到消费者在互联网上的行为数据与销量之间的相关性，为汽车行业带来更准确有效的销量趋势预测。\n\n**• 赛题任务**\n\n本赛题需要参赛队伍根据给出的60款车型在22个细分市场（省份）的销量连续24个月（从2016年1月至2018年12月）的销量数据，建立销量预测模型；\n基于该模型预测同一款车型和相同细分市场在接下来一个季度连续4个月份的销量；\n\n除销量数据外，还提供同时期的用户互联网行为统计数据，包括：各细分市场每个车型名称的互联网搜索量数据；主流汽车垂直媒体用户活跃数据等。参赛队伍可同时使用这些非销量数据用于建模。\n\n除了模型的准确性外，参赛队伍需对本赛题任务有系统性的思考和设计，在决赛阶段，参赛队伍对于所提交的模型的适应性、可扩展性、代码的工程性等方面也会影响参赛队伍的最终名次。\n\n## 赛题合作\n\n深瞳是一家大数据与行业智能应用解决方案运营商，为各行业客户提供数据分析与策略咨询服务，帮助行业客户进行数据资产化，为客户提供数据处理、建模分析服务。汽车行业是深瞳所重点服务的核心行业之一，长期服务于国内外知名汽车品牌客户。\n\n## 赛程规划\n\n该赛题为训练赛，具体赛程安排如下：\n\n> ▪ 2024/10/18，发布大赛赛题，选手可登录大赛官网报名；\n> ▪ 2024/10/18，开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜。排行榜上将记录选手的最高成绩，相关团队必须自行保存最高成绩作品的源代码以备审核；\n> ▪ 2024/12/09（12:00），截止报名组队；\n> ▪ 2024/12/09（24:00），截止作品提交；\n> ▪ 2024/12/20，获奖名单公示。\n\n\n\n## 获奖名单\n|奖项|获奖团队|\n|:----:|:----:|\n|训练赛一等奖|广州不太热（ID:350511）|\n|训练赛一等奖|云端墨客（ID:351272）|\n|训练赛二等奖|AEU_King（ID:353213）|\n|训练赛二等奖|马到成功（ID:350544）|\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|证书/奖杯|\n|:----:|:----:|:----:|\n|一等奖|最终排行榜前5%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|二等奖|最终排行榜前5%（不含）-10%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|三等奖|最终排行榜前10%（不含）-20%（含）队伍|由CCF颁发的训练赛获奖证书 |\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n\n\n",
+  "cmptDataDescription": "## 数据说明\n\n历史销量数据包含60个车型在22个省份，从2016年1月至2017年12月的销量。参赛队伍需要预测接下来4个月（2018年1月至2018年4月），这60个车型在22个省份的销量；参赛参赛队伍需自行划分训练集数据进行建模。\n\n\n1.[训练集]历史销量数据：train_sales_data_v1.csv\n\n| 字段名称 Field name| 字段类型 Field type  | 字段说明 Field description|\n|:-----------------:|:-----------------:|:-----------------:|\n| province | String | 省份 |\n| adcode | int | 省份编码 |\n| model | String | 车型编码 |\n| bodyType | String | 车身类型 |\n| regYear | int | 年 |\n| regMonth | int |月|\n| salesVolume | int | 销量 |\n\n2.[训练集]车型搜索数据：train_search_data_v1.csv\n\n| 字段名称 | 字段类型 | 字段说明 |\n|:-----------------:|:-----------------:|:-----------------:|\n| province | String | 省份 |\n| adcode | int | 省份编码 |\n| model | String | 车型编码 |\n| regYear | int | 年 |\n| regMonth | int | 月 |\n| popularity | int | 搜索量 |\n\n3.[训练集]汽车垂直媒体新闻评论数据和车型评论数据：train_user_reply_data_v1.csv\n\n该数据集包含了垂直媒体中，各车型的每月（不分地域）每月新闻评论数据、车型下的评论数据两部分，这两个数据没有任何包含关系。\n\n| 字段名称 | 字段类型 | 字段说明 \n|:-----------------:|:-----------------:|:-----------------:|\n| model | String | 车型编码 |\n| regYear | int | 年 |\n| regMonth | int | 月 |\n| newsReplyVolum | int| 对车型相关新闻文章的评论数量 |\n| carCommentVolum | int | 对车型的评价数量 |\n\n4.[评测集]2018年1月至4月的各车型各省份销量预测：evaluation_public.csv\n\n| 字段名称 | 字段类型 | 字段说明 |\n|:-----------------:|:-----------------:|:-----------------:|\n| id | int | 数据的唯一标识，不可更改 |\n| province | String | 省份 |\n| adcode | int | 省份编码改 |\n| model | String | 车型编码 |\n| regYear | int | 年 |\n| regMonth | int | 月 |\n| forecastVolum | int | 预测销量，参赛队伍使用建立的模型得出的销量预测结果 |\n\n(注：以提交样例为准)\n\n## 提交要求\n\n以csv格式进行提交包含预测结果的“evaluation_public.csv”文件，每支队伍每天最多可提交三次，在线评分。\n\n## 提交示例\n\n初赛和复赛提交csv文件，使用UTF-8编码格式，提交的字段格式样例如下，提交时可只提交id和forecastVolum两个字段，应按照测试集给出的id对应关系进行提交：\n\nid,forecastVolum\n1,9999\n2,9999\n3,9999\n4,9999\n5,9999\n6,9999\n7,9999\n8,9999\n9,9999\n10,9999\n………\n\n注意：预测结果需为非负整数。\nNote: The forecast results need to be non-negative integers. \n\n## 评分标准\n\n在线评分采用NRMSE（归一化均方根误差）的均值作为评估指标。首先单独计算每个车型在每个细分市场（省份）的NRMSE，再计算所有NRMSE的均值，计算方式为：\n\n$$ NRMSE_k=\\frac{RMSE_k}{\\overline{y_k} }= \\frac{\\sqrt{\\frac{\\sum_{i=1}^n(y_{ki}-\\widehat{y_{ki}}）^2}{n_k }}}{\\overline{y_k} }$$\n\n$$ Score=1-\\frac{\\sum NRMSE_k}{m} $$\n\n其中，$y_{ki}$车型第$i$个样本的真实值，$\\widehat{y_{ki}}$ 为第个样本的预测值，$n_k$为k车型的预测样本数量（n=4），$\\overline{y_k}$为真实值的平均值，$m$为需要预测的车型数量。$Score$为最终评价指标，值为0-1之间，越接近1模型越准确。\n\n注意：误差太大会直接判定为0.0001分。\n",
+  "cmptFaq": "## 平台使用\n\n> **非大陆用户如何实名认证？**\n> 非大陆用户可以通过“海外实名认证”渠道人工完成实名认证\n\n> **如何组队？组队需要注意什么？**\n> 所有报名参加同一赛题的参赛者，可进行组队操作；每队1-5人，不可重复组队；报名之后，默认自己为一队。\n在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请：\n ▪ 我的队伍：可查看及编辑队伍名，查看队友信息；\n ▪ 参赛队伍：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n ▪ 组队申请：可以查看并处理其它队伍发送给本队伍的组队申请。\n ▪ 每队1-5人，不可重复组队，一旦组队不可撤销，加入别的队伍则成为别的队伍成员，本队消失。\n",
+  "typeId": 11,
+  "cmptAgreement": "",
+  "startTime": "2024-10-17T16:00:00.000Z",
+  "subTitle": "希望能在汽车销量数据自身趋势规律的基础上，找到消费者在互联网上的行为数据与销量之间的相关性，为汽车行业带来更准确有效的销量趋势预测。",
+  "endTime": "2024-12-09T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 1,
+  "raceId": 235,
+  "teams": 362,
+  "users": 401,
+  "submits": 694,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 7,
+      "code": "a0104",
+      "nameCn": "回归预测",
+      "nameEn": "Regression prediction"
+    }
+  ],
+  "industries": [
+    {
+      "id": 119,
+      "code": "b15",
+      "nameCn": "汽车",
+      "nameEn": "Automobile"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2478,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-12-09T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-10-18T00:00:00+08:00",
+      "scheduleId": 2478,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-12-09T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-10-18T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 10
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": 76,
+  "matchName": "飞桨论文复现挑战赛（第三期）",
+  "matchAbs": "要求选手在指定时间内使用飞桨2.0完成论文复现，考察复现模型的精度和速度。",
+  "statusCode": 1,
+  "createTime": "2021-03-31 19:10:20",
+  "updateTime": "2022-09-05 16:19:47",
+  "matchKey": "",
+  "processId": 214,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛介绍\n要求选手在指定时间内使用飞桨2.0完成论文复现，考察复现模型的精度和速度。\n标签：论文复现\n时间：2021.04.01 ~ 2021.05.31\n\n## 比赛介绍\n\n### 飞桨论文复现挑战赛简介\n2019年11月，飞桨系列挑战赛-论文复现挑战赛全新上线，通过比赛机制，鼓励选手使用国产框架复现顶会论文，助力更多科研成果落地，为中国开源生态建设贡献力量。\n\n本次论文复现挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨2.0复现模型，最先达到 **指定精度和速度** 的选手可获得奖金和京东卡。\n\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。2020年正式发布飞桨框架2.0版本，全面升级了动态图的相关功能并带来了更加成熟完备的API。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。\n\n### 赛程赛制\n\n1. 参赛选手在指定时间内完成论文复现并提交，达到指定精度的队伍进入评审环节。\n\n2. 评审环节，选手需在百度大脑AI Studio创建可一键复现结果的notebook项目。经技术组委会评估，对所有达到精度、速度的作品进行评比，最终提交时间越早且精度越高的团队将获得2万元奖金。\n\n3. 大赛日程安排\n\n\t| 时间 | 日程 |\n\t| --- | --- |\n\t| 2021/04/01 10:00 GMT+8 | 启动报名，公布比赛规则、指定论文、赛题衡量指标等 |\n\t| 2021/05/01 23:59 GMT+8 | 报名入口关闭 |\n\t| 2021/05/15 23:59 GMT+8 | 比赛结果截止提交，进入评审环节 |\n\t| 2021/05/31 10:00 GMT+8 |  公布评审结果，评选出top1队伍 |\n\n4. 百度公司对本比赛规程拥有最终解释权。\n\n\n### 第三期奖项设置\n\n1. 现金奖（每篇论文）\n\n\t| 名次 | 数量 | 金额 |\n\t| --- | --- | --- |\n\t| 一等奖 | 1名 |  ￥20,000  |\n\t| 二等奖 | 3名 |  价值1000元京东卡 |\n\t\t\n2. 名誉奖\n\n    （1）经赛事组委会评选产生的论文复现优胜代码，按飞桨模型库规范格式整理后，将被添加到飞桨PaddlePaddle官方Github下面的代码目录contrib仓库中。\n\t\n\t（2）比赛中表现优秀的同学可获得百度校招绿色通道：2022年毕业的同学免笔试参加2022年秋季百度实习生校招。（高校同学额外福利）\n\n**特别注意**\n\n**1.以上所有提及金额均为税前金额。**\n\n**2.获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）及团队成员名单。**\n\n\n### 参赛方式\n\n#### 1. 参赛对象\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n**特别注意：**\n\n（1）大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛\n\n（2）百度公司员工可参与比赛，但不得领取奖金\n\n#### 2. 参赛要求\n\n（1）支持以个人或团队（线下自由组队）的形式参赛，**每支参赛队伍的人数不超过3人**，允许跨单位自由组队，每人只能参加一支队伍。\n\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\n\n#### 3. 比赛报名\n（1）2021年4月1日至2021年5月1日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。\n\n- **组队报名方法**：队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给 **1名** 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 **1名** 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数不超过 **3人**。\n- **组队报名注意**：邀请队员仅在 **比赛报名截止前** 有效，邀请链接仅用于 **单名队员** 加入。自比赛报名截止前一天起（2021年4月30日），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n\n（2）百度大脑AI Studio是基于百度深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[AI Studio](https://aistudio.baidu.com/aistudio/index)查看更多内容。\n\n（3）百度大脑AI Studio为参赛选手提供了免费GPU Tesla V100算力：\n    \n   - **登录即送算力**：每天登录AI Studio并运行Notebook即可获得10小时GPU算力。\n\n（4）竞赛技术交流社区（AI Studio人工智能竞赛）\n\n（5）官方交流群\n\n  - 百度飞桨挑战赛QQ交流群：602104223\n  \n<img src=\"http://bj.bcebos.com/v1/ai-studio-match-sanbox/file/48c1e74d29f641eca1f83c3a0ea92f8c73f9b82f03be4f6289da7bede7bed6e6?authorization=bce-auth-v1%2F6ad0c151ec9b419bb5caedb4f1227254%2F2021-03-31T07%3A30%3A47Z%2F-1%2F%2F80f11627b3ede21524572448e1bbf686eebe8acf1ed3013707b8f5bc5c62f870\" width=\"300\" />\n\n#### 4.飞桨系列挑战赛不收取任何报名费用。\n\n### 反作弊声明\n\n- 参与者禁止注册多账户报名，一经发现将取消成绩\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\n\n### 其他\n\n百度在法律法规许可范围内对本比赛规程享有解释权。\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题说明\n\n## 赛题背景\n\n当前备受关注的算法模型，大多来自顶级计算机学术会议优秀论文。与此同时，深度学习领域的研究者们，大多通过复现顶会论文用于自己的研究成果中。\n\n飞桨系列挑战赛-论文复现挑战赛全新上线，通过比赛机制，鼓励选手使用国产框架飞桨复现顶会论文，助力更多科研成果落地，为中国开源生态建设贡献力量。本次论文复现挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨2.0复现模型，最先达到 **指定精度和速度** 的选手可获得奖金和京东卡。\n\n## 比赛任务\n\n参赛者针对指定赛题（即顶会论文）进行论文复现，全部过程需使用深度学习框架飞桨完成（包含训练、测试），达到指定精度后，根据赛事要求提供代码结果。\n\n## 具体任务\n\n| 编号 | 领域|  论文名称 |  参考实现 | 数据集 | 提交要求 | \n| -------- | -------- | -------- | -------- | -------- | -------- |\n| 01  |  REC |  [Deep Match to <br/>Rank Model for Personalized <br/>Click-Through Rate Prediction](https://ojs.aaai.org//index.php/AAAI/article/view/5346) |  [DMR](https://github.com/lvze92/DMR)  | [Ad Display/Click Data <br/>on Taobao.com](https://tianchi.aliyun.com/dataset/dataDetail?dataId=56) | 在指定数据集上，AUC >= 0.64, <br/>RI >= 0.83% |\n| 02 | REC  | [Model-Agnostic <br/>Meta-Learning for <br/>Fast Adaptation of Deep Networks](https://arxiv.org/abs/1703.03400) |  [maml](https://github.com/cbfinn/maml)、[maml_rl](https://github.com/cbfinn/maml_rl) | [omniglot](https://github.com/brendenlake/omniglot) | 在指定数据集上，5-way Accuracy & 1-shot >= 98.3%；<br/>5-way Accuracy & 5-shot >= 99.8%;<br/>20-way Accuracy & 1-shot: 95.5%;<br/>20-way Accuracy & 5-shot >= 98.7% |\n| 03 | REC | [SDM: Sequential <br/>Deep Matching Model for <br/>Online Large-scale Recommender System](https://arxiv.org/abs/1909.00385) | [sdm](https://github.com/shenweichen/DeepMatch/blob/master/deepmatch/models/sdm.py) | [SMD](https://github.com/alicogintel/SDM) 中 Dataset 中的 <br/>raw_data, train <br/>and test data | 在指定数据集上，HitRate@20 >= 70.07%; <br/>Recall@100 >= 9.05%; Precasion@100 >= 9.60%; <br/>F1@100 >= 9.03% |\n| 04 | REC | [Next Item Recommendation <br/>with Self-Attention](https://arxiv.org/pdf/1808.06414.pdf) | [Sequential_<br/>Recommendation](https://github.com/slientGe/Sequential_Recommendation_Tensorflow) | [movielens](http://files.grouplens.org/datasets/movielens/) (ML-100K) | 在指定数据集上，HitRate@50 >= 0.5272；<br/>MRR(Mean Reciprocal Rank) >= 0.0981(ML-100K) |\n| 05 | REC | [BERT4Rec: Sequential Recommendation with <br/>Bidirectional Encoder <br/>Representations from Transformer](https://arxiv.org/abs/1904.06690) | [BERT4Rec](https://github.com/FeiSun/BERT4Rec) | [movielens](http://files.grouplens.org/datasets/movielens/) (ML-20m) | 在指定数据集上，HR@10 >= 0.7473;<br/>DNCG@10 >= 0.5340;MRR >= 0.4785 |\n| 06 | GNN | [Combining Label Propagation and Simple <br/>Models Out-performs Graph Neural Networks](https://arxiv.org/abs/2010.13993) | [CorrectAndSmooth](https://github.com/CUAI/CorrectAndSmooth) | [ogb](https://ogb.stanford.edu/)（ogbn-products） | 在指定数据集上，Accuracy >= 73% |\n| 07 | GNN | [Scalable Graph Neural Networks for <br/>Heterogeneous Graphs](https://arxiv.org/pdf/2011.09679.pdf) | [NARS](https://github.com/facebookresearch/NARS) | [ogb](https://ogb.stanford.edu/)（ogbn-mag） | 在指定数据集上，Accuracy >= 52.40% |\n| 08 | GNN | [GCC: Graph Contrastive Coding for <br/>Graph Neural Network Pre-Training](https://arxiv.org/abs/2006.09963) | [GCC](https://github.com/THUDM/GCC) | [预训练数据集](https://drive.google.com/open?id=1lYW_idy9PwSdPEC7j9IH5I5Hc7Qv-22-)、[下游任务数据集](https://drive.google.com/open?id=12kmPV3XjVufxbIVNx5BQr-CFM9SmaFvM) | 在指定数据集上(H-Index): Accuracy >= 76.9% |\n| 09 | GNN | [LightGCN: Simplifying and Powering Graph <br/>Convolution Network for Recommendation](https://arxiv.org/abs/2002.02126) | [LightGCN](https://github.com/kuandeng/LightGCN) | [LightGCN](https://github.com/kuandeng/LightGCN) Gowalla, <br/>Yelp2018, Amazon-book）| RECALL@20: 0.177+ (Gowalla)、<br/>0.0631+(Yelp2018)、<br/>0.0384+(Amazon-book)；NDCG@20: 0.1492+(Gowalla)、<br/>0.0515+(Yelp2018)、<br/>0.0298+(Amazon-book)|\n| 10 | GNN | [Neural Graph Collaborative Filtering](https://arxiv.org/abs/1905.08108) | [neural_graph_<br/>collaborative_filtering](https://github.com/xiangwang1223/neural_graph_collaborative_filtering) | [neural_graph_<br/>collaborative_filtering](https://github.com/xiangwang1223/neural_graph_collaborative_filtering/tree/master/Data) <br/>(Yelp2018, Amazon-book) | RECALL@20: 0.1569+ (Gowalla)、<br/>0.0337 (Amazon-book)；<br/>NDCG@20:0.1327+ (Gowalla) 、<br/>0.0261 (Amazon-book)|\n| 11 | CV(图像分割) | [Interactive Image Segmentation with <br/>First Click Attention](https://mmcheng.net/wp-content/uploads/2020/03/20CvprFirstClick.pdf) | [fcanet](https://github.com/frazerlin/fcanet) | [GrabCut](https://github.com/saic-vul/fbrs_interactive_segmentation/releases/download/v1.0/GrabCut.zip)、 [Berkeley](https://github.com/saic-vul/fbrs_interactive_segmentation/releases/download/v1.0/Berkeley.zip)、 <br/>[PascalVOC](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar)、[SBD](http://home.bharathh.info/pubs/codes/SBD/download.html) | 使用 PascalVOC + SBD训练，<br/>在 GrabCut(验证集) miou达到90%以上的NOC为3以内，<br/>Berkeley(验证集) miou达到90%以上的NOC为5以内,<br/>PascalVOC 验证集miou达到85%的NOC为3以内 |\n| 12 | CV(图像分割) | [Axial-DeepLab: Stand-Alone <br/>Axial-Attention for Panoptic Segmentation](https://arxiv.org/pdf/2003.07853.pdf) | [axial-deeplab](https://github.com/csrhddlam/axial-deeplab) | [cityscapes-dataset](https://www.cityscapes-dataset.com/downloads/) (eftImg8bit_<br/>trainvaltest.zip (11GB)) | 在指定数据集上，PQ>=65.1 |\n| 13 | CV(图像分割) | [SOGNet: Scene Overlap Graph <br/>Network for Panoptic Segmentation](https://arxiv.org/pdf/1911.07527.pdf) | [SOGNet](https://github.com/LaoYang1994/SOGNet) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，<br/>PQ>=43.7 |\n| 14 | CV(图像分割) | [PortraitNet: Real-time Portrait <br/>Segmentation Network for Mobile Device](https://www.yongliangyang.net/docs/mobilePotrait_c&g19.pdf) | [PortraitNet](https://github.com/dong-x16/PortraitNet) | [PortraitNet-dataset](https://github.com/dong-x16/PortraitNet#download-datasets)<br/>(EG1800，Supervise-Portrait)| 在指定数据集上，<br/>mean IoU >= 96.62(EG1800)、<br/>mean IoU >= 93.43%(Supervise.ly) |\n| 15 | CV(图像分割) | [Iteratively Trained Interactive Segmentation](https://arxiv.org/abs/1805.04398) | [itis](https://github.com/sabarim/itis) | [GrabCut](https://github.com/saic-vul/fbrs_interactive_segmentation/releases/download/v1.0/GrabCut.zip)、[PascalVOC](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar)、[SBD](http://home.bharathh.info/pubs/codes/SBD/download.html) | 使用 PascalVOC + SBD 训练，<br/>在GrabCut miou达到90%以上的NOC为6以内，<br/>Pascal VOC 验证集miou达到85%的NOC为4以内 |\n| 16 | CV(目标检测) | [DEFORMABLE DETR: DEFORMABLE <br/>TRANSFORMERS FOR END-TO-END <br/>OBJECT DETECTION](https://arxiv.org/abs/2010.04159) | [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，论文中不带两个加<br/>强trick的版本 >= 43.8mAP |\n| 17 | CV(目标检测) | [Sparse R-CNN: End-to-End Object <br/>Detection with Learnable Proposals](https://arxiv.org/abs/2011.12450) | [SparseR-CNN](https://github.com/PeizeSun/SparseR-CNN) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，mAP >= 42.3 |\n| 18 | CV(目标检测) | [End-to-End Object Detection with Transformers](https://arxiv.org/abs/2005.12872) | [detr](https://github.com/facebookresearch/detr) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，DETR-R50: mAP >= 42.0; <br/>DETR-DC5-R50: mAP>=43.3 |\n| 19 | CV(目标检测) | [DetectoRS: Detecting Objects with Recursive <br/>Feature Pyramid and <br/>Switchable Atrous Convolution](https://arxiv.org/pdf/2006.02334.pdf) | [DetectoRS](https://github.com/open-mmlab/mmdetection/tree/master/configs/detectors) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，DetectoRS Cascade R50 mAP=47.4 |\n| 20 | GAN | [Semantic Image Synthesis with <br/>Spatially-adaptive Normalization](https://arxiv.org/abs/1903.07291) | [SPADE](https://github.com/NVlabs/SPADE) | [cocostuff](https://github.com/nightrome/cocostuff) | 在指定数据集上，<br/>mIoU=37.4%, accuracy=67.9% |\n| 21 | 3D | [Soft Rasterizer: A Differentiable Renderer <br/>for Image-based 3D Reasoning](https://arxiv.org/abs/1904.01786) | [softRas](https://github.com/ShichenLiu/softRas) | shapenet-13 categories <br/>(airplane, bench, dresser,<br/> car, chair, display, lamb, speaker, <br/>rifle, sofa, table, phone, vessel) | 在指定数据集上，mean IoU >= 64.64% |\n| 22 | OCR | [CRAFT: Character-Region Awareness For <br/>Text detection](https://arxiv.org/abs/1904.01941) | [CRAFT](https://github.com/clovaai/CRAFT-pytorch) | [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads)、[Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) | ICDAR2015：recall=84.3，<br/>precision=89.8，hmean=86.9；<br/>Total-Text：recall=79.9，precision=87.6，hmean=83.6 |\n| 23 | OCR | [Shape Robust Text Detection with<br/> Progressive Scale Expansion Network](https://arxiv.org/abs/1903.12473) | [PSENet](https://github.com/whai362/PSENet) | [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads)、[Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) | ICDAR2015：recall=84.5，precision=86.9，<br/>hmean=85.7，fps=1.6；Total-Text：<br/>recall=78.0，precision=84.0，hmean=80.9，fps=3.9 |\n| 24 | OCR | [FOTS：Fast Oriented Text Spotting with a <br/>Unified Network](https://arxiv.org/abs/1801.01671) | [FOTS.PyTorch](https://github.com/jiangxiluning/FOTS.PyTorch) | [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads) | 在指定数据集上，FOTS MS：<br/>（s）hmean=83.55，（w）hmean=79.11，<br/>（G）hmean=65.33;FOTS RT：fps=22.6 |\n| 25 | OCR | [ABCNet：Real-time Scene Text Spotting <br/>with Adaptive Bezier-Curve Network](https://arxiv.org/abs/2002.10200) | [AdelaiDet](https://github.com/aim-uofa/AdelaiDet) | [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) | 在指定数据集上，ABCNet-MS：<br/>（none）hmean=69.5，（full strong）hmean=78.4，<br/>fps=6.9;ABCNet-F：（none）hmean=61.9，<br/>（full strong）hmean= 74.1，fps=22.8 |\n| 26 | CV(分类) | [Deep Layer Aggregation](https://arxiv.org/abs/1707.06484) | [dla](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/dla.py) | [ILSVRC2012](http://image-net.org/challenges/LSVRC/2012/2012-downloads)   |  在指定数据集上，dla60 top1:76.9%、top5 93.3% |\n| 27 | CV(分类) | [HarDNet: A Low Memory Traffic Network](https://arxiv.org/abs/1909.00948) | [HarDNet](https://github.com/PingoLH/Pytorch-HarDNet) | [ILSVRC2012](http://image-net.org/challenges/LSVRC/2012/2012-downloads)   |  在指定数据集上，HardNet68 top1: 76.2% |\n| 28 | CV(分类) | [Transformer in Transformer](https://arxiv.org/pdf/2103.00112) | [TNT](https://github.com/huawei-noah/noah-research/tree/master/TNT) | [ILSVRC2012](http://image-net.org/challenges/LSVRC/2012/2012-downloads)    |  TNS-S top1: 81.3% / top5: 95.6% |\n| 29 | CV(目标检测) | [RepPoints V2: Verification Meets <br/>Regression for Object Detection](https://arxiv.org/abs/2007.08508) | [RepPointsV2](https://github.com/Scalsol/RepPointsV2) | [COCO2017](https://cocodataset.org/#download) | 在指定数据集上，R50_FPN COCO val mAP=41.1 |\n| 30 | CV(人脸识别) | [ArcFace: Additive Angular Margin <br/>Loss for Deep Face Recognition](https://arxiv.org/pdf/1801.07698.pdf) | [ArcFace](https://github.com/deepinsight/insightface/tree/master/recognition/ArcFace) |  [MS1M-ArcFace](https://github.com/deepinsight/insightface/wiki/Dataset-Zoo)  | 在指定数据集上，CALFW: 95.45;<br/>LFW: 99.82; CPLFW 92.08 |\n| 31 | GAN | [Recurrent Residual Network <br/>for Video Super-resolution](https://arxiv.org/pdf/2008.05765.pdf) | [RRN](https://github.com/junpan19/RRN) |  [待更新](https://)  | 待更新| \n| 32 | GAN | [DeblurGAN-v2: Deblurring <br/>(Orders-of-Magnitude) Faster and Better](https://arxiv.org/pdf/1908.03826.pdf) | [DeblurGAN-v2](https://github.com/VITA-Group/DeblurGANv2) |  [GoPro dataset+<br/>DVD dataset+NFS dataset](https://)  | 待更新 | \n| 33 | GAN | [StyleCLIP: Text-Driven Manipulation <br/>of StyleGAN Imagery](https://arxiv.org/pdf/2103.17249.pdf) | [StyleCLIP](https://github.com/orpatashnik/StyleCLIP) |  [CelebA-HQ](https://)  | 待更新 | \n| 34 | GAN | [MobileStyleGAN: A Lightweight <br/>Convolutional Neural Network for <br/>High-Fidelity Image Synthesis](https://arxiv.org/pdf/2104.04767.pdf) | [MobileStyleGAN](https://github.com/bes-dev/MobileStyleGAN.pytorch) |  [FFHQ](https://)  | 待更新 | \n| 35 | GAN | [Generative Adversarial Transformers](https://arxiv.org/pdf/2103.01209.pdf) | [GANsformer]( https://github.com/dorarad/gansformer) |  [CelebA-HQ](https://)  | 待更新 | \n| 36 | GAN | [Multi-Stage Progressive <br/>Image Restoration](https://arxiv.org/pdf/2102.02808.pdf) | [Multi-Stage]() |  [待更新](https://)  | 待更新 | "
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 相关资料\n\n\n- 使用飞桨框架进行分布式训练：[资源配置](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/02_paddle2.0_develop/06_device_cn.html#id1)\n- 使用AI Studio运行脚本任务：[脚本任务](https://ai.baidu.com/ai-doc/AISTUDIO/Ik3e3g4lt)\n- 在复现过程中，可以灵活组合 [paddle.*](https://www.paddlepaddle.org.cn/documentation/docs/zh/api/paddle/tensor/Overview_cn.html) 下的与 `Tensor` 相关的API，实现 `Tensor` 计算相关的功能；也可以参考 [自定义外部算子(新)](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/07_new_op/new_custom_op.html)，在C++端自定义飞桨OP；\n- 飞桨论文复现挑战赛讨论群：602104223\n- 如果复现中发现飞桨框架bug，欢迎提 [GitHub ISSUE](https://github.com/PaddlePaddle/Paddle/issues) 进行反馈，标题为【论文复现】XXXX ​\n- 飞桨官网网址：点击 [此处](https://www.paddlepaddle.org.cn/) 查看详情\n-  飞桨GitHub地址：点击 [此处](https://github.com/PaddlePaddle/Paddle) 查看详情"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\n\n\n## 提交方式\n选手需在AI Studio新建项目，放入上述代码，创建私密分享链接，将链接发送至：zhangnan27@baidu.com，选手提交结果的时间以此邮箱收件时间为准。\n\n## 提交内容\n参赛者需提交按时、合规提交以下内容：\n\n1、使用的数据集、模型文件及完整的复现代码\n\n2、提供具体详细的说明文档(或notebook)，内容包括:\n\n(1) 数据准备与预处理步骤\n\n(2) 训练脚本/代码，最好包含训练一个epoch的运行日志\n\n(3) 测试脚本/代码，必须包含评估得到最终精度的运行日志\n\n(4) 最终精度，如精度相比竞品有提升，需要说明精度提升用到的方法与技巧(不可更换网络主体结构，不可将测试集用于训练)\n\n(5) 其它觉得需要说明的地方\n\n3、上传最终训练好的模型文件\n\n4、如评估结果保存在json文件中，可上传最终评估得到的json文件\n\n5、良好的代码风格及注释。请删除没有用到的代码文件或者多余的调试代码。\n\n6、鼓励极致的训练速度，如果有，请说明优化方案及与其他框架对比的速度数据\n\n## 评分标准\n1.报名队伍完成任务后即可提交结果，提交后不能再次修改，取精度在range值内、提交结果时间top15名入围评审。\n\n2.Top15分数计算方式：\n\n  **模型精度 x 0.8 + 时间分数 x 0.2**\n\n  - 时间分数评定规则：首位提交可获得10分，2-5名提交可获得8分，6-10名可获得6分，11-15名可获得4分，16名及以后获得2分。\n\n  - 模型精度评分规则：精度与论文精度的差值最小，可获得10分，差值排名在2-5可获得8分，6-10名可获得6分，11-15名可获得4分，16名及以后获得2分\n\n3.经赛事委员会评审，提交复现结果精度在指定标准range值以内，且用时前4名可获得奖励。\n\n## 注意：\n\n在论文复现中，我们建议先使用少量样本，跑通实验后，达到基本的精度要求后；再使用分布式训练，完成模型的最终训练与调优。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 214,
+      "matchId": 76,
+      "processName": "飞桨论文复现挑战赛（第三期）",
+      "startTime": "2021-04-01 10:00:00",
+      "endTime": "2021-05-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-04-01 10:00:00",
+      "signupDeadline": "2021-05-01 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "论文复现",
+  "reward": "总计￥700,000",
+  "signupCount": 691,
+  "startTime": "2021/04/01",
+  "endTime": "2021/05/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7a7142457c2e4a8cb11270f5d704c010ce2f537c1d2e458186ca05d013dab3b1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A41Z%2F-1%2F%2F248403bb1dab2bb30e497ecfd5841d15553b915981312a15186a596acd3058e1",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum/topic/list/195",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1279,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1279",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

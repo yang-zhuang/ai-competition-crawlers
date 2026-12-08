@@ -1,0 +1,97 @@
+{
+  "id": 895,
+  "matchName": "广东东软学院赛题二：英雄联盟大师预测",
+  "matchAbs": "本赛题属于典型的分类问题，以英雄联盟手游为背景，要求选手根据英雄联盟玩家的实时游戏数据，预测玩家在本局游戏中的输赢情况。",
+  "statusCode": 1,
+  "createTime": "2023-03-27 10:52:22",
+  "updateTime": "2023-04-22 22:43:50",
+  "matchKey": "",
+  "processId": 2467,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛背景   \n\n人工智能技术的不断发展，已经成为当今世界上最重要和最有潜力的技术领域之一。为建立学院新老生对人工智能及其算法的兴趣、提升在校学生的知识水平、学习能力。我们开展首届“AI算法学习挑战赛”。本赛事由信息管理与工程学院指导，智策大数据协会及广东东软领航团主办，通过本次比赛，希望提高学生们对人工智能技术的兴趣和了解，培养学生们的创新能力和团队合作精神，形成良好的学习氛围，为未来的学习打下坚实的基础，达成以赛促学的目标。\n\n  # 赛题背景\n实时对战游戏是人工智能研究领域的一个热点话题。由于实时对战游戏存在复杂性、部分可观察性和动态实时变化性等特点，使得对其的研究变得比较困难。我们可以在选择英雄阶段预测胜负概率，也可以在比赛期间根据比赛实时数据进行建模。那么，玩家有可能在英雄联盟对局进行期间，得知自己的胜率吗？    \n         \n# 赛程赛制  \n（1）飞桨学习赛面向广东东软学院学生公开报名；    \n（2）飞桨学习赛不设初赛、复赛，以本次比赛每位参赛选手提交的最优成绩排名；    \n（3）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n（4）鼓励选手报名两个赛题，以赛促学，全方面提升开发者的深度学习能力。\n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向广东东软学院学生开放 \n      \n## 参赛要求         \n（1）仅支持个人参赛（组队功能上线后对本条规则无影响）；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利；       \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“飞桨学习赛”—“飞桨学习赛：XXX” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) \n          \n（2）飞桨学习赛微信交流群         \n  <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/a27b9cca05044d42932f00f9f9b07d199f3d5dc01f154b7a86411d61bafe7bfb?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-20T03%3A38%3A28Z%2F-1%2F%2F4922a6ceed6b2213b5f6984b6aca6d73d6d26858c4ea5a68ab09066bd2914d66\" alt=\"图\" width=\"200\" height=\"200\">      \n                \n              \n   <font color=\"#dd0000\">【重要提醒】扫码后：添加飞桨老师——点击【发消息】——发送「学习赛」三个字，即可加入飞桨学习赛交流群，成为新晋飞桨炼丹师。</font>\n            \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n# 其他    \n（1）比赛不收取任何报名费用；   \n（2）百度在法律法规许可范围内对本比赛规程享有解释权。     \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛任务\n本赛题数据为英雄联盟玩家的实时游戏数据，记录了用户在游戏中的对局数据，如击杀数、住物理伤害等，希望参赛选手能从数据集中挖掘出数据的规律，并预测玩家在本局游戏中的输赢情况。\n\n\n# 飞桨官方基线：[点击fork](https://aistudio.baidu.com/aistudio/projectdetail/3899542)\n\n# 数据集介绍\n赛题数据集共100MB，细分如下：    \n训练集：共800万数据 \n测试集：共2万数据  \n  \n# 数据说明\n数据集中每一行为一个玩家的游戏数据，数据字段如下所示：    \n● id：玩家记录id  \n● win：是否胜利，标签变量  \n● kills：击杀次数  \n● deaths：死亡次数  \n● assists：助攻次数  \n● largestkillingspree：最大 killing spree（游戏术语，意味大杀特杀。当你连续杀死三个对方英雄而中途没有死亡时）  \n● largestmultikill：最大mult ikill（游戏术语，短时间内多重击杀）  \n● longesttimespentliving：最长存活时间  \n● doublekills：doublekills次数  \n● triplekills：doublekills次数  \n● quadrakills：quadrakills次数  \n● pentakills：pentakills次数   \n● totdmgdealt：总伤害  \n● magicdmgdealt：魔法伤害  \n● physicaldmgdealt：物理伤害  \n● truedmgdealt：真实伤害  \n● largestcrit：最大暴击伤害  \n● totdmgtochamp：对对方玩家的伤害  \n● magicdmgtochamp：对对方玩家的魔法伤害  \n● physdmgtochamp：对对方玩家的物理伤害  \n● truedmgtochamp：对对方玩家的真实伤害  \n● totheal：治疗量  \n● totunitshealed：痊愈的总单位  \n● dmgtoturrets：对炮塔的伤害  \n● timecc：法控时间  \n● totdmgtaken：承受的伤害  \n● magicdmgtaken：承受的魔法伤害  \n● physdmgtaken：承受的物理伤害  \n● truedmgtaken：承受的真实伤害  \n● wardsplaced：侦查守卫放置次数  \n● wardskilled：侦查守卫摧毁次数  \n● firstblood：是否为firstblood  \n    \n测试集中label字段win为空，需要选手预测。   \n\n\n# 评测指标\n``` javascrip\nfrom sklearn.metrics import accuracy_score\ny_pred = [0, 2, 1, 3]\ny_true = [0, 1, 2, 3]\naccuracy_score(y_true, y_pred)\n```\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "学习资料",
+      "tabKey": "related-material",
+      "md": "## 精选项目展示    \n用户：[比赛官方账号](https://aistudio.baidu.com/aistudio/usercenter)    \n项目：[https://aistudio.baidu.com/aistudio/projectdetail/3899542](https://aistudio.baidu.com/aistudio/projectdetail/3899542?channelType=0&channel=0)     \n   \n## 其他优秀项目展示   \n用户1:[Coggle阿水](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/40990)    \n项目：[https://aistudio.baidu.com/aistudio/projectdetail/3755071](https://aistudio.baidu.com/aistudio/projectdetail/3755071?channelType=0&channel=0)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 飞桨官方基线：[点击fork](https://aistudio.baidu.com/aistudio/projectdetail/3899542)\n\n# 提交内容及格式\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架** 训练的模型；    \n2.结果文件命名：**submission.zip**；  \n3.结果文件格式：zip文件格式，zip文件解压后为**1个submission.csv文件**，编码为UTF-8；   \n4.结果文件内容：submission.csv仅包含**1个字段**，为win字段：   \n5.提交示例：\n|win|\n| -------- |\n| 0 | \n|1 | \n| 1 | \n|...... | \n|0 | \n\n\n# 提交注意事项\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架**训练的模型提交结果。  \n2.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。   \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2467,
+      "matchId": 895,
+      "processName": "20230410",
+      "startTime": "2023-04-10 00:00:00",
+      "endTime": "2023-04-24 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-10 00:00:00",
+      "signupDeadline": "2023-04-23 00:00:00",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "数据挖掘",
+  "reward": "飞桨电子证书+周边",
+  "signupCount": 19,
+  "startTime": "2023/04/10",
+  "endTime": "2023/04/24",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b48c66aebb134c9994730a0a4e29d483b5e18fd074e249f1834ad9b5abc4ccfb?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A39Z%2F-1%2F%2F54da237f53ebf022904826de7ddb881f2b9fdbd137f4300250d28675d11ddb77",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/58166cb353bc4e35a321c08e304e090fc3f0c8f889af468f83956e73f3778f29?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A41Z%2F-1%2F%2F48394f06ee2911d03f960f5706f93aff1b229c7f5049215a416cff34e48bdf60",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 1,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 30,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

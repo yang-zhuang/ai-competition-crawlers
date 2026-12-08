@@ -1,0 +1,97 @@
+{
+  "id": 480,
+  "matchName": "国网河南电力公司2022年人工智能技能竞赛实操比赛",
+  "matchAbs": "2022年国网河南电力公司人工智能技能竞赛实操大作业比赛",
+  "statusCode": 1,
+  "createTime": "2022-08-15 18:04:45",
+  "updateTime": "2022-09-30 10:49:14",
+  "matchKey": "",
+  "processId": 1345,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# AI Studio比赛平台\n AI Studio比赛平台是国内领先的AI及大数据竞赛平台，已举办200余场国际AI大赛，提供千万级总奖池，汇聚50万来自全球多国的精英开发者，培养上万名顶尖选手。赛题覆盖AI技术前沿领域，致力于打造全球领先的AI赛事，聚才兴业，竞促发展。目前，平台已具备全流程自动化办赛功能，提供专业性办赛服务指导，以期与政府学会、企业单位、高校机构、科研院所共同举办具有影响力的精彩赛事。  \n    \nAI Studio比赛平台依托于AI Studio人工智能学习与实训社区，是AI Studio的重要组成部分。AI Studio是基于飞桨的人工智能学习与实训社区，集开放数据、开源算法、免费算力于一体，为开发者提供高效易用的学习和开发环境、丰富的体系化课程、海量开源实践项目以及高价值AI竞赛。截至2021年底，Al Studio平台上已积累了240多万实训项目、6000多课时课程、120余场竞赛及8万多个数据集，并提供海量免费GPU算力资源，云集100多万AI开发者共同学习、交流、竞技与成长。\n   \n飞桨（PaddlePaddle）以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心训练和推理框架、基础模型库、端到端开发套件、丰富的工具组件于一体，是中国首个自主研发、功能丰富、开源开放的产业级深度学习平台。目前，飞桨已凝聚477万开发者，基于飞桨创建56万个模型，服务18万家企事业单位。飞桨助力开发者快速实现AI想法，创新AI应用，作为基础平台支撑越来越多行业实现产业智能化升级。\n\n\n# 赛题介绍\n本场比赛要求参赛选手对指针型的表计示数进行读取，即给出一张包含指针型表计的图片，识别出表计的读数。这项比赛涉及到CV方向经典的目标检测、图像分割等任务。通过此次的大作业比赛，让大家更加熟悉百度paddlepaddle的使用方法，并掌握一定的算法开发能力。\n \n# 赛程赛制\n（1）比赛面向河南省人工智能竞赛群中的参赛人员报名；   \n（2）比赛不设初赛、复赛，以8月底9月初月每个参赛队伍提交的最优成绩排名；   \n（3）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n（4）使用飞桨框架参赛且成绩有效的前三名选手，通过代码审查后，须给出技术方案并进行公开答辩。   \n\n# 免费算力\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：      \n（1）每日运行项目获算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(可使用高级版算力运行16h/天，112h/周，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导领算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(可使用高级版算力运行200h，有效期90天)，每个ID仅一次机会；      \n（3）分享飞桨新用户赢算力。[点击](https://aistudio.baidu.com/aistudio/usercenter) “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请飞桨新用户获得10点GPU算力(可使用高级版算力运行20h)。      \n   \n 更多AI Studio免费算力介绍，[点击](https://ai.baidu.com/ai-doc/AISTUDIO/nk39v9kec)查看！   \n\n# 反作弊声明\n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；   \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。  \n\n# 其他\n（1）比赛赛不收取任何报名费用；     \n（2）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单；     \n（3）使用飞桨框架参赛且成绩有效的月榜前十名选手，通过代码审查后，可获得飞桨比赛组委会颁发的官方荣誉证书（纸质版；免费邮寄；每月成绩有提升，每月可得证书），若比赛优胜方案被评为studio精选项目，还可再免费领取100小时 GPU 算力；    \n（4）鼓励选手报名多个主题的飞桨学习赛，以赛促学，全方面提升开发者的深度学习能力。     "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 本次比赛由三个子项构成\n## 目标检测赛题，图像分割赛题，表计读数识别赛题，请进入赛题各子页面提交 预测结果+原始代码\n\n1、在目标检测赛题：参赛队伍需要完成目标检测任务的训练和优化，检测出图片中表计所在的位置。在评价时参考经典的目标检测任务的评价标注，以map作为主要的评价指标；  \n  \n2、在图像分割赛题：参赛队伍需要完成图像分割任务的训练和优化，分割出图片中表计的刻度和指针。在评价时参考经典的图像分割任务的评价标注，以miou作为主要的评价指标；\n   \n3、在表计读数识别赛题：参赛队伍需要将检测任务和分割任务进行串联，并给出表计的读数信息，以实际的表计读数和预测的表计读数作对比，在5%的误差内视为预测准确。（例如，预测读数大于等于0.95且小于等于1.05，实际读数1，即预测准确；预测读数小于0.95或大于1.05，实际读数1，即预测错误）\n    \n4、在大家的精度指标接近时，会以速度作为考核指标。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n\n后续公布。\n\n# 提交次数\n毎个参赛队伍每天最多可以提交5次。\n\n\n# 提交展示\n参赛者历史提交结果将在本页下方展示，但排行榜页内仅显示该参赛者历史最佳成绩（如果新提交结果好于之前提交结果，该参赛者在排行榜中成绩将自动进行更新覆盖。反之，排行榜中成绩保持不变）。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1345,
+      "matchId": 480,
+      "processName": "比赛",
+      "startTime": "2022-08-17 00:00:00",
+      "endTime": "2022-10-08 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-02 23:59:59",
+      "signupDeadline": "2022-10-08 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "计算机视觉",
+  "reward": "无",
+  "signupCount": 38,
+  "startTime": "2022/08/17",
+  "endTime": "2022/10/08",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c551c4a626d24ca4beea5110737f79fbe0e4a949b427477ebfd8c7511343da9e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A08Z%2F-1%2F%2F662be15fe2d7b94f1e5eee7e97e257be2986334b00cb31de773b3696297dd957",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/e9cb7bc9f24c45eb978c1bd4a7f9929ea77f3ddbcf3f4bd88ccb819fb43225e0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A15Z%2F-1%2F%2F444dd057b7c2cc64d14895eb521c2ae784dfe7f98ed65159c9c3a7ca428deb58",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=243",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 6,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

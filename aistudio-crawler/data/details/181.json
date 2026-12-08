@@ -1,0 +1,75 @@
+{
+  "id": 181,
+  "matchName": "CVPR 2022 - SoccerNet-v3 Tracking challenge",
+  "matchAbs": "The SoccerNet challenges are back! We are proud to announce ouw new challenge at CVPR 2022!",
+  "statusCode": 1,
+  "createTime": "2022-03-31 10:02:20",
+  "updateTime": "2022-09-14 11:10:11",
+  "matchKey": "",
+  "processId": 863,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# Introduction\nSoccerNet is a large-scale dataset for soccer video understanding. It has evolved over the years to include various tasks such as action spotting, camera calibration, player re-identification and tracking. It is composed of **550** complete broadcast soccer games and **12** single camera games taken from the major European leagues. SoccerNet is not only dataset, but also yearly challenges where the best teams compete at the international level.\n![2671651132039_.pic.jpg](https://bj.bcebos.com/ai-studio-match/file/6677976afde24c89af1d2981da8940ecb7d5fef0349c4d9faaac6089d4c38107?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F59af2011584246274a78f201d5b3031b8979a3a27a611df340d1ff7672c73305)\n\n**This year, we propose the SoccerNet-v3 Tracking challenge to encourage the development of state-of-the-art tracking algorithm.** And we will provide an evaluation server for anyone competing in the SoccerNet-v3 tracking challenge. This evaluation server handles predictions for the open **test** set and the segregated **challenge** set.\n\n# Who can participate / How to participate?\n* Any individual can participate in the challenge, except the organizers.\n* The participants are recommended to form a team to participate.\n* Each team can have one or more members.\n* An individual/team can compete on this task.\n* An individual associated with multiple teams (for a given task) or a team with multiple accounts will be disqualified.\n* To solve the tracking task, a participant can only use images extracted from the videos and the ground-truth bounding boxes provided with this dataset.\n* No extra annotation on this data may be used. Participants can therefore only rely on appearance to solve the task.\n* If you have any doubts regarding these rules, please contact the challenge administrators.\n\n# How to win / What is the prize?\n* The winner will the individual/team who reaches the highest HOTA performance on the challenge set.\n* The deadline to submit your results is May 30th at 11.59 pm Pacific Time.\n* The teams that perform best will be granted $1000 from our sponsor Baidu Research.\n* In order to be eligible for the prize, we require the individual/team to provide a short report describing the details of the methodology (CVPR format, max 3 pages)\n\n# Important dates\n**Note that these dates are tentative and subject to change if necessary.** (All in PST)\n* **March 16**: Release of the data.\n* **April: Open** evaluation server on the (Open) Test set and (Private) Challenge set.\n* **May 30**: Close evaluation server.\n* **June 6**: Deadline for submitting the report.\n* **June TBD**: Award ceremony at a workshop at CVPR 2022.\n\n# Contact\nFor any further doubt or concern, please raise a GitHub issue in this repository, or contact us directly on [Discord](https://discord.gg/SM8uHj9mkP).\n\nMore info please refer to our official site: https://www.soccer-net.org/challenges/2022 and https://www.soccer-net.org/tasks/tracking\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# Task Definition\nMulti-object tracking (MOT) aims at recovering trajectories of multiple objects in time by estimating object bounding boxes and identities in videos sequences. In this challenge, we consider two tasks: (1) **a pure association task that considers ground-truth detections (task of the first challenge)**, or (2) **a complete tracking task that expects detecting the objects of interest from the raw video (task for benchmarking and future challenges)**.\n\nFor our benchmark and challenge, we consider **HOTA** as the main metric. More specifically, this metric can be decomposed into two components: DetA and AssA, focusing on detection and association accuracy, respectively.\n\n# Benchmark Implementations\nThis repository contains several [benchmarks](https://github.com/SoccerNet/sn-tracking/blob/main/Benchmarks) for the tracking task. You can use these codes to build upon state-of-the-art methods and improve the performances.\n\n\n\n\nFor our benchmark and challenge, we consider HOTA as the main metric. More specifically, this metric can be decomposed into two components: DetA and AssA, focusing on detection and association accuracy, respectively.\n\nPlease refer to the https://github.com/SoccerNet/sn-tracking and our official site for more information.\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "##  Helpful links:\nOfficial website: [https://www.soccer-net.org/tasks/tracking](https://www.soccer-net.org/tasks/tracking)  \n\nGuidelines: [https://github.com/SoccerNet/sn-tracking/blob/main/ChallengeRules.md](https://github.com/SoccerNet/sn-tracking/blob/main/ChallengeRules.md)  \n\nDevelopment Kit: [https://github.com/SoccerNet/sn-tracking](https://github.com/SoccerNet/sn-tracking)  \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## Evolution Sever:\nWe provide an [evaluation server](https://eval.ai/web/challenges/challenge-page/1539/overview) for anyone competing in the SoccerNet-v3 tracking challenge. This evaluation server handles predictions for the open test set and the segregated challenge set.\n\n**You must submit your work in the provided evaluation server**"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "视频理解MOT",
+  "reward": "$1,000",
+  "signupCount": 156,
+  "startTime": "2022/03/31",
+  "endTime": "2022/05/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7a657ce7ca394485a9afce3e68a1491addba1e6fdf0d4fdca74d0b80222e1138?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A50Z%2F-1%2F%2F1038d8564e3aea19b713d5187cc647773deeab60477e0799f7f242bea8ad7bef",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=296",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

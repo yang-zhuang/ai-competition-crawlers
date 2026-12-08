@@ -1,0 +1,185 @@
+{
+  "id": 962,
+  "title": "对话式类案检索",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-08-22/%E8%B5%9B%E9%A2%982-612296.jpg",
+  "rewardType": 1,
+  "reward": "50000",
+  "cmptDescription": "### 赛题简介\n对话式类案检索任务旨在根据多轮自然语言对话的内容，检索到相关的司法文书，本任务是对话式司法系统的重要组成部分。\n\n### 特别说明\n参赛选手需前往该赛题独立的赛题页面  [**对话式类案检索赛题页面**](http://cail.cipsc.org.cn/task_summit.html?raceID=2&cail_tag=2023)  完成注册报名和作品提交。\n\n### 赛题背景\n类案检索任务是特殊的信息检索任务，旨在根据查询案例检索出相关的法律文书，从而支持司法实践的各个环节。研究表明，在传统的类案检索系统中，用户通过关键词的形式表达信息需求较困难。用户通过自然语言的形式和类案检索系统开展对话，能更准确地表达信息需求，提升检索性能。因此，构建对话式的类案检索系统具有较高的实用价值，其中根据对话内容检索相关的司法文书则是构建该系统的重要一步。\n\n### 赛题任务\n给定一段司法对话以及相对应的100个候选案例，参赛者需要根据对话给出候选案例的排序，使相关案例尽可能排序靠前。\n\n### 赛程安排\n第一阶段（2023.08.23-2023.09.15）：\n\n开启本任务比赛报名，发放CAIL2023-DHSLAJS训练集，用于编写模型进行训练和测试。该阶段限每天提交一次模型预测结果，开放排行榜。\n\n邀测阶段（2023.09.16-2023.10.20）：\n\n开放第二阶段测试。对于高于任务预设基准算法成绩的队伍，我们将开放第二阶段的测试提交，第二阶段的最终成绩以各参赛队伍在第二阶段结束之前选择的三个模型中的在第二阶段测试集上的最高分数作为最终成绩。\n\n第三阶段（2023.10.21-2023.10.31）：\n\n封闭评测。第二阶段结束时，所有参赛者需要在封闭的新测试集上提交最终结果，并进行最终现场答辩。\n\n最终成绩计算方式：最终成绩 = 第二阶段 * 0.3 + 第三阶段 * 0.7\n\n### 奖池奖项\n奖金特指本赛题\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | ￥15,000.00元 |\n| 二等奖 | 本赛题2支团队 | ￥7,500.00元 |\n| 三等奖 | 本赛题4支团队 | ￥5,000.00元 |\n\n### 参赛交流\n![赛题二二维码.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2023-08-30/%E8%B5%9B%E9%A2%98%E4%BA%8C%E4%BA%8C%E7%BB%B4%E7%A0%81-338801.png)\n\n### 组织架构\n主办单位：中国中文信息学会\n承办单位：中国中文信息学会信息检索专业委员会\n联合承办：中国移动研究院、中国移动技术能力评测中心、清华大学互联网司法研究院、航天国政信息技术（北京）有限公司、原子回声\n协办单位：DataFountain数联众创\n赞助单位：快手、原子回声、航天国政\n官方竞赛平台：DataFountain\n",
+  "cmptDataDescription": "### 特别说明\n参赛选手需前往该赛题独立的赛题页面  [**对话式类案检索赛题页面**](http://cail.cipsc.org.cn/task_summit.html?raceID=2&cail_tag=2023)  完成注册报名和作品提交。\n\n### 数据简介\n数据集包含人与人构造的对话以及一个司法文书的集合，每个对话由一个专家和一个用户协同构建，专家通过澄清式问题了解用户需求以及给用户返回他认为相关的案件，而用户向专家表达自己的信息需求并对返回的案件给予反馈。参赛者需要根据每段对话对候选案例进行排序。\n\n### 数据说明\n本任务的话数据以txt文件形式存储，数据的每一行代表专家或用户的一轮输入，用户的输入均为自然语言，专家的输入包括自然语言以及之前回复给用户的案例id，如专家回复的内容是案件id，那么用户通常会在后面解释该案例不符合信息需求的原因，系统需要进一步检索。\n训练集、验证集包含50个人和人构建的以类案检索为目的的对话，每个对话有100个候选案例（包含一个相关案例）。初赛阶段的测试数据集同样包含50段对话以及对应的100个候选案例（包含一个候选案例）。候选案例的集合以及训练集合的相关案例以json形式存储。候选案例的原文分别存储于以案件id命名的txt文件中。\n\n### 提交要求\n初赛阶段为json结果提交：参赛者以json文件格式，结果文件提交格式应符合评测程序读取文件要求，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；\n复赛阶段为计算平台提交：参赛者通过DF计算平台，登录到云端环境，在云上部署自己的代码和运行环境，提交测试请求，计算平台自动调用评测接口进行评测；决赛为现场答辩和专家评审。\n\n### 提交示例\n本任务的每一个测试样例，旨在对每一段对话对应的100个候选案例进行重排序（见test_candidates.json文件），使唯一相关的案例尽可能靠前，提交格式同test_candidates.json，提交文件名称也命名为test_candidates.json：\n![1692670349381.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2023-08-22/1692670349381-727725.jpg)\n\n### 评测标准\n本任务采用Mean Reciprocal Rank (MRR) 进行评估。对于每个对话，需要对100个候选案例进行排序，并尽可能使检索的目标案例排名靠前，具体计算公示如下，其中N为评测样例数量，Rank是第i个样例中相关文档的排序位置。\n\n$$M R R=\\frac{1}{N} \\sum_{i=1}^{N} \\frac{1}{\\operatorname{Rank}_{i}^{r}}$$",
+  "cmptFaq": "### 注意事项\n\n注意：参赛选手需前往该赛题独立的赛题页面  [**对话式类案检索赛题页面**](http://cail.cipsc.org.cn/task_summit.html?raceID=2&cail_tag=2023)  完成注册报名和作品提交。",
+  "typeId": 1,
+  "cmptAgreement": "",
+  "startTime": "2023-08-22T16:00:00.000Z",
+  "endTime": "2023-09-30T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 1,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 1,
+  "isSyncData": 0,
+  "raceId": 210,
+  "teams": 104,
+  "users": 104,
+  "submits": 16,
+  "race": {
+    "id": 210,
+    "title": "2023第三届全国信息检索挑战杯",
+    "reward": "无",
+    "endTime": "2023-11-30T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2204,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2023-11-30T23:59:59+08:00",
+        "startTime": "2023-08-23T00:00:00+08:00",
+        "scheduleId": 2204,
+        "isShowRank": 1,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2023-11-30T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 3,
+        "listAStartTime": "2023-08-23T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 20
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-08-22/%E4%B8%93%E9%A2%98%E9%A1%B5banner-871773.jpg",
+    "organizers": [
+      {
+        "id": 179,
+        "name": "中国中文信息学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2023-08-23T00:00:00+08:00",
+    "description": "无",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 2,
+      "code": "a02",
+      "nameCn": "自然语言处理",
+      "nameEn": "Natural language processing"
+    }
+  ],
+  "industries": [
+    {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 179,
+      "from": "race",
+      "name": "中国中文信息学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 248,
+      "from": "competition",
+      "name": "清华大学互联网司法研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 249,
+      "from": "competition",
+      "name": "航天国政信息技术（北京）有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2207,
+      "sort": 0,
+      "title": "第一阶段",
+      "endTime": "2023-09-15T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2023-08-23T00:00:00+08:00",
+      "scheduleId": 2207,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2023-09-15T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 1,
+      "listAStartTime": "2023-08-23T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 20
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 263,
+    "cmptId": 962,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2023-08-22T02:07:07.000Z"
+  },
+  "avatar": [
+    {
+      "id": 310653,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/79125b99-117a-4604-ac26-7a4da247b112.jpg",
+      "cmptId": 962,
+      "userId": 13259594
+    },
+    {
+      "id": 310660,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/Y1ia9GkLu6O44BwD7VfY19opSD4IJbAoQcHKcBox.jpeg",
+      "cmptId": 962,
+      "userId": 7601209
+    },
+    {
+      "id": 310690,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 962,
+      "userId": 7586815
+    },
+    {
+      "id": 310828,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/a37aea0c-4c4e-4778-a12a-e2d34112f176.jpg",
+      "cmptId": 962,
+      "userId": 13213268
+    },
+    {
+      "id": 311061,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 962,
+      "userId": 7588013
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

@@ -1,0 +1,145 @@
+{
+  "id": 343,
+  "title": "运动想象无训练数据集",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-04-18/BCI-868762.png",
+  "rewardType": 1,
+  "reward": "10000",
+  "cmptDescription": "#### 大赛介绍\n为推进脑-机接口技术的创新突破，推动该技术与各领域产业交流合作，满足人们对医疗、养老等多样化的民生需求，实现该领域与各行业的跨越融合发展，中国电子学会与清华大学医学院联合相关单位于2019年组织举办“2019世界机器人大赛—BCI脑控机器人大赛 暨 第三届中国脑机接口大赛”赛事。本次赛事旨在打造集科技性、创新性、实用性于一体的世界级脑-机接口赛事，使之惠及人类社会生活发挥积极作用。\n\n#### 赛题名称\n清华大学脑机接口大赛—运动想象无训练数据集\n\n#### 赛题背景\n运动想象是一种自发可控的脑电行为，是更加自然、更加实用的人机接口方式，使用者仅仅通过“想象”即可实现控制。然而运动想象在不同受试者之间的表现差异很大，如何减少训练的工作量，减少系统的校准时间，建立更为可靠通用的模型，依旧是该领域的重点和难点。本赛题希望通过减少训练时间以帮助运动想象脑-机接口获得更为广泛的运用。\n本赛题基于两类运动想象脑机接口的EEG数据，测试算法在无训练数据条件下对运动想象脑电模式的识别性能, 并根据多名受试者测试数据的目标识别准确率确定比赛成绩。\n\n\n####  赛题任务\n本项目中，参赛者需要编写运动想象脑-机接口识别算法，在无训练数据条件下对包含有两类运动想象的连续EEG信号进行识别分类，参赛团队可充分利用一次性提供的测试集数据信息，更新识别模型，最终判定各个数据事件点包含有哪一类运动想象模式。\n比赛系统提供一套标准程序接口，由参赛者编写参赛算法并给出具体实现和简要说明。参赛算法通过数据读取方法获取数据，并通过反馈方法报告识别结果。识别准确率越高、则最终成绩越高。\n系统主要包括三个接口方法：\n1)\t算法执行方法：AlgorithmInterface.run()\n2)\t数据读取方法：ProblemInterface. getData()\n3)\t反馈方法：ProblemInterface. report()\n\n\n#### 赛题规则\n**本次比赛中，“运动想象无训练数据集”赛题为算法建模赛。**\n\n**算法建模赛**：线上赛开始后参赛者可随时提交算法。算法经平台检测可正常运行即视为提交打榜，若算法有误会返回错误消息。线上赛于5月底与6月底各排一次榜，最终根据打榜成绩由专家组选拔出10个队伍。\n组委会将构建参赛团队和企业的沟通渠道，参赛者对于题目有任何疑惑，或对数据有任何建议，可与组委会、企业进行实时交流。在题目磋商期，题目描述将越来越清晰，DF平台也将会定期更新常见问题解答（FAQ）以提高赛题质量与可参与度。 \n\n#### 入围资格\n\nA榜与B榜的赛程结束后，排行榜内前排队伍将由赛委会在线下进行算法验证，验证后将形成最终的A、B榜榜单。\n\n\n**决赛资格评选需满足如下条件：\n要求至少完成一个范式下的所有赛题。如完成运动想象无训练数据集和运行想象有训练数据集两道赛题方有资格参与决赛入围评选。\n为保护参赛者代码，本赛要求提交加密/编译后的代码。但只有同意公开源码并附简要算法说明者方有资格参与决赛入围评选。**\n\n#### 交流社区\n[点击进入社区](https://discussion.datafountain.cn/topics/1073)  不定时分享赛事相关文件、baseline、答疑等\n\n#### 交流QQ群\n运动想象赛题群：751424587\n\n#### 大赛赛程\n第三届中国脑机接口比赛共7道赛题，由相关高校组织出题，参赛者可以选择多个题目研究，以下为本赛题赛程：\n2019年5月10日,12:00:00 — 2019年7月12日,23:59:59\nA榜时间：2019年5月10日,12:00:00 — 2019年6月21日,23:59:59\nB榜时间：2019年6月22日,00:00:00 — 2019年7月12日,23:59:59\n\n#### 赛程更新公告\n第三届中国脑机接口比赛开赛以来关注持续升温，各参赛队不断刷新榜单新高，脑机接口的概念也随之更广泛的推广。但同时我们也不断的接到反馈：对赛题不理解，对示例看不懂。为了脑机接口知识更加普及，为了增强参赛者对比赛的了解，因此计划召开一次培训会帮助参赛者快速、全面的提升对赛制赛题的认知。培训会拟于6月9日举行，除亲身参加外也可通过网络平台收看参与，相关内容会拍摄成视频并放到网上供观看使用。为保证参赛者有足够的时间编写算法，故决定顺延A榜与B榜结束时间，A榜结束时间调整为6月21日，B榜结束时间调整为7月12日。对此造成的不便，敬请谅解。\n\n#### 组织单位\n大赛指导单位：国家自然科学基金委员会\n大赛主办单位：国家自然科学基金委员会信息科学部、中国电子学会、清华大学医学院\n大赛联合主办单位：西安交通大学机械工程学院、上海大学机电工程与自动化学院、天津大学医学工程与转化医学研究院、国防科技大学机电工程与自动化学院、中科院半导体所\n官方竞赛平台：DataFountain\n大赛协办单位：博睿康科技（常州）股份有限公司、蓝色传感（北京）科技有限公司\n\n\n\n#### 参赛规则\n秉承开放、共享的精神，本次大赛面向社会各界开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及有志于脑机接口技术与研究者，均可以个人身份组队报名参加，海外参赛者亦可报名参与。 \n\n#### 报名规则\n1.比赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性，组委会承诺会对其中涉及个人隐私的内容予以保密； \n2.参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导； \n3.参赛人员的年龄、国籍不限，但每位参赛者仅能参与一支团队，团队内至少有一名高校学生； \n4.参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案； \n5.大赛组委会成员和其他直接参与大赛策划、组织、技术服务提供、评审的工作人员、专家及其直系亲属不得参加大赛，组织单位相关人员可以参与大赛但无获奖资格； \n6.参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但入围复赛之后，不允许再变更成员； \n7.所有团队成员成功报名并组建队伍后，创新方案赛可以提交作品方案，大赛期间可以不限次数提交但最新提交的方案将作为最终评审作品。\n\n#### 报名办法\n统一使用大赛合作竞赛平台（www.datafountain.cn）进行网上报名，报名前需注册平台，填写基础信息并通过实名认证，报名并组建队伍（单人参赛也需要建立单人队伍）后即可下载数据用于比赛。",
+  "cmptDataDescription": "#### 培训会资料更新\n培训视频网址培训会视频及PPT资料已经上传到网盘。\n视频链接：https://pan.baidu.com/s/1ozC_hrK0C-yS9OYszo2MFA   提取码：qH5t  \nPPT链接：https://pan.baidu.com/s/1xZ3jky7wf9CZDSWBtkiGdg    提取码：im27 \n\n#### 实验范式简介\n本实验原始EEG数据由博睿康64导联设备采集（仅包含59个导联的脑电数据，60-64导联无效），采样率为1000Hz，数据已统一进行50Hz陷波处理。一次完整实验为一个record，一名被试分3天完成多个record；实验数据以record为单位，每个record中均为连续采集EEG数据。每个record包含2个block（睁眼1min、闭眼1min）和5个session，session与session之间不少于1.5分钟的休息时间；每个session包括20*N个trial（每类运动想象任务20个trial，N：运动想象任务类别数，如N为2表示任务为左手运动想象和右手运动想象两类，如N为3表示任务为左手运动想象、右手运动想象、双脚运动想象三类），每个record过程如图1所示。 每个trial包含1.5s提示、4s运动想象任务、2s休息，事件标签开始于0时刻，如图2所示。以上不同任务相对应的标签信息如表1所示。\n![5.png-7.3kB][1]\n\n                          图1  record过程\n\n ![1234.png-3.6kB][2]\n                   \n                    图2 单个trial运动想象流程图\n\n|标签|7|8|1|2|9\n| :--------: | :----:  | :----:  |:----:  |:----:  |:----:  |\n|含义|睁眼|闭眼|左手运动想象|右手运动想象|休息\n\t\t\t表1 标签信息\t\n \n#### 竞赛数据简介\nEEG数据经数据模型封装后，由参赛者通过框架接口调取。同步无训练集运动想象赛题，一次getdata()获取一个测试集数据（如包含40个trial的数据），参赛选手每次对当前测试集数据进行识别，一次性report()当前测试集所有标签。之后getData()调取下一个测试集，直到检测到结束标志为止，最终系统根据评分准则综合评分。\n![在此输入正文][8]\n\nBXXOOE,  XX对应人员编号，OO对应数据编号，数据集按照题库中人员和数据编号统一命名，最终的取值，由组委会抽签得到。以上B0701E等仅做示范，比赛中可能出现B1201E等其他数据。以上数据集比赛时通过系统框架接口获得。部分数据将开放下载，以供本地调试。\n \n#### 数据调用方法\n测试数据：直接调用getData()获取一个测试集数据。每个测试集识别完毕后，需向比赛系统报告当前测试集所有标签的识别结果。在最后一次调用getData()时，数据模型中的终止标记finishedFlag将被置为1。参赛算法检测到finishedFlag为1后，需要自行结束run()方法执行。\n\n#### 数据导联编号表\n\n![56ddbdec971e19311c875b9f6466f17.png-16.4kB][4]\t\t\n\n#### 反馈结果对照表\n\n| 标签                 | 含义 |\n| -------------------- | ---------- |\n| 1              | 左手运动想象          |\n| 2             | 右手运动想象          |\n\n#### 算法规范\n\n参赛算法调用数据读取方法获取脑电数据。数据读取方法被调用一次，比赛系统会返回一个新数据包，参赛算法可以对新数据包进行处理，并调用反馈方法向比赛系统报告识别结果。\n参赛算法需要同时满足以下几个约束条件：\n1)\t汇报起止约束：\n参赛算法必须在接收到下一测试集之前报告当前测试集结果。否则，报告结果将被错判为后续测试集的识别结果。\n2)\t算法终止约束\n当接收到数据包中finishedFlag = 1时，意味着所有实验数据均已发送完毕，参赛算法需要停止处理并自行退出。\n\n### 程序接口\n\n#### 参赛者用例\n![image.png-21kB][6]\n\n#### 系统结构\n![image.png-34.5kB][7]\n\n#### 接口函数\n(1)\tProblemInterface\n比赛题目接口。包括数据获取方法及结果反馈方法。算法执行过程中，可以调用该接口获取数据，并通过结果反馈方法报告识别结果。function dataModel = getData(obj)\n输入参数：无\n输出参数：DataModel类型对象\n实现功能：获取下一测试集数据。\n1)\tfunction report(obj,reportModel)\n输入参数：ReportModel类型对象\n输出参数：无\n实现功能：反馈当前测试集识别结果。\n(2)\tAlgorithmInterface\n参赛算法接口。参赛者需要实现该接口，并将程序运行过程填入run()函数中。在算法执行过程中，通过ProblemInterface接口getData()方法获取DataModel类型数据，并通过report()方法返回ReportModel类型结果。当通过getData()获取的DataModel数据中finishedFlag为true时，意味着数据处理完毕，该函数需要自行退出运行。\n1)\tfunction run(obj)\n输入参数：无\n输出参数：无\n实现功能：算法分析过程。\n\n\n#### 数据模型\n(1)\tDataModel参赛者数据模型\n1)\tdata:double类型矩阵，一个测试集连续EEG数据，包含若干trial（如40个trial ,1000Hz采样率下64导数据）\n2)\teventsPosition: double类型数组，当前测试集数据中事件位置。该数值为相对于该测试集数据起始时刻的索引位置\n3)\teventsType: double类型数组，当前测试集中事件类型，此标志在测试数据中无效。\n4)\tstartPosition: double类型标量，此标志在该赛题无效\n5)\tstartPosition: double类型标量，此标志在该赛题无效\n6)\tblockEndFlag:boolean类型标量，此标志在该赛题无效\n7)\tpersonID:double类型标量，此标志在该赛题无效\n8)\tblockID:double类型标量，当前数据来源block序号（测试数据在框架中被统一编号，每组测试数据对应一个block ID）\n9)\tfinishedFlag:boolean类型标量，测试结束标志。\n(2)\tReportModel结果反馈模型\nresultType: double类型数组，参赛者返回当前测试集的识别结果（如1*40数组）\n\n\n####数据下载链接\n\n#### 提交格式\n本赛题支持matlab语言和python语言，参赛者可选择任一编程语言编写算法。\n为保证参赛者代码隐私，提交算法需采用加密/编译后格式。\n如参赛者使用matlab语言，需提交扩展名为.p的文件。\n如参赛者使用python语言，需提交基于python 3.6.8版本的扩展名为.pyc的文件\n\n#### 提交样例\n参见MATLAB或Python版本示例代码，并详细阅读参数说明。\n\n\n#### Matlab与Python打包方法介绍\n提交算法应为压缩文件包的形式，如“ssvep-algorithm-matlab.tar.gz”。下面介绍打包方法。\n**1.Matlab计算单元封装\n1.1.打包目录结构**\n打包的目录结构必须与例程结构一致，只打包 AlgorithmImplement目录和配置文件forca-node.json，如在包的顶级目录结构如下：\n![image.png-24.8kB][121]\n\n**其中注意：**\n\n - 算法执行文件位置固定为 AlgorithmImplement/AlgorithmImplement.m 或者\n   AlgorithmImplement/AlgorithmImplement.p（加密用户）\n\n - 打包文件中不允许放入测试数据，由于运行保护机制，赛题运行时候使用的是官方数据，因此自带的测试数据不会被加载，放入数据只会让打包文件增大\n\n - 其中 forca-node.json 为赛题配置，内容请见下面1.内容请见下面1.3\n\n**1.2.打包格式要求及工具、指令**\n - 格式要求使用 tartar.gz，首先用 tar 进行全部文件打包，然后使用 gzip 进行压缩\n\n - Windows界面用户可使用7-zip，操作分成两步：\n首先打包成 tar：\n ![image.png-41.7kB][21]\n ![image.png-68.6kB][31]\n然后再打包 gzip\n![image.png-61.9kB][41]\n![image.png-65.9kB][51]\n\n - Linux或者Windows下的bash用户，可使用下面指令打包：\n在源码目录中（打包到上级目录）：\n\ttar czvf ../mywork.tar.gz AlgorithmImplement forca-node.json\n在上级目录中（假设源码目录为mywork）：\n  tar czvf mywork.tar.gz -C mywork AlgorithmImplement forca-node.json\n\n**2.Python计算单元封装\n2.1.打包目录结构**\n打包的目录结构必须与例程结构一致，只打包 AlgorithmImplement目录、配置文件forca-node.json 和依赖文件 requirements.txt，如在包的顶级目录结构如下：\n![image.png-50.3kB][61]\n\n其中注意：\n - 算法执行文件位置固定为 AlgorithmImplement/AlgorithmImplement.py 或者 AlgorithmImplement/AlgorithmImplement.pyc（加密用户，使用python3.6.8编译版本）\n\n - 打包文件中不允许放入测试数据，由于运行保护机制，赛题运行时候使用的是官方数据，因此自带的测试数据不会被加载，放入数据只会让打包文件增大\n\n - 如有外部依赖，请编写 requirements.txt 文件，计算单元会自动拉取依赖\n\n - 其中 forca-node.json 为赛题配置，内容请见下面2.3\n\n**2.2.打包格式要求及工具、指令**\n - 格式要求使用 tar.gz，首先用 tar 进行全部文件打包，然后使用 gzip 进行压缩\n\n - 打包只需要包含算法、forca-node.json以及 requirements.txt\n\n - Windows界面用户可使用7-zip，操作分成两步：\n\n首先打包成 tar：\n ![image.png-36.8kB][71]\n![image.png-68.6kB][81]\n然后再打包 gzip\n![image.png-61.9kB][91]\n![image.png-65.9kB][101]\n \n\n - Linux或者Windows下的bash用户，可使用下面指令打包：\n在源码目录中（打包到上级目录）：\n\ttar czvf ../mywork.tar.gz AlgorithmImplement forca-node.json requirements.txt\n在上级目录中（假设源码目录为mywork）：\n  tar czvf mywork.tar.gz -C mywork AlgorithmImplement forca-node.json requirements.txt\n\n**3.题目配置**\n在源码目录中使用 forca-node.json 进行配置，其中有framework字段确定引用的题目，作品运行的时候，保护机制会根据此配置对框架进行保护（其中包括运行的Problem及评分机制），并且匹配对应的数据集。注意提交时候的匹配关系，否则可能会导致运行错误或者评分程序偏差。\n![image.png-5.6kB][111]\n配置与题目的关系如下：\n| framework字段 | 备注 | \n| :--------: | :----:  | \n| ssvep-may-mat\t| 题目为SSVEP无训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-t-may-mat\t| 题目为SSVEP有训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-de-may-mat\t|题目为SSVEP干电极，MATLAB版本五月打榜数据（已下线）\n| p300-may-mat\t| 题目为P300无训练，MATLAB版本五月打榜数据（已下线）\n| p300-t-may-mat\t| 题目为P300有训练，MATLAB版本五月打榜数据（已下线）\n| mi-may-mat\t| 题目为运动想象无训练，MATLAB版本五月打榜数据（已下线）\n| mi-t-may-mat\t| 题目为运动想象有训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-may-py| \t题目为SSVEP无训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-t-may-py\t| 题目为SSVEP有训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-de-may-py\t| 题目为SSVEP干电极，PYTHON版本五月打榜数据（已下线）\n| p300-may-py\t| 题目为P300无训练，PYTHON版本五月打榜数据（已下线）\n| p300-t-may-py\t| 题目为P300有训练，PYTHON版本五月打榜数据（已下线）\n| mi-may-py\t| 题目为运动想象无训练，PYTHON版本五月打榜数据（已下线）\n| mi-t-may-py| \t题目为运动想象有训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-jun-mat\t| 题目为SSVEP无训练，MATLAB版本六月打榜数据\n| ssvep-t-jun-mat\t| 题目为SSVEP有训练，MATLAB版本六月打榜数据\n| ssvep-de-jun-mat| \t题目为SSVEP干电极，MATLAB版本六月打榜数据\n| p300-jun-mat\t| 题目为P300无训练，MATLAB版本六月打榜数据\n| p300-t-jun-mat\t| 题目为P300有训练，MATLAB版本六月打榜数据\n| mi-jun-mat\t| 题目为运动想象无训练，MATLAB版本六月打榜数据\n| mi-t-jun-mat| \t题目为运动想象有训练，MATLAB版本六月打榜数据\n| ssvep-jun-py| \t题目为SSVEP无训练，PYTHON版本六月打榜数据\n| ssvep-t-jun-py| \t题目为SSVEP有训练，PYTHON版本六月打榜数据\n| ssvep-de-jun-py\t| 题目为SSVEP干电极，PYTHON版本六月打榜数据\n| p300-jun-py| 题目为P300无训练，PYTHON版本六月打榜数据\n| p300-t-jun-py| \t题目为P300有训练，PYTHON版本六月打榜数据\n| mi-jun-py| \t题目为运动想象无训练，PYTHON版本六月打榜数据\n| mi-t-jun-py\t| 题目为运动想象有训练，PYTHON版本六月打榜数据\n\n\t\n请注意不同的赛季会匹配不同的榜单数据，上述配置会持续更新。请关注官方公告，会更新每个赛季的题目配置，请核对提交作品的题目和数据匹配关系，以免出现评分上的偏差以免出现评分上的偏差。\n\n\n  [121]: http://static.zybuluo.com/nxzyq123/p97w6ojt3vxfrn1einxkce6o/image.png\n  [21]: http://static.zybuluo.com/nxzyq123/sddrevg4ez0nucftebpjc6vw/image.png\n  [31]: http://static.zybuluo.com/nxzyq123/9g8zpnrz83wh3u6m0j0ani0j/image.png\n  [41]: http://static.zybuluo.com/nxzyq123/4lxxvd1sozy1udpzl2dar16y/image.png\n  [51]: http://static.zybuluo.com/nxzyq123/d5pyxpta9pbgim0gu5jmodja/image.png\n  [61]: http://static.zybuluo.com/nxzyq123/pysl2rhquvkyrz01ebfdecne/image.png\n  [71]: http://static.zybuluo.com/nxzyq123/73m7vdg1xg0itjw55sfqk0eu/image.png\n  [81]: http://static.zybuluo.com/nxzyq123/s07wea7megels1ayblwclnhu/image.png\n  [91]: http://static.zybuluo.com/nxzyq123/knl8gvtbt9wzrycykp05434w/image.png\n  [101]: http://static.zybuluo.com/nxzyq123/4a4ixnuop87fhn1elflstfdh/image.png\n  [111]: http://static.zybuluo.com/nxzyq123/s0hx8rpczg610014mskn2paq/image.png\n\n#### 评分方式\n评分指标\na)\t主要考察正确率\nb)\t依据多个被试平均目标识别准确率排名\n\n\n#### 结果反馈异常处理\n \n   1)\t重复多次报告\n在一个试次时间内，参赛算法多次反馈结果，则仅按照第一次反馈的时间及结果进行记录。\n   2)\t结果未反馈\n若在一个试次时间内，参赛算法未反馈结果，结果将被记录为误判。\n   3)\t算法执行超时\n为满足脑-机接口系统实时处理需求，本项目同时对参赛算法的计算复杂度有一定要求。本比赛项目将会根据比赛数据量大小确定一个计算时间。若算法复杂度过高导致系统运行超时，则该算法比赛成绩将被视为无效。\n\n\n\n#### 模型训练时间\n为减少脑电非平稳问题的影响，本项目脑-机接口的训练数据和测试数据为同一次实验采集，训练和测试的间隔时间有限。因此，为满足在线系统使用的需求，模型训练时间不能太长。初赛不限制算法中的模型训练时间。如算法入围总决赛，需要根据比赛要求优化算法复杂度，使得模型训练能在比赛现场迅速完成。若训练算法复杂度过高导致模型训练超时，则总决赛的成绩将被视为无效。\n\n\n  [1]: http://static.zybuluo.com/nxzyq123/lxrzsdvujcqdorc7r2dq4p7k/5.png\n  [2]: http://static.zybuluo.com/nxzyq123/yh0zt0i35ldmnz5zjxrbl05w/1234.png\n  [3]: http://static.zybuluo.com/nxzyq123/itktsop0w7dlqzivl3b9tfwz/6fb9d9be7eb2c8df63bf76272f3cd12.png\n  [4]: http://static.zybuluo.com/nxzyq123/764f6ts7lkqqvuk5secdt683/56ddbdec971e19311c875b9f6466f17.png\n  [5]: http://static.zybuluo.com/nxzyq123/s5q5nljmnr8e57g6z4jvyqab/f121b2472baea02cb84c07624ae91fa.png\n  [6]: http://static.zybuluo.com/nxzyq123/hkc2mc7v0dpsc166gf6ndvch/image.png\n  [7]: http://static.zybuluo.com/nxzyq123/14udddd7ktnclr32cq26pchg/image.png\n\n\n [8]: http://static.zybuluo.com/nxzyq123/cc7yqttr9vj4009x1vh8t6vd/image.png\n",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2019-05-08T16:00:00.000Z",
+  "endTime": "2019-07-19T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 6,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 118,
+  "teams": 139,
+  "users": 207,
+  "submits": 592,
+  "race": {
+    "id": 118,
+    "title": "第三届中国脑机接口大赛",
+    "reward": " ",
+    "endTime": "2019-07-19T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1427,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-07-19T23:59:59+08:00",
+        "startTime": "2019-05-09T00:00:00+08:00",
+        "scheduleId": 1427,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-06-21T23:59:59+08:00",
+        "listBEndTime": "2019-07-19T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-05-09T00:00:00+08:00",
+        "listBStartTime": "2019-06-22T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-04-03/BCI-487737.png",
+    "organizers": [
+      {
+        "id": 101,
+        "name": "清华大学",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2019-05-09T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 408,
+      "code": "a04",
+      "nameCn": "AI其他",
+      "nameEn": "Others"
+    },
+    {
+      "id": 411,
+      "code": "a0403",
+      "nameCn": "脑机接口",
+      "nameEn": "Brain-computer interface"
+    }
+  ],
+  "industries": [
+    {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 101,
+      "from": "race",
+      "name": "清华大学",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": null,
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 86681,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/pK9L5HYg83fB9QizsFwuv7x3kV2NYUSbqkFKF4uM.png",
+      "cmptId": 343,
+      "userId": 7607540
+    },
+    {
+      "id": 86767,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/06c2795c-f95e-451c-94af-9b72f2cc043b.jpg",
+      "cmptId": 343,
+      "userId": 7615796
+    },
+    {
+      "id": 86797,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/efd58246-f1af-490e-bbb2-9f2ef21a753c.jpg",
+      "cmptId": 343,
+      "userId": 7635523
+    },
+    {
+      "id": 86840,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/4affd01d-0c20-4541-bb2e-a40f6a76717a.jpg",
+      "cmptId": 343,
+      "userId": 7635528
+    },
+    {
+      "id": 86843,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/0ea0bb45-6d23-495b-98cb-7d49a9bd0114.jpg",
+      "cmptId": 343,
+      "userId": 7635529
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

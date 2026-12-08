@@ -1,0 +1,92 @@
+{
+  "id": 451,
+  "matchName": "千言数据集：文本相似度可解释性评测（英文）",
+  "matchAbs": "This task is to evaluate both the prediction accuracy and interpretability of semantic textual similarity models.",
+  "statusCode": 1,
+  "createTime": "2022-07-27 11:59:36",
+  "updateTime": "2025-01-24 22:04:56",
+  "matchKey": "",
+  "processId": 1254,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍 Task Description\nThis task is to evaluate both the prediction accuracy and interpretability of semantic textual similarity models. Given a text pair, the model needs to provide the predicted similarity label and the rationale that supports the current prediction. The model accuracy is evaluated on predicted labels, and the performance of interpretability is evaluated on provided rationales.                      \nThis task provides a fine-grained evaluation dataset with human-annotated rationales and perturbed examples, which can be used to evaluate interpretability from multiple perspectives. Please see the paper “A Fine-grained Interpretability Evaluation Benchmark for Neural NLP“ for the details of dataset construction. Besides, an example from this dataset is shown in “dataset” section, and the metrics are introduced in “metrics” section. We hope this dataset can facilitate the research progress of interpretability.                                    \n\n# 数据集介绍  Dataset\nThe challenge only provides 4,496 examples for evaluation, which consists of 2,248 original examples and 2,248 corresponding perturbed examples. All original examples are from QQP dataset. And we create perturbed examples for each original example by inserting/deleting/altering words or transforming the syntactic structure. (Please see the paper for details.)                   \nAn example from our evaluation dataset is shown below.                                                                                \n```\n{\n\"id\": 1, \n\"sentence1\": \"Is there a reason why we should travel alone ?\", \n\"sentence2\": \"What are some reasons to travel alone ?\", \n\"text_q_seg\": [\"Is\", \"there\", \"a\", \"reason\", \"why\", \"we\", \"should\", \"travel\", \"alone\", \"?\"], \n\"text_t_seg\": [\"What\", \"are\", \"some\", \"reasons\", \"to\", \"travel\", \"alone\", \"?\"]，\nSimilarity label: 1，\nRationale: [[\"reason\", \"why\", \"travel\", \"alone\"], [\"reasons\", \"to\", \"travel\", \"alone\"]]\n}\n```\n\nThe test data downloaded from our site consists of five fields, namely id, sentence1, sentence2, text_q_seg, and text_t_seg. The competitors need provide the similarity label and the rationale, which are used to evaluate model performance on prediction and interpretability.                                  \n\n# 评估方式介绍  Evaluation Metrics             \nWe evaluate model performance from perspectives of prediction accuracy and interpretability. In order to rank all submitted results, we calculate a final score based on all weighted metric scores. But the competitor only needs to pay attention to what he concerns.                   \n\nPrediction accuracy: the percentage of inputs whose predicted label is equal to the golden label.            \n       \nModel interpretability is evaluated from the perspectives of plausibility and faithfulness with 4 specific metrics. (Please see the paper or TrustAI for details.)        \n* Token-F1 (defined in Equation 1) is used to evaluate plausibility, by measuring the word overlap between the rationales provided by models and those annotated by humans.        \n* MAP (Mean Average Precision) (defined in Equation 2) measures the consistency of rationales under perturbations, and is used to evaluate faithfulness, by measuring the consistency of two word lists (i.e., word lists for the original and perturbed input) sorted by importance .                         \n* Sufficiency (defined in Equation 3), an evaluation metric for faithfulness, is to test whether the rationale provided by models contains enough information for prediction, by measuring model prediction performance on rationale only.         \n* Comprehensiveness (defined in Equation 4), an evaluation metric for faithfulness, is to test whether the rationale provided by models contains enough information for prediction, by measuring model prediction performance on non-rationale.                     \n* \n## Equation 1：\n <img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/39f16fd703669279b19ddcece473e98e.png\" alt=\"图\" width=\"312\" height=\"97\">        \n\n## Equation 2：\n <img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/339e3fc76fb04e00c64f470cec4208a0.png\" alt=\"图\" width=\"312\" height=\"97\">         \n\n## Equation 3:\n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/16794bd40acb80795e2b915b064cad9b.png\" alt=\"图\" width=\"340\" height=\"40\">                         \n \n## Equation 4:\n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/16794bd40acb80795e2b915b064cad9b.png\" alt=\"图\" width=\"340\" height=\"40\">             \n\n \nPlease note that we only show prediction accuracy, token-F1 and MAP in the leaderboard, as sufficiency and comprehensiveness rely on the competitor’s model. The competitor can calculate scores for these two metrics according to our provided equations. And we believe more applicable metrics can be proposed based on our dataset. In addition, the final score for ranking is the weighted score of the three shown metrics, i.e., accuracy, token-F1 and MAP, where the corresponding weights are 0.3, 0.4, and 0.3 respectively.\n\n# 赛事交流\n想了解更多比赛命题思路或咨询竞赛相关问题，欢迎扫描下方二维码添加竞赛小助手。         \nFor more information about the tasks or any question, feel free to contact us through the email or scan the Q-code below.              \n\n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\"> \n\n# 参赛对象及要求 Participants and Requirements           \n## 参赛对象 Participants \n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。           \nThis competition is opened to the whole society, and has no restriction on age, identity and nationality. Individuals, institutions of higher learning, research institutions, enterprises and start-up teams in related fields can register for this competition. Those who have access to the task and data in advance cannot participate in the competition. Other employees can participate in the ranking of the competition but cannot receive any award.                    \n\n## 参赛要求 Requirements                \n支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。          \nIndividual or team participation is supported. The maximum number of participants in each team is 5. Cross-unit team is allowed, but each person can only join one team.                             \n\n## 参赛方式及规则 Entry Method and Rules           \n（1） 所有参赛选手都必须在百度大脑AI Studio平台注册报名；        \n（2） 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；           \n（3） 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；                  \n（4）队伍名的设定不得违反中国法律法规或社会公序良俗，且参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；           \n（5） 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；          \n（6）参赛队伍可在参赛期间随时上传测试集的预测结果，每个队伍每天仅有一次提交机会，请各队伍谨慎提交预测结果，比赛管理系统会实时更新当前最新榜单排名情况；                  \n       \n（1）All contestants must register on the Baidu Brain AI Studio platform;    \n（2）All contestants must ensure that the information submitted during registration is accurate and valid. All eligibility and bonus payment is based on the information submitted;         \n（3）All contestants can form a team on the “My Team” page after registration. Each team must designate a team leader, and the total number of team members shall not exceed 5; Note: The list of team members is not allowed to be changed after the registration deadline. Please select each team member carefully;               \n（4）The names of the teams shall not be set in violation of Chinese laws and regulations or public order and good customs, and the names of the participating teams shall not be used as “Baidu Official”, “Paddle official”, “official baseline” or other words. If the offending team fails to change its name after receiving a warning from the competition organizer, the competition organizer has the right to dismiss the team;       \n（5） Each contestant can only join one team. Once a contestant is found to have joined more than one team by registering multiple accounts, the relevant team will be disqualified;          \n（6）The participating teams can upload the predicted results of the test set at any time during the competition. Each team has only one chance in one day to submit the predicted results. All teams are requested to submit the predicted results cautiously;                \n\n# 参赛须知补充 Supplement\n公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；           \n组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；           \n基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；               \n作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。                \n\nFair competition: competitors are not allowed to copy others’ works, exchange answers or use more than one trumpet in the competition. If found guilty, the results will be cancelled and dealt with seriously；          \nOrganization statement: the organizing committee reserves the right to adjust and modify the rules of the competition, the arrangement of the competition, the right to judge and deal with cheating in the competition, and the right to withdraw or refuse awards to the participating teams that affect the organization and fairness；           \nBaseline model: the baseline model is for the reference of competitors, and can be improved upon. Competitors cannot directly submit the prediction structure of the baseline model; If the submission structure is highly similar to the predicted results of the baseline model, the result will be cancelled；           \nProperty: entries (including, but not limited to algorithm, model, etc.) the intellectual property rights owned by the competitors, the organizing committee reserves the right to the entries, work related, team information used for propaganda materials, publications, designated and authorized media release, the official web site to browse and download, exhibitions (including tour) activities such as projects, the priority right to cooperation organization unit.                      \n\n# 反作弊说明 Anti-cheating instructions \n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。           \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。           \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。              \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。                                   \n\n（1） Participants are forbidden to register for multiple accounts, and their scores will be cancelled and seriously dealt with if found；                      \n（2） Participants are prohibited from using rules loopholes or technical loopholes outside the scope of the assessment of technical ability to improve the performance ranking. If found, the performance will be cancelled and seriously dealt with；             \n（3）For those who have access to relevant data of the competition, their submitted works will not be included in the rankings and awards；       \n（4）AI Studio will collect contestants’ information, codes, models and system reports for performance evaluation, competition notification and other relevant competition matters.              \n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交格式介绍 Submit Format\nThe file is provided with the name of sim_rationale.txt. It needs to be zipped and the final submitted file is named as sim_rationale.txt.zip. The format of the submitted file as follows:                             \n1.Each line is the predicted result for an input;                    \n2.Each line consists of input id (mandatory), predicted similarity label (mandatory), rationale list 1 (mandatory) and rationale list 2 (mandatory), separated by \\t. The input id is from the input file. The predicted similarity label is the similarity label predicted by the competing model. The rationale list 1 and rationale list 2 consists of important token ids from sentence1 and sentence2 respectively, separated by comma. Please note that the token segmentation should be aligned with that provided in the input file, as the result evaluation is based on the segmentation provided by us.                       \nExample: 1\\t0\\t0,1,2,3,4,6,8\\t0,1,2,3,4,5,7                         \n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1254,
+      "matchId": 451,
+      "processName": "文本相似度可解释性评测榜单（英文）",
+      "startTime": "2022-07-27 11:59:21",
+      "endTime": "2025-07-28 11:59:21",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-07-27 11:59:21",
+      "signupDeadline": "2025-07-28 11:59:21",
+      "columns": "{\"en\":[\"score\",\"accuracy\",\"F1\",\"MAP\"],\"zh\":[\"score\",\"accuracy\",\"F1\",\"MAP\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "可信AI",
+  "reward": "千言定制大礼包",
+  "signupCount": 203,
+  "startTime": "2022/07/27",
+  "endTime": "2025/07/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/dfec83171d36426198cbfea3d1af54f922da54c35b974ff09c2bd716d2d83948?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A07Z%2F-1%2F%2F9e0c39e47628421c498f686f569aa2dd03f43ce2aa5defe06521598a9c4bfba7",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

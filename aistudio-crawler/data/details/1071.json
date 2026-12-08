@@ -1,0 +1,97 @@
+{
+  "id": 1071,
+  "matchName": "第二届百度搜索大赛WorkShop-上海站",
+  "matchAbs": "日常生活当中，我们经常面临某个具体案情或者一些法律常识问题时，往往需要咨询专业人士，或者咨询整合多个平台的信息，才能得到解答。利用人工智能实现法律咨询智能问答，能够提供更高效、便捷、精准的法律服务。 本赛题数据集来源于网络，通过构建文本生成模型，实现法律知识智能问答。",
+  "statusCode": 1,
+  "createTime": "2023-09-12 10:53:06",
+  "updateTime": "2023-09-16 21:34:53",
+  "matchKey": "",
+  "processId": 3083,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题描述：\n\n通过获取基于PaddlePaddle的预训练模型，完成模型的管理和一键预测。配合使用Fine-tune API，可以基于大规模预训练模型快速完成迁移学习，让预训练模型能更好地服务于用户特定场景的应用。\nERNIE-GEN 是面向生成任务的预训练-微调框架，首次在预训练阶段加入span-by-span 生成任务，让模型每次能够生成一个语义完整的片段。在预训练和微调中通过填充式生成机制和噪声感知机制来缓解曝光偏差问题。此外, ERNIE-GEN 采样多片段-多粒度目标文本采样策略, 增强源文本和目标文本的关联性，加强了编码器和解码器的交互。ernie_gen module是一个具备微调功能的module，可以快速完成特定场景module的制作。\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 题目要求：\n## 本项目通过 ERNIE-GEN 面向生成任务的预训练-微调框架，结合提供数据，调整相关模型参数，实现法律知识的问答系统实现"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 参考项目：[第二届百度搜索大赛Workshop · 上海站：基于人工智能法律知识问答系统实现](https://aistudio.baidu.com/projectdetail/6740642?contributionType=1)\n# 测试数据：[第二届百度搜索大赛Workshop · 上海站：基于人工智能法律知识问答系统实现数据集](https://aistudio.baidu.com/datasetdetail/238743)\n### 注意：此数据和评测数据不相同"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 1. 把输出结果压缩成zip格式，并命名test-1.zip ，然后结果提交\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3083,
+      "matchId": 1071,
+      "processName": "workshop",
+      "startTime": "2023-09-15 14:59:59",
+      "endTime": "2023-09-17 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-09-15 15:00:00",
+      "signupDeadline": "2023-09-17 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Task2_Recall\",\"Task2_F1\",\"Task1_F1\",\"Task2_Precision\",\"Task1_Recall\",\"Task1_Precision\"],\"zh\":[\"score\",\"Task2_Recall\",\"Task2_F1\",\"Task1_F1\",\"Task2_Precision\",\"Task1_Recall\",\"Task1_Precision\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "机器问答",
+  "reward": "密室逃脱门票",
+  "signupCount": 32,
+  "startTime": "2023/09/15",
+  "endTime": "2023/09/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/22c0f9e4017b4ab1917238ad9974698f45688a5bae2840d19572791a9c7c162e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A51Z%2F-1%2F%2F109de136d7de1f0730b725ca5609fd77d9559882283b9e3566d744f415471bdf",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/e7e5d4ddca5c4d65a21efcd5388674f1b31b86522ad3434da1c540e2a531056c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A52Z%2F-1%2F%2Fa88420d3507473c5f82fcfa2a8cec71764cfb7ccaf63700ef4176666e993ee0c",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

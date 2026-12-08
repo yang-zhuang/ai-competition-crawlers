@@ -1,0 +1,97 @@
+{
+  "id": 676,
+  "matchName": "电子科技大学：手机行为识别",
+  "matchAbs": "本赛题属于典型的分类问题，要求选手根据智能手机的数据判断手机持有者的行为，旨在加深大家对数据挖掘竞赛的了解和认识，并掌握相关知识技能。",
+  "statusCode": 1,
+  "createTime": "2022-10-24 22:28:01",
+  "updateTime": "2023-03-09 12:03:47",
+  "matchKey": "",
+  "processId": 1688,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题背景\n如今的智能手机越来越智能，越来越多的小伙伴也倾向于通过运动软件收集运动记录，通过睡眠软件监测睡眠质量。那么，手机是如何识别持有者的状态呢？如果手机可以进一步觉察到我们的一举一动，知道我们行动的意图，会给我们的生活带来怎样的惊喜？目前，智能手机已经搭载了多种惯性传感器，这使得基于智能手机的人体行为识别研究越来越受到关注。     \n         \n# 赛程赛制     \n（1）比赛时间为2022年10月25日—2023年10月25日；    \n（2）比赛期间每位参赛选手每天最多可提交作品（预测结果+原始代码）次数不限，系统自动选取最高成绩作为榜单记录。     \n   \n# 参赛方式  \n## 参赛对象   \n本次比赛面向电子科技大学开放，相关课程人员均可报名参赛。 \n      \n## 参赛要求          \n（1）每个队伍参赛人数不超过4个人；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“飞桨学习赛”—“飞桨学习赛：XXX” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛任务\n本赛题以智能手机识别人类行为为背景，要求选手根据手机识别的数据对人类行为进行预测。这是一个典型的分类问题，属于结构化数据挖掘赛题。  \n      \n实验在19-48岁年龄段的30名志愿者中进行，每个人在腰部佩戴某品牌的智能手机进行六项活动（步行、楼上步行、楼下步行、坐、站、躺），实验以50Hz的恒定速率捕获3轴线性加速度和3轴角速度。\n\n# 飞桨官方基线：[点击fork](https://aistudio.baidu.com/aistudio/projectdetail/3899841)\n\n# 数据集介绍\n赛题数据集共100MB，细分如下：    \n训练集：共8000条数据 （约90MB）  \n测试集：共1100条数据 （约10MB）  \n  \n# 数据说明\n赛题数据集总共100MB，均为csv格式，列使用逗号分割。若使用Pandas读取数据，可参考如下代码：\n``` javascrip\nimport pandas as pd  \nimport numpy as np  \n   \ntrain = pd.read_csv('train.csv')  \n```\n  \n   \n**训练集：** 其中的每一条记录，都提供了以下内容：来自加速度计的三轴加速度（总加速度）和估计的身体加速度、来自陀螺仪的三轴角速度、Activity（行为字段），总共是具有时域和频域变量的562个特征向量。   \n          \n**测试集：** 其中的每一条记录，都提供了以下内容：来自加速度计的三轴加速度（总加速度）和估计的身体加速度、来自陀螺仪的三轴角速度，总共是具有时域和频域变量的561个特征向量（无Activity字段，需选手预测）。   \n\n\n# 评测指标\n``` javascrip\nfrom sklearn.metrics import accuracy_score\ny_pred = [0, 2, 1, 3]\ny_true = [0, 1, 2, 3]\naccuracy_score(y_true, y_pred)\n```\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 飞桨官方基线：[点击fork](https://aistudio.baidu.com/aistudio/projectdetail/2417709)\n\n# baseline 视频解析\n[https://pan.baidu.com/s/19231nsOF9cS_8_-r0P2I1w](https://pan.baidu.com/s/19231nsOF9cS_8_-r0P2I1w)  \n提取码：yinx\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 飞桨官方基线：[点击fork](https://aistudio.baidu.com/aistudio/projectdetail/3899841)\n\n# baseline 视频解析\n[https://pan.baidu.com/s/19231nsOF9cS_8_-r0P2I1w](https://pan.baidu.com/s/19231nsOF9cS_8_-r0P2I1w)    \n提取码：yinx\n\n# 提交内容及格式\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架** 训练的模型；    \n2.结果文件命名：**submission.zip**；  \n3.结果文件格式：zip文件格式，zip文件解压后为1个submission.csv文件，编码为UTF-8；   \n4.结果文件内容：submission.csv仅包含**1个字段**，为Activity字段：   \n5.提交示例：\n|Activity|\n| -------- |\n| STANDING  | \n| LAYING   | \n| WALKING  | \n|SITTING   | \n|WALKING   | \n|...... | \n|WALKING_DOWNSTAIRS | \n\n\n# 提交注意事项\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架**训练的模型提交结果。  \n2.自动评审规则：每支队伍每天参与评测的提交次数不限，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。   \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1688,
+      "matchId": 676,
+      "processName": "电子科技大学：手机行为识别",
+      "startTime": "2022-10-25 00:00:00",
+      "endTime": "2023-10-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-10-25 00:00:00",
+      "signupDeadline": "2023-03-08 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "数据挖掘",
+  "reward": "课程训练",
+  "signupCount": 18,
+  "startTime": "2022/10/24",
+  "endTime": "2023/03/08",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/88c2240f9c614cf795c2947f8f3165a15ad0fb506a8048e1bb8d5f6e454295ec?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A24Z%2F-1%2F%2F10e3a08e2d20460b21757fa4e277b0157c66e70f4cae6609e0efd9c4cd3bc5bc",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 4,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

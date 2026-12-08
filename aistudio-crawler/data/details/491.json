@@ -1,0 +1,97 @@
+{
+  "id": 491,
+  "matchName": "2022年广东省人工智能工程应用职业技能竞赛",
+  "matchAbs": "人工智能工程应用职业技能竞赛项目旨在锻炼和检验参赛选手人工智能技术的理论知识和实操能力，要求选手聚焦于智能工业领域，使用智能运输机器人、智能工业质检平台等设备，完成数据准备、数据采集、数据处理、数据标注、模型训练、模型部署和应用等工作，并完成人工智能工程应用开发文档。",
+  "statusCode": 1,
+  "createTime": "2022-08-26 11:45:30",
+  "updateTime": "2022-09-14 11:10:13",
+  "matchKey": "",
+  "processId": 1358,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### 比赛背景\n\n大力弘扬劳模精神、劳动精神、工匠精神，以产业为导向，以更高质量就业为目标。充分发挥职业技能竞赛在培养和选拔技能人才中的引领示范作用，营造学习技能人才、尊重技能人才、争当技能人才的良好社会氛围。以赛促学、以赛促培、以赛促训，通过竞赛发现，挖掘优秀技能人才，促进人工智能技能人才的水平与数量提升，推进人工智能技能人才队伍建设，满足全省人工智能行业发展带来的高技能高质量就业岗位需求。\n\n### 赛程赛制\n\n\n\n| 时间 | 日程 |\n| -------- | -------- |\n|拟2022年9月7日（星期三）     | 赛前技术说明会     |\n|  2022 年9月24日（星期六）     |  初赛     |\n|  2022 年10月15日（星期六）     | 决赛赛前培训     |\n| 2022 年10月23日（星期日）     | 决赛     |\n\n### 奖项设置\n\n\n\n| 名称 | 数量 | 金额（税前） |\n| -------- | -------- | -------- |\n| 一等奖     | 1     | 奖金5000元+荣誉证书，授予“广东省技术能手”称号     |\n| 二等奖     | 2     | 奖金3000元+荣誉证书     |\n| 三等奖     | 3     | 奖金2000元+荣誉证书     |\n| 优胜奖     | 5     | 奖金1000元+荣誉证书     |\n\n**备注：**\n根据广东省职业技能竞赛管理办法（粤人社规〔2022〕12号）规定，2022年广东省人工智能工程应用职业技能竞赛根据竞赛人数及成绩设一、 二、三等奖和优胜奖，设一等奖1名，奖金5000元，授予“广东省技术能手”称号；二等奖2名，奖金各3000元；三等奖3名，奖金各2000元；优胜奖5名，奖金各1000元，以上奖金均为税前，同时颁发荣誉证书。\n\n获得竞赛优胜奖及以上名次的选手，经省人力资源和社会保障部门核准，由珠海市高技能人才公共实训中心组织颁发《人工智能训练师》高级（三级）职业技能等级证书。\n\n### 参赛对象及要求\n\n**参赛对象：**\n报名参赛人员应当在我省工作、学习或居住满一年以上，年龄满16 周岁以上（2006年6月30日前出生）、法定退休年龄以内。\n\n已获得“中华技能大奖”、“全国技术能手”等荣誉人员不以选手身份参赛，已获得“广东省技术能手”的选手，不以选手身份参加同一项目同一组别或更低等级的比赛。\n\n**竞赛项目：**\n智能工业应用。\n\n**竞赛组队：**\n1人1队。\n\n### 报名方式及规则\n\n**（1）报名资料**\n\n1.个人报名表（表上“本人承诺”处须本人签名、“单位意见”处须参赛单位盖章）。\n2.单位报名汇总表需填写单位推荐意见并加盖单位公章。\n3.本人身份证正反面复印件。\n4.在广东省工作人员需提供社保证明，省内院校学生需提供在校证明，本省户籍人员需提供户籍资料、省内居住人员需提供居住满一年以上证明。\n\n**（2）报名方式**\n\n1.将选手报名表、单位报名汇总表、行为规范承诺书、身份证复印件及个人社保证明（或户籍证明、居住证明、在校证明）纸质文档扫描件发送至邮箱：1791019067@qq.com。\n2.邮寄地址：珠海市高技能人才公共实训中心，珠海市香洲区吉大白莲路42号5号楼511室 ，陈老师收。\n联系人：陈老师，0756-8730021，137 5004 4559 。\n3.AI Studio赛事报名链接：https://aistudio.baidu.com/aistudio/competition/detail/491/0/introduction\n注意：参赛选手可通过邮箱或者邮寄提交报名资料，或者在AI Studio平台上进行报名。\n\n**（3）报名时间**\n\n2022年8月22日起至2022年9月14日。\n\n**（4）疫情防控**\n\n根据竞赛时“珠海市新型冠状病毒肺炎疫情防控指挥办公室”的要求，参赛选手、指导老师（教练员）、专家组成员、裁判员、竞赛工作人员等需提供“无中高风险地旅居史”、“核酸检测证明”等进入竞赛场地。\n\n### 参赛须知补充\n\n（1）公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n\n（2）组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n\n（3）基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；\n\n（4）作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n\n### 反作弊说明\n\n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n\n（2）参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n\n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n\n（4）AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n### 其他\n\n本次比赛不收取任何报名费用；\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "### 赛题背景\n\n人工智能工程应用职业技能竞赛项目旨在锻炼和检验参赛选手人工智能技术的理论知识和实操能力，要求选手聚焦于智能工业领域，使用智能运输机器人、智能工业质检平台等设备，完成数据准备、数据采集、数据处理、数据标注、模型训练、模型部署和应用等工作，并完成人工智能工程应用开发文档。\n\n### 比赛任务\n\n本次竞赛为“初赛+决赛”竞赛形式。初赛要求选手在规定的时间内独立完成人工智能工程应用竞赛上机考核试题，决赛要求选手在规定的时间内独立完成智能运输、数据准备、模型训练、模型部署与应用等智能工业场景下的人工智能工程应用实操任务。旨在锻炼和检验参赛选手对于人工智能工程技术的理论知识和实操能力，提升我省人工智能从业人员的专业技能水平。\n\n### 试题说明\n\n（1）初赛试题类型为理论题，包括单选题、多选题、判断题和简答题，在人工智能竞赛平台中完成，满分为100分。\n\n（2）决赛试题类型为实操题。选手需要根据决赛任务书，完成智能运输、数据采集、模型训练、模型部署与应用任务。\n\n**备注：**\n本赛项所有试题内容不提前公开，采用保密开发形式，与参赛队有利益关系的专家不参与试题开发工作。所有竞赛试题、评分标准与评分表在赛前密封保管。\n\n### 评判标准\n\n**（1）评分标准制定原则**\n\n依据参赛选手完成的情况实施综合评定。评定依据人工智能相关行业企业规范、国家新增职业标准“人工智能训练师（含数据标注员与人工智能算法测试员）”的知识技能要求，按照技能竞赛技术专家组制定的考核标准进行评分，全面评价参赛选手职业能力的要求，本着“科学严谨、公正公平”的原则制定评分标准。\n\n**（2）初赛评判标准**\n\n初赛阶段，参赛选手的成绩评定由裁判组根据标准答案进行集体评定。初赛由组委会办公室组织专家参照竞赛标准命题，采用上机考核的方式进行，时间为90分钟，满分为100分。试题类型：单选题（25题，每题2分）、多选题（10题，每题2分）；判断题（5题，每题2分），简答题（2题，每题10分）。各题型错选、多选均不得分。初赛成绩由高至低排名，前30名选手进入决赛。\n\n**（3）决赛评判标准**\n\n决赛阶段，参赛选手的成绩评定由裁判组根据实操评分标准进行集体评定，决赛由组委会办公室组织专家参照竞赛标准命题，采用实践操作考核的方式进行，时间为120分钟，满分为100分。  \n\n决赛评分架构如下：\n![222222.png](https://bj.bcebos.com/ai-studio-match/file/58bb20085c9f43328dfabd43c27494a9885265c33985470caf8b7069da5f3a68?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F1fc18b102c1e0d6d937f3a1e881f7671fbc62ccb427f0bc25303c621e0fcc6ec)\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "**相关附件下载**\n\n<a href =\"https://gd-pri.jinshujufiles.com/en/ZeyuGk/FoFPmwKOJMbuvHOFmrbI58YYOLWs_field_1_1661667693.docx?token=7NK_Z1IEoKaIY6I9RXzO4b9uQPwuwdvnlGbzHZmF:HZyRxC0Y_dZwFNoam7eInhcUKFI=:eyJTIjoiZ2QtcHJpLmppbnNodWp1ZmlsZXMuY29tL2VuL1pleXVHay9Gb0ZQbXdLT0pNYnV2SE9GbXJiSTU4WVlPTFdzX2ZpZWxkXzFfMTY2MTY2NzY5My5kb2N4KiIsIkUiOjE2NjE2NzQ5MzV9&amp;download&amp;attname=序号3_1_1_附件1：2022年广东省人工智能工程应用职业技能竞赛选手报名表.docx\">附件1：2022年广东省人工智能工程应用职业技能竞赛选手报名表.docx</a>\n\n<a href =\"https://gd-pri.jinshujufiles.com/en/ZeyuGk/Fu9EJn86pR3iBkLY4G2BEZpQmHv__field_2_1661667697.docx?token=7NK_Z1IEoKaIY6I9RXzO4b9uQPwuwdvnlGbzHZmF:XzXiKU9Q5hWn1RdgQgfMt0uGs2c=:eyJTIjoiZ2QtcHJpLmppbnNodWp1ZmlsZXMuY29tL2VuL1pleXVHay9GdTlFSm44NnBSM2lCa0xZNEcyQkVacFFtSHZfX2ZpZWxkXzJfMTY2MTY2NzY5Ny5kb2N4KiIsIkUiOjE2NjE2NzUwNjZ9&amp;download&amp;attname=序号3_2_1_附件2：2022年广东省人工智能工程应用职业技能竞赛单位报名汇总表.docx\">附件2：2022年广东省人工智能工程应用职业技能竞赛单位报名汇总表.docx</a>\n\n<a href =\"https://gd-pri.jinshujufiles.com/en/ZeyuGk/Fojzrk4Ks6dNHV2j31ZQ1EQBuCzm_field_3_1661667700.docx?token=7NK_Z1IEoKaIY6I9RXzO4b9uQPwuwdvnlGbzHZmF:MOrVshBOmp0_ykNyNZEyo_mZ6k0=:eyJTIjoiZ2QtcHJpLmppbnNodWp1ZmlsZXMuY29tL2VuL1pleXVHay9Gb2p6cms0S3M2ZE5IVjJqMzFaUTFFUUJ1Q3ptX2ZpZWxkXzNfMTY2MTY2NzcwMC5kb2N4KiIsIkUiOjE2NjE2NzUxNDN9&amp;download&amp;attname=序号3_3_1_附件3：2022年广东省人工智能工程应用职业技能竞赛行为规范承诺书.docx\">附件3：2022年广东省人工智能工程应用职业技能竞赛行为规范承诺书.docx</a>\n\n<a href =\"https://gd-pri.jinshujufiles.com/en/ZeyuGk/FnddLSUFyUx5UIoKBv-k0r3erT7w_field_4_1661667703.pdf?token=7NK_Z1IEoKaIY6I9RXzO4b9uQPwuwdvnlGbzHZmF:5NFG78NEkiJ6HZKJqP1du-g4RKc=:eyJTIjoiZ2QtcHJpLmppbnNodWp1ZmlsZXMuY29tL2VuL1pleXVHay9GbmRkTFNVRnlVeDVVSW9LQnYtazByM2VyVDd3X2ZpZWxkXzRfMTY2MTY2NzcwMy5wZGYqIiwiRSI6MTY2MTY3NTE2MX0=&amp;download&amp;attname=序号3_4_1_附件4：2022年广东省人工智能工程应用职业技能竞赛组织工作方案.pdf\">附件4：2022年广东省人工智能工程应用职业技能竞赛组织工作方案.pdf</a>\n\n<a href =\"https://gd-pri.jinshujufiles.com/en/ZeyuGk/Fn4gMgNnpkbDcaaUPrGea0qqgtQh_field_5_1661667706.pdf?token=7NK_Z1IEoKaIY6I9RXzO4b9uQPwuwdvnlGbzHZmF:igTDMMV4NWp_TDZxwMwIrCWSxQU=:eyJTIjoiZ2QtcHJpLmppbnNodWp1ZmlsZXMuY29tL2VuL1pleXVHay9GbjRnTWdObnBrYkRjYWFVUHJHZWEwcXFndFFoX2ZpZWxkXzVfMTY2MTY2NzcwNi5wZGYqIiwiRSI6MTY2MTY3NTE2OH0=&amp;download&amp;attname=序号3_5_1_附件5：2022年广东省人工智能工程应用职业技能竞赛技术工作文件.pdf\">附件5：2022年广东省人工智能工程应用职业技能竞赛技术工作文件.pdf</a>"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1358,
+      "matchId": 491,
+      "processName": "决赛",
+      "startTime": "2022-10-23 09:00:00",
+      "endTime": "2022-10-23 21:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-10-23 09:00:00",
+      "signupDeadline": "2022-09-14 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "人工智能工程应用",
+  "reward": "￥22，000",
+  "signupCount": 4,
+  "startTime": "2022/08/26",
+  "endTime": "2022/10/23",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/9edf7dc7873f46719dcad2ef6cfaa14d4ca3cccd04774524a4d162bafab628ac?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A09Z%2F-1%2F%2F60cb72ea29c2fd70c02836f4a3f6bf0ba03e23c925e240c217c95a2131e6e1cd",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b2d4de906d634024b5bf0a1549a98d3ee46995b382d742df8f2407e0721dc09e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A15Z%2F-1%2F%2Ffec121413d9b5341b4b8b7114e9d21d6871920529eaa84cf925763f3bcf8214c",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 2,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

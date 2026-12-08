@@ -1,0 +1,84 @@
+{
+  "id": 472,
+  "matchName": "“兴智杯”全国人工智能创新应用大赛：深度学习模型可解释性赛",
+  "matchAbs": "深度学习技术大幅提升了计算机视觉、自然语言处理、智能语音等应用任务的感知能力，技术成果已成功应用于多个行业场景。然而，基础核心算法在行业落地中的准确度、鲁棒性、可靠性难以进一步突破，有关应用面临信任危机。因此，加强算法可解释性分析是加快人工智能规模化应用的重要推进路径。本赛事围绕自然语言处理领域的中文相似度计算模型可解释性问题设置赛题。",
+  "statusCode": 1,
+  "createTime": "2022-08-08 16:52:35",
+  "updateTime": "2022-10-19 19:34:40",
+  "matchKey": "",
+  "processId": 1338,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛背景  \n人工智能大规模预训练模型可类比于人工智能领域的算法基础设施，具备直接解决语言理解、语言生成等多类任务问题能力。当前我国AI大模型技术发展处在从研发建设迈向产业化应用的关键过渡阶段，各界正积极推动相关技术加速与符合大模型特性的高价值场景进行更大范围融合，努力实现更深层次的落地应用。  \n \n ## 请大家务必前往大赛官网报名并提交结果文件，最新赛程安排也将通过官网注册手机号/邮箱通知。赛事官网：[http://www.aiinnovation.com.cn/#/trackDetail?id=23](http://www.aiinnovation.com.cn/#/trackDetail?id=23)\n \n# 专题赛激励    \n## 1-专题赛-算力加油包  \n<font color=\"#dd0000\">在此页面[https://aistudio.baidu.com/aistudio/competition/detail/472/0/introduction](https://aistudio.baidu.com/aistudio/competition/detail/473/0/introduction) 完成信息填报（立即报名）后，即可免费领取50点GPU算力（最多可运行100小时），每周一三五发放算力，届时请留意邮件信息。</font>     \n         \n备注：此页面报名及信息填报不等同于在兴智杯大赛官网报名，赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（赛事官网：http://www.aiinnovation.com.cn/#/trackDetail?id=23）       \n \n ## 2-专题赛-奖金                \n深度学习模型可解释性专题赛奖池共计10万元(奖金分配另行[官网通知](http://www.aiinnovation.com.cn/#/trackDetail?id=23))，评选一、二、三等奖并向专题赛优胜团队颁发证书。  \n\n  \n  \n## 3-专题赛-实习及招聘直通车  \n获奖团队成员在参与百度AI技术体系招聘及实习过程中免笔试。  \n  \n## 4-专题赛-其他  \n获奖企业团队可直接获得百度飞桨技术伙伴认证。百度专利事务部提供知识产权防火墙、专利申报辅导等服务。  \n  \n# 大赛总决赛激励  \n1.**证书奖金**：所有赛道共同角逐百万级奖金池(奖金分配另行[官网通知](http://www.aiinnovation.com.cn/#/trackDetail?id=23))、获奖证书，评选一、二、三等奖及优胜奖；在全参赛作品中评选50强高价值应用方案、最佳商业投资价值奖。   \n2.**宣传推广**：为优胜团队及项目提供国家级媒体和科技媒体的宣传报道机会。优秀解决方案、算法模型等大赛成果入选《全国人工智能创新应用大赛优秀项目案例集》。    \n3.**合作对接**：向优秀项目提供与投融资机构、产业园区/孵化器进行深度合作沟通机会，推动投资洽谈。推动项目与行业需求单位对接，促进项目成果转化。择优推荐工业和信息化部、科学技术部及地方部门相关项目、人才评选； 提供检验检测、技术转移、应用推广等服务。    \n4.**政策支持**：结合各地实际情况，为企业/人才落地提供资金、场地、落户等政策支持；对接提供岗位招聘、实习绿色通道。推荐参与工信部人工智能产业创新任务揭榜工作。  \n  \n# 赛题安排   \n\n| 时间 | 日程 | \n| -------- | -------- | \n| 2022/8/4 00:00:00  | 正式启动注册报名   |   \n| 2022/8/4 14:00:00 | 发布比赛训练集数据和A榜测试集数据，开放A榜评测入口   |     \n| 2022/9/26 23:59:59 | 截止比赛报名，关闭A榜评测入口   |    \n| 敬请期待 | 开放下载B榜测试数据集，开启B榜评测入口   |   \n| 敬请期待 | 关闭B榜评测入口   |   \n| 敬请期待 | 接收系统报告和论文  |   \n| 敬请期待 | 审查作品代码及作弊情况，复现成绩  |   \n| 敬请期待 | 根据B榜榜单成绩和系统报告遴选前15名队伍进入决赛答辩评审   |   \n| 敬请期待 | 公布最终排名榜单   |       \n       \n**说明**：最终成绩以B榜为主，B榜包含A榜题目，未提交系统报告的队伍，视为主动放弃比赛获奖资格，主办方将取消对应队伍的获奖资格，但会在最终排名榜单展现全部队伍的成绩排名。  \n  \n# 赛程赛制  \n**（一）专题赛初赛**：8月-9月底，线上遴选。各赛题遴选出十五支优胜团队，入围专题赛决赛。入围名单将于官网公布。  \n\n**（二）专题赛决赛**：10月下旬-11月中旬，在专题赛主办地举办。评选出一、二、三等奖，一、二等奖入围总决赛。  \n\n**（三）大赛总决赛**：11月下旬-12月中旬，在深圳市举办。通过现场答辩，评选出一、二、三等和优胜奖。另，在全参赛作品中评选50强高价值应用方案及十佳商业投资潜力项目。    \n  \n    \n# 参赛须知  \n##  参赛对象  \n 参赛对象为国内外企事业单位开发者团队和个人开发者群体。  \n   \n     \n## 参赛要求  \n1.每个参赛团队人数不限，每个参赛选手同一赛题不得重复参赛。   \n2.参赛报名须保证所提供的信息准确、真实、有效，团队名称不得包含敏感、不文明字样。  \n3.参赛作品必须符合国家相关法律法规和产业政策，不得侵犯他人专利权、著作权、商标权及其他知识产权，并确保提交作品的真实性、准确性、完整性。参赛作品的创意、技术及相关知识产权归参赛团队所有。  \n4.以末次提交的有效作品为准。  \n5.专题赛相关支持单位不得参加本赛题。\n  \n# 赛事支持  \n大赛组委会为参赛团队提供算力支持，如参赛团队有算力需求，可发送邮件至aiac@caict.ac.cn。邮件命名【算力申请】+赛题名称+队伍名称（与大赛官网报名一致）+队长姓名+队长联系方式。   \n      \n请务必在赛事官网：[http://www.aiinnovation.com.cn/#/trackDetail?id=23](http://www.aiinnovation.com.cn/#/trackDetail?id=23) 报名后，再发送邮件申请算力。\n\n   \n# 赛事交流  \n关注官方微信公众号（搜索兴智杯全国人工智能创新应用大赛），及时获取赛事讯息；扫码添加兴智杯大赛官方群小助手，加入大赛交流群（如添加时遇繁忙可稍后再进行添加），并备注姓名+单位+赛道名称；关注活动公众号（搜索人工智能创新应用洞察），直击赛事最前线。  \n<img src=\"https://bj.bcebos.com/ai-studio-match/file/ef50e49fd18447cda442f837e21a3522d6df59503bf74682a6623d91c8e80ec9?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F5efaed3f61a4216126960753ec1ed3e7719af85a8bd3e5d95853884d0fe84375\" width = \"900\"  alt=\"未标题-2.png\" align=center />\n\n# 其他说明\n赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（赛事官网：http://www.aiinnovation.com.cn/#/trackDetail?id=23）\n  "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题任务  \n围绕自然语言处理领域的中文相似度计算模型可解释性问题设置赛题。相似度计算任务旨在判断两条输入文本的相似程度，如输入 “举头望明月的下一句是什么来着？忘了”和“举头望明月下一句”，相似度计算模型需给出二者相似的判断。相似度计算任务常用于搜索、智能客服等场景中。如在智能客服应用中，通过机器自动回答用户问题以降低客服人力成本。具体地，根据历史用户问题和回答构建一个问题-答案库；对于新问题，通过相似度计算模型从问题-答案库中检索相似问题，其答案将作为新问题的答案返回给用户。  \n  \n    \n相似度计算模型可解释评测评估模型预测依赖的证据。赛题具体输入输出内容如下。参赛者提交模型在评测数据上的预测结果和相应的依赖证据，对应“输出”示例中的label和rationale字段。  \n  \n**输入（赛题提供）**   \n{  \nid: 10  #当前输入句对的编号，每对数据的唯一标识  \nsent1: “举头望明月的下一句是什么来着？忘了”  \nsent2: “举头望明月下一句”  \nsent1_token: [‘举’, ‘头’, ‘望’, ‘明’, ‘月’, ‘的’, ‘下’, ‘一’, ‘句’, ‘是’, ‘什’, ‘么’, ‘来’, ‘着’, ‘？’, ‘忘’, ‘了’]  \nsent2_token: [‘举’, ‘头’, ‘望’, ‘明’, ‘月’, ‘下’, ‘一’, ‘句’]  \n}  \n  \n\n**输出（参赛选手提供）**  \n{  \nid: 10 #来自输入  \nlabel: 1 #相似度计算结果，1表示相似，0表示不相似  \nrationale: [[0,1,2,3,4,6,8],[0,1,2,3,4,5,7]] #预测依赖证据，选择sent1和sent2中的重要token构成  \n}  \n      \n**验收指标包括两部分，一是评估模型预测结果，二是评估模型提供的依赖证据，比赛名次根据验收指标来判定。验收指标详见评价标准。**    \n  \n  #   基线项目，一键 fork，快速入手 [https://aistudio.baidu.com/aistudio/projectdetail/4397494](https://aistudio.baidu.com/aistudio/projectdetail/4397494)  \n    \n  \n#     数据集介绍  \n本次比赛提供了中文相似度计算任务的评测数据集，共包含3650个问题对，其中1500对来自公开数据集LCQMC，另2150对是基于前者扰动得到的。    \n本次比赛所用训练数据集为LCQMC训练数据集，其包含238K问题对。  \n\n<font color=\"#dd0000\">备注：本页面信息填报（不等同于大赛官网报名）后，在「数据集介绍」页面（填报完成后可见）获得数据下载链接。</font><br />\n<img src=\"https://ai.bdstatic.com/file/8B35885684614BD78E26022E262389C3\" width = \"900\"  alt=\"未标题-2.png\" align=center />\n# 评价标准  \n本次赛题评判标准包含两部分，一是评测模型预测，二是评测模型可解释性。  \n  \n  \n模型预测评估模型预测结果的准确率，使用正确率（accuracy）作为评估指标，即结果预测正确的数据占全部评测数据的比例。  \n  \n  \n模型可解释性旨在评测模型预测依赖证据的合理性和忠诚性。合理性评估模型预测的证据与人工标注证据的拟合程度，使用Macro-F1作为评估指标（见公式1）。忠诚性评估扰动下证据的一致性，使用Mean Average Precision (MAP)作为评估指标（见公式2）。  \n\n![公式.png](https://bj.bcebos.com/ai-studio-match/file/bac3f0093bcb4f75849dec9f3589ee8fa08b28ce545a4a4085bd686534c5e42a?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9f27e986c86db95e3daf5c501f570bd2b3d0c8a8d506e9c3e3e643589e7f9511)\n\n最终用来评判名次的是预测准确率和可解释性结果的加权平均。\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "#  基线项目，一键 fork，快速入手 [https://aistudio.baidu.com/aistudio/projectdetail/4397494](https://aistudio.baidu.com/aistudio/projectdetail/4397494)  "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交须知\n# <font color=\"#dd0000\">请前往大赛官网，提交参赛作品：[http://www.aiinnovation.com.cn/#/trackDetail?id=23](http://www.aiinnovation.com.cn/#/trackDetail?id=23)</font><br />\n      \n<img src=\"https://ai.bdstatic.com/file/1F92E3564BAA4BB1B09E64D9CF6B3C39\" width = \"1200\"  alt=\"未标题-2.png\" align=center /><br>\n    \n\n# 文件提交  \n选手提交命名为sim_rationale.txt的文件，并将其压缩为zip文件提交，压缩文件名为sim_rationale.txt.zip，文件内部格式为：   \n  \n  \n1.每行为一条输入（含两个句子）的预测输出；  \n2.每行包含4列内容，分别为输入id（必需字段）、相似度预测label（必需字段）、句子1证据（必需字段），句子2证据（必需字段），4个字段以table键隔开。其中，输入id来自输入文件；相似度预测label是模型的预测结果，取值0（不相似）或1（相似）；句子1和句子2的证据是模型提供的证据，为按重要度排序的词id序列，各id按逗号隔开。请注意，证据的词id要跟输入文件中给出的词id对齐。证据评估是基于测试集提供的分词进行的。    \n  \n  \n示例：1\\t0\\t0,1,2,3,4,6,8\\t0,1,2,3,4,5,7    \n  \n  \n**每日提交次数上限为2。**\n\n# 系统报告  \n本次竞赛要求所有获奖团队提交系统报告，没有提交系统报告的团队将被取消获奖资格。系统报告请于B榜结束一周内以“【系统报告】XX团队XX任务系统报告”为标题提交至官方邮箱aiac@caict.ac.cn。    \n  \n  \n系统报告内容建议包括以下几个方面（包括但不限于）：  \n  \n  \n**1、数据方面**   \n\n1）注明是否使用了除官方数据以外的外部数据；  \n  \n  \n2）注明对官网数据的预处理及对当前的后处理方案；    \n  \n  \n**2、模型方面**\n\n1）给出系统框架及算法流程  \n  \n  \n2）给出核心模型的网络结构和实现细节   \n  \n  \n3）给出其他重要相关模型（如预训练模型）的细节；  \n  \n  \n4）模型训练所使用的超参数：训练轮数、embedding size、batch size、hidden size等；  \n  \n  \n**3、实验方面**  \n  \n  \n1）提供实现系统运行的环境和硬件条件；  \n  \n  \n2）消融实验结果；  \n  \n  \n3）系统仍存在的问题和case分析及可能的解决思路（推荐提供）  \n  \n  \n系统报告格式：word或pdf格式，请按着[中文信息学报的论文撰写要求](http://jcip.cipsc.org.cn/journalx_zwxxxb/basicinfo/viewHtmlFile.action?magId=1&id=23)进行撰写。  \n  \n  #  基线项目，一键 fork，快速入手 [https://aistudio.baidu.com/aistudio/projectdetail/4397494](https://aistudio.baidu.com/aistudio/projectdetail/4397494)  \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "自然语言处理",
+  "reward": "¥100,000",
+  "signupCount": 521,
+  "startTime": "2022/08/08",
+  "endTime": "2022/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b9db02d4d85c453ebded7def3dee373721af4590fbb34b8cb7b5166c0f036ca5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A08Z%2F-1%2F%2Fc5d703ba58eae7955ce083a1a690997cf5512525b210447939757f437d0b0ea6",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/4484ddd7c92b42fd8567829b32a7fe7d88ead8f196a04ae1ab7a5f8c07aab46f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A14Z%2F-1%2F%2Fc6d8c5b81ef9cf0036122cc69b22c53bbef10164f277b5cb12fcc62c701c4655",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=304",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 100,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "请勿在此处提交",
+  "btnSubmitText1": "请勿提交",
+  "submitText2": "请勿在此处提交",
+  "btnSubmitText2": "请勿提交",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

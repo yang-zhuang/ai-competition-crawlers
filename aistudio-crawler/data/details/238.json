@@ -1,0 +1,97 @@
+{
+  "id": 238,
+  "matchName": "2022国际自主智能机器人大赛-企业命题赛道一",
+  "matchAbs": "本赛题由百度与焊接机器人公司博清科技联合举办，面向工业的应用，以解决实际问题为出发点，致力于为自主智能机器人开发更智能的焊接机器人算法，推动智能焊接机器人向国际领先技术迈进。",
+  "statusCode": 1,
+  "createTime": "2022-04-14 18:34:00",
+  "updateTime": "2023-05-22 11:25:01",
+  "matchKey": "",
+  "processId": 930,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 大赛官网，点击[此处](http://www.running-robot.net/)查看\n\n# 大赛官网报名，点击[此处](http://icarr.hoohui.cn/SocietyClient/#/login)\n# **企业命题赛**\n### 在自动化焊接中，通常使用主动光源技术（线激光器），在焊接工件的表面形成激光线，激光线在摄像机成像单元中的偏移数据反映了工件表面的形状信息，利用此信息可以完成焊缝的跟踪。\n### 焊缝的跟踪通常要提取两个目标信息：（1）“激光线的提取”和（2）“在被提取激光线上定位感兴趣区域（焊缝区域）”。但在实际工况下，受焊接时弧光飞溅、光照变换的等影响，给这两个目标的完成造成了很大的难度。所以本比赛寻求一种快速、精确的提取激光线与焊缝拐点位置的算法。\n## **奖项设置：**\n\n\n| 奖项| 数量 | 奖金（税前） |\n| -------- | -------- | -------- |\n| 一等奖  | 1    | 官网为准     |\n| 二等奖  | 2    | 官网为准     |\n|三等奖  | 4    | 官网为准     |\n|博清优胜奖  |10  | 官网为准     |\n\n## **赛程赛制：**\n\n\n| 时间                                       | 日程                                | \n| ------------------------------- | -------------------------- | \n| 2022年6月6日   | 正式启动比赛注册报名，发布训练集数据测试集数据并开放评测入口   | \n| 2022年7月30日   | 比赛结束  |\n| 2022年8月28日前（暂定）   | 公示比赛结果  |\n## **参赛选手说明**\n### （1）参赛需要进行【资料完善】，并保证个人信息真实有效，尽量保持大赛官网注册与百度飞桨注册的信息一致，若不同请与大赛助手联系说明\n### （2）欢迎所有在校学生、在职工程师和AI爱好者参赛！\n### （3）报名后请加入交流群，一起学习提高，结识志同道合的同伴。\n## **参赛须知：**\n### （1）选手需要下载数据集进行本地训练或云端训练，然后提交测试集结果，结果文件要求txt格式\n### （2）选手可在百度飞桨多次提交结果，提交最终版本后，请联系大赛助手提交该版本代码和录制的检测结果的视频。\n### （3）最终成绩以排行榜为准。\n### （4）严禁作弊行为，所有参加比赛大比例相似代码一律被判定为作弊！情节严重者取消考试成绩。\n### （5）所有非正常手段的作弊行为，不发放奖金，已发放奖金有权收回\n### （6）排名选手需要提交代码，所有代码必须具有可解释性，没有提供代码者，有权取消比赛成绩。\n### （7）提交的代码时，需附带一份代码说明文件，详细介绍训练流程、模型融合等信息。\n### （8）比赛不允许将测试集标注后加入训练集，因为需要综合考察模型在未可见测试集上的表现，赛后会进行模型泛化性测试，提交结果与提交代码效果严重不符者，取消比赛成绩。\n### （9）报名参赛即视为阅读并同意以上条例。\n## **大赛助手微信**\n### 联系方式： 大赛助手微信号：runningrobot 邮箱：contact@running-robot.net\n![微信图片_20220530124530.jpg](https://bj.bcebos.com/ai-studio-match/file/48e7ac0b996b4379a8afdde746c6c51777f2e92704d846e6a383f78b1ce5dea4?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F7ddda7ebfe11013864fd9842c1aa1b58f4d4068394d08a4239fa1df95e8b6220)\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "\n# **难点**\n## 对焊接过程中激光传感器返回照片或视频进行分析，最终给出坡口位置的两个关键点。需要模型能够对抗包括飞溅、焊渣遮蔽、不规则焊缝等干扰。\n# **激光传感器结构**\n![22.png](https://bj.bcebos.com/ai-studio-match/file/e9d314f002f84b38b83939d01a5b9cccee486c35373746ef97708e7e5b3637e4?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F5009da528016b06d3d4972416418034b8c16102cebfc1779f2cf67df3574f010)\n# **激光传感器原图像**\n![图片1.png](https://bj.bcebos.com/ai-studio-match/file/2848ba9f006b4fc9b9b24c6983d0c40ddc4152fd45e9489c972cbb76ebbe45fb?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fc193c666bce289e9e2808f5a77e691f915c2e96f2e829de314ed99320669ff45)\n# **评价标准（新）**\n## 新的评测标准难度略微增加，新增两个底部特征点的检测，且增加了y轴的精度权重。对您提交结果的评价方式是：对焊缝坡口的四个预测点相对于标签的偏移程度进行定量的打分，共有三个分数（总分，x轴预测得分，y轴预测得分）（1）x轴方向预测的数值相对于Label平均每偏移2个像素点，扣1分，满分100最低0分；（2）y轴方向的预测值相对于Label平均每偏移2个像素点扣1分，满分100最低0分；（3）总分为上述x轴预测得分及y轴预测得分的平均分，最后排行榜结果会按照总分进行排序\n# **评价标准**\n## 对您提交结果的评价方式是：对焊缝坡口的两个预测点相对于标签的偏移程度进行定量的打分，共有三个分数（总分，x轴预测得分，y轴预测得分）（1）x轴方向预测的数值相对于Label平均每偏移2个像素点，扣1分，满分100最低0分；（2）y轴方向的预测值相对于Label平均每偏移4个像素点扣1分，满分100最低0分；（3）总分为上述x轴预测得分及y轴预测得分的平均分，最后排行榜结果会按照总分进行排序\n![预测.png](https://bj.bcebos.com/ai-studio-match/file/f412443875f54c3a8598f09ccf84d5ff2c4f7d46aa584d6cb9dc051410e536dc?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F04a9cd1e47e4ffed624dfebba2b69077578ee630ef8ec24b1313cde701b1b71f)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "## 飞桨版比赛基线：[https://aistudio.baidu.com/aistudio/projectdetail/4170745](https://aistudio.baidu.com/aistudio/projectdetail/4170745)\n\n## 链接：https://pan.baidu.com/s/1dLbb9NlrBL_858wb2YMtNA \n## 提取码：bqkj\n焊缝跟踪视频：\n![9.png](https://bj.bcebos.com/ai-studio-match/file/7abd50f2646049bfb1082e4bbcbda39face9c7252bc2431ab516bb9afb0170d3?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Feba459ab57e34920e3d8bc02be019de9ee420859f0bd3482753cdb3c3c995215)\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交结果说明（新）：\n## 1.测试集的结果需保存为txt格式，文件命名为test-1.txt，然后直接进行压缩，最终的提交结果必须是test-1.zip(格式与之前一样)\n## 2.下面对提交的结果文件test-1.txt的格式进行约定:其一是测试集图片信息，在文本的第0列，一共475张图片；其二是坡口位置信息，在文本的第1-8列，数据类型为整形，存储顺序x1，y1，x2，y2，x3，y3, x4, y4。文本中，行间使用分行符/n分隔，数字和数字之间以‘’空格符‘’分隔。新增底部特征点两个（现在一共需要输出四个特征点），顺序为从左到右）\n![企业微信截图_16605336984681.png](https://bj.bcebos.com/ai-studio-match/file/080cf81e954f4319834dc80eb70930c6c4a6b7c169bd48fe838c9957de832158?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9055d8b7bc03984c9b5be021d56d9ac744fdac65ab29bdb22d3cb64fffe20f59)\n# 提交结果说明（旧）：\n## 1.测试集的结果需保存为txt格式，文件命名为test-1.txt，然后直接进行压缩，最终的提交结果必须是test-1.zip\n## 2.下面对提交的结果文件test-1.txt的格式进行约定:其一是测试集图片信息，在文本的第0列，一共99张图片；其二是坡口位置信息，在文本的第1-4列，数据类型为整形，存储顺序x1，y1，x2，y2。标注文本中，行间使用分行符/n分隔，数字和数字之间以‘’空格符‘’分隔。**我们在页末提供了列表转txt格式的代码示例**。标注文本示例如下(仅作为txt文档的提交格式参考)：\n![1.png](https://bj.bcebos.com/ai-studio-match/file/b98eb4e34ea34acfb6166c613d9fcee2e1a7143d6d8a402f9dcda93a054fd9e0?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F8fdae17054082733ee76a46aa59cf68c75b0ad926a918cd7cb6da0040895ad8b)\n## 将列表格式的结果保存为txt格式示例（python）##\n![2.png](https://bj.bcebos.com/ai-studio-match/file/d10e3bd3d61d49d1a34f244316c89eb635fc70cec15f48dcbf95d980228833b8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fd85671b09d46c3fc5fc4db9384f12a8116a399f155c74c1b30dc2b693206f9e7)\n            file2.write(' ')                          # 相当于Tab一下，换一个单元格\n        file2.write('\\n')                              # 换行\n    file2.close()\nSave_list(A,'new_results')\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 930,
+      "matchId": 238,
+      "processName": "比赛榜单",
+      "startTime": "2023-06-03 00:00:00",
+      "endTime": "2023-08-01 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-01 10:10:00",
+      "signupDeadline": "2022-08-31 23:59:59",
+      "columns": "{\"en\":[\"x_score\",\"score\",\"y_score\"],\"zh\":[\"x_score\",\"score\",\"y_score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "机器人智能算法",
+  "reward": "$1,000",
+  "signupCount": 147,
+  "startTime": "2022/04/14",
+  "endTime": "2022/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/eda1ca95e1064d67b3cc7fec6505aae0bbec89994b04494995430706aee99005?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A53Z%2F-1%2F%2F544ab5342151c81162e41d91bc955e9f46cc1a268555470102a6a2029b56da2b",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/4df187e9324a4e2d91f5428f9aba1313a64c8fa46d5f40d4a758ff9d68c43fb1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A03Z%2F-1%2F%2Ff4b78d28af5b04f87404d05b2b26dbd3e255dd4c7acf1a771a3d72bbf40901a6",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 15,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

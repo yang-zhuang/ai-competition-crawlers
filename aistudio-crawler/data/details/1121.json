@@ -1,0 +1,92 @@
+{
+  "id": 1121,
+  "matchName": "“飞桨杯”重庆市第二届人工智能创新大赛-A赛道：Agent社会行为模拟赛道",
+  "matchAbs": "本赛事由百度公司、重庆电子学会和中国通信学会人工智能技术与应用委员会联合主办，重庆邮电大学承办。包含三大独立赛道：A-Agent社会行为模拟赛道，B-网页生成Prompt指令设计赛道和C-无人驾驶赛道。",
+  "statusCode": 1,
+  "createTime": "2023-12-21 11:41:42",
+  "updateTime": "2024-05-05 21:16:51",
+  "matchKey": "",
+  "processId": 3669,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### **【最近消息】**\n1月1日更新：Agent社会模拟培训群\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/ff8edb2be23b4add9f3cf092c2e373a8c13d1811b2e54d4f897bce10fec6aabb?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-01-02T09%3A25%3A04Z%2F-1%2F%2F83026d5150df97db7263c995337e902d20407788261ff96070df1daef00c54b3\" alt=\"图\" width=\"200\" height=\"200\">  \n\n# **比赛介绍**  \n“飞桨杯”第二届人工智能创新大赛是由百度飞桨、重庆电子学会和中国通信学会人工智能技术与应用委员会联合主办，重庆邮电大学承办，由北京赛曙科技有限公司作为支持单位。本赛事自2022年起，每年将持续开展，大赛希望将来自产业一线的技术课题与前沿趋势，融入到高校师生的教学和学习中去，以赛促教、以赛促学，助力中国大学生科技实践能力的提升。\n\n\n# **赛道简介**\n## **A赛道：Agent社会行为模拟赛道**\n在AGI（Artificial General Intelligence，意为人工通用智能）的研究过程中，理解和模拟真实世界中的社会行为与价值观对于设计高效、可控、可靠和可用的多智能体系统至关重要。通过在虚拟场景中模拟群体Agent的社会行为，研究不同Agent在典型人类群体任务（如举办晚会、办公、创办餐饮品牌等复杂的人类合作型活动）中的协作关系与项目运作逻辑，有利于培养选手理解、设计和开发具有深度应用的Agent智能体，进一步繁荣我国的大模型应用生态。\n在本次比赛中，我们要求选手为虚拟场景下的Agent社会行为模拟提供一个具体和可视的解决方案。参赛团队应选择合理的任务并利用Unity等工具搭建虚拟场景，团队须基于文心Ernie Bot SDK进行Agent的开发，以具备分析、理解、决策和交流等能力，展示Agent在任务执行中的过程和结果，并设计合理的交互方式供用户操纵场景、查看任务、追踪进度和进行数据统计。\n\n## **B赛道：网页生成prompt指令设计赛道**\n在产品设计与开发的初始阶段，产品经理、程序员和设计师，往往要通过UI原型图或原型demo，来快速展示产品思路。\n在本次比赛中，我们要求选手面向网站原型设计领域，开展“文生代码”的大模型Prompt训练，通过对文本语言的塑造，精确控制网站原型的布局、样式和内容等可视生成。选手可以在大模型生成结果的基础上，进行二次编辑和调试，最终的网站原型代码中，人工撰写部分不超过20%。Prompt方案验证地址：[http://101.43.179.20:8081/](http://101.43.179.20:8081/)\n赛道细节要求见“赛题说明”板块。\n\n## **C赛道：无人驾驶赛道**\n无人驾驶是改变人们出行面貌乃至生活方式的又一变革技术，无人驾驶汽车的关键技术包括环境感知、导航定位、路径规划、决策控制等。摄像头作为无人驾驶过程中不可或缺的传感器之一，为无人驾驶系统提供重要的图像信息。通过这些图像信息，无人驾驶系统可以获取到车辆平台视野中所出现的各种道路信息。\n在本次比赛中，我们要求选手们基于PaddlePaddle训练AI模型并部署到Edgeboard计算卡上，最终结合其他相关技术，在指定地图上完成AI任务，同时控制车辆在赛道内完成竞速。\n\n# **赛事日程**\n### 开始时间——12月18日\n### 结束时间——3月31日\n各赛道具体时间安排有所不同，请关注对应赛道的通知群。\n\n\n# **参赛对象**\na)\t2024年暑期之前在校具有正式学籍的全日制研究生、本科、专科学生均可参加比赛。每支参赛队最多有5名学生组成，本校带队老师1-3名。\n\n\n# **官方交流群**\n### A赛道：Agent社会行为模拟赛道赛道交流群（179239907）\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/c83ff09a0c7f4d90b23ec976558231ff4a5c03d657e940c981d68ff07161ef3e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-12-20T03%3A23%3A10Z%2F-1%2F%2Fa990c02b2d7bfe20152babcd5c4df6fea1292b72b6ae39550d23928e53cd9026\" alt=\"图\" width=\"200\" height=\"200\">  \n\n\n### B赛道：网页生成Prompt指令设计赛道交流群（906128518）\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/1248bb9b2f0544fdbbf8de35c5662ae6154c2609280946688e0fb9b64371d3ef?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-12-20T03%3A22%3A54Z%2F-1%2F%2F7c39149662657217e15b5472be6b191b9f96cc40f47a505f7d7cfac71c140317\" alt=\"图\" width=\"200\" height=\"200\">  \n\n\n### C赛道：无人驾驶赛道交流群（146121606）\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/49e629eb2ec34d7c888c096ca9f135a301cd91d4849c4162a8384a28cf22a10b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-16T11%3A18%3A03Z%2F-1%2F%2F251cc158aa19803acfd513d43aaab64bc665fa67d9c7b060f738073495551f1f\" alt=\"图\" width=\"200\" height=\"200\">  \n\n\n\n# **奖项设置**\n## 每个赛道均设立一二三等奖。\n* 一等奖：实际参赛队伍的10%，每组颁发学会盖章荣誉证书及奖品；\n* 二等奖：实际参赛队伍的25%，每组颁发学会盖章荣誉证书及奖品；\n* 三等奖：实际参赛队伍的35%，每组颁发学会盖章荣誉证书及奖品； \n\n最终奖项名额的计算按照四舍五入的原则进行。\n\n## 参赛报名   \n组队报名方法：队长确认报名参赛后，点击【复制链接邀请队员】，并将内容发送给 1名 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 1名 队员加入战队。\n\n\n\n# **赛事声明**\n（一）比赛过程中提供的所有个人（团队）信息只用于赛事评选、颁奖、签约，主办方将对其中所有涉及个人隐私的内容予以保密。\n（二）赛事方有权对所有参赛作品进行媒体上的宣传、出版发行、展示等非商业活动。\n（三）参赛选手（团队）不得在比赛期间将作品转让或出售给任何第三方。\n（四）出现以下情况将取消参赛选手（团队）参赛资格：\n1. \t提交个人（团队）信息不完整；\n2. \t未能按照要求提供完整的内容；\n3. \t违背相关法律、法规、本次赛事规则条款；\n4. \t作品侵犯他人知识产权。\n（五）赛事方保留对大赛条款的最终解释权。\n\n         \n# **反作弊声明** \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "Agent赛道",
+      "tabKey": "task-definition",
+      "md": "# **任务介绍**\n\n在AGI（Artificial General Intelligence，意为人工通用智能）的研究过程中，理解和模拟真实世界中的社会行为与价值观对于设计高效、可控、可靠和可用的多智能体系统至关重要。通过在虚拟场景中模拟群体Agent的社会行为，研究不同Agent在典型人类群体任务（如举办晚会、办公、创办餐饮品牌等复杂的人类合作型活动）中的协作关系与项目运作逻辑，有利于培养选手理解、设计和开发具有深度应用的Agent智能体，进一步繁荣我国的大模型应用生态。\n\n在本次比赛中，我们要求选手为虚拟场景下的Agent社会行为模拟提供一个具体和可视的解决方案。参赛团队应选择合理的任务并利用Unity等工具搭建虚拟场景，团队须基于文心Ernie Bot SDK进行Agent的开发，以具备分析、理解、决策和交流等能力，展示Agent在任务执行中的过程和结果，并设计合理的交互方式供用户操纵场景、查看任务、追踪进度和进行数据统计。\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/35781ea201e94e2ba7d6e749f0414586824597d1e0c64e1984dc4bb085e7d738?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-12-21T03%3A55%3A51Z%2F-1%2F%2F4e63a316e3c723db5b06b75083cfae112f78cc65e87065ffb6fd43bacc71a5b5\" alt=\"图\" width=\"90%\">  \n\n图：描绘了一个由智能体组成的设想社会的场景,人类也可以参与其中。上图描绘了社会中的一些具体场景。在厨房里,一个代理正在点餐,而另一个代理负责计划和解决烹饪任务。在音乐会上,三个代理正在协作表演乐队。在户外,两个代理正在讨论制作灯笼,通过选择和使用工具来计划所需的材料和财务。用户可以参与这些社交活动的任何阶段。论文链接：https://arxiv.org/pdf/2309.07864.pdf\n\n# **赛题任务拆建**\n\n**1、选题范围确定：** 参赛团队需要选择一个或一类典型的人类群体任务，例如举办大型晚会、创办餐饮品牌或完成工程任务。这个任务将成为虚拟场景的核心，围绕这一任务展开Agent的社会行为模拟。\n\n**2、虚拟场景搭建：** 在虚拟世界中，团队需要使用Unity等工具，设计和创建与选定任务相关的虚拟场景。这包括场地布局、建筑物、设备等元素，以模拟该场景下真实世界中的环境。\n\n**3、协作关系建模：** 研究不同Agent之间在该特定选题场景中的协作关系和交互过程，包括沟通、合作、冲突解决等方面，并将Agent在任务执行过程中的相互作用和协同行为进行记录和模式化。\n\n**4、Agent开发：** 团队须使用文心Ernie Bot SDK进行Agent的开发。Agent需要具备分析、理解、决策和交流等能力，并在虚拟场景中参与任务实现的全过程。\n\n**5、可视化展示：** 虚拟平台应该能展示不同Agent的活动过程和结果，并能使任务发起者和观察者等相关用户，了解虚拟场景的状态、Agent的行为/心理和整体任务的完成情况。\n\n**6、交互方式设计：** 虚拟平台需要提供合理的交互方式，使用户（任务发起者）能够设计任务、搭建虚拟场景、追踪任务进度、检索信息和进行数据统计。\n\n**7、任务监管：** 参赛团队需要考虑如何实现对Agent行为的监管，确保模拟的社会行为符合社会主流价值观。\n\n      \n\n# **评价方式**\n\n本次作品采用评委打分方式，评分依据如下：\n\n* 任务完成度：根据Agent在虚拟世界中的任务完成情况来评估其社会行为模拟的有效性。\n* 可视化效果：根据可视化的清晰度和直观性来评估其展示效果。\n* 交互方式设计：根据虚拟平台的交互方式是否方便、易用以及是否能提供全面的任务管理和数据统计功能来评估。\n* 技术创新性：根据参赛团队是否尝试新的方法或技术来提高模拟的准确性和效率来评估。\n* 文档和演示质量：根据提供的文档和演示视频的清晰度和完整性来评估。\n\n\n# **提交规范**\n\n提交内容包括：项目说明书Word、项目路演展示PPT、演示视频和可执行文件（可选），总共不超过500M。\n提交入口见“提交结果”Tap。\n\n\n# **赛段设计**\n\n| 赛段| 时间 | 晋级比例 |\n| -------- | -------- | -------- |\n| 初赛  |  3月11日晚24截至  | 60%     |\n| 决赛  |  3月31日截至  |  /    |\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## **提交规范**\n\n提交内容包括：项目说明书Word、项目路演展示PPT、演示视频和可执行文件（可选），总共不超过500M。 提交入口见“提交结果”Tap。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3669,
+      "matchId": 1121,
+      "processName": "复赛",
+      "startTime": "2024-05-05 10:59:23",
+      "endTime": "2024-07-06 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-05-05 10:59:23",
+      "signupDeadline": "2024-03-11 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "三大赛项",
+  "reward": "学会盖章+奖金+奖品",
+  "signupCount": 295,
+  "startTime": "2023/12/21",
+  "endTime": "2024/05/05",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/1ceea086741d4d5f9e3347271e300a934c09643daff043d88f4e4c44da1b39b4?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A54Z%2F-1%2F%2Fb1a9c14aa09b1fa843db3306785a1c1143a66e508c9191924ef0495490d352d6",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/562bf816a460414e860a54f42c66d1843ebffa9dc41840308f7bf38e15d409b9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A54Z%2F-1%2F%2F4fd5d9719bc22e9c87b8f6be985f1c4e7f83dfeedcf3aa862f9b6e29d42fce2c",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

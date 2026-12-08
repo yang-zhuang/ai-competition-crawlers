@@ -1,0 +1,216 @@
+{
+  "id": 362,
+  "title": "算法组：卫星云图+地面观测云图预测辐照量",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-30/5711761b7892f6c111a282525bf782f-599028.jpg",
+  "rewardType": 1,
+  "reward": "70000",
+  "cmptDescription": "#### 大赛背景\n\n第二届智慧气象服务创新大赛——2019“神气”大数据算法与应用赛是由中国气象局指导、中国气象服务协会主办、中国天气网承办的气象领域高规格赛事。通过气象大数据与行业数据的融合，激发高校、科研院所、社会各行业等对气象数据应用的想象力和创新力，促进产学研一体化发展，推动气象数据共享、开放和科研成果的转化与应用，打造气象服务创新平台，推动气象大数据价值链的形成和产业生态发展，提升气象部门的社会影响力，助力气象服务现代化发展。\n\n#### 大赛主题\n\n科技创新、气象惠民\n\n#### 赛程赛制\n\n本次大赛采取初赛、决赛“二级赛制”，初赛线上平台赛、决赛现场实践赛“双形式”并行。赛程如下：\n\n<center>\n\n<ul class=\"timeline\">\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/30\t大赛启动，发布赛题，开放报名</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/08/30-2019/10/30\t大赛初赛，可持续报名，下载数据并持续参与评测</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/10/31-2019/11/11\t截止报名，决赛入围资格审核</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2019/11/中下旬\t大赛决赛，答辩评审</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\n</ul>\n\n</center>\n\n#### 赛题任务\n\n赛题名称：算法组：卫星云图+地面观测云图预测辐照量\n\n赛题任务：光伏发电行业对每一天的辐照量数据的要求较高，目前除本地建设辐照量观测设备这一方法外还没有特别好的预测辐照量的算法。辐照数据与天空云量的关联很大，通过大赛官方提供的某一点卫星云图数据，利用图片算法识别通过卫星云图来预测该点当天的辐照量数据。\n\n## 大赛奖项\n\n1、奖金池\n\n奖金池14万元，奖金分配如下：\n\n|奖项|数量|奖金|\n|:-----:|:-----:|:-----:|\n|算法组一等奖|1支团队（共1道赛题）|每支团队3万元|\n|算法组二等奖|1支团队（共1道赛题）|每支团队2万元|\n|算法组三等奖|2支团队（共1道赛题）|每支团队1万元|\n|应用组一等奖|1支团队（共1道赛题）|每支团队3万元|\n|应用组二等奖|1支团队（共1道赛题）|每支团队2万元|\n|应用组三等奖|2支团队（共1道赛题）|每支团队1万元|\n\n* 奖金扣税后发放\n\n2、获奖证书\n\n大赛各单项奖分别获得由中国气象局签发的获奖证书。\n\n## 参赛规则\n\n大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可组队报名参加，参与大赛组织工作有关单位不可参赛,具体规则如下：\n\n（1）比赛以团队形式在DF平台（www.datafountain.cn）报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过实名认证；\n（2）参赛团队必须有一个合适的“团队名称”，最好有一位指导老师做赛题相关辅导；\n（3）参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案；\n（4）参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但入围决赛之后，不允许再变更成员；\n（5）所有团队成员成功报名并组建队伍后方可提交作品，每日可提交3次，比赛过程中可持续提交及评测，但以比赛截止日作品作为评审依据；\n（6）鼓励参赛团队扩大数据源，可使用外部数据，但须说明获取方式，保证数据版权使用合规。如有特殊数据需求，参赛团队可向组委会提出申请\n（7）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n（8）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n\n【关于大赛B榜规则说明】 \n\n- A榜评测（每日可提交3次，实时评测）将于10月28日24:00结束，并随A榜结束同时截止报名与组队；\n- 初赛A榜评测结束后，将进行初赛B榜评测（A榜的提交格式内已包含B榜待评测部分）。B榜评测期间，根据各团队A榜最高分那次提交，平台将于10月29日自动测算1次B榜成绩（称B榜“自动评测”，可在排行榜查看此成绩，当日不可主动提交），并于10月30日开放一天B榜主动提交（称B榜“主动评测”，参赛者可提交3次，但仅测算最后1次，并于当日24:00左右定时公布此成绩）； \n- 决赛入围资格以B榜最终成绩为准，B榜“自动评测”亦视为有效成绩，若“主动评测”分数较高，则在排行榜自动覆盖已产生的“自动评测”分数；\n- 鼓励大家公平竞技，有疑似违规团队欢迎向contact@datafountain.cn举报。\n\n## 知识产权\n\n获奖作品包含但不限于算法、模型、方案等，知识产权归参赛选手、中国气象局、DF竞赛平台共同拥有，作品优先在中国气象局进行成果转化推广和应用。\n\n#### 参赛交流\n\n- 大赛QQ交流群：908590932（持续答疑沟通）\n\n- 官方公众号：一碗数据汤（持续发布赛事相关信息）\n\n\n<div align=center><img src=\"https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-126816.jpg\" width=\"200\"/></div>\n\n#### 组织单位\n\n指导单位：中国气象局\n\n主办单位：中国气象服务协会\n\n承办单位：中国天气网\n\n协办单位：腾讯车联、慧图科技\n",
+  "cmptDataDescription": "#### 数据格式\n\n云图-20190731-20190813.tar.gz、云图-20190714-20190730.tar.gz 文件为卫星扫描2019年7月14日到2019年8月13日一整月的卫星云图。\n\nTrain_Data.csv为光辐射的训练文件，文件中的（.csv）（UTF-8编码）一行对应于一条采集记录，以“，”分割不同的识别字段，具体描述具体格式如下：\n\n| 字段信息              | 类型   | 描述               |\n| --------------------- | ------ | ------------------ |\n| ID列                  | int    | ID编号             |\n| 站名列                | string | 光照辐射的采集地点 |\n| 时间列                | string | 光照的采集的时间点 |\n| 总辐射辐照度(W·m-2)列 | string | 光辐射的强度       |\n\n\nTest_Data.csv为待预测的文件，文件中的（.csv）（UTF-8编码）一行对应于一条采集记录，以“，”分割不同的识别字段，具体描述具体格式如下：\n\n| 字段信息              | 类型   | 描述               |\n| --------------------- | ------ | ------------------ |\n| ID列                  | int    | ID编号             |\n| 站名列                | string | 光照辐射的采集地点 |\n| 时间列                | string | 光照的采集的时间点 |\n\n提交文件格式可以参考Submit_Example.csv文件。文件中的（.csv）（ UTF-8编码）一行对应于一条采集记录，以“，”分割不同的识别字段，具体描述具体格式如下：\n| 字段信息              | 类型   | 描述               |\n| --------------------- | ------ | ------------------ |\n| ID列                  | int    | ID编号             |\n| Y列                | string | 光照辐射强度的预测值 |\n\n#### 评测方法\n\n本次竞赛初赛评价指标使用MAE系数。\n平均绝对差值是用来衡量模型预测结果对标准结果的接近程度一种衡量方法。计算方法如下：\n\n\n\n$$\nMAE=\\frac{1}{n}\\sum_{i=1}^n |{pred}_i-y_i| \\quad\n$$\n\n其中 $pred_i$ 为预测样本，$y_i$为真实样本。MAE的值越小，说明预测数据与真实数据越接近。\n最终结果为:\n$$\nScore = \\frac{1}{1+MAE}\n$$\n\n最终结果越接近1分数越高.\n\n\n\n#### 作品要求\n1. 提交文件的格式为UTF-8编码的CSV文件；\n\n2. 所有图片预测的结果保存在csv格式文件中，缺失行会导致评测失败；\n\n3. 文件内容要求严格按照列的排布格式，提交文件无csv头部信息，直接是识别的结果内容；\n\n   >  具体可以参考训练数据。",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；",
+  "typeId": 1,
+  "cmptAgreement": "（1）参赛团队必须有一个合适的“团队名称”，最好有一位指导老师做赛题相关辅导；\n（2）参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案；\n（3）参赛团队报名之后，若有人员变动，可在报名平台自行调整，入围决赛后，成员不允许变更；\n（4）所有团队成员成功报名并组建队伍后方可提交作品或答题，大赛期间可以不限次数提交，但以最终成绩作为决赛晋级审核依据；\n（5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩；\n（6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；",
+  "startTime": "2019-08-29T16:00:00.000Z",
+  "endTime": "2019-11-12T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 123,
+  "teams": 565,
+  "users": 658,
+  "submits": 1736,
+  "race": {
+    "id": 123,
+    "title": "第二届智慧气象服务创新大赛——2019“神气”大数据算法与应用赛",
+    "reward": " ",
+    "endTime": "2019-11-12T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1461,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-10-30T23:59:59+08:00",
+        "startTime": "2019-08-30T00:00:00+08:00",
+        "scheduleId": 1461,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-10-27T23:59:59+08:00",
+        "listBEndTime": "2019-10-30T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-08-30T00:00:00+08:00",
+        "listBStartTime": "2019-10-28T00:00:00+08:00",
+        "maxErrorSubmitCount": 20
+      },
+      {
+        "id": 1462,
+        "sort": 1,
+        "title": "决赛",
+        "endTime": "2019-11-12T23:59:59+08:00",
+        "startTime": "2019-11-12T00:00:00+08:00",
+        "scheduleId": 1462,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-11-12T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-11-12T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-08-30/banner%E5%9B%BE-842991.png",
+    "organizers": [
+      {
+        "id": 118,
+        "name": "中国气象服务协会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 119,
+        "name": "中国天气网",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2019-08-30T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 19,
+      "code": "a0301",
+      "nameCn": "图像分类",
+      "nameEn": "image classification"
+    }
+  ],
+  "industries": [
+    {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 118,
+      "from": "race",
+      "name": "中国气象服务协会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 119,
+      "from": "race",
+      "name": "中国天气网",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1464,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2019-10-30T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-08-30T00:00:00+08:00",
+      "scheduleId": 1464,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-10-28T23:59:59+08:00",
+      "listBEndTime": "2019-10-30T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-08-30T00:00:00+08:00",
+      "listBStartTime": "2019-10-30T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 20
+    },
+    {
+      "id": 1465,
+      "sort": 1,
+      "title": "决赛",
+      "endTime": "2019-11-12T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-11-12T00:00:00+08:00",
+      "scheduleId": 1465,
+      "isShowRank": 0,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-11-12T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-11-12T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 20
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 105403,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/f540147c-e3b0-4bc0-9cdf-4488791089bf.jpg",
+      "cmptId": 362,
+      "userId": 7642484
+    },
+    {
+      "id": 105891,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/7yaTnE1qPP8oW2M1p0kqkdlSEJUYHxgPqERpd5eT.jpeg",
+      "cmptId": 362,
+      "userId": 7584066
+    },
+    {
+      "id": 106705,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 362,
+      "userId": 7585648
+    },
+    {
+      "id": 109081,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/e788ee0b-ae90-47bf-bfad-50232cd87bd0.jpg",
+      "cmptId": 362,
+      "userId": 7637035
+    },
+    {
+      "id": 125973,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/MMrpxGoZRqCXuf0N6LO39RnIXiDKadwuRDl2H8uu.jpeg",
+      "cmptId": 362,
+      "userId": 7602807
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

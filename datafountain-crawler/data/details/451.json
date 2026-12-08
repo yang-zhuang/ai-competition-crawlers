@@ -1,0 +1,187 @@
+{
+  "id": 451,
+  "title": "风电机组异常数据识别与清洗 ",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-09-18/%E8%B5%9B%E9%A2%98%E5%9B%BE%E6%96%B0-522141.jpg",
+  "rewardType": 1,
+  "reward": "90000",
+  "cmptDescription": "\n## 大赛介绍\n\n  &emsp;&emsp;从信息化到数字化，到构建智能经济，世界的变化超乎想像。共建数字中国，智慧生态，已成为联动世界的新使命。为贯彻落实中央提出的创新工作要求，助力数字化转型，2020年“绿动未来”国家电投能源数字化创新应用大赛再次扬帆起航。\n\n  &emsp;&emsp;本次大赛致力于打造“国家电投大数据云边协同生态合作社区”，融合社会各界技术成果、资金等资源，依托国家电投产业优势和云边协同工业大数据平台，联动政府、金融机构和大中小微企业，降低数字化转型技术门槛，为创新应用价值实现提供孵化、生长、繁荣的生态环境。\n\n &emsp;&emsp;更多赛事详情请跳转：&emsp;<a href=\"http://bigdata2020.s3-website.cn-northwest-1.amazonaws.com.cn/\" style=\"text-decoration: none;\" target=\"_blank\"><button type=\"button\" class=\"el-button el-button--primary\">大赛官网</button></a>\n\n\n## 主题方向\n  大赛以能源“数字新基建”为契机，主题聚焦五大领域：\n- 大数据与人工智能\n- 5G\n- 工业互联网与物联网\n- 区块链\n- 民生及生态环境建设\n\n## 赛题名称\n风电机组异常数据识别与清洗  \n\n## 赛题背景\n风能是一种环境友好且经济实用的可再生能源。中国是世界排名第一的风力发电国家、新装风力发电设备装机容量最大的国家，并且保持快速增长。由于风力发电正处于飞速发展阶段，风电场数量和规模不断扩大，然而受地理条件和环境因素限制，风电场多位于偏僻遥远的平原、山区或海上，因此为风电公司引入SCADA系统（数据采集与监视控制系统）对风电场群的日常运行进行集中监控、调度和管理，但风电机组受设备、环境、运行状态等因素影响，SCADA系统实时采集的风机运行数据会存在有大量异常值和缺失值，这些“脏数据”的存在严重影响后续的风电机组状态分析、故障诊断等功能。因此，识别并排除风电机组的异常数据具有重要的探究意义。\n\n## 赛题任务\n依据提供的8台风力电机1年的10min间隔SCADA运行数据，包括时间戳信息、风速信息和功率信息等，利用机器学习相关技术，建立鲁棒的风电机组异常数据检测模型，用于识别并剔除潜在的异常数据，提高数据质量。\n此任务未给出异常数据标签，视为聚类任务，为引导选手向赛题需求对接，现简单阐述异常数据定义。异常数据是由风机运行过程与设计运行工况出现较大偏离时产生，如风速仪测风异常导致采集的功率散点明显偏离设计风功率。\n\n\n## 组织架构\n\n指导单位：国家电力投资集团有限公司\n主办部门：国家电力投资集团有限公司科技与创新部\n承办部门：国家电投大数据中心、国家电投科技创新支持中心\n协办部门：国家电投风电产业创新中心、国家电投光伏产业创新中心\n联办单位：未来科学城管委会\n合作单位：北京银行、中国信息通信研究院、北京未来科学城产业发展有限公司\n赞助单位：腾讯云、东华软件、东华博泰、浪潮集团、用友、明阳智能 、青云QingCloud\n\n## 赛程信息\n\n<center>\n\n<ul class=\"timeline\">\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/08/28\t大赛启动仪式</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/08/28-2020/10/16\tA榜期间，参赛报名并网上提交资料,提交优化</p> \n\t\t\t</div>\n\t        </div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/10/16\t截止报名及组队</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/10/18-2020/10/18\tB榜期间，根据新的B榜分数优化，以最后一次提交成绩为准</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/10/19-2020/11/13\t评审、公示、上线平台</p> \n\t\t\t</div>\n\t\t</div>\n\t</li>\n\t<li class=\"timeline-item\">\n\t\t<div class=\"timeline-item__tail\"></div>\n\t\t<div class=\"timeline-item__node timeline-item__node--large\"></div>\n\t\t<div class=\"timeline-item__wrapper\">\n\t\t\t<div class=\"timeline-item__content\">\n\t\t\t\t<p>2020/11/24\t总决赛颁奖、供需对接</p> \n\n</ul>\n\n</center>\n\n\n\n## 参赛奖励\n\n**2个题目分别设奖：**\n\n|奖项|数量|奖金|\n|:-----:|:-----:|:-----:|\n|新能源数据治理类一等奖|1支团队|每支团队奖金30000元及证书|\n|新能源数据治理类二等奖|2支团队|每支团队奖金20000元及证书|\n|新能源数据治理类三等奖|2支团队|每支团队奖金10000元及证书|\n\n\n## 激励机制\n\n参赛获奖团队除赛事奖金外，还将加入社区，额外享受5项权益：\n- 广阔的产业市场前景\n- 能源产业脱敏数据\n- 优惠利率银行贷款\n- 按约定获取服务费用\n- 联合申报国家或地方级能源“数字新基建”项目\n\n集团内部各单位报名参赛，可优先享受3项权益：\n- 创新应用优先免费试用 \n- 新应用知识产权共享\n- 享用社区资源\n\n#### 大赛规则\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网http://bigdata.spic.com.cn/报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛道每人仅能参加一支团队（1-5人），可同时选择多道赛道进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数*3；\n- 作品提交：参赛者每日最多在竞赛平台提交3次作品，客观评审由测评系统将自动评测得分，主观评审由专家组定时统一评审。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；\n- 赛段晋级：初赛阶段每赛道经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，组委会不负责对比赛作品进行更改和调整；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n- 竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。\n- 作品产权：参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛相关组织单位享有优先合作权利；\n- 特别回避：大赛相关单位中涉及题目编写、数据接触的人员禁止参赛、禁止委托他人参赛。\n\n\n#### 参赛交流\n\n- 官方微信号：添加小助理，申请加入赛事交流群！\n<img src=\"https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-05-07/df%E5%B0%8F%E5%8A%A9%E7%90%86-236328.png\" width = \"235\" height = \"235\" alt=\"图片名称\" \nalign=center>",
+  "cmptDataDescription": "## 数据简介\n数据来源自某风电场群的1年SCADA真实运行数据，主要有4个维度信息分别为时间戳、风速、功率和风轮转速，并且给出风机参数说明罗列了各风机的风轮直径、额定功率和风轮转速范围等信息，该数据集从风机实际生产过程中收集，是风机在实际工况条件下运行的典型结果，因此每台风机的原始数据中都包含大量异常数据点，该数据集与风机SCADA系统异常数据检测应用场景相适配。参赛者根据提供的数据集建立无监督聚类模型，识别出SCADA数据中的异常数据。\n\n## 数据说明\n数据文件依次为：\n\n|文件类别|文件名|文件内容|\n|:-----:|:-----:|:-----:|\n|数据集|dataset.csv|12台风机运行数据文件，无标签|\n|提交样例|submission.csv|仅有三个字段WindNumber\\Time\\label|\n\n数据集中各个字段说明如下：\n\n| 字段英文名 | 字段中文名 |\n| ---------- | ---------- |\n| Time       | 时间戳     |\n| WindSpeed  | 风速       |\n| Power      | 功率       |\n| RotorSpeed | 风轮转速   |\n| WindNumber | 风机编号   |\n\n风机参数说明如下：\n| 风机编号 | 风轮直径 | 额定功率 | 切入风速 | 切出风速 | 风轮转速范围 |\n| -------- | -------- | -------- | -------- | -------- | ------------ |\n| (m)      | (kW)     | (m/s)    | (m/s)    | (r/min)  |              |\n| 1#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 2#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 3#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 4#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 5#       | 100.5    | 2000     | 3        | 22       | 5.5-19       |\n| 6#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 7#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 8#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 9#       | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 10#      | 99       | 2000     | 3        | 25       | 8.33-16.8    |\n| 11#      | 115      | 2000     | 2.5      | 19       | 5-14         |\n| 12#      | 104.8    | 2000     | 3        | 22       | 5.5-17       |\n\n## 提交要求\n建议提交方式：\n参赛者以csv文件格式提交，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；submission.csv文件字段如下：\n\n|字段名\t|类型|\t取值范围\t|字段解释|\n|:-----:|:-----:|:-----:|:-----:|\n|WindNumber|Int|-|风机编号|\n|Time|Date|-|时间戳|\n|label|Int|{0,1}|是否为异常数据点，1为异常数据|\n\n\n## 提交示例\n示例如下：\n\n|WindNumber|Time|label|\n|:-----:|:-----:|:-----:|\n|152|2017/11/1 0:10|1|\n|152|2017/11/1 0:20|0|\n\n\n## 评测标准\n本赛题采用F1值进行评价，其中对于测试集每台风机计算单独的F1值，最终取各风机的算术平均F1做为评价标准。详细评分算法如下：\n（1）求各风机F1值\n\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2020-08-26/image-582116.png)\n\n式中，TP是真样例，FP是假阳例，FN是假阴例，通过以上公式得到该台风机的F1值\n（2）求F1平均值\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2020-08-26/image-746161.png)\n式中，N为风机数量。",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n",
+  "typeId": 1,
+  "cmptAgreement": "#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网http://bigdata.spic.com.cn/报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n- 报名要求：每道赛道每人仅能参加一支团队（1-5人），可同时选择多道赛道进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数*3；\n- 作品提交：参赛者每日最多在竞赛平台提交3次作品，客观评审由测评系统将自动评测得分，主观评审由专家组定时统一评审。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；\n- 赛段晋级：初赛阶段每赛道经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，组委会不负责对比赛作品进行更改和调整；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n- 竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n- 作品产权：参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛相关组织单位享有优先合作权利；\n- 特别回避：大赛相关单位中涉及题目编写、数据接触的人员禁止参赛、禁止委托他人参赛。\n",
+  "startTime": "2020-08-27T16:00:00.000Z",
+  "endTime": "2020-11-24T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 132,
+  "teams": 1216,
+  "users": 1510,
+  "submits": 9520,
+  "race": {
+    "id": 132,
+    "title": "2020年“绿动未来”国家电投能源数字化创新应用大赛",
+    "reward": " ",
+    "endTime": "2020-11-24T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1654,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2020-11-30T23:59:59+08:00",
+        "startTime": "2020-07-06T00:00:00+08:00",
+        "scheduleId": 1654,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2020-11-30T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 3,
+        "listAStartTime": "2020-07-06T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 30
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-07-17/1594378681%281%29-209076.png",
+    "organizers": [
+      {
+        "id": 121,
+        "name": "国家电投",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2020-08-28T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 109,
+      "code": "b05",
+      "nameCn": "电力",
+      "nameEn": "Electricity power"
+    },
+    {
+      "id": 114,
+      "code": "b10",
+      "nameCn": "工业",
+      "nameEn": "Industry"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 121,
+      "from": "race",
+      "name": "国家电投",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1691,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2020-10-18T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2020-08-28T00:00:00+08:00",
+      "scheduleId": 1691,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2020-10-16T23:59:59+08:00",
+      "listBEndTime": "2020-10-18T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2020-08-28T00:00:00+08:00",
+      "listBStartTime": "2020-10-18T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 30
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 224,
+    "cmptId": 451,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2023-04-18T07:40:49.000Z"
+  },
+  "avatar": [
+    {
+      "id": 149531,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/35aa331a-cb4e-4570-8980-da4e7561dc12.jpg",
+      "cmptId": 451,
+      "userId": 7620378
+    },
+    {
+      "id": 150812,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/510f5291-b490-45dd-9d38-cb12524ec94a.jpg",
+      "cmptId": 451,
+      "userId": 7584727
+    },
+    {
+      "id": 151219,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 451,
+      "userId": 7586779
+    },
+    {
+      "id": 156449,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/GTXeF7GNybjNZUG6R5NNna2q6tS31umTVDiTDFtt.jpeg",
+      "cmptId": 451,
+      "userId": 7615006
+    },
+    {
+      "id": 284246,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/958957ab-aa38-4862-b327-166d6bff031d.jpg",
+      "cmptId": 451,
+      "userId": 13204804
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 50,
+      "tabName": "交流讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

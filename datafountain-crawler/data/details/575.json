@@ -1,0 +1,219 @@
+{
+  "id": 575,
+  "title": "AI-based High-Precision Positioning",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2022-07-19/%E8%B5%9B%E9%A2%98%E5%9B%BE2%402x-338148.jpg",
+  "rewardType": 1,
+  "reward": "500000",
+  "cmptDescription": "点击查看[《2022WAIC-参赛指南中文版》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/234/2022WAIC-%E5%8F%82%E8%B5%9B%E6%8C%87%E5%8D%97%E4%B8%AD%E6%96%87%E7%89%88-511185.pdf)[《2022WAIC-Competition Guide》](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/234/2022WAIC-Competition%C2%A0Guide-752892.pdf)\n\n#### Competition Background\n\n5G+AI has become the most popular research area for the development of wireless communications. Competition becomes an unprecedented way to promote the integration of 5G and AI by involving academic and industrial R&D to solve typical wireless problems with AI/ML tools.\n\nThe 5G+AI Work Group of IMT-2020 (5G) Promotion Group is committed to conduct research on the requirements, theories and technologies of deep integration of 5G and AI, and promote the international standardization and industrialization process of 5G and AI integration. Wireless Communication AI Competition (WAIC) is hosted by The 5G+AI Work Group of IMT-2020 (5G) Promotion Group for researchers to contribute on the integration of wireless communications and AI, with the theme of **AI Enlightens Wireless Communication**. A continue influence is expected for the WAIC to attract academic and industry contribution to the integration of 5G and AI.\n\n\n\n#### Competition Task Name\n\nCompetition Task Name：**AI-based High-Precision Positioning**\n\nOrganizer：CAICT，Huawei，vivo\n\n\n#### Competition Task Background\n\nHigh-precision positioning is one of basic requirements for smart cities and smart factories. In wireless communication network, the line of sight (LOS) propagation denotes the direct propagation mode of wave between user terminal and mobile base stations (BS). In some cases, the LOS propagation is blocked by trees and buildings, so that the propagation mode becomes non-LOS, i.e., NLOS. Conventional algorithms, such as TDOA and AOA, are mostly designed for LOS channels, which performs poorly on NLOS conditions. This is the reason why high-precision positioning is a quite challenging task, since the propagation path are mostly NLOS which largely degrades the positioning in practical systems. Moreover, other non-ideal factors may also lead to the decrease of positioning accuracy.\n\nDue to the recent success in various areas, artificial intelligence (AI) is considered as a potential solution for high-precision positioning. At the same time, existing results show that a machine learning method can build a mapping function between channel response and location coordinates by training in a large amount of channel data. We envision that AI-based positioning can largely improve the positioning accuracy in LOS/NLOS coexistence scenario.\n\nAs shown in Figure 1, the input to the neural network is the channel impulse response (CIR), and the network output is the user coordinate. By building the relationship between wireless channel and UE location, AI is expected to achieved a promising positioning accuracy no matter if LOS path is enough or not.\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-19/image-371752.png)\n\n\n#### Competition Task\n\nThis competition includes three cases, which examine the contestants’ capabilities of using AI to obtain high-precision positioning accuracy. In general, several AI models need to be designed and trained by considering the channel knowledge, i.e., channel impulse response, as the network input. The output is indeed the user coordinate. Contestants need to optimize the network architecture as well as the training procedure, so as to get a more accurate inferencing result which will be compared with the ground-truth label to indicate your score.\nSpecifically, the characteristics of this competition are listed as follows:\n- a. The provided AI model(s) needs to have good scalability and generalization capabilities to handle different testing scenarios, i.e., spatial consistency differences\n- b. The provided AI model(s) needs to work well when the distribution of the input data is shifting, i.e., the number of available BSs might differ\n- c. The provided AI model(s) needs to have the capabilities to work well when the percentage of labeled data samples is relatively small. In this case, unlabeled data needs to be well utilized to improve the positioning performance.\n- \n\n#### Competition Schedule\nThe competition will be held online, and technology sharing and awarding will be carried out offline. Contestants should register, team up, and submit the model for evaluation on the official platform DataFountain. After the online competition, the top ten teams or individuals whose submitted models have been reviewed need to participate in the seminar and attend the award ceremony. \nThe schedule is as follows:\n\n**July 25, 2022:** The Competition tasks are released, contestants can log on to the official website for registering.\n**August 1, 2022:** The data is released. Contestants can log in to the official website to download the data set. At the same time, the competition officially enters the evaluation stage. Players can submit the model files online to the competition platform. Each team can submit up to 5 times a day. The evaluation system will automatically evaluate the score.\n**September 25, 2022 12:00 (Beijing time):** Deadline for registration and team formation.\n**September 28, 2022 12:00 (Beijing time):** The evaluation platform is closed, and the list is locked.\n**September 29 - October 31, 2022:** After reviewing the models of the top ten teams, the teams will be awarded the first, second, third prize and the winning prize in descending order of the evaluation results. The winning team must participate in the seminar and the award ceremony. Teams that do not participate will abandon the game by default. \nNote: After receiving the notification from the organizing committee, if the top ten teams fail to submit their materials or abandon the game in time, the organizing committee will notify other teams to submit review materials based on the ranking.\n**November, 2022[to be confirmed]:** Seminar and award ceremony. \nNote: if the time is changed due to force majeure or other factors, the organizing committee will notify the winning team as soon as possible. If the winning team is from outside of China, online access is recommended for participating in the seminar and the award ceremony.\n\n\n#### Irregularities\nIf the participating team has the following or other major irregularities, the qualifications and results of the competition can be cancelled after the discussion of competition organizing committee, and the list of winning teams will be postponed sequentially.\n&emsp;&emsp;a. Serious violation of competition rules,\n&emsp;&emsp;b. Cheating by using multiple accounts, colluding, plagiarizing others’ codes, etc.,\n&emsp;&emsp;c. Use of external data without permission（Direct or indirect use of external datasets are not allowed）\n&emsp;&emsp;d. Other major violations.\n\n\n#### Bonus\n|Prize|Amount|Team number|\n|:--:|:--:|:--:|\n|Golden prize|300,000 RMB| 1 team|\n|Silver prize|50,000 RMB (per team)|2 teams|\n|Bronze prize|20,000 RMB (per team) |3 teams|\n|Winning prize|10,000 RMB (per team) |4 teams|\n\nNote 1 – the award can be settled in US dollars according to the exchange rate on the settlement date.\nNote 2 – the individual income tax or other forms of tax on the bonus will be borne by the winners, and will be withheld and paid by the organizer of the competition. The participating teams shall be responsible for the distribution and distribution of the bonus among their members, and the organizer will not be held responsible for this.\n\n\n#### Competition Rules\n **Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Employees of China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd，vivo Mobile Communication Co., Ltd, Huawei Technologies Co., Ltd and affiliated units of above can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in sharing activities. The winning team will be ranked in sequence except for this team).\n**Registration requirements**：Each person can only participate in one team (1-5 team member(s) per team) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation mus.t be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n **Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must no be larger than 5 times of the number of days open for evaluation.\n**Submission of works**：Contestants can submit up to 5 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n **Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to submit to the committee to quit the competition ), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n **Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. The committee will cancel its competition results and deal with it seriously.\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n **Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n**Notification and communication**：The committee will invite teams to participate in offline sharing, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### Rights and Responsibilities\nThe committee has the right to judge and dispose of cheating in the competition.\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n\n\n#### Discussion and Sharing using Wechat\n- Official WeChat Group: 2022 WAIC-AI-based High-Precision Positioning\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-08-01/image-527721.png)\n\n- Official WeChat Account: (Continue to release contest-related information) \n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-18/image-257219.png)\n\n#### Organization\n\n<table class=\"GeneratedTable\">\n<tr>\n<td> <b>Host:</b></td>\n<td>IMT-2020(5G) Promotion Group 5G+AI Work Group</td>\n</tr>\n<tr>\n<td> <b>Organizer:</b></td>\n<td>China Academy of Information and Communications Technology,<br/>Guangdong OPPO Mobile Telecommunications Corp., Ltd<br/>vivo Mobile Communication Co., Ltd.,<br/>Huawei Technologies Co., Ltd</td><br/>\n</tr>\n<tr>\n<td> <b>Secretariat:</b></td>\n<td>China Academy of Information and Communications Technology<br/>Guangdong OPPO Mobile Telecommunications Corp., Ltd<br/>National Mobile Communications Research Laboratory of Southeast University</td>\n</tr>\n<tr>\n<td> <b>Platform:</b></td>\n<td>DataFountain</td>\n</tr>\n</table>\n\n#### Committee\n**Chairman:**\n\n<style>\ntable.GeneratedTable {\n   border: none!important;\n   background-color: #ffffff;\t\n}\n\ntable.GeneratedTable td, table.GeneratedTable th, table.GeneratedTable tr {\n  border-width: 0px;\n  padding: 2px;\n  background-color: #ffffff;\t\n  vertical-align: top;\n}\n</style>\n\n<table class=\"GeneratedTable\">\n<tr>\n<td>Zhiqin Wang</td>\n<td>Vice President of CAICT, Chair of IMT-2020(5G) Promotion Group</td>\n</tr>\n<tr>\n<td>Ning Yang</td>\n<td>Head of the OPPO Standard and Research Department</td>\n</tr>\n<tr>\n<td>Fei Qin</td>\n<td>President of the vivo Communications Research Institute</td>\n</tr>\n<tr>\n<td>Zukang Shen</td>\n<td>Head of Huawei Standard Patent Department</td>\n</tr>\n<tr>\n<td>Shi Jin</td>\n<td>Vice President of Southeast University</td>\n</tr>\n</table>\n\n**Vice Chairman:**\nLeader and Deputy-Leader organizations of IMT-2020(5G) Promotion Group 5G+AI：\nXiaofeng Liu ，Jia Shen ，Liang Liu， Xiaobo Wu.\n\n**Committee member:**\n(List is sorted by the first letter of the name)\n<table class=\"GeneratedTable\">\n<tr>\n<td>Chao Wang</td>\n<td>Associate Professor of Tongji University</td>\n</tr>\n<tr>\n<td>Bo Ai</td>\n<td>Professor of Xidian University</td>\n</tr>\n<tr>\n<td>Chungang Yang</td>\n<td>Professor of Beijing Jiaotong University</td>\n</tr>\n<tr>\n<td>Tao Yang</td>\n<td>associate professor of Fudan University</td>\n</tr>\n<tr>\n<td>Yong Xiao</td>\n<td>Professor of Huazhong University of Science and Technology</td>\n</tr>\n<tr>\n<td>Lingyang Song</td>\n<td>Professor of Peking University</td>\n</tr>\n<tr>\n<td>Li Chen</td>\n<td>Associate Professor of University of Science and Technology of China</td>\n</tr>\n<tr>\n<td>Caijun Zhong</td>\n<td>Professor of Zhejiang University</td>\n</tr>\n<tr>\n<td>Yunjian Jia</td>\n<td>Professor of Chongqing University</td>\n</tr>\n<tr>\n<td>Bin Xia</td>\n<td>Professor of Shanghai Jiaotong University</td>\n</tr>\n<tr>\n<td>Jing Guo</td>\n<td>Special researcher of Beijing Institute of Technology</td>\n</tr>\n<tr>\n<td>Qin Huang</td>\n<td>Professor of Beihang University</td>\n</tr>\n<tr>\n<td>Mugen Peng</td>\n<td>Professor of Beijing University of Posts and Telecommunications</td>\n</tr>\n<tr>\n<td>Jie Zeng</td>\n<td>Senior Engineer of Tsinghua University</td>\n</tr>\n</tbody>\n</table>",
+  "cmptDataDescription": "#### Dataset\nThis competition includes three scenarios:\n\n1.Scenario 1 and 2 share the same training data-set, which includes 15,000 labeled samples containing the channel knowledge between user terminal and all 18 BSs, as shown in Figure 2 with D equals to 20 meters. \n\n−The testing/inferencing data-set for scenario 1 includes 5,000 samples containing all 18 BSs’ channel knowledge.\n−The testing/inferencing data-set for scenario 2 includes 5,000 samples containing only 4 BSs’ channel knowledge, i.e., the four BSs at the corner.\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-20/image-794502.png)\n\n\n2.The training data-set for scenario 3 includes 1,000 labeled samples and 14,000 unlabeled samples, which indicate the channel knowledge of all 18 BSs.\nDataset Size: (Number of BSs * BS antenna number) * Number of samples * Sampling point * Real-Complex Parts.\n\n**NOTE 1: \nScenario 1 and scenario 2 should share a training model, and scenario 3 uses a separate training model; Contestants are not allowed to classify scenario 1 and scenario 2 in the model file, otherwise the score will be regarded as invalid.\nThe competition does not allow the use of external data-sets. After the evaluation, the team to be awarded should explain the training process in the work-review stage, and repeat the training process if necessary.**\n\n**NOTE 2:\n All the data is compressed in slices, participants need to download all the data before decompressing.**\n\n\n#### Result Submission\nContestants should design the model according to the following rules, and upload the zip package of the model to the scoring system of the competition platform.\n&emsp;&emsp;−Recommended programming language version: Python 3.6,\n&emsp;&emsp;−Recommended package version: tensorflow 2.1.0, pytorch > 1.7.0, numpy:1.18.0, h5py:2.10.0 , sklearn:0.24.0 , scipy:1.5.4\n&emsp;&emsp;−Maximum upload file size: 200MB\n\nThe scoring system supports the submission of model using TensorFlow or Pytorch. We provide the templates of both as baseline for reference. Both versions provide modelTrain.py and modelDesign.py, where\n\n&emsp;&emsp;−modelTrain.py: for model constructing and training. The training data address is set as ‘TrainingData.mat’, and the model saving address is set as ‘modelSubmit.h5’ (for Tensorflow) or ‘modelSubmit.pth’ (for PyTorch).\n&emsp;&emsp;-modelDesign.py: for model designing. The ‘AIModel’ function defines the AI model for positioning.\n\nIt is noted that scenario 1 and scenario 2 share the same AI model, and scenario 3 utilizes a separate model.\n\nFiles need to be submitted: \n&emsp;&emsp;-Model 1 for task 1 and task 2\n&emsp;&emsp;&emsp;&emsp;−modelDesign_1.py;\n&emsp;&emsp;&emsp;&emsp;−modelSubmit_1.h5 (for TensorFlow）or modelSubmit_1.pth (for Pytorch）\n&emsp;&emsp;−Model 2 for task 3\n&emsp;&emsp;&emsp;&emsp;−modelDesign_2.py;\n&emsp;&emsp;&emsp;&emsp;−modelSubmit_2.h5 (for TensorFlow）or modelSubmit_2.pth (for Pytorch）\n\n#### Submission Example\nFor TensorFlow: Zip the files with the following structure, name the zip package with [submit_tf] and upload it, i.e.,\nsubmit_tf.zip\n┗━ submit_tf（folder）\n&emsp;&emsp;&emsp;┣━ modelDesign_1.py\n&emsp;&emsp;&emsp;┗━ modelDesign_2.py\n&emsp;&emsp;&emsp;┗━ modelSubmit_1.h5\n&emsp;&emsp;&emsp;┗━ modelSubmit_2.h5\nFor Pytorch: Zip the files with the following structure, name the zip package with [submit_pt] and upload it, i.e.,\nsubmit_pt.zip\n┗━ submit_pt（folder）\n&emsp;&emsp;&emsp;┣━ modelDesign_1.py\n&emsp;&emsp;&emsp;┗━ modelDesign_2.py\n&emsp;&emsp;&emsp;┗━ modelSubmit_1.pth\n&emsp;&emsp;&emsp;┗━ modelSubmit_2.pth\n\n\n#### Scoring Rules\nThe score of each task is calculated by measuring the Euclidean distance between the AI-predicted coordinate and the ground-truth coordinate, i.e., \n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-19/image-741361.png)\nwhere $N_{sp}$ denotes the number of samples for performance evaluation, $x_{i}$ and $y_{i}$ denote the ground-truth coordinate of the $i^{th}$ evolution sample, and $\\hat{x}_{i}$ and $\\hat{y}_{i}$ denote the AI predicted coordinate, where x stands for the L-axis and y for the W-axis.\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-07-19/image-586673.png)\nThe cumulative distribution function (CDF) curve of the positioning error is shown in Figure 3. In 3GPP Rel-18 AI positioning topic, the performance evaluation focuses on the 2D positioning accuracy of 90% UEs. It is clear that better positioning performance indicates a lower poisoning error. \n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;**Overall score = 100-（Score of scenario 1 + Score of scenario 2 + Score of scenario 3）**\n\nNote: Both the single case score and the final score will be shown on the leaderboard. All the single case score showing on the leaderboard are the score subtracted from 100. The higher the final score, the higher the rank.\n\n",
+  "cmptFaq": "**Q1：如何组队？组队需要注意什么？何时截止组队？**\nA：所有报名参赛的参赛者，可进行组队操作，每队1-5人。需要注意：参赛选手不可重复组队，团队名称不得违反中国法律法规或社会公序良俗，不得出现违规字样。组队及变更成员信息截止时间请参考赛程安排。\n\n**Q1：How to form a team? When is the deadline for teaming?**\nA：All participants who register for the competition can form a team of 1-5 people each. Note: Participants may not duplicate forming teams, team names may not violate Chinese laws and regulations or social order and morals, and no illegal names. Please refer to the competition schedule for the deadline of team forming and change of members.\n\n**Q2:非大陆用户如何实名认证？**\nA：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n**Q2: How do non-Chinese mainland users finish the real-name certification?**\nA：Non-mainland users can complete their real name authentication through the \"Overseas Real-name authentication Channel \".\n\n\n**Q3：忘记了注册账号、密码等信息了怎么办？**\nA：可以通过DataFountain平台登录界面“忘记密码”选项进行找回。\n\n**Q3：What should I do if I forget my registration account, password and other information?**\n\nA：You can retrieve your password through the \"Forgot Password\" option on the DataFountain platform login interface.\n\n**Q4：每天最多可以进行多少次提交**\nA：参赛者每日最多可在竞赛平台提交5次作品，测评系统自动评测得分；为保证每支队伍享有相对平等的提交机会，组队需满足各成员提交总次数≤开放评测天数*5。\n\n**Q4：What is the maximum number of submissions I can make per day ？**\nA：Contestants can submit up to 5 works per day on the competition platform, and the evaluation system will automatically evaluate the score；In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must be no larger than 5 times of the number of days open for evaluation.\n\n**Q5:此次竞赛是否会有赛题解读活动？后续如果有疑问需要如何沟通？**\nA：我们会在竞赛中期邀请技术专家进行赛题解读并提供回放，在竞赛过程中遇到的问题可以通过加入竞赛微信交流群联系我们。\n\n**Q5: Will there be any question interpretation activities for this competition? How do I communicate if I have questions afterwards?**\nA：We will invite technical experts to interpret the competition questions and provide replay during the competition, and you can contact us through the Wechat group if you encounter any problems during the competition.\n\n官方微信交流群：\n- Official WeChat Group: 2022-WAIC-AI-based High-Precision Positioning\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-08-01/image-527721.png)\n\n\n**Q6: 是否可以跨区域组队，比如国内选手和海外选手进行组队？**\nA:允许跨区域组队，我们鼓励多元化背景选手组队参赛。\n\n**Q6: Is it allowed to team up across regions, for example, domestic players and overseas players to team up?**\nA: It is encouraged to team up from diverse backgrounds.\n\n**Q7: 是否有中文参赛指南作为参考？**\nA:我们在赛题规则页提供了中英文参赛指南下载链接。\n\n**Q7: Is there any official Chinese competition guidebook?**\nA: We provide download links for the Chinese and English competition guide in the competition rule.\n\n点击查看[《2022WAIC-参赛指南中文版》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/234/2022WAIC-%E5%8F%82%E8%B5%9B%E6%8C%87%E5%8D%97%E4%B8%AD%E6%96%87%E7%89%88-511185.pdf)[《2022WAIC-Competition Guide》](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/234/2022WAIC-Competition%C2%A0Guide-752892.pdf)\n\n**Q8: 海外选手如何注册及报名参赛？**\nA:请查看《Participants Guideline 海外用户参赛指南》\n\n**Q8: How can overseas players register and sign up for the competition?**\nA: We offer the Guideline of registration and signing up of DF Competition:[《Participants guideline 海外用户参赛指引》](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/234/Participants%20Guideline%E6%B5%B7%E5%A4%96%E7%94%A8%E6%88%B7%E5%8F%82%E8%B5%9B%E6%8C%87%E5%BC%95-675642.pdf)\n\n**Q9：数据集生成的详细参数**\nA：本赛题考虑智慧工厂的应用场景，场景拓扑如下图所示，空间大小为120m * 60m，基站数量共18个，站间距离D为20m，基站有4根天线，UE的天线数量为1。基站ID与维度为3*6，先L方向，再W方向，基站ID按照第一维的顺序，分别为1,2,3,…,18。坐标系的零点为左下角。\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-08-08/image-113560.png)\n \n信道生成所用载波频率为3.5GHz，带宽100MHz，子载波间隔30kHz，信道模型使用3GPP TR38.901 InF-DH, {r,h_c,d_clutter}={0.6, 6m, 2m}场景组合。\n\n**Q10：数据集详细信息**\nA：数据集分为训练集（Training Set）和测试集（Testing Set），训练集对选手可见，用于模型训练，测试集对选手不可见，用于打分。本赛事测试集和训练集暂定不会动态调整，赛事训练测试数据保持固定。\n\n**Q11：数据维度信息**\nA：Case 1&2共用一套训练集，数据维度为 72 * 15000 * 256 * 2，具体指代（基站数*基站天线数）* 空域采样点 * 时域采样点 * 实虚部。其中基站72个维度和天线的排布关系为，基站1天线 1 ~ 4， 基站2天线 1 ~ 4， ……  ， 基站18天线 1 ~ 4。\n\n**Q12：Case 2的测试集详细信息**\nA：如赛事说明所示，数据集二的测试集只包含1、6、13、18四个基站的信道信息，其余各站的信道信息置0，因此测试数据的第一维大小不变。\n\n**Q13：Case 1&2共用一套训练集合和不同的测试集，是否允许针对Case 1&2两个测试集分别设计网络训练**\nA：不允许，Case 1&2旨在检验模型的鲁棒性和泛化性，因为在实际通信场景中，用于定位的基站数量不定，因此AI定位算法需要对不同基站输入维度具有较强的鲁棒性，以应对实际应用中的问题。因此，选手不允许在提交的算法中区分Case 1&2，即Case 1&2需要经过相同的算法流得到相应定位结果。\n注：平台算法提交不具备检查算法流程的功能，后续我们会对获奖选手的算法进行人工检查，以避免上述违规情况出现。\n\n**Q14：Case 3的训练只能使用Case 3的数据吗？是否可以使用Case 1&2的数据？**\nA：Case 1&2和Case 3的训练数据采用不同的空间一致性撒点生成，因此使用Case 1&2的数据辅助Case 3训练不一定可能取得正增益，这里我们不做限制留给选手自行选择。\n\n**Q15：最终得分显示0.00000001？**\nA：当总分为负数时，显示0.00000001。\n\n**Q16：有modelDesign_1.py这个文件，请问为什么总是报找不到模型？**\nA：如果出现这个问题，建议用torch.save(model.state_dict(), model_save)保存模型。\n\n**Q17：除了官方提供的提交文件之外，不能上传其他依赖文件吗？**\nA：文件夹只能包含提交示例中所示的文件，其他额外的脚本或文件夹都会报错的。\n\n**Q18：为什么线上打分会出现内存不够的情况？为什么线上打分要一次性推理，是否可以优化更新？**\nA：之前在测试过程中，我们本地资源是充足的，所以采用保险的、一次性推理的方式，所以当选手使用较大模型时，有可能会出现内存不够的报错。后面有不少选手反映这个问题，我们内部修改为分批推理时，发现少量选手的分数是不正常的，所以决定还是采用一次性推理的方式。选手在设计模型时，可以在forword函数中将计算设计为分批计算数据。例如，选手的代码里面在__init__( )里面自己加self.eval( )，在forward里面自己加with torch.no_grad( )。\n\n\n\n",
+  "typeId": 1,
+  "cmptAgreement": "#### Competition Rules\n**Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Employees of China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd，vivo Mobile Communication Co., Ltd, Huawei Technologies Co., Ltd and affiliated units of above can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in sharing activities. The winning team will be ranked in sequence except for this team).\n**Registration requirements**：Each person can only participate in one team (1-5 team member(s) per team) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation mus.t be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n**Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must no be larger than 5 times of the number of days open for evaluation.\n**Submission of works**： Contestants can submit up to 5 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n**Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to submit to the committee to quit the competition ), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n**Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. The committee will cancel its competition results and deal with it seriously.\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n **Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n**Notification and communication**：The committee will invite teams to participate in offline sharing, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### Rights and Responsibilities\nThe committee has the right to judge and dispose of cheating in the competition.\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n",
+  "startTime": "2022-07-24T16:00:00.000Z",
+  "endTime": "2022-10-31T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 179,
+  "teams": 527,
+  "users": 628,
+  "submits": 4804,
+  "race": {
+    "id": 179,
+    "title": "第三届无线通信AI大赛",
+    "reward": "5G+AI已成为移动通信领域最受关注的关键领域，通过比赛引领学术和产业研发成为通信界前所未有的新的推动模式。\nIMT-2020(",
+    "endTime": "2022-10-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1952,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2022-09-28T11:59:59+08:00",
+        "startTime": "2022-07-25T00:00:00+08:00",
+        "scheduleId": 1952,
+        "isShowRank": 1,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2022-09-28T11:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2022-07-25T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2022-07-18/%E9%A6%96%E9%A1%B5%E5%A4%A7banner-588349.jpg",
+    "organizers": [
+      {
+        "id": 170,
+        "name": "IMT-2020(5G) ",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 172,
+        "name": "CAICT",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2022-07-25T00:00:00+08:00",
+    "description": "5G+AI已成为移动通信领域最受关注的关键领域，通过比赛引领学术和产业研发成为通信界前所未有的新的推动模式。\nIMT-2020(",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 412,
+      "code": "a0404",
+      "nameCn": "性能优化",
+      "nameEn": "Performance optimization"
+    }
+  ],
+  "industries": [
+    {
+      "id": 113,
+      "code": "b09",
+      "nameCn": "通信",
+      "nameEn": "Communication"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 170,
+      "from": "race",
+      "name": "IMT-2020(5G) ",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 172,
+      "from": "race",
+      "name": "CAICT",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 169,
+      "from": "competition",
+      "name": "vivo",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 204,
+      "from": "competition",
+      "name": "Huawei",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1954,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2022-09-28T11:59:59+08:00",
+      "subRank": [
+        {
+          "value": "scenario 1",
+          "key": 1658310234078
+        },
+        {
+          "value": "scenario 2",
+          "key": 1658310261497
+        },
+        {
+          "value": "scenario 3",
+          "key": 1658310333402
+        }
+      ],
+      "startTime": "2022-07-25T00:00:00+08:00",
+      "scheduleId": 1954,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2022-09-28T11:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2022-07-25T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 1,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 113,
+    "cmptId": 575,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2022-07-19T13:29:35.000Z"
+  },
+  "avatar": [
+    {
+      "id": 261258,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/d5a9e02a-bdd9-43c9-9dc4-3f2c109481f1.jpg",
+      "cmptId": 575,
+      "userId": 7608855
+    },
+    {
+      "id": 261829,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/8520ccd0-c4ef-42b0-b32a-775de3731b04.jpg",
+      "cmptId": 575,
+      "userId": 13207052
+    },
+    {
+      "id": 262261,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/5190089e-f7fb-405f-9df9-04e325108cc5.jpg",
+      "cmptId": 575,
+      "userId": 7631305
+    },
+    {
+      "id": 262865,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/c1136bfe-1408-4519-b982-7ea7f237eecd.jpg",
+      "cmptId": 575,
+      "userId": 7613912
+    },
+    {
+      "id": 264475,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/748cd628-52ca-40a7-981d-55dd999c8e38.jpg",
+      "cmptId": 575,
+      "userId": 7677714
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 115,
+      "tabName": "交流讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

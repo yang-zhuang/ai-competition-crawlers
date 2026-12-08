@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-07 20:58:28",
+  "total_competitions": 100,
+  "details_fetched": 79,
+  "by_category": {
+    "AI大模型赛": 73,
+    "数据算法赛": 2,
+    "日常学习赛": 23,
+    "工程开发赛": 2
+  },
+  "total_bonus": 15466944.0,
+  "information_total_chars": 1083785
+}

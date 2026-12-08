@@ -1,0 +1,102 @@
+{
+  "id": 94,
+  "matchName": "中国软件开源创新大赛：开源任务挑战赛（顶会论文复现赛）",
+  "matchAbs": "第四届中国软件开源创新大赛-任务挑战组",
+  "statusCode": 1,
+  "createTime": "2021-06-09 19:02:36",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "",
+  "processId": 291,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛介绍\n\n## 大赛简介\n\n开源已成为重要的科技创新模式，国家创新发展和软件企业对开源人才提出迫切的需求，十四五规划纲要首次将“开源”列入其中。为激发开源创新活力，培养开源实践人才，助力开源生态建设，探索开源教育改革，百度飞桨社区携手头歌社区、启智社区、鹏城实验室，共同打造顶会论文挑战赛。\n\n本次顶会论文挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨复现模型，达到 **指定要求** 的选手可获得相应的奖金，快来组队参赛吧！\n\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。2020年正式发布飞桨框架2.0版本，全面升级了动态图的相关功能并带来了更加成熟完备的API。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。\n\n## 赛程赛制\n\n1. 参赛选手在指定时间内完成论文复现并提交，验收评比要求见各赛段说明。\n\n2. 评审环节，选手需在百度大脑AI Studio创建可一键复现结果的notebook项目。经技术组委会评估，满足相应要求的选手将获得奖励。\n\n3. 大赛日程安排\n\n   | 赛事阶段 | 时间                        |\n   | -------- | --------------------------- |\n   | 第一阶段 | 即日起至7月15日             |\n   | 第二阶段 | 8月至10月（已结束）  |\n   | 决赛     | 11月底（具体日期待主办方确定）    |\n\n本次比赛共分3个赛段，每个赛段比赛时间、赛题与规则会随着不同阶段比赛的开始逐步更新，请选手及时关注。\n\n4. 百度公司对本比赛规程拥有最终解释权。\n\n\n## 大赛奖项设置\n\n1. 第一阶段比赛\n\n本阶段完成论文验收要求（见赛题说明页），且每篇论文复现排名前三名的队伍，每队可获得1000元京东卡。\n\n2. 第二阶段比赛（线上赛）\n3. 决赛（敬请期待）\n\n最终决赛奖项可见[第四届中国软件开源创新大赛-任务挑战组官网](https://www.educoder.net/competitions/index/gcc-task-2021)\n\n**特别注意**\n**1.以上所有提及金额均为税前金额。**\n**2.获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）及团队成员名单。**\n\n\n## 参赛方式\n\n### 1. 参赛对象\n\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n**特别注意：**\n（1）大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛\n（2）百度公司员工可参与比赛，但不得领取奖金\n\n### 2. 参赛要求\n\n（1）支持以个人或团队（线下自由组队）的形式参赛，**每支参赛队伍的人数不超过5人**，允许跨单位自由组队，每人只能参加一支队伍。\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\n\n### 3. 比赛报名\n\n（1）根据不同阶段的比赛时间，登陆AI Studio报名，并同时登录[第四届中国软件开源创新大赛-任务挑战组官网](https://www.educoder.net/competitions/index/gcc-task-2021)同步报名。\n\n（2）百度大脑AI Studio是基于百度深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[AI Studio](https://aistudio.baidu.com/aistudio/index)查看更多内容。\n\n（3）百度大脑AI Studio为参赛选手提供了免费GPU Tesla V100算力：\n    \n\n   - **登录即送算力**：每天登录AI Studio并运行Notebook即可获得10小时GPU算力。\n\n（4）竞赛技术交流社区（AI Studio人工智能竞赛）\n\n（5）官方交流群\n\n  - 本次挑战赛官方QQ答疑&培训群，加群时请回复关键字“飞桨论文挑战赛”\n  \n\t<img src=\"https://bj.bcebos.com/ai-studio-match/file/6c323079b24a4ba6b28bebb5c3b37659d978939318c849669741ce3d542b59bc?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe8faf0070d6c87f1629f49ffb86fb16cb226eb47fc25c151e5025ceca8bd0590\" width=\"200\" />\n\n\n### 4.飞桨系列挑战赛不收取任何报名费用。\n\n## 反作弊声明\n\n- 参与者禁止注册多账户报名，一经发现将取消成绩\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\n\n## 其他\n\n百度在法律法规许可范围内对本比赛规程享有解释权。\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题说明\n\n## 比赛任务\n\n参赛者针对指定赛题（即顶会论文）进行论文复现，全部过程需使用深度学习框架飞桨完成（包含训练、测试），达到指定精度后，根据赛事要求提供代码结果。\n\n## 具体任务\n\n### 第一阶段比赛\n\n| 编号                               | 领域 | 论文名称                                                     | 参考实现                                                     | 数据集                                                       | 提交要求 |\n| ---------------------------------- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |\n| <div style=\"width:[20]\"> 01 </div> | ReID | [Learning Discriminative Features with Multiple Granularities for Person Re-Identification](https://arxiv.org/pdf/1804.01438.pdf) | [参考实现](https://github.com/seathiefwang/MGN-pytorch)      | [Market1501](https://www.kaggle.com/pengcw1/market-1501/data) | 以mAP为准   |\n| 02                                 | ReID | [Spatial-Temporal Person Re-identification](https://arxiv.org/pdf/1812.03282.pdf) | [参考实现](https://github.com/Wanggcong/Spatial-Temporal-Re-identification) | [Market1501](https://www.kaggle.com/pengcw1/market-1501/data) | 以mAP为准   |\n\n### 第二阶段比赛\n\n\n\n| 领域 | 论文信息 |  参考实现 | 难度 |\n| --- | --- | --- | --- |\n|  Image Classification  |  论文名称： [CycleMLP: A MLP-like Architecture for Dense Prediction](https://arxiv.org/pdf/2107.10224v1.pdf) <br/>数据集： ImageNet 下载地址：https://image-net.org/download.php <br/>验收标准： CycleMLP-B1：78.9   |   [CycleMLP](https://github.com/ShoufaChen/CycleMLP)   |   ⭐️⭐️   |\n|  AutoML  |  论文名称： [AMC: AutoML for Model Compression and Acceleration on Mobile Devices](https://arxiv.org/pdf/1802.03494v4.pdf) <br/>数据集： CIFAR10 <br/>验收标准： imagenet数据集上，在MobileNetV2, top1 acc=70.854%   |   [AMC](https://github.com/mit-han-lab/amc)   |   ⭐️⭐️⭐️   |\n|  Dimensionality   |  论文名称： [Adversarial Autoencoders](https://arxiv.org/pdf/1511.05644v2.pdf) <br/>数据集： MNIST <br/>验收标准： MNIST测试集上，Log-likelihood(10K样本)：340±2  |   [GAN](https://github.com/eriklindernoren/PyTorch-GAN)   |   ⭐️⭐️⭐️   |\n|  Data Augmentation   |  论文名称： [Supervised Contrastive Learning](https://arxiv.org/pdf/2004.11362v5.pdf) <br/>数据集： CIFAR10 <br/>验收标准：基于Contrastive loss，CIFAR10数据集在ResNet-50上，Top-1 Acc=96%  |   [SupContrast](https://github.com/HobbitLong/SupContrast)   |   ⭐️⭐️⭐️   |\n|  Pretrained language model   |  论文名称： [CTRL: A Conditional Transformer Language Model for Controllable Generation](https://arxiv.org/pdf/1909.05858.pdf) <br/>数据集：参照原论文  <br/>验收标准：1. 复现竞品ctrl模型（参考论文和竞品实现链接）<br/>2. 完成模型权重从pytorch到paddle的转换代码，转换2个预训练权重（ctrl，sshleifer/tiny-ctrl）<br/>3. CTRLLMHeadModel模型和CTRLForSequenceClassification模型前向推理输出对齐竞品  |   [CTRL](https://github.com/huggingface/transformers/tree/master/src/transformers/models/ctrl)   |   ⭐️⭐️⭐️   |\n|  Object Detection  |  论文名称： [YOLOX: Exceeding YOLO Series in 2021](https://arxiv.org/pdf/2107.08430v1.pdf) <br/>数据集： COCO 2017 下载地址：https://cocodataset.org/#download <br/>验收标准： COCO 2017 test-dev，YOLOX-X (640*640) map:51.2   |   [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX)   |   ⭐️⭐️   | \n|  Instance Segmentation  |  论文名称： [YOLACT: Real-time Instance Segmentation](https://arxiv.org/pdf/1904.02689.pdf) <br/>数据集： MS COCO  <br/>验收标准：在MSCOCO test-dev上，<br/>image size 550 resnet50-FPN mAP=28.2或image size 550 resnet101-FPN mAP=29.8满足其中一个即可   |   [yolact](https://github.com/dbolya/yolact)   |   ⭐️⭐️   | \n|  Instance Segmentation  |  论文名称： [YOLACT++: Better Real-time Instance Segmentation](https://arxiv.org/pdf/1912.06218.pdf) <br/>数据集： MS COCO  <br/>验收标准： 在MSCOCO test-dev上，image size 550 resnet50-FPN mAP=34.1  |   [yolact](https://github.com/dbolya/yolact)   |   ⭐️⭐️⭐️   |\n|  Image Generation  |  论文名称： [Encoding in Style: a StyleGAN Encoder for Image-to-Image Translation](https://paperswithcode.com/paper/encoding-in-style-a-stylegan-encoder-for) <br/>数据集： CelebA 下载地址：http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html <br/>验收标准： CelebA   LPIPS=0.17，similarity=0.56，MSE=0.03 （task of StyleGAN Inversion）   |   [pixel2style2pixel#encoding-in-<br/>style-a-stylegan-encoder-for-<br/>image-to-image-translation](https://github.com/eladrich/pixel2style2pixel#encoding-in-style-a-stylegan-encoder-for-image-to-image-translation)   |   ⭐️⭐️⭐️   | \n|  Mutil-Modal  |  论文名称： [Attention on attention for image captioning](https://openaccess.thecvf.com/content_ICCV_2019/papers/Huang_Attention_on_Attention_for_Image_Captioning_ICCV_2019_paper.pdf) <br/>数据集： COCO <br/>验收标准： {'Bleu_1': 0.8054903453672397, 'Bleu_2': 0.6523038976984842,  <br/>'Bleu_3': 0.5096621263772566,'Bleu_4': 0.39140307771618477, 'METEOR': 0.29011216375635934, <br/> 'ROUGE_L': 0.5890369750273199, 'CIDEr': 1.2892294296245852, 'SPICE': 0.22680092759866174}   |   [AoANet](https://github.com/husthuaan/AoANet)   |   ⭐️⭐️   | \n|  Multi-Modal  |  论文名称： [Vilbert: Pretraining task-agnostic visiolinguistic representations for vision-and-language tasks](https://arxiv.org/abs/1908.02265) <br/>数据集： https://cocodataset.org/#download <br/>验收标准： RefCOCO+-val=72.34   |   [vilbert-multi-task](https://github.com/facebookresearch/vilbert-multi-task)   |   ⭐️⭐️   | \n|  General Classification  |  论文名称： [Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/pdf/1801.06146v5.pdf) <br/>数据集：[AG’s News](https://drive.google.com/file/d/0Bz8a_Dbh9QhbUDNpeUdjb0wxRms/view?usp=sharing&resourcekey=0-Q5sv-6rQnLTJArwcASJJow)<br/>验收标准： 1. 复现ULMFiT模型（参考论文和实现链接）  <br/>2. 完成模型预训练权重从pytorch到paddle的转换代码，转换一个预训练模型（ Wikitext103 model）  <br/>3. AG’s News测试集error rates=5.01%（见论文Table 3）  |   [awdlstm.py](https://github.com/fastai/fastai/blob/master/fastai/text/models/awdlstm.py)   |   ⭐️   | \n|  Pretrained language  <br/>model  |  论文名称： [MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices](https://arxiv.org/pdf/2004.02984.pdf) <br/>数据集： GLUE SQuAD v1.1 SQuAD v2.0 <br/>验收标准： 1. 复现MobileBERT模型（参考论文和实现链接） <br/> 2. 完成模型权重从pytorch到paddle的转换代码，转换2个预训练权重（\"google/mobilebert-uncased\"） <br/> 3. \"google/mobilebert-uncased\"模型指标：MNLI验证集-m/mm accuracy=83.3/82.6（见论文table 4）， <br/>SQuAD 1.1验证集F1/EM=90.0/82.9，SQuAD 2.0验证集F1/EM=79.2/76.2（见论文table 5）<br/>4. 提交PR至PaddleNLP   |   [mobilebert](https://github.com/huggingface/transformers/tree/master/src/transformers/models/mobilebert)   |   ⭐️⭐️   | \n|  Recommendation  <br/>Systems  |  论文名称： [A Dual Input-aware Factorization Machine for CTR Prediction](https://www.ijcai.org/Proceedings/2020/0434.pdf) <br/>数据集： PaddleRec提供：https://github.com/PaddlePaddle/PaddleRec/blob/release/2.1.0/datasets/criteo/run.sh <br/>验收标准： crito auc >0.799   |   [difm.py](https://github.com/shenweichen/DeepCTR/blob/master/deepctr/models/difm.py)   |   ⭐️⭐️   | \n|  Recommendation  <br/>Systems  |  论文名称： [BERT4Rec：Sequential Recommendation with Bidirectional Encoder Representations from Transformer](https://arxiv.org/pdf/1904.06690v2.pdf) <br/>数据集： 1、Beauty: http://jmcauley.ucsd.edu/data/amazon/   <br/>2、Steam: https://cseweb.ucsd.edu/~jmcauley/datasets.html#steam_data  <br/>3、MovieLens: https://grouplens.org/datasets/movielens <br/>验收标准： 1、Beauty HR@10=0.3025 2、Steam HR@10=0.4013  <br/>3、ML-1m HR@10=0.6970 4、ML-20m HR@10=0.7473   |   [BERT4Rec](https://github.com/FeiSun/BERT4Rec)   |   ⭐️⭐️   | \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 相关资料\n\n\n- 使用飞桨框架进行分布式训练：[资源配置](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/02_paddle2.0_develop/06_device_cn.html#id1)\n- 使用AI Studio运行脚本任务：[脚本任务](https://ai.baidu.com/ai-doc/AISTUDIO/Ik3e3g4lt)\n- 在复现过程中，可以灵活组合 [paddle.*](https://www.paddlepaddle.org.cn/documentation/docs/zh/api/paddle/tensor/Overview_cn.html) 下的与 `Tensor` 相关的API，实现 `Tensor` 计算相关的功能；也可以参考 [自定义外部算子(新)](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/07_new_op/new_custom_op.html)，在C++端自定义飞桨OP；\n- 如果复现中发现飞桨框架bug，欢迎提 [GitHub ISSUE](https://github.com/PaddlePaddle/Paddle/issues) 进行反馈，标题为【论文复现】XXXX ​\n- 飞桨官网网址：点击 [此处](https://www.paddlepaddle.org.cn/) 查看详情\n- 飞桨GitHub地址：点击 [此处](https://github.com/PaddlePaddle/Paddle) 查看详情\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\n\n\n## 提交方式\n\n选手需在AI Studio新建项目，放入提交内容，创建私密分享链接，将链接发送至：zhangnan27@baidu.com，选手提交结果的时间以此邮箱收件时间为准。\n\n## 提交内容\n\n参赛者需提交按时、合规提交以下内容：\n\n1、使用的数据集、模型文件及完整的复现代码\n2、提供具体详细的说明文档(或notebook)，内容包括:\n(1) 数据准备与预处理步骤\n(2) 训练脚本/代码，最好包含训练一个epoch的运行日志\n(3) 测试脚本/代码，必须包含评估得到最终精度的运行日志\n(4) 最终精度，如精度相比竞品有提升，需要说明精度提升用到的方法与技巧(不可更换网络主体结构，不可将测试集用于训练)\n(5) 其它觉得需要说明的地方\n3、上传最终训练好的模型文件\n4、如评估结果保存在json文件中，可上传最终评估得到的json文件\n5、如有将pytorch预训练模型转换成paddle模型的步骤，也可提供转换代码。\n6、良好的代码风格及注释。请删除没有用到的代码文件或者多余的调试代码。\n7、鼓励极致的训练速度，如果有，请说明优化方案及与pytorch对比的速度数据\n\n## 评分标准\n\n1.报名队伍完成任务后即可提交结果，提交后不能再次修改，取精度在range值内入围评审。\n\n2.经赛事委员会评审，提交复现结果精度在指定标准range值以内，按评价指标高低判定获得奖励。\n\n## 注意：\n\n在论文复现中，我们建议先使用少量样本，跑通实验后，达到基本的精度要求后；再使用分布式训练，完成模型的最终训练与调优。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 291,
+      "matchId": 94,
+      "processName": "中国软件开源创新大赛：开源任务挑战赛（顶会论文复现赛）",
+      "startTime": "2021-06-10 00:00:00",
+      "endTime": "2021-11-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-06-10 00:00:00",
+      "signupDeadline": "2021-10-26 15:58:33",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "论文复现",
+  "reward": "参见比赛详情",
+  "signupCount": 315,
+  "startTime": "2021/06/10",
+  "endTime": "2021/10/26",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/5d8fb4cd64b14c2c9c9840fe51812ac410370aba97cb4c069166e4c0865692f9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A43Z%2F-1%2F%2F1dca478f8859e0551d0bf5898cbbbdd188f4dd7f4156547eb363e4721d42c320",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/c101179243f549cfa0045629080f2e5db902e8edc0874267a5c5118ce9e26450?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A55Z%2F-1%2F%2Fe4211eecb0a759ede279a57c71508cb88adf38739ea05cc242357b658ece2b5f",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1338,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1338",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

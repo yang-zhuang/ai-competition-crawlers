@@ -1,0 +1,65 @@
+{
+  "id": 1327,
+  "matchName": "飞桨领航团科教融合计划·多模态心理疗愈空间产品设计竞赛",
+  "matchAbs": "通过AI技术与多模态交互，构建软硬件结合的心理疗愈空间，为青少年、职场人士提供一种全新的心理疗愈服务体验。",
+  "statusCode": 1,
+  "createTime": "2025-05-08 09:48:01",
+  "updateTime": "2025-06-04 12:50:35",
+  "matchKey": "",
+  "processId": 4843,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 一、竞赛背景\n**科教融合创新行动计划**，是由百度AI技术生态部教育生态根据企业的特定项目开发需求和人才招募需求，量身打造的项目共创与人才培养方案。该计划涵盖**企业课题征集、课题所需技能设计、专家讲师甄选、教学素材设计、实践资源配置、项目实践演练、项目开发成果反馈**等多个环节，设计多元的赋能方式，以确保人才的教与练，和企业的人才和项目需求高度匹配。\n- 本次竞赛是百度与其技术生态伙伴”Ai未来“打造的联合项目，依托百度飞桨的技术和生态优势能力以及生态伙伴的企业真实场景，向大学生开放面向企业真实需求的实践机会，旨在解决社会群体性心理问题日益凸显当下心理资源稀缺与获取成本高的矛盾，打造通过软硬件结合、多模态交互形式，为青少年、职场人士提供全新心理疗愈服务体验，以缓解其心理压力问题的AI+心理疗愈产品；本次竞赛除向获奖选手颁发奖金外，更有机会邀请比赛中表现优异的选手参加后续真实企业研发环节，其落地产品还有机会登上 2025 年世界人工智能大会的舞台。项目聚焦通过 AI 驱动的多模态交互技术如语音情感识别、软硬件融合体验、个性化疗愈方案的构建，让优质心理服务触达更广泛人群。\n- AI Studio作为本次线上选拔赛的唯一指定训练平台，提供在线编程环境、GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。选手需要在飞桨官方比赛页面进行报名，**作品提交窗口**另行通知。\n\n# 二、赛段设置\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/35674ca23cda4cd9975847578ab3efb86bf6e511a7e345769c290bf8c1eafe08?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A22%3A03Z%2F-1%2F%2Ff0542f660e614ba9b867f937ef56fb740d7bef7cdc2416af78e95f790464824e\" alt=\"图片二\" style=\"width:1000px; display:block; margin:auto;\"> \n\n# 三、竞赛收获\n- 竞赛奖金\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/912e172580634dd795ebb472f9a11e701114a241b849421f8f60bab2994081c3?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A32%3A42Z%2F-1%2F%2F86ccf43d9baa63c5004b61e40eaccea68ae2fa9eb20d334817fa4d703e589dfe\" alt=\"图片二\" style=\"width:800px; display:block; margin:auto;\"> \n- 表现优异选手将获得企业实习或工作机会\n- 研发产品获得2025年世界人工智能大会参展机会\n- 在世界人工智能大会演讲及展示机会\n\n# 四、参赛要求\n- 支持以个人或团队（线下自由组队）的形式参赛，每支参赛队伍的人数不超过5人，每人只能参加一支队伍。\n- 参赛选手报名须保证所提供的个人信息真实、准确、有效，否则取消选手参赛资格。\n- 线上选拔赛报名\n  - **2025年5月8日至2025年6月上旬日**，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。 组队报名方法：队长确认报名参赛后，点击【复制链接邀请队员】，并将内容发送给 1名 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 1名 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数不超过5人。 组队报名注意：邀请队员仅在 比赛报名截止前 有效，邀请链接仅用于 单名队员 加入。自比赛报名截止前一天起，队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n  - 飞桨星河社区AI Studio是基于百度开源深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。\n  - 比赛流程技术问题，请加入**2025年百度多模态心理疗愈空间产品设计官方QQ交流群**（群号：755897681）\n  <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/d1aa50c2cbe148a397cfbddd23d92ff37826b5cd163e41e8b2b215fc287fd574?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A39%3A22Z%2F-1%2F%2F170c4b2fe1dd8c35c04c317ca219b141854e024ee698f6f89194d0dbc194532b\" alt=\"图片二\" style=\"width:300px; display:block; margin:auto;\"> "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 一、赛段设置\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/35674ca23cda4cd9975847578ab3efb86bf6e511a7e345769c290bf8c1eafe08?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A22%3A03Z%2F-1%2F%2Ff0542f660e614ba9b867f937ef56fb740d7bef7cdc2416af78e95f790464824e\" alt=\"图片二\" style=\"width:1000px; display:block; margin:auto;\"> \n\n# 二、赛题介绍\n## 1.核心功能\n- 通过AI技术与多模态交互，构建软硬件结合的心理疗愈空间，为青少年、职场人士提供一种全新的心理疗愈服务体验。优化社会群体性心理问题不断凸显，但心理资源稀缺、获取成本高的矛盾问题。\n\n| 通过在静音仓内部署不同的软硬件，实现对应场景的产品应用，图示为心理咨询场景                   | \n|---------------------------|\n| <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e8dfaf14c3634d8ebfd1385938808a429c65c2854e6640e082a34de5dec47777?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A24%3A31Z%2F-1%2F%2F21de4aaac60f625bfc81bb0985301457ab4fd091be644ea3807e3cf50573f359\" alt=\"图片一\" style=\"width:800px; display:block; margin:auto;\"> |\n| 关于静音仓设备特点的说明                  | \n| <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/7922a5c3bc524f9f888b22ef757ee1aac8c237eaddaf48ef8adc951e6f9fb707?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A25%3A36Z%2F-1%2F%2Fbc513d377896ad30598864ae93eb33428c15edaae2a7279dccc1a3e700e7b8b5\" alt=\"图片一\" style=\"width:1000px; display:block; margin:auto;\"> |\n\n## 2.目标对象及场景（二选一）\n- 场景1：青少年对象\n  - 应用场景：学校、图书馆、青少年活动中心等\n  - 目标：舒缓学习压力、释放心理焦虑情绪、能够倾诉的多模态交互空间\n- 场景2：职场白领对象\n  - 应用场景：企业园区、写字楼、公共空间等\n  - 目标：为企业员工提供缓解职场压力、家庭压力，能够独处的多模态交互空间\n \n## 3.设计需求\n- 定义：通过静音仓构建沉浸、私密空间，内部配置包括但不限于屏幕、摄像头、麦克风、投影仪、雷达等传感器及输出硬件设备，并结合数字人、多模态交互、AI大模型技术，形成跨模态交互的心理疗愈空间产品。产品可部署在学校、企业园区等场景，为对应人群提供心理疗愈服务。\n- 交互建议\n  - 对话疗愈：通过自然语言交互缓解情绪，引导用户倾诉；基于AI大模型判断心理问题聚焦点，评估问题程度；根据个性化需求调用硬件设备（如灯光、香氛、投影仪）构建疗愈环境，输出解决方案。\n  - 视觉感知：通过摄像头识别用户面部表情，实时捕捉情绪状态，为心理评估提供数据支持。\n  - 听觉体验：支持对话沟通、白噪音、音乐疗愈、冥想引导等音频内容，帮助用户放松神经。\n  - 嗅觉调节：内置香氛系统，提供舒缓、镇静等不同功效的气味，增强沉浸式体验。\n  - 触觉反馈：使用硬件模拟拥抱、安抚等触觉刺激（如震动、压力反馈），传递情感支持，缓解紧张情绪。\n  - 个性化方案：基于交互中对用户的情绪识别、问题判断，为用户提供匹配的个性化疗愈方案，包括但不限于：冥想、运动、唱歌等，构建帮助用户舒缓情绪的正能量空间。\n- 硬件建议\n  - 静音仓设计：设计简洁、舒适的静音仓环境，具有良好的隔音效果。\n  - 传感器设备：雷达投影仪（环境建模与交互）、摄像头（视觉识别）、麦克风（语音采集）等，多维度捕捉用户数据。\n  - 交互终端：触控屏幕或语音交互系统，支持便捷的人机互动，适配不同用户习惯。\n  - \n- 软件建议\n  - 智能心理服务引擎：基于AI大模型，结合用户数据（对话内容、表情、生理信号）生成个性化疗愈建议，动态调整干预方案。\n  - 多模态输出支持：整合视觉（投影画面、屏幕显示）、听觉（音频播放）、嗅觉（香氛控制）、触觉（设备反馈）等模块，实现跨模态协同疗愈。\n  - 系统架构：包含前端交互界面（用户端）、管理后台（数据统计、设备管理、服务配置）\n\n# 三、评分细则\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/dd38087635c24f0589e6120d19d9b71230a6644679f7467095a2f3e5cf81f35c?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-05-08T01%3A42%3A34Z%2F-1%2F%2Fa29e2d8c223da5c60555c15628680170462582d1064c71cc6bf2b1aeb5754591\" alt=\"图片二\" style=\"width:1000px; display:block; margin:auto;\"> "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交要求\n- 核心导向：深入洞察场景与用户画像特点，以“解决情绪疗愈需求、创造用户价值”为设计核心，突破现有框架，提供创新性产品思路。\n- 提交材料：选手应该提交一份PPT产品说明方案（包含：前后端软件设计、跨模态交互逻辑、软硬件集成方案、场景化应用设计）、一份软件体验demo（可实现基础交互的网页或移动端Demo，展示用户体验流程、技术落地效果及多模态交互实现方式）\n- 提交日期：项目提交日期为5月30日，名称必须包含【2025多模态心理疗愈空间产品设计+学校+队伍名称】前缀。\n- 提交窗口另行通知。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型、多模态",
+  "reward": "¥11000",
+  "signupCount": 26,
+  "startTime": "2025/05/07",
+  "endTime": "2025/06/04",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/16c9ee2880944f818d5e8acebdb2752cb19ef8d75df24879a24fa37ead8fcdba?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A06Z%2F-1%2F%2F5bdbe809cabcedc26756ea199e4dc814a24a95814ccce6dae42ea323cfbd0cfb",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/00a971cbc1f44c61a8ade9ab5ece93f453ef611f778c4799bb38c489711872eb?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A06Z%2F-1%2F%2F35c807cac70af227b9276adda12974c4bb63f8e00b81057b343a61051032a29e",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,225 @@
+{
+  "id": 503,
+  "title": "AI-based Channel State Information Feedback",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-06-25/OPPO%402x-424562.png",
+  "rewardType": 1,
+  "reward": "500000",
+  "cmptDescription": "点击查看[《2021WAIC-参赛指南中文版》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2021WAIC-%E5%8F%82%E8%B5%9B%E6%8C%87%E5%8D%97%E4%B8%AD%E6%96%87%E7%89%88-617241.pdf)[《2021WAIC-Competition Guide》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2021WAIC-Competition%20Guide-491840.pdf)\n\n#### Competition Background\n\n5G+AI has become the most popular research area for the development of wireless communications. Competition becomes an unprecedented way to promote the integration of 5G and AI by involving academic and industrial R&D to solve typical wireless problems with AI/ML tools.\n\nThe 5G+AI Work Group of IMT-2020 (5G) Promotion Group is committed to conduct research on the requirements, theories and technologies of deep integration of 5G and AI, and promote the international standardization and industrialization process of 5G and AI integration. Wireless Communication AI Competition (WAIC) is hosted by The 5G+AI Work Group of IMT-2020 (5G) Promotion Group for researchers to contribute on the integration of wireless communications and AI, with the theme of **AI Enlightens Wireless Communication**. A continue influence is expected for the WAIC to attract academic and industry contribution to the integration of 5G and AI.\n\n\n\n#### Competition Task Name\n\nCompetition Task Name：**AI-based Channel State Information Feedback**\n\nOrganizer：Guangdong OPPO Mobile Telecommunications Corp., Ltd \n\n#### Competition Task Background\n\nAccurate channel estimation (CE) and effective channel state information (CSI) feedback are the basic conditions to ensure the performance of wireless communication system, and will be the core topic of the 2nd Wireless Communication AI Competition. Track “AI-based Channel State Information Feedback” mainly aims at CSI compression and feedback problems, and constructs the corresponding competitive theme.\n\nCurrently, there are two ways to handle the problem of CSI compression and feedback. One is the feedback of the whole channel information, the other is the compression and feedback after channel feature extraction. In the 1st Wireless Communications AI Competition, contestants competed fiercely for the full channel information feedback, and achieved good results during the competition. In the 2nd Wireless Communications AI Competition, the compression and feedback after channel feature extraction will be addressed and explored. On the one hand, in the discussion of 3GPP, the solution of CSI feedback is based on the compression and feedback of the extracted channel information. The design and application of 5G system are all around this kind of solution. Therefore, while exploring the problem of full channel information feedback based on AI, it is necessary to carry out researches on channel state information compression and feedback based on AI in parallel. In addition, the research of channel state information feedback based on AI can also achieve more equal and direct fair comparison with the feedback mechanism based on TYPE1 and TYPE2 codebook in the existing 5G system, and provide direct quantitative performance comparison and analysis for channel state information feedback.\n\n\n#### Competition Task\n\nIn this competition, we consider to make use of the information compression performance of AI, treat the channel feature information as the information to be compressed, and recover the information at the receiving side, so that the base station can adjust the corresponding parameters and make the best data scheduling scheme.\n\nSpecifically, the characteristics of this competition are as follows:\na. Through the information compression and feedback based on AI, the whole channel information obtained by the UE side is extracted and fed back to the network side to make reasonable data scheduling according to the channel conditions.  \nb. Based on the basic requirements of wireless communication, this competition focuses on the feedback performance of channel state information under different feedback overhead in a complex channel environment.\nc. The model design with 48bit feedback vector and 128bit feedback vector are required for this track under the given channel data set. The above 48bit feedback vector and 128bit feedback vector correspond to low feedback-bit scenario and high feedback-bit scenario respectively. The final score of the track is obtained by weighting the scores of the two scenarios.\n\nBaseline methods can be referred in [1].\n[1] Xiao H, Wang Z, Tian W, et al. AI enlightens wireless communication: Analyses, solutions and opportunities on CSI feedback[J]. China Communications, 2021, 18(11): 104-116.\n\n\n#### Competition Schedule\nThe competition will be held online, and technology sharing and awarding will be carried out offline. Contestants should register, team up, and submit the model for evaluation on the official platform DataFountain. After the online competition, the top ten teams or individuals whose submitted models have been reviewed need to participate in the seminar and attend the award ceremony. \nThe schedule is as follows:\n\n**June 24, 2021:** The competition tasks are released, contestants can log on to the official website for registering.\n**July 5, 2021:** The data is released. Contestants can log in to the official website to download the data set. At the same time, the competition officially enters the evaluation stage. Players can submit the model files online to the competition platform. Each team can submit up to 5 times a day. The evaluation system will automatically evaluate the score.\n**August 24, 2021 12:00 (Beijing time):** Deadline for registration and team formation.\n**August 27, 2021 24:00 (Beijing time):** The evaluation platform is closed, and the list is locked.\n**August 28-September 10, 2021:** After reviewing the models of the top ten teams, the teams will be awarded the first, second, third prize and the winning prize in descending order of the evaluation results. The winning team must participate in the seminar and the award ceremony. Teams that do not participate will abandon the game by default. \nNote: After receiving the notification from the organizing committee, if the top ten teams fail to submit their materials or abandon the game in time, the organizing committee will notify other teams to submit review materials based on the ranking.\n**September 29-September 30, 2021[to be confirmed]:** Seminar and award ceremony. \nNote: if the time is changed due to force majeure or other factors, the organizing committee will notify the winning team as soon as possible. If the winning team is from outside of China, online access is recommended for participating in the seminar and the award ceremony.\n\n#### Irregularities\nIf the participating team has the following or other major irregularities, the qualifications and results of the competition can be cancelled after the discussion of competition organizing committee, and the list of winning teams will be postponed sequentially.\n&emsp;&emsp;a. Serious violation of competition rules,\n&emsp;&emsp;b. Cheating by using multiple accounts, colluding, plagiarizing others’ codes, etc.,\n&emsp;&emsp;c. Use of external data without permission,\n&emsp;&emsp;d. Other major violations.\n\n\n#### Bonus\n|Prize|Amount|Team number|\n|:--:|:--:|:--:|\n|Golden prize|300,000 RMB| 1 team|\n|Silver prize|50,000 RMB (per team)|2 teams|\n|Bronze prize|20,000 RMB (per team) |3 teams|\n|Winning prize|10,000 RMB (per team) |4 teams|\n\nNote 1 – the award can be settled in US dollars according to the exchange rate on the settlement date.\nNote 2 – the individual income tax or other forms of tax on the bonus will be borne by the winners, and will be withheld and paid by the organizer of the competition. The participating teams shall be responsible for the distribution and distribution of the bonus among their members, and the organizer will not be held responsible for this.\n\n#### Baseline Sharing Activity\nSharing your baseline to win gifts!\n**Time:**\nJuly 19-July 25\n**Awards:**\n1.Contest baseline-sharing e-certificate\n2.DataFountain customized summer T-shirt\nFor details of the event, please click [here](https://discussion.datafountain.cn/articles/detail/467) to learn about more and sign up！\n\n#### Competition Rules\n **Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Employees of China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd，vivo Mobile Communication Co., Ltd. and affiliated units of above can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in offline sharing activities. The winning team will be ranked in sequence except for this team).\n**Registration requirements**：Each person can only participate in one team (1-5 team member(s) per team) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation mus.t be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n **Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must no be larger than 5 times of the number of days open for evaluation.\n**Submission of works**： Contestants can submit up to 5 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n **Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to submit to the committee to quit the competition ), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n **Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. The committee will cancel its competition results and deal with it seriously.\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n **Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n **Special avoidance**：Personnel involved in track design and data provision in China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd, and vivo Mobile Communication Co., Ltd are prohibited from participating, or entrusting others to participate or guiding the participating team.\n**Notification and communication**：The committee will invite teams to participate in offline sharing, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### Rights and Responsibilities\nThe committee has the right to judge and dispose of cheating in the competition.\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n\n\n#### Discussion and Sharing using Wechat\n- Official WeChat Group: 2021-WAIC-AI based CSI Feedback\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-06-25/image-653043.png)\n\n- Official WeChat Account: (Continue to release contest-related information) \n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-06-21/image-652270.png)\n\n#### Organization\n\n<table class=\"GeneratedTable\">\n<tr>\n<td> <b>Host:</b></td>\n<td>IMT-2020(5G) Promotion Group 5G+AI Work Group</td>\n</tr>\n<tr>\n<td> <b>Organizer:</b></td>\n<td>China Academy of Information and Communications Technology,<br/>Guangdong OPPO Mobile Telecommunications Corp., Ltd<br/>vivo Mobile Communication Co., Ltd.</td><br/>\n</tr>\n<tr>\n<td> <b>Secretariat:</b></td>\n<td>China Academy of Information and Communications Technology<br/>Guangdong OPPO Mobile Telecommunications Corp., Ltd<br/>National Mobile Communications Research Laboratory of Southeast University</td>\n</tr>\n<tr>\n<td> <b>Platform:</b></td>\n<td>DataFountain</td>\n</tr>\n</table>\n\n#### Committee\n**Chairman:**\n\n<style>\ntable.GeneratedTable {\n   border: none!important;\n   background-color: #ffffff;\t\n}\n\ntable.GeneratedTable td, table.GeneratedTable th, table.GeneratedTable tr {\n  border-width: 0px;\n  padding: 2px;\n  background-color: #ffffff;\t\n  vertical-align: top;\n}\n</style>\n\n<table class=\"GeneratedTable\">\n<tr>\n<td>Zhiqin Wang</td>\n<td>Vice President of CAICT, Chair of IMT-2020(5G) Promotion Group</td>\n</tr>\n<tr>\n<td>Ning Yang</td>\n<td>Head of the OPPO Standard and Research Department</td>\n</tr>\n<tr>\n<td>Fei Qin</td>\n<td>President of the vivo Communications Research Institute</td>\n</tr>\n<tr>\n<td>Shi Jin</td>\n<td>Executive Vice President of Graduate School of Southeast University</td>\n</tr>\n</table>\n\n**Vice Chairman:**\nLeader and Deputy-Leader organizations of IMT-2020(5G) Promotion Group 5G+AI：\nXiaofeng Liu ，Jia Shen ，Liang Liu， Xiaobo Wu.\n\n**Committee member:**\n(List is sorted by the first letter of the name)\n<table class=\"GeneratedTable\">\n<tr>\n<td>Bin Xia</td>\n<td>Professor of Shanghai Jiao Tong University</td>\n</tr>\n<tr>\n<td>Bo Ai</td>\n<td>Professor of Beijing Jiaotong University</td>\n</tr>\n<tr>\n<td>Caijun Zhong</td>\n<td>Professor of Zhejiang University</td>\n</tr>\n<tr>\n<td>Chao Wang</td>\n<td>Associate professor of Tongji University</td>\n</tr>\n<tr>\n<td>Chungang Yang</td>\n<td>Professor of Xidian University</td>\n</tr>\n<tr>\n<td>Jie Zeng</td>\n<td>Senior Engineer of Tsinghua University</td>\n</tr>\n<tr>\n<td>Jing Guo</td>\n<td>Special researcher of Beijing Institute of Technology</td>\n</tr>\n<tr>\n<td>Li Chen</td>\n<td>Associate Professor of University of Science and Technology of China</td>\n</tr>\n<tr>\n<td>Lingyang Song</td>\n<td>Professor of Peking University</td>\n</tr>\n<tr>\n<td>Mugen Peng</td>\n<td>Professor of Beijing University of Posts and Telecommunications</td>\n</tr>\n<tr>\n<td>Qin Huang</td>\n<td>Professor of Beihang University</td>\n</tr>\n<tr>\n<td>Tao Yang</td>\n<td>Associate Professor of Fudan University</td>\n</tr>\n<tr>\n<td>Yong Xiao</td>\n<td>Professor of Huazhong University of Science and Technology</td>\n</tr>\n<tr>\n<td>Yunjian Jia</td>\n<td>Professor of Chongqing University</td>\n</tr>\n</tbody>\n</table>\n\n\n\n\n\n",
+  "cmptDataDescription": "#### Dataset\n\nA full channel data set is generated under the MIMO channel environment of 32 transmitting antennas and 4 receiving antennas (32T4R). At the same time, in order to consider both feedback accuracy and feedback overhead, the data set is divided into 12 subbands within the transmission bandwidth to construct the corresponding channel feature information as the data set for the competition.\n\nNote that the contestants can handle the data independently or jointly with multiple subbands, as long as the submission interface is consistent with the requirements of the competition.\n\nThe competition data comes from the MIMO channel feature information of the 32T4R of multi-cell and multi-user, and the data is provided through the W_32T4R.mat file. The number of data samples is 600000, each sample size is 768, in which each sample is composed of 12 subbands channel feature information, each subband channel feature information is composed of 32-length channel feature vectors, arranged in the order of 12 * 32 * 2, which correspond to 12 subbands, the eigenvector of 32 length, the real part and the imaginary part.\n\n**Note：The competition does not allow the use of external data sets. After the evaluation, the team to be awarded should explain the training process in the work review stage, and repeat the training process if necessary.**\n\n#### Result Submission\n\nContestants should design the model according to the following rules, and upload the zip package of the model to the scoring system of the competition platform.\n**1. Recommended programming language version:** Python 3.6,\n**2. Recommended package version:** tensorflow 2.1.0；pytorch > 1.0.0；Numpy 1.18.1；matplotlib 3.1.2；h5py 2.10.0 ；Sklearn 0.23.2,\n**3. Maximum upload file size:** 200M\n\nThe scoring system supports the submission of model using TensorFlow or Pytorch. We provide the templates of both as baseline for reference. Both versions provide modelTrain.py and modelDesign.py, where\n\n**1. modelTrain.py:**\nfor model constructing and training. The training data address is set as ‘./channelData/W_test.mat’, and the model saving address is set as ‘./modelSubmit/.h5’ (for Tensorflow) or ‘./modelSubmit/.pth.tar’ (for PyTorch).\n**2. ModelDesign.py:**\nfor model designing. The ‘Encoder’ function defines the transmitter model, where the input and output are the eigenvectors of multiple subbands for full bandwidth and the feedback bit stream, respectively. The ‘Decoder’ function defines the receiver model, where the input and output are the feedback bit stream and reconstructed eigenvectors of multiple subbands for full bandwidth. Moreover, ‘Encoder’ and ‘Decoder’ are integrated into an autoencoder model and participant can redesign the ‘Encoder’ and ‘Decoder’ models to improve score;\n\nFiles need to be submitted: \n&emsp;1.modelDesign_48.py\n&emsp;&ensp;encoder_48.h5 (for TensorFlow) or encoder_48.pth.tar (for Pytorch)\n&emsp;&ensp;decoder_48.h5 (for TensorFlow) or decoder_48.pth.tar (for Pytorch)\n&emsp;2.modelDesign_128.py\n&emsp;&ensp;encoder_128.h5 (for TensorFlow) or encoder_128.pth.tar (for Pytorch)\n&emsp;&ensp;decoder_128.h5 (for TensorFlow) or decoder_128.pth.tar (for Pytorch)\n\n\n#### Submission Example\n\nFor TensorFlow: Zip the files with the following structure, name the zip package with the [submit_tf] and upload it, i.e.,\nsubmit_tf.zip\n┗━ submit_tf（folder）\n&emsp;&emsp;&emsp;┣━ modelDesign_48.py\n&emsp;&emsp;&emsp;┗━ modelDesign_128.py\n&emsp;&emsp;&emsp;┗━ modelSubmit (folder)   \n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ encoder_48.h5\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ decoder_48.h5\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ encoder_128.h5\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━ decoder_128.h5\nFor Pytorch: Zip the files with the following structure, name the zip package with the [submit_pt] and upload it, i.e.,\nsubmit_pt.zip\n┗━ submit_pt（folder）\n&emsp;&emsp;&emsp;┣━ modelDesign_48.py\n&emsp;&emsp;&emsp;┗━ modelDesign_128.py\n&emsp;&emsp;&emsp;┗━ modelSubmit (folder)  \n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ encoder_48.pth.tar\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ decoder_48.pth.tar\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┣━ encoder_128.pth.tar\n&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;┗━ decoder_128.pth.tar\n\n\n#### Scoring Rules\n\nContestants need to train and submit models separately in the two given cases, i.e., the number of feedback bits are 48 and 128, respectively.\n\nFor each case, the score is defined as\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-06-18/image-123392.png)\n \nwhere *Nsp* denotes the number of samples in test set, *Nsb* denotes the number of subbands of each sample,*wi,j* and *wi,j′* denote the true eigenvector and predicted eigenvector of the *ith* subband in *jth* sample, respectively.\n\n**Final score is defined as score_final = (score_48bit + score_128bit) / 2.**\nNote: Both the single case score and the final score will be shown on the leaderboard.\n",
+  "cmptFaq": "**冲刺活跃奖**\n![a8025e0f0005bb28776a2d8215a511b.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-08-17/a8025e0f0005bb28776a2d8215a511b-642038.jpg)\n\n**线上交流分享会**\n<video class=\"vjs-tech\" style=\"width:100%\" playsinline=\"playsinline\" webkit-playsinline=\"true\" x5-playsinline=\"true\" x5-video-player-type=\"h5\" x5-video-player-fullscreen=\"false\" id=\"vjs_video_3_html5_api\" tabindex=\"-1\" preload=\"metadata\" controls src=\"//files.sodic.com.cn/oppoxianshangfenxianghui.mp4\"></video>\n\n![517da2885793224e6f8eba45edb8e94.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-07-30/517da2885793224e6f8eba45edb8e94-951587.png)\n\n**编程环境是强制要求的么？**\nPython很多版本，我们无法确定每个版本上各个包的兼容性如何，所以建议使用推荐的版本。\n\n**提交报错是什么原因？**\n1.文件异常：编码模型的路径不存在，或编码模型未输出编码文件，或解码模型路径不存在。\n（1）训练时，`modelTrain.py`和`modelDesign_*.py`文件未在同一个文件夹中。\n`modelTrain.py`中请使用`from modelDesign_* import `进行导入，`modelDesign_*`前面不能带其他路径。\n\n（2）未按照提交示例的示范进行打包。\nPytorch版本：对submit_pt文件夹进行打包。\nTensorFlow版本：对submit_tf文件夹进行打包。\n\n（3）若modelDesign_*.py中需要加载其他自训练的模型时，加载模型路径请使用如下方式：\n\n```\n# 获取当前文件所在的路径部分\nCUR_DIRNAME = os.path.dirname(__file__)\n# 你自定义的模型名称\nYOUR_MODEL_NAME = 'your_model.pth.tar'  # Pytorch模型\n# YOUR_MODEL_NAME = 'your_model.h5'   # TensorFlow模型\n# 拼接为你自定义模型的完整路径\nYOUR_MODEL_PATH = os.path.join(CUR_DIRNAME, YOUR_MODEL_NAME)\n```\n\n2.文件大小错误：解码后的输出形状与真实值形状不一致。\n\n3.程序错误：\n（1）反馈位序列编码的维度无效，均应该为2维。详情可查看modelEvalEnc.py中末尾处的代码  \n（2）反馈位序列形式无效。详情可查看modelEvalEnc.py中末尾处的代码\n（3）反馈位序列长度无效，要求48和128。详情可查看modelEvalEnc.py中末尾处的代码\n（4）编码模型的输出中存在nan空值\n（5）解码模型的输出中存在nan空值\n（6）以上错误之外的其他错误，都在该类别中。\n\n**encoder输出的是48位或128位的二进制数还是浮点数**\n参考modelTrain.py文件的保存方式保存即可。\n\n**7月23日，统一batch_size后的赛题推理代码已更新，请及时下载查看**\n1. 这次更新的推理代码有什么变化？\n之前两个框架中batch_size不同。本次更新的推理代码中，统一了TensorFlow和Pytorch两个框架中的batch_size：统一调整为Encoder时batch_size=64, Decoder时batch_size=512。线上评测时，将会使用如上batch_size大小进行评测。\n2. 评测更新batch_size后，训练模型时，是否也要对应batch_size大小？\n不需要。训练模型时，选手可自主选择适合自己模型的batch_size。训练的batch_size和评测batch_size不同，不影响线上评测。\n",
+  "typeId": 1,
+  "cmptAgreement": "#### Competition Rules\n**Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Employees of China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd，vivo Mobile Communication Co., Ltd. and affiliated units of above can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in offline sharing activities. The winning team will be ranked in sequence except for this team).\n**Registration requirements**：Each person can only participate in one team (1-5 team member(s) per team) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation mus.t be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n**Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must no be larger than 5 times of the number of days open for evaluation.\n**Submission of works**： Contestants can submit up to 5 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n**Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to submit to the committee to quit the competition ), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n**Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. The committee will cancel its competition results and deal with it seriously.\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n **Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n**Special avoidance**：Personnel involved in track design and data provision in China Academy of Information and Communications Technology, Guangdong OPPO Mobile Telecommunications Corp., Ltd, and vivo Mobile Communication Co., Ltd are prohibited from participating, or entrusting others to participate or guiding the participating team.\n**Notification and communication**：The committee will invite teams to participate in offline sharing, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### Rights and Responsibilities\nThe committee has the right to judge and dispose of cheating in the competition.\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n",
+  "startTime": "2021-06-23T16:00:00.000Z",
+  "endTime": "2021-09-30T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 151,
+  "teams": 365,
+  "users": 409,
+  "submits": 1809,
+  "race": {
+    "id": 151,
+    "title": "第二届无线通信AI大赛",
+    "reward": " ",
+    "endTime": "2021-09-30T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1786,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2021-08-27T23:59:59+08:00",
+        "startTime": "2021-06-24T00:00:00+08:00",
+        "scheduleId": 1786,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 30
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-06-24/%E6%96%B0%E9%A6%96%E9%A1%B5%402x-299213.png",
+    "organizers": [
+      {
+        "id": 170,
+        "name": "IMT-2020(5G) ",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 172,
+        "name": "CAICT",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2021-06-24T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 23,
+      "code": "a0305",
+      "nameCn": "生成对抗网络GAN",
+      "nameEn": "GAN, Generative Adversarial Networks"
+    },
+    {
+      "id": 408,
+      "code": "a04",
+      "nameCn": "AI其他",
+      "nameEn": "Others"
+    },
+    {
+      "id": 412,
+      "code": "a0404",
+      "nameCn": "性能优化",
+      "nameEn": "Performance optimization"
+    }
+  ],
+  "industries": [
+    {
+      "id": 113,
+      "code": "b09",
+      "nameCn": "通信",
+      "nameEn": "Communication"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 170,
+      "from": "race",
+      "name": "IMT-2020(5G) ",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 172,
+      "from": "race",
+      "name": "CAICT",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 166,
+      "from": "competition",
+      "name": "OPPO",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1791,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2021-08-27T23:59:59+08:00",
+      "subRank": [
+        {
+          "value": "score_48bit ",
+          "key": 1624603870750
+        },
+        {
+          "value": "score_128bit ",
+          "key": 1624603907392
+        }
+      ],
+      "startTime": "2021-07-05T00:00:00+08:00",
+      "scheduleId": 1791,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2021-08-27T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2021-07-05T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 46,
+    "cmptId": 503,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2021-06-10T09:42:59.000Z"
+  },
+  "avatar": [
+    {
+      "id": 204790,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/93a948ef-f7f2-411a-8a28-a771a3582157.jpg",
+      "cmptId": 503,
+      "userId": 7586961
+    },
+    {
+      "id": 205210,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/7c394f3e-577e-4fa2-8851-559be7d8b143.jpg",
+      "cmptId": 503,
+      "userId": 7768783
+    },
+    {
+      "id": 205231,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/9ab2b593-4b27-403a-9bbf-b13c173a331b.jpg",
+      "cmptId": 503,
+      "userId": 13163578
+    },
+    {
+      "id": 250945,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/ede8657c-3e6b-4b26-85c0-1fb0fa3140ce.jpg",
+      "cmptId": 503,
+      "userId": 13166584
+    },
+    {
+      "id": 278211,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/9b770d97-6b55-4722-b64c-d5a3ca543b5f.jpg",
+      "cmptId": 503,
+      "userId": 13205783
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 81,
+      "tabName": "社区交流",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

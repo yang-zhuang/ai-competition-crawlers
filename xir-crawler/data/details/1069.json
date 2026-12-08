@@ -1,0 +1,206 @@
+{
+  "id": 1069,
+  "title": "工业安全生产环境违规使用手机的识别",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/6de13cd39d4fca53ce254801ee56c0beb64a8b66.jpg",
+  "icon2": null,
+  "rewardType": 2,
+  "reward": "CCF权威证书",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n## 赛题介绍\n\n**• 赛题背景**\n\n现今，手机已成为人们生活和工作的必需品。但在工业生产环境中，工作人员违规使用手机，屡屡造成安全生产事故，甚至引起人员伤亡。因此，基于工业安全生产和员工人身安全考虑，越来越多的工厂建立起员工手机使用管理规范，限制或禁止员工在生产过程中使用手机。目前，传统的管理手段有两种：一是禁止将手机带入厂区，二是人员监督核查。两种办法均会耗费大量人力，且无法高效、准确地发现员工违规使用手机的情况。如果引入人工智能技术，对设置在生产工区内摄像头采集的视频图片进行分析，快速、准确识别员工违规使用手机的行为，并进行提示和规范，可有效加强安全生产监管，实现降本、提质、增效，加速数字化转型进程。\n\n**• 赛题任务**\n\n由于工业场景特性，存在目标过小、物体区分度不明显、周围背景复杂等问题，给正确识别带来较大的挑战，目前，业界平均识别正确率维持在80%左右，存在进一步优化和提升的空间。参赛团队需要结合提供的数据训练集，识别判断图片上的人物是否存在使用手机行为，提高识别的正确率。方法不限，分类方法、目标检测方法等均可。\n1.问题定义、举例说明\t\n图片数据为人体区域数据，每个图片判断是否存在使用手机行为。图片示例如下。\n![工厂手机图片1.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-08-16/%E5%B7%A5%E5%8E%82%E6%89%8B%E6%9C%BA-%E5%9B%BE%E7%89%871-245872.png)\n2.难点分析\n实际工厂环境中，各种机器或者类手机办公用品，在与手部重叠时，AI算法会很难分辨是手机还是其他物体，这也是本任务的挑战之一。\n![工厂手机图片2.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-08-16/%E5%B7%A5%E5%8E%82%E6%89%8B%E6%9C%BA-%E5%9B%BE%E7%89%872-888399.png)\n\n## 赛程规划\n\n该赛题为训练赛，具体赛程安排如下：\n\n> ▪ 2024/10/18，发布大赛赛题，选手可登录大赛官网报名；\n> ▪ 2024/10/18，开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜。排行榜上将记录选手的最高成绩，相关团队必须自行保存最高成绩作品的源代码以备审核；\n> ▪ 2024/12/09（12:00），截止报名组队；\n> ▪ 2024/12/09（24:00），截止作品提交；\n> ▪ 2024/12/20，获奖名单公示。\n\n\n\n## 获奖名单\n|奖项|获奖团队|\n|:----:|:----:|\n|训练赛一等奖|视觉冲冲冲（ID:342448）|\n|训练赛一等奖|疯狂的CV（ID:350133）|\n|训练赛二等奖|暮云平（ID:343359）|\n|训练赛三等奖|彩云追月（ID:354023）|\n|训练赛三等奖|山理皇家护卫队（ID:353133）|\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|证书/奖杯|\n|:----:|:----:|:----:|\n|一等奖|最终排行榜前5%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|二等奖|最终排行榜前5%（不含）-10%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|三等奖|最终排行榜前10%（不含）-20%（含）队伍|由CCF颁发的训练赛获奖证书 |\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n\n",
+  "cmptDataDescription": "## 数据简介\n\n训练集和测试集，有含手机或不含手机的图片。\n\n\n## 数据说明\n\n__train.zip：__\n训练集图片，包含正例和反例数据。0_phone表示正例图片目录，1_no_phone表示反例图片目录，详细数据说明参考压缩包内的readme.txt文件\n__test1.zip:__\n\n测试集，主要包含以下文件\n1.images:测试集原图片\n2.readme.txt 测试集说明文件\n__test2.zip：__\n\n对训练数据和预训练模型的说明：\n1：禁止使用比赛数据以外的其他手机相关数据\n2：可以使用预训练模型，预训练模型只能使用基于coco，ImageNet等公开数据集的预训练模型。\n\n\n\n## 提交要求\n\n提交测试结果csv文件,csv文件提交格式如下\npredict_result.csv\n```shell\nimage_name,class_id \nyRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg,1 \nQPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg,0\n```\n1.第1列对应测试数据的样本图片名称，第2该图片对应的分类id，其中phone（0），no_phone(1)\n2.文件名格式和内容格式不符合格式、测试样本条数不全的测试结果视作无效结果。\n\n\n\n## 提交示例\n\n| image_name | class_id |\n| :--------: | :----:  | :----:  |\n| yRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg | 1 |\n| JQPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg | 0 |\n| 5qzOcoIJuYUE0baWVTmX2KpRgHBsiC8L.jpg | 1 |\n| TaPJ2sLQ9EdBt5nqxFgphcirj6fumIbR.jpg | 0 | \n| kzxJUfHnRo1hSV0vs2TZAc9bIPeq8gy5.jpg | 1 |\n| hmsuAMwbW7fB2vgKoSOtTCkLQNGx3Xay.jpg | 1 |\n| dv8JClyRcoOHT5NubZzL3KIrh07kAG2q.jpg | 0 |\n| NuSCgX7hTUEincvpzyBs98653jWPamJx.jpg | 1 |\n| 7GzFBeO3hogsQbPTdSEip6j0xNWZ1KDL.jpg | 1 |\n| gOaFowlzj6TsQkHqudUJcMtvIGNh5m4b.jpg | 1 |\n| JTL8fkeYpEFCuwVnj0SaH4t2dMKDRZBv.jpg | 1 |\n| uATWlzdpFne8trID6EiJyo2ZMPSgmQ3R.jpg | 0 |\n| UTyDlj8MhBNWkpZFw2exXuO9vzscKGiY.jpg | 1 |\n\n\n\n## 评测标准\n\n精度说明：\nTP：正例预测正确的个数\nFP：负例预测错误的个数\nTN：负例预测正确的个数\nFN：正例预测错误的个数\n精确率：Precision=TP/(TP+FP)\n召回率：Recall=TP/(TP+FN)\nF1 score：F1=2 * Precision * Recall/(Precision+Recall)\n评估玩手机类F1 score 和非玩手机类F1 score,按照一定权重进行综合计算，计算公式如下\nF1 score = 0.6 * phone_f1_score + 0.4 * no_phone_f1_score\n按照分数进行排序。\n考虑到模型会在边缘设备端应用的适用性，所以参赛团队在做算法选择时要综合考虑模型的资源占用和推理耗时，模型大小的上限不能超过300MB，平均推理耗时不能超过700ms。最终模型大小和推理耗时会做为决赛成绩的加分项决定最终排名。当出现参赛团队得分一致，我们会采用相同真实环境进行测试，模型参数越少，模型预测耗时越短者取胜。\n\n",
+  "cmptFaq": "## 平台使用\n\n> **非大陆用户如何实名认证？**\n> 非大陆用户可以通过“海外实名认证”渠道人工完成实名认证\n\n> **如何组队？组队需要注意什么？**\n> 所有报名参加同一赛题的参赛者，可进行组队操作；每队1-5人，不可重复组队；报名之后，默认自己为一队。\n在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请：\n ▪ 我的队伍：可查看及编辑队伍名，查看队友信息；\n ▪ 参赛队伍：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n ▪ 组队申请：可以查看并处理其它队伍发送给本队伍的组队申请。\n ▪ 每队1-5人，不可重复组队，一旦组队不可撤销，加入别的队伍则成为别的队伍成员，本队消失。\n",
+  "typeId": 11,
+  "cmptAgreement": "",
+  "startTime": "2024-10-17T16:00:00.000Z",
+  "subTitle": "由于工业场景特性，存在目标过小、物体区分度不明显、周围背景复杂等问题，给正确识别带来较大的挑战，目前，业界平均识别正确率维持在80%左右，存在进一步优化和提升的空间。",
+  "endTime": "2024-12-09T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 0,
+  "raceId": 235,
+  "teams": 385,
+  "users": 433,
+  "submits": 292,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2476,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-12-09T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-10-18T00:00:00+08:00",
+      "scheduleId": 2476,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2024-12-09T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-10-18T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 10
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

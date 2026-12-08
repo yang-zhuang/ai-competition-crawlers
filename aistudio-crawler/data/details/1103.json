@@ -1,0 +1,65 @@
+{
+  "id": 1103,
+  "matchName": "飞桨 x 文心大模型 x Founder Park AGI Hackathon 大模型黑客松",
+  "matchAbs": "飞桨 x 文心大模型 x Founder Park 联合发起 AGI Hackathon，我们欢迎任何对AGI时代的新型应用与工具感兴趣的团队和个人来参与，基于文心大模型，进行 Generative AI 应用的构思，两天现场开发，做出极具期待的AGI创新产品。",
+  "statusCode": 1,
+  "createTime": "2023-10-30 16:15:28",
+  "updateTime": "2023-12-10 22:43:59",
+  "matchKey": "",
+  "processId": 3290,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "#  <font color=blue>飞桨 x 文心大模型 x Founder Park 联合发起 AGI Hackathon</font><br />\n## **Call for AI-native Problem Solvers!**\nAGI 时代，一个不错的 idea + 快速执行，每个player都有机会成为 Founder。<br />\n 我们欢迎任何对 AGI 时代的新型应用与工具感兴趣的团队和个人来参与，发挥技术优势和产品能力， <font color=blue>基于文心大模型，进行 Generative AI 应用的构思以及两天现场开发</font>，探索应用创新开发的无限可能，做出极具期待的 AGI 创新产品！<br />\n如果你也是 AGI 时代的 Player，欢迎来挑战这次「创新试验」！<br />\n我们期待这样的你/你们：<br />\n- 有想法、有想象力：我们不只满足于看到完成度高的产品 Demo，更希望在这里看到选手们被大模型能力打开的想象力！\n- 有产品落地能力：熟悉大模型应用的开发，能够使用开发工具完成应用 Demo。\n- 当然，如果已有开源项目或 Demo 产品，有意向踏上创业之路，但团队还不完全 ready、或者还有一些想法需要验证，也欢迎来到这个「试验场」，来挑战一次「急速创新试验」。\n\n<br />\n对大模型应用落地感兴趣的你，一定不要错过！<br />\n<br />\n\n\n# <font color=blue>一、赛事介绍</font>\n<br />\n\n## 1. 赛题介绍\n大赛分为创新应用和 AI 盲盒两大方向，拟筛选 30-36 支团队进入现场开发环节</font>。\n\n### 赛道1：创新应用\n聚焦大模型前沿应用落地，参赛者需深度结合文心大模型能力，根据实际需求自由选定方向进行 Generative AI 应用的构思，并在决赛现场进行AI原生应用开发，码力全开，Let‘s hack it!<br />\n\n### 赛道2：AI 盲盒\n一秒心跳，拆盲盒啦！参赛者决赛现场开盒应用场景方向，并深度结合文心大模型能力进行AI原生应用构思和开发，刺激加倍，你敢来拆吗？<br />\n<br />\n\n## 2.如何报名？\n**AI Studio报名**：本页面报名，填写基本信息，可通过邀请链接邀请队友进入队伍（注：链接每次仅可邀请一次，再次邀请需刷新）。<br />\n\n**赛事通知**：报名成功后，请加入微信群，所有赛事相关信息均在微信群中同步；<br />\n\n**赛事答疑**：赛事相关问题，请发邮件至 ext_Hackathon@baidu.com 沟通，微信群不作为答疑渠道，仅作为重要事项同步渠道；\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/5d581a781cae4fd09a81a07c6f52caa7ac37de9f2fb74961a6d4a5bc7781b956?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-20T11%3A41%3A11Z%2F-1%2F%2F834a6816583781a26d7b48085c11f1661e693502ee5b02b24b14618faeb70cd6\" width=\"15%\">\n</p>\n\n**组队需求**：[点击-组队需求传送门](https://geek.feishu.cn/sheets/EJRvsqaWHhMg4xtyPOTcc9uHnJd?from=from_copylink)\n\n<br />\n\n\n## 3. 报名要求\n**团队要求**：\n* 团队规模在1-5 人，团队背景及领域不限；\n* 比赛期间每支参赛团队每天需至少 1 人在现场（北京）参赛，否则视为弃权<br />\n\n\n**报名时间**：11 月 21 日 08:00 - 12 月 10 日 23:00 <br />\n\n**报名要求**：选手需遵循比赛要求，提交创意策划书。以**PDF文档**格式提交，命名为【所选赛道（创新应用/现场开发）-团队名-作品名称】。建议附以往 Demo 作品，所有提交内容压缩后以**zip文件**提交\n* **提交资料模板下载**：[【点击-下载报名提交资料模板】 ](https://geek.feishu.cn/docx/RGpmdGTnZoPnKwxguewc4kWhnCg?from=from_copylink) <br />\n\n* **提交资料&作品位置**：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/a664e1bf57054c2cb7edc1933a3f887a8333ab5605d9487bac36116181fb9a15?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-20T03%3A55%3A35Z%2F-1%2F%2F6db1bb168af0692f2b8ae062f83b9e00487371c5aad9b4149a8f2a87e3e47207\" width=\"50%\">\n</p>\n\n**入选通知**：入选项目由文心大模型官方和技术专家、飞桨技术专家、 Founder Park 产品专家通过评分标准从提交项目中选出，优先选择有潜力且背景契合，有创新性、想象力的团队/项目。通过初赛筛选的团队会收到邮件通知（一周左右），入围的参赛团队将在现场（**北京**，具体地点后续同步）进行应用的落地开发。<br />\n\n注：已有产品 Demo 的团队（不限方向），需在赛前提交基于已有产品的全新功能的概念描述，路演环节需要讲清楚新增的 feature。\n\n<br />\n\n## 4. 工具使用\n**ERNIE Bot SDK**：在大模型应用、插件等开发场景中，大家可以首选通过ERNIE Bot SDK（[GIthub Repo](https://github.com/PaddlePaddle/ERNIE-Bot-SDK ) ）调用文心一言 4.0 能力；<br />\n**Token体验额度**：使用 ERNIE Bot SDK 时首选通过 AI Studio 令牌的方式使用，AI Studio 星河社区将为每一位用户提供提供 100 万 Token 的体验额度；\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/963bdb1c9cdc400d8d57a4d0c1730270df1b36a90c0f4032a1ab9a26f8e74b28?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-09-25T03%3A22%3A38Z%2F-1%2F%2Fa8ac6b18496c1e303d259223efe48e555bd056be817874d408d6955db977c114\" width=\"50%\">\n</p>\n\n<br />\n\n**使用教程**：详见飞桨星河社区 [ERNIE Bot SDK 专题页](https://aistudio.baidu.com/cooperate/erniebotsdk)，使用过程中遇到问题可随时发邮件至 ext_Hackathon@baidu.com 沟通～\n<br />\n<br />\n\n# <font color=blue>二、赛事奖励</font>\n\n<br />\t\n\n## 1.赛事奖金\n| 奖项 | 具体奖励 | 规则 | \n| -------- | -------- | -------- | \n| 创新奖 |一等奖 20,000 元<br />二等奖 10,000 元<br />三等奖 5,000 元  | 根据评审规则，分赛道评奖  | \n| 人气奖 |1000 元京东卡*10  | 现场评定人气前十队伍  | \n\n<br />\t\n\n## 2.更多福利\n所有入围团队将优先享有——<br />\n* 社区合作：产品共创支持 & Token 扶持<br />\n\n* 创业扶持：与多家顶级基金的资深投资人面对面交流<br />\n* 品牌曝光：媒体宣传与曝光<br />\n* 技术支持：文心 & 飞桨技术指导<br />\n<br />\n\n# <font color=blue>三、赛事进程</font>\n\n\n| 活动阶段 | 时间周期| 事项 |\n| -------- | -------- | -------- |\n| 报名阶段  |11/20-12/10 23:00     | 参赛报名：提交创意策划书/团队背景介绍   |\n| 入围公示  |11/27-12/12 | 团队筛选 & 入围名单公示   |\n| 现场开发  |12/15-12/16 | 现场进行应用落地开发 |\n| 路演日  |12/17 | 参赛 Demo 展示，评委团评分确认最终获奖名单   |\n\n<br />\n<br />\n\n# <font color=blue>四、作品评审标准</font>\n\n大赛将从「创新性」、「实用性与可行性」、「完整度」、「技术实践」这四个维度对两条赛道进行评分；\n* 创新性—— 考察需求洞察、产品定义能力\n\n* 实用性与可行性—— 考察对于产品落地的可行性思考\n* 完整度—— 考察应用开发的完整度\n* 技术实践——对文心能力运用及技术难度\n\n根据赛道不同，维度占比也进行了侧重性调整，具体分配如下：\n<br />\n\n\n### 赛道1：创新应用\n\n  - 创新性（30%）\n  \n  - 实用性与可行性（25%）\n  \n  - 完整度（25%）\n  \n  - 技术实践（20%）\n \n <br />\n \n###  赛道2： AI 盲盒\n\n - 创意度（30%）\n\n - 实用性与可行性（20%）\n \n - 完整度（20%）\n \n- 技术实践（30%）\n \n\n\n\n <br />\n\n# <font color=blue>关于我们</font>\n### **文心大模型**\n文心是百度自主研发的产业级知识增强大模型。2019年3月，文心大模型发布1.0版本。历经4年多的技术深耕和研发迭代，已升级至4.0版本。基于万卡算力和飞桨框架软硬协同优化训练的文心4.0，在理解、生成、逻辑、记忆四大能力上都有全面提升。文心大模型涵盖基础大模型、任务大模型、行业大模型三级体系，具备知识增强和产业级两大特色。工具平台层包括数据标注与处理、大模型精调、压缩、高性能部署、场景化工具等大模型工具链。文心一言自8月31日面向全社会开放至今，用户规模达到7000万，场景4300个，应用2492个。文心一言从数万亿数据和数千亿知识中融合学习，得到预训练大模型，在此基础上采用有监督精调、人类反馈强化学习、提示等技术，具备知识增强、检索增强和对话增强的技术优势。\n\n### **飞桨星河社区**\n飞桨星河社区是百度飞桨和文心大模型的生态社区，为开发者和生态合作伙伴提供算力、模型、数据、工具链、社区交流等全方位服务。开发者可以通过星河社区提供的开发工具集ERNIE Bot SDK，调用领先的文心4.0大模型能力，高效开发高质量的文心一言应用，与飞桨和文心大模型生态共建、共创、共享。\n\n### **Founder Park**\nFounder Park 是极客公园孵化的科技创业者社区，面向 AGI 时代里的优秀创业者，推动创新产品的诞生。通过对优秀创业者的筛选、运营和服务（知识服务、创新服务、投融资服务），促进优秀创业者之间的深度联结、认知流动和共同成长—— Founders Backing Founders。\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型应用",
+  "reward": "¥100,000",
+  "signupCount": 247,
+  "startTime": "2023/11/21",
+  "endTime": "2023/12/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/0eef54829e9c4d339721e1e454ea24440b8482012850409aa4bd7b459a358122?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A53Z%2F-1%2F%2Fa03fb32f2fc04c86feeb59cff463681b55a52c1230894efa7895ed3860c9c9de",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/93c02ab2c8d14a79850e062e4417a32ef44b62678d1b47c398dc0ca674b3f89a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A53Z%2F-1%2F%2Fe77f7dd786b02c398709bcf4a53cbf76d3dae71a90813534f33b272c85dbcb06",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

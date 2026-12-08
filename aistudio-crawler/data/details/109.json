@@ -1,0 +1,118 @@
+{
+  "id": 109,
+  "matchName": "国家电网调控AI创新大赛：电网运行信息智能检索",
+  "matchAbs": "以Text-to-SQL任务为赛题，基于大规模电网调控领域的复杂中文数据集，参赛者需设计并优化一个语义解析模型，可将调度常见问题自动翻译成SQL语言。",
+  "statusCode": 1,
+  "createTime": "2021-08-09 18:15:35",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "",
+  "processId": 337,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 赛题背景\n电网调控系统经多年运行汇集了海量的电网运行数据，存储于数据库或文件系统中，呈现出规模大、种类多、范围广等特点，对于这类数据的获取和分析通常需要通过机器编程语言与数据库（或文件系统）进行交互操作，给数据分析带来了较高的门槛。数据挖掘深度不够、数据增值变现能力弱等问题也逐渐显现。亟需通过人工智能技术手段，实现人机交互方式变革，提高数据分析挖掘效率，激活数据价值，促进数据价值变现。\n\n针对电网调控系统数据以结构化、半结构化形式存储特点以及海量数据分析繁琐低效的问题，要求参赛者利用语义解析技术训练AI智能体，理解调控系统常见问题，解析数据库的表、属性、外键等复杂关系，最终生成SQL语句并在数据库中执行获得问题答案，为用户提供自动、高效、精准的信息检索服务。\n\n## 赛程赛制\n\n| 时间 | 阶段名称 | 日程 |\n| -------- | -------- | -------- |\n|2021/8/10-2021/8/31     | 比赛报名    | 线上发布赛题与竞赛数据集，参赛者线上报名与获取竞赛数据集     |\n| 报名后    | 模型训练     | 参赛者进行模型训练     |\n|2021/10/7  | 成果提交    | 参赛者于10月7日24点前线上提交   |\n| 2021/10/8-2021/10/15    | 竞赛与打分   | 用参赛者提交的模型进行比赛与打分     |\n| 2021/10/19    | 成绩公布     | 主办方公布竞赛成绩     |\n| 2021/10月下旬    | 颁奖表彰     | 举办颁奖与技术交流会，时间另行通知     |\n\n## 奖项设置\n\n| 奖项 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖     | 1名     | ￥60,000     |\n| 二等奖     | 2名     | ￥40,000      |\n| 三等奖     | 3名     | ￥20,000     |\n\n## 参赛对象及要求\n\n**参赛对象**\n\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、创新团队等均可报名参赛。\n\n**参赛要求**\n\n每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格。参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n## 参赛方式及规则\n1. 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；\n2. 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n3. 队伍名的设定不得违反中国法律法规或社会公序良俗，若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍；\n4. 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；\n5. 参赛队伍可在参赛期间随时上传测试集的预测结果，比赛管理系统会实时更新各队伍的当前最高成绩与当前最新榜单排名情况；\n6. 参赛选手需签署保密协议，并将签名扫描件发送至指定邮箱（sgcc_ai_challenge@126.com），若未签署保密协议，取消比赛资格。邮件主题为“电网运行信息智能检索+队伍名称+保密协议扫描件”，附件名称同邮件主题（保密协议下载地址为[https://pan.baidu.com/s/1MM3Pmhk-tbJkOFvYz3S0gA](https://pan.baidu.com/s/1MM3Pmhk-tbJkOFvYz3S0gA) ，“提取码”请于注册审核通过后移步赛事交流QQ群内获取）;\n7.  成绩公布之前，主办方会要求前10名的参赛选手提交代码审核，审核通过后公布最终成绩；\n8. 赛事交流QQ群：193304454。\n\n![赛道2.png](https://bj.bcebos.com/ai-studio-match/file/663fa786661c43b4bcedb90cbcb93c6d3d8ee56b2654430baf2e90d2f2c35660?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F347063fbcae5a6fa8a729eb9e823f8ac4730d3dc9004b6baadf0dad5cdd5945b)\n\n## 其他事项说明\n1. **组织声明**  组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n2. **模型结果**  本次大赛基线模型仅供参赛选手参考，参赛选手不能直接提交基线模型作为结果，若提交结果与基线模型输出结果一致，则取消比赛成绩。\n3. **作品产权**  获奖参赛作品知识产权归参赛选手所有，组委会有权将优秀成果、参赛团队信息等用于宣传品及相关出版物，并授权媒体发布、官方网站浏览及下载。\n4. **获奖评定**  获奖参赛选手需向主办方提供技术说明文档（具体形式见后续通知），审核通过后颁发奖励。\n5. **未尽事宜**  由大赛组委会负责解释。\n6. **组队说明**  比赛报名截止前一天起，不支持转移队长身份。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 赛题简介\n给定自然语言表述的电网调控问题及其对应的数据库，要求参评的语义解析系统自动生成SQL查询语句。输入/输出：\n* 输入：自然语言问题及数据库\n* 输出：问题对应的SQL查询语句\n\n## 数据集说明\n数据集来自电网调控领域真实语料，包含46张表以及对应的1720条调控场景问题-SQL语句对，涉及公共数据、电力一次设备、自动化设备等多个数据对象；收集调控领域常用查询问题并转写为SQL语句，包含了同一类问题的不同问法等多种情况。\n\n数据集包含如下内容：\n1. 数据库（db_schema.json）：由46个表格构成，提供每张表的结构及主外键关联关系；\n2. 数据库内容（db_content.json）：少量已脱敏的数据库表格内容；\n3. 与数据库相对应的问题-SQL查询语句对（train.json）。\n\n**数据格式**\n\na) 问题标注数据：train.json\n\n每条样本包含如下字段：\n\n* db_id: 当前样本对应的数据库ID\n* question: 原始问题文本\n* sql_query: 问题对应的标注 SQL\n* sql: sql_query 的结构化形式，其形式亦为一个dict类型，下文对齐详细介绍。\n\n结构化 SQL字段说明\n\n我们将这个dict结构称为一个 SQL，其包括如下字段：\n\t\n\t# select: [(agg_id, val_unit), (agg_id, val_unit), ...]\n\t# from: {'table_units': [table_unit, table_unit, ...], 'conds': condition}\n\t# where: condition\n\t# groupBy: [col_unit, ...]\n\t# orderBy: asc/desc, [(agg_id, val_unit), ...]\n\t# having: condition\n\t# limit: None/number\n\t# intersect: None/sql\n\t# except: None/sql\n\t# union: None/sql\n\n其中的 val_unit, table_unit, agg_id 等说明如下：\n\n\t# val: number(float)/string(str)/sql(dict)\n\t# col_unit: (agg_id, col_id)\n\t# val_unit: (calc_op, col_unit1, col_unit2)\n\t# table_type: 'table_unit'/'sql'\n\t# table_unit: (table_type, table_id/sql)\n\t# cond_unit: (agg_id, cond_op, val_unit, val1, val2)\n\t# condition: [cond_unit1, 'and'/'or', cond_unit2, ...]\n\n几种 op 的 id 对应关系如下：\n\n\t# agg_id: (none, max, min, count, sum, avg)\n\t# calc_op: (none, -, +, \\*, /)\n\t# cond_op: (not_in, between, =, >, <, >=, <=, !=, in, like)\n\nnone 表示没有此 op。\n\ncol_id 和 table_id 分别对应下方 “数据库描述信息：db-schema.json”中的column_names 和 table_names 的下标。 即 id 是多少，就是schema相应列表中的第几个元素。\n\nb) 数据库描述信息：db_schema.json\n\n每条数据对应一个数据库的信息，包括如下字段：\n\n* db_id: 数据库唯一表示\n* table_names: 所有表名\n* column_names: 所有表的所有列名，形式为 [table_id, column_name]\n* column_types: 跟 column_names 一一对应的列的数据类型\n* primary_keys: 主键，对应 column_names 中的下标\n* foreign_keys: 外键，对应 column_names 中的下标。每个元素包含2个值 (a, b), 表示 a 的外键是 b。\n\nc) 数据库内容：db_content.json\n\n每条数据对应一个数据库的信息，包括如下字段：\n\n* db_id: 数据库唯一表示，与 db_schema.json 中一一对应\n* tables: 各个表的内容数据，类型为 dict，key 是表名称，value 也是个dict，各字段含义如下：\n\t* table_name: 表名称，同外层的key\n\t* header: 表的各个列名\n\t* type: 各个列的数据类型\n\t* cell: 表格内容，是个嵌套的list，内层list代表一行数据，数据每个位置的值跟 header 的列相对应\n\n## 数据集下载\n百度网盘下载链接：[https://pan.baidu.com/share/init?surl=aB8QjcszregAI4XV5ihUsg](https://pan.baidu.com/share/init?surl=aB8QjcszregAI4XV5ihUsg )，“提取码”请于注册审核通过后移步赛事交流QQ群内获取。\n\n## 基线Baseline\n基线程序百度网盘下载链接：[https://pan.baidu.com/share/init?surl=aB8QjcszregAI4XV5ihUsg ](https://pan.baidu.com/share/init?surl=aB8QjcszregAI4XV5ihUsg)，“提取码”请于注册审核通过后移步赛事交流QQ群内获取。\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 提交内容及格式\n\n参赛者提交zip格式文件，建议命名方式为“参赛队伍名称首字母_上传模型日期.zip”，Zip压缩包中包括pymodel文件夹；pymodel文件夹中需包含一个命名为model.py的文件，并在该文件里定义一个命名为PyModel的类。\n\nPyModel类需要包含__init__函数、load函数以及predict函数。predict函数的入参为测试集文件路径，测试集格式同train.json。predict函数的出参为list类型预测结果，其中每个元素代表一个问题的对应结果，类型为str，包含问题的id、预测结果（即SQL查询语句）、对应的数据库，三者以“\\t”隔开。PyModel类具体见下面示例：\n\n\tclass PyModel:\n\t      def __init__(self):\n                self.load()\n\t      def load(self):\n                logging.info(\"load model\")\n                self.model = MyModel\n\t      def transform(self, data_path):\n                logging.info(\"predict data\")\n                data = self.model.predict(data_path)\n                return data\n\npredict函数的出参如下所示：\n\n\t# 包含样本ID，预测SQL，db id 3项数据，以table键隔开，其中样本ID、db id来自输入文件\n\t'qid000001\\tSELECT PHONE_NO FROM DCC_BASIC WHERE NAME_ABBREVIATION = '华北分中心'\\tAI_SEARCH'\n\n## 提交注意事项\n赛题模型提交起止时间为2021年8月12日-2021年10月7日，每日最多提交3次，平台进行在线评分，按照准确率得分由小到大实时排名。由于本赛题将由赛事组委会确定的统一时间进行评测，参赛选手按照最终大赛组委会通知时间提交最终模型。\n\n模型限定框架为PyTorch 1.9.0，依赖包及版本见baseline的requirements.txt文件。\n\n平台最大支持上传6GB文件，测评资源为显存16GB，内存50GB，请选手根据平台要求提交模型。\n\n## 提交示例\n假设参赛队伍名称为国家电网队，提交模型日期为2021年7月1日，则打包文件名称为GJDW_20210701.zip。\n\n## 评价办法\n采用精确匹配率作为评价指标。模型评估时不考虑“值”的准确性，其中“值”包含在where从句、having从句和limit从句中。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 337,
+      "matchId": 109,
+      "processName": "决赛阶段",
+      "startTime": "2021-10-08 00:00:00",
+      "endTime": "2021-10-16 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-10-08 00:00:01",
+      "signupDeadline": "2021-09-01 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 336,
+      "matchId": 109,
+      "processName": "模型训练阶段",
+      "startTime": "2021-08-10 00:00:00",
+      "endTime": "2021-10-07 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-08-17 00:00:01",
+      "signupDeadline": "2021-09-01 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "语义解析",
+  "reward": "¥200,000",
+  "signupCount": 836,
+  "startTime": "2021/08/10",
+  "endTime": "2021/10/26",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/29b2253745d846b0833308f8a9ba7a6fc29af4af4f9d457f8ed136af1f076c18?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A44Z%2F-1%2F%2Fd952f95f49589c03d2254a779346c0e8971255625055354804b3cd3035b0db76",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b9c52ce4215745fb90c0094ef388d2e5fdf5b7ee9d3a45978657c2e035157215?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A56Z%2F-1%2F%2F7a2bd455476b11cbd301ad72a32cdc341d052af55df07979e83feae682312e32",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1335,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1335",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

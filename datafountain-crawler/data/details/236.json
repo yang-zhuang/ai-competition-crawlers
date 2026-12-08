@@ -1,0 +1,196 @@
+{
+  "id": 236,
+  "title": "Human or Robot?",
+  "titleEn": "",
+  "totalBonus": "总奖金：5万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/9309920f-56cc-4f55-a2a7-46f0d4478d14.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n问题定义： 与传统的电视广告、户外广告采买相比，流量作弊一直以来被看作互联网广告特有的弊病。随着网络数据技术的发展进步，流量作弊也呈现出规模化、机器化、产业化的趋势。方式包括通过人工、机器制造虚假流量，或者通过技术手段窃取他人流量，偷梁换柱。反作弊需要强大的数据支撑，包括丰富的数据存储，大量的项目积累和经验积累，广告不同环节的数据触及等。该题目需要参赛者基于IP，cookie，设备ID，访问时间序列，UA信息分布等行为属性来建立一个模型，区分正常用户曝光记录与作弊行为记录，并进行标记。\n\n难点分析：\n\n精确识别作弊流量\n\n难点一: 作弊者不断模拟人的行为，现在作弊手段可以控制分时间段的IP访问量，使用正常的UA，控制在页面曝光的时间，及访问的路径等。\n\n难点二: 需要专家领域知识，使用机器学习模型解决问题，通常需要对该问题所属领域具有专家级的知识。\n\n难点三: 该问题可以转化为多种不同问题来解决，例如可以将其作为一个有监督的二分类问题来解决，也可以转化为无监督的聚类问题，也可以使用图算法来解决。\n        \n#### 赛题名称\n\nHuman or Robot?\n\n#### 赛题背景\n\n2016年第一季度Facebook发文称，其AtlasDSP平台半年的流量质量测试结果显示，由机器人模拟和黑IP等手段导致的非人恶意流量高达75%.仅2016上半年，AdMaster反作弊解决方案认定平均每天能有高达28%的作弊流量。低质量虚假流量的问题一直存在，这也是过去十年间数字营销行业一直在博弈的问题。基于AdMaster海量监测数据，50%以上的项目均存在作弊嫌疑；不同项目中，作弊流量占广告投放5%到95%不等；其中垂直类和网盟类媒体的作弊流量占比最高；PC端作弊流量比例显著高于移动端和智能电视平台。\n\n广告监测行为数据被越来越多地用于建模和做决策，例如绘制用户画像，跨设备识别对应用户等。作弊行为，恶意曝光，网络爬虫，误导点击，甚至是在用户完全无感知的情况下被控制访问等产生的不由用户主观发出的行为给数据带来了巨大的噪声，给模型训练造成了很大影响。\n\n#### 赛题任务\n\n本题目需要基于给定的数据，建立一个模型来识别和标记作弊流量，去除数据的噪声，希望能吸引对具体算法和技术感兴趣的参赛者，从而更好的使用数据，使得广告主的利益最大化。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项\n\n奖金：\n\n| 奖项 | 奖金 | 数量 |\n| -------- | :----: | :---: |\n|一等奖|2万元/队|1支|\n|二等奖|1万元/队|3支|\n\n培训：进入复赛的队伍将获得AdMaster提供的在线技术培训\n岗位：冠军获得者可直接获得AdMaster offer，前10名可以直接免笔试初试，直接进入复试环节；\n\n#### 交流QQ群\n\nQQ群：217722636\n\n#### 组织单位\n\n主办方：AdMaster\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 300次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "#### 数据描述\n\n**初赛**\n\n1、数据集：\n\n| 数据文件 | 说明 | \n| -------- | :----: | \n|AdMaster_train_dataset.zip|\t训练集|\n|AdMaster_test_dataset.zip|\t测试集|\n|ccf_media_info.zip\t|媒体信息|\n\n\n2、数据介绍：\n本数据来源于AdMaster全流程广告效果评估平台。所有数据按’\\x01’进行分割。数据所有字段如下表1所示：\n\nAdMaster_train_dataset.zip / AdMaster_test_dataset.zip\n\n>   rank:记录行号标记；\n>   id：记录标记ID；\n>   dt：日志产生的时间；\n>   Cookie: 唯一标识一个浏览器的ID；\n>   Ip: IP地址；\n>   mobile_idfa: iOS的IDFA原值MD5加密结果；\n>   mobile_imei: android的IMEI值MD5加密结果；\n>   mobile_android_id: android的android_id值MD5加密结果；\n>   mobile_openudid: openudid值MD5加密结果；\n>   mobile_mac: mac地址的MD5加密结果；\n>   timestamps: 日志生成的时间戳；\n>   camp_id: 曝光对应的项目id；\n>   creativeid:该曝光对应的创意ID；\n>   mobile_os:mobile对应的操作系统版本信息；\n>   mobile_type: mobile对应的机型；\n>   mobile_app_key: 曝光的对应的app key信息；\n>   mobile_app_name: 曝光对应的app name信息；\n>   placement_id: 广告位信息；\n>   user_agent:可以从Useragent中解析出更多信息；\n>   media id: 对应的媒体id；\n>   os:操作系统；\n>   born_time: cookie的生成时间；\n>   flag: 作弊标记，1为是，0为不是；\n\nmedia_info.zip\n\n>   media id:媒体id；\n>  Category:媒体类型；\n>   firstType_cn:媒体主类型；\n>   secondType_cn:媒体次类型；\n>   tag:媒体标签；\n\n**复赛**\n\n1、数据集：\n\n| 数据文件 | 说明 | \n| -------- | :----: | \n|ccf_data_*.tar.gz|\t训练集|\n|ccf_test_*.tar.gz|\t测试集|\n|ccf_media_info.csv |\t媒体信息(同初赛)|\n\n2、数据介绍：\n   \n本数据来源于AdMaster全流程广告效果评估平台。所有数据按’,’进行分割。数据所有字段如下所示：\n \n训练集  ccf_data_*.tar.gz：\n\n> dt:日期\n> cookie:cookie值\n> ip值,又名f值；日志曝光的ip地址信息；\n> timestamps：时间戳；\n> camp：项目id；\n> play：对应投放的剧目；\n> channel：对应的频道；\n> creativeid：对应的创意id：\n> idfa：IOS设备id idfa值；\n> mobile_mac ：移动设备的MAC地址；\n> mobile_openudid： 移动设备的Openudid值；\n> imei：移动设备的imei值；\n> android_id：移动设备的android_id值；\n> mobile_os：移动设备的操作系统类型；\n> mobile_type：设备的机型类型；\n> mobile_app_key：对应的app_key值；\n> mobile_app_name：对应的app_name值；\n> placementid：广告位ID；\n> useragent：对应的useragent信息；\n> mediaid：对应的媒体id；\n> os_type：pc设备对应的操作系统类型；\n> born_time:这个字段表征的是cookie的生成时间，是从cookie值信息中提取出来的；格式为%y%m%d%H%M%S；\n> label ：标记作弊类型，1为作弊，0为正常；\n\n测试集  ccf_test_*.tar.gz:\n\n> row number：标记行号，为了提交结果方便；\n以下与train中保持一致\n> cookie:cookie值\n> ip值,又名f值；日志曝光的ip地址信息；\n> timestamps：时间戳；\n> camp：项目id；\n> play：对应投放的剧目；\n> channel：对应的频道；\n> creativeid：对应的创意id：\n> idfa：IOS设备id idfa值；\n> mobile_mac ：移动设备的MAC地址；\n> mobile_openudid： 移动设备的Openudid值；\n> imei：移动设备的imei值；\n> android_id：移动设备的android_id值；\n> mobile_os：移动设备的操作系统类型；\n> mobile_type：设备的机型类型；\n> mobile_app_key：对应的app_key值；\n> mobile_app_name：对应的app_name值；\n> placementid：广告位ID；\n> useragent：对应的useragent信息；\n> mediaid：对应的媒体id；\n> os_type：pc设备对应的操作系统类型；\n> born_time:这个字段表征的是cookie的生成时间，是从cookie值信息中提取出来的；格式为%y%m%d%H%M%S；\n\nmedia_info.zip\n\n> media id:媒体id；\n> Category:媒体类型；\n> firstType_cn:媒体主类型；\n> secondType_cn:媒体次类型；\n> tag:媒体标签；\n\n#### 任务描述\n\n从多个角度切入，例如从IP，各种id，投放项目，广告位，媒体等角度进行综合分析，基于数据提取连续和离散特征进行学习，对每一条日志标记是否为作弊。\n\n#### 评分方式\n\n本赛题采用F1-score进行评价。\n\n参赛者对标记进行预测标记，将判断为1的结果的行号写入文件；\n\n基于结果计算以下指标：\n    TP:预测为作弊的且实际为作弊的记录数目；\n    FP:预测为作弊的但实际为正常的记录数目；\n    FN:预测为正常的但实际为作弊的记录数目；\n    \n基于计算出来的指标计算：\n$$precision=\\frac{TP}{TP+FP}$$\n\n$$recall=\\frac{TP}{TP+FN}$$\n\n基于precision和recall，计算F1_score的公式为：\n\n\n$$F1=\\frac{2*precision*recall}{precision+recall}$$\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明\n\n1)    提交的数据为csv格式，一行一个rank值(记录行号标记)；\n\n2)    rank值需要参赛选手按照从小到大的顺序排序；\n\n3)   文件采用“无BOM-UTF-8”编码。",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 54,
+  "teams": 458,
+  "users": 672,
+  "submits": 1330,
+  "race": {
+    "id": 54,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1275,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1275,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 30,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1234,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": null,
+        "startTime": "2017-12-04T00:00:00+08:00",
+        "scheduleId": 1234,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 30,
+        "listAStartTime": "2017-12-04T00:00:00+08:00",
+        "listBStartTime": "2017-12-04T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/9309920f-56cc-4f55-a2a7-46f0d4478d14.png",
+    "organizers": [
+      {
+        "id": 22,
+        "name": "AdMaster",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 22,
+      "from": "race",
+      "name": "AdMaster",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1147,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1147,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 30,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1203,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1203,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 30,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2017-12-04T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 33490,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatar/yibanicon/7193841.png",
+      "cmptId": 236,
+      "userId": 7193841
+    },
+    {
+      "id": 33491,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 236,
+      "userId": 7585988
+    },
+    {
+      "id": 33492,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 236,
+      "userId": 7584506
+    },
+    {
+      "id": 33493,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 236,
+      "userId": 7585472
+    },
+    {
+      "id": 33494,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 236,
+      "userId": 7585977
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

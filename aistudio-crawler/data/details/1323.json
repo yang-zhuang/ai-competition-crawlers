@@ -1,0 +1,97 @@
+{
+  "id": 1323,
+  "matchName": "MathorCup数学应用挑战赛-赛道A问题4评测（不刷榜，只评测）",
+  "matchAbs": "MathorCup数学应用挑战赛（原名:MathorCup高校数学建模挑战赛）是由中国优选法统筹法与经济数学研究会主办的面向全日制普通高等院校在校学生的学科竞赛活动。竞赛坚持学会创始人华罗庚教授数学与行业应用实际紧密结合的思想，通过面向实际问题的数学应用竞赛活动，拓宽社会挖掘与培养优秀人才渠道，搭建展示高校学生基础学术训练平台，鼓励广大学生踊跃参加课外科技活动，提高学生运用理论知识解决社会实际问题",
+  "statusCode": 1,
+  "createTime": "2025-04-21 19:43:39",
+  "updateTime": "2025-04-22 05:44:26",
+  "matchKey": "",
+  "processId": 4771,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "此次比赛是针对2025 年第十五届 MathorCup 数学应用挑战赛，赛道 A:汽车风阻预测赛题的问题4进行线上代码评测。\n只作为问题4的评测，与问题3无关"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "问题4：通过自主创新实验，从数据和模型中分析当前算法的特性，主要包括计算模型的计算复杂度和占用的物理空间、计算模型的模型参数量和计算模型的显存占用（GB为单位）。在全量非稀疏的测试数据上，达到压力场预测L2 相对平均误差低于0.4，Cd（阻力系数）误差小于80个counts的精度。\n* 尝试在训练集数据上设置不同输入稀疏采样率(稀疏数据10% 50% 100%)\n* 尝试修改训练集数量(100, 200, 全量)\n* 尝试修改神经网络超参数(比如层数，参数量，激活函数等)\n\n根据上述实验在全量非稀疏测试数据集上的精度要求，完成论文实验描述并给出结论。\n\n\n**完整赛题概览**\n\n**赛题：汽车风阻预测**\n在空气动力学领域，空气阻力对汽车以及航空航天工业中载具的性能和效率有着至关重要的影响。以往的研究表明，预测这种阻力需要借助先进的工业仿真软件进行大规模流体力学模拟仿真，而该模拟过程不仅算法复杂，依赖工程经验和高性能计算集群，而且极为耗时，这极大地阻碍了设计的快速迭代开发以及实时气动性能优化。最近，深度学习技术，特别是 AI技术的发展，为该问题的求解提供了新的解决方法。这一技术突破不仅对汽车和航空航天行业有影响，还在风能、建筑、船舶和无人机设计等领域展现出跨学科革命性的应用潜力。虽然人工智能技术为快速精确地预测风阻带来了范式转变，但现有的机器学习模型的泛化能力仍存在显著局限性。例如，当车辆几何形状发生变化时，模型对训练集分布外的几何特征缺乏鲁棒性，预测误差会急剧增大，无法保持稳定的预测精度。多数模型和竞赛未能系统地评估算法在任意几何拓扑和多模态数据集上的泛化性能。针对这一关键问题，本次竞赛提出了面向任意三维形状车辆的快速阻力预测挑战任务，旨在研究具有强泛化能力的深度学习模型。\n本竞赛问题关注科学机器学习（SciML）的一个主要领域，称为算子学习范式[1]。算子学习的目标是发现或近似一个未知的算子A ，该算子通常采取与微分方程相关的解算子的形式。具体的数学形式化定义见附录A。\n本竞赛任务的核心在于，构造恰当的神经网络结构，构造有效的损失函数，在尽可能低的时空间复杂度下，使算子在未见过的测试集样本上达到高精度，在在未见过的测试集样本上尽可能的泛化。\n在上述方法的基础上考虑一个不可压缩的高雷诺的汽车风洞数湍流，纳威尔斯托克斯（N-S）控制方程可以被描述为：\n![WX20250416-205952@2x.png](https://bj.bcebos.com/v1/ai-studio-match/file/d0bd0ae6f4f94653a686c880061c43863ce6f10c4e9d444fb85216c4bb9ab724?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A00%3A02Z%2F-1%2F%2F928113c6841762231be686cc759a706d816adae6703c6827a5f5c02588c73cfd)\n，其中v表示速度矢量，p表示压力标量，ν表示粘性系数，t表示时间。仿真生成的高质量可信数据集由K-Epsilon湍流模型进行简化，在时间维度上取统计学平均。\n\n例如，有一个包含三维车辆几何形状（雷诺数高达五百万）的标准空气动力学数据集。传统方法计算车辆表面压力（这是预测阻力的关键）大约需要1000秒。而深度学习通过在模拟数据上训练，能够找出设计参数（如形状、表面特征）与阻力的关系。训练好后，模型可以对3维物理场进行秒级预测，大大节省了计算资源。\n\nShapeNet[2]是一个大型的3D CAD模型库，由斯坦福大学、普林斯顿大学和芝加哥丰田技术研究所的研究人员开发。这个数据集包含了超过300万个模型，其中22万个模型被分类到3135个类别中。其中3D ShapeNet Car 是 ShapeNet 数据集中一个专门的子集，它包含了 1256 辆不同类型汽车的 3D 模型，这些模型被用于各种计算机视觉和图形学研究任务，例如 3D 对象重建、语义分割和点云生成等。\n![1.png](https://bj.bcebos.com/v1/ai-studio-match/file/73e0e2f1bada460681fb065f029af75076fe168cbcf443cba6840fc4e0a563ea?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A01%3A27Z%2F-1%2F%2Fcd2b43b936e73b453686cc3f1f59b0ab8c6528d05b026920133cd9d0ccd586b2)\n利用3D ShapeNet Car的简化模型，我们制作了一系列的车辆空气动力学模拟数据（这些数据可以用Paraview软件打开来查看）。在这些模拟中，车辆的速度都是每秒20米，雷诺数大概在10万到100万之间，我们总共模拟了500种不同形状的汽车数据。其中，450种形状的汽车数据被用来训练我们的模型。\n![2.png](https://bj.bcebos.com/v1/ai-studio-match/file/496968ab885d47a1aa9f6714e9289601b12ba22d621e49b082dd22d9259e00c3?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A01%3A45Z%2F-1%2F%2Fb8ecfa07c407cfddade7ec71fd418d6bbd5ff36e491b540b167c84704beedfa1)\n每个数据样本都包括了车辆表面的点的坐标，以及这些点上的压力情况。下面表格详细解释了这些数据的内容。\n![3.png](https://bj.bcebos.com/v1/ai-studio-match/file/d34ca2c9e9e243048fd7abb81eda5f690297806bfb7b4269b4571099d3fcd26e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A02%3A33Z%2F-1%2F%2F4b7aff22d83699f3689ab1a5e774111d5bf4c9c3dad6652d7c64b9b49fa49107)\n请你们队基于上述算子神经网络预测方法，结合附件中给出的数据，从撰写一篇完整的科研论文的角度，来解答如下问题（其中2-4题是主干题，1、5为附加题）：\n\n问题1: 算子学习神经网络快速预测汽车风阻的本质是通过梯度优化方法优化目标损失，对神经网络的参数进行优化。假设需要优化的目标损失函数为:\n![4.png](https://bj.bcebos.com/v1/ai-studio-match/file/8ef70852d11649078e8628e6a3a31e4ec914c311c65340cfb9f319887ebd3604?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A03%3A14Z%2F-1%2F%2Fa39dff5fe821e671bbba0cd7902eb243dfe80ceb325a63d4d43adaa736b61775)\n其中θ为学习参数，设初始参数值为100，尝试求解使得目标函数最小的参数θ的值。（要求书面求解过程或者运行代码）\n\n问题2：对于给定的高雷诺数湍流下汽车风阻压力数据，简化汽车模型的几何表面进行数据读取和处理。从赛题提供的仿真文件中，一方面提取汽车表面的关键物理信息作为模型仿真数据标签，另一方面提取汽车的关键几何特征作为输入，使用飞桨深度学习框架对数据格式、数据类型进行合理的处理，构造数据加载器[4]实现多进程异步加载。通过在星河社区科学计算专区报名[5]阅读文献和获取算力进行实验，完成文献调研，作为论文摘要部分的参考。\n\n问题3：尝试构建算子神经网络，如 KAN（Kolmogorov-Arnold Network），Diffusion，Transformer，Fourier-Neural-Network, PINN（Physics Informed Neural Network）等等，基于深度学习的偏微分方程求解器，实现从输入几何信息到输出物理信息的快速预测，并使用飞桨完成论文实验代码编写。\n* 报名飞桨共创计划活动领取AI芯片算力[5]\n* 跑通AIStudio baseline示例项目, 对模型进行修改\n* 在星河社区跑通训练推理流程，完成评分榜单提交\n* 在MathorCup官网完成论文已经项目链接的提交\n\n问题4：通过自主创新实验，从数据和模型中分析当前算法的特性，主要包括计算模型的计算复杂度和占用的物理空间、计算模型的模型参数量和计算模型的显存占用（GB为单位）。在全量非稀疏的测试数据上，达到压力场预测L2 相对平均误差低于0.4，Cd（阻力系数）误差小于80个counts的精度。\n* 尝试在训练集数据上设置不同输入稀疏采样率(稀疏数据10% 50% 100%)\n* 尝试修改训练集数量(100, 200, 全量)\n* 尝试修改神经网络超参数(比如层数，参数量，激活函数等)\n\n根据上述实验在全量非稀疏测试数据集上的精度要求，完成论文实验描述并给出结论。\n\n问题5: 尝试证明Transformer模型中的注意力机制是神经算子层的一个特例。\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "**参考文献**\n[1] Lu L, Jin P, Pang G, et al. Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators[J]. Nature machine intelligence, 2021, 3(3): 218-229.\n\n[2] Chang A X, Funkhouser T, Guibas L, et al. Shapenet: An information-rich 3d model repository[J]. arXiv preprint arXiv:1512.03012, 2015.\n\n[3]  陈凯,李佳琳,王朋波,等.基于几何信息神经算子的参数化汽车几何风阻预测模型[C]//中国汽车工程学会汽车空气动力学分会.2024中国汽车工程学会汽车空气动力学分会学术年会论文集.百度公司;北京汽车研究总院;清华大学自动化系;,2024:2-11.DOI:10.26914/c.cnkihy.2024.023235.\n\n[4]https://www.paddlepaddle.org.cn/documentation/docs/zh/api/paddle/io/DataLoader_cn.html#dataloader\n\n[5]https://aistudio.baidu.com/activitydetail/1502019365?shared=1&sharedUserId=3010718\n\n[6] Li Z, Kovachki N, Azizzadenesheli K, et al. Fourier neural operator for parametric partial differential equations[J]. arXiv preprint arXiv:2010.08895, 2020.\n\n![WX20250416-210612@2x.png](https://bj.bcebos.com/v1/ai-studio-match/file/d5d82d41b20d4039a86989f983e7dc041d0690b35baf4b5ab0cbedb85958cd00?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-16T13%3A06%3A30Z%2F-1%2F%2F62262f324546625aa1c190f94b15ab7503d62fcbed26da5fd2cdd603c30f9fdc)\n \n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "比赛最终需提交一个命名为Gen_Answer.zip的压缩包，并且压缩包内应包含：Gen_Answer文件夹，文件夹内包含50个风阻系数（以1个cｓｖ格式展现，精度为fｌｏａｔ３２）和50个压力文件（ｎｕｍｐｙ的ｎｐｙ格式，精度为ｆｌｏａｔ３２）"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 4771,
+      "matchId": 1323,
+      "processName": "问题四",
+      "startTime": "2025-04-21 00:00:00",
+      "endTime": "2025-04-22 09:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-04-21 00:00:00",
+      "signupDeadline": "2025-04-22 09:00:00",
+      "columns": "{\"en\":[\"score\",\"mean relative l2 p error\",\"mean relative Cd error\"],\"zh\":[\"score\",\"mean relative l2 p error\",\"mean relative Cd error\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "数学建模，算法",
+  "reward": "以大赛官网为准",
+  "signupCount": 73,
+  "startTime": "2025/04/21",
+  "endTime": "2025/04/22",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/0bd9edfc39354f0daf9f54f767f96d842f22160cf4c343c7a8b6de2c7855a0df?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A06Z%2F-1%2F%2F1b2c92517dc968efb98f80492ae196a70a006e54274328d2085cce94dd7c956f",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/24f5391538984cef881ef0e810be0d0af815c1af4b1442d1a588fe60ae7c04b9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A06Z%2F-1%2F%2F4f704b9ce5f08c85516ab13de6e0f21d9b65f5b2165ad54077ffdbd753d499d6",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

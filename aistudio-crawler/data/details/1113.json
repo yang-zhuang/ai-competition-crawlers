@@ -1,0 +1,65 @@
+{
+  "id": 1113,
+  "matchName": "文心一言模型训练微调大师·星河社区五周年",
+  "matchAbs": "这是一个新手小白可参与的大模型实战演练！你可以选择「零代码」训练微调，你也可以选择「有代码」Notebook微调，不用在受限于服务器、存储等资源的限制、不用在受限于代码负责、开发困难的限制。",
+  "statusCode": 1,
+  "createTime": "2023-11-09 10:11:17",
+  "updateTime": "2023-11-16 16:03:02",
+  "matchKey": "",
+  "processId": 3285,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "活动介绍",
+      "tabKey": "introduction",
+      "md": "![3_1150_240@2x_W_1150px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/781770e38998444997593dff049ebc7d23654a0766b747c1a91ea9f8551da015?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-16T07%3A47%3A21Z%2F-1%2F%2F7d53f77d66798c83b93bac1644fdb4b405247e4ff814fd1ffcfeb4c4f17cd2db)\n# 活动介绍\n**<span style=\"background:yellow;\">这是一个新手小白可参与的大模型实战演练！</span>**</br>\n**你可以选择「零代码」训练微调**</br>\n**你也可以选择「有代码」Notebook微调**</br>\n**不用在受限于服务器、存储等资源的限制、不用在受限于代码负责、开发困难的限制**</br>\n星河社区五周年推出「大模型训练微调大师」活动，为更多AI开发者、爱好者提供舞台，在社区进行云端一站式训练微调部署，并获得丰厚礼品。</br>\n# 活动时间\n- 11月17日 活动开始\n- 12月17日 提交截止\n- 12月下旬 颁奖仪式\n\n# 活动流程\n1. 活动报名，支持个人报名与团队报名，团队报名为队长报名参与，再通过邀请链接使队员加入队伍\n2. 查看模型上传、开发基础教程\n3. 查看【文心一言极速版】模型\n4. 进行模型开发，两种开发形式任选其一\n  a. 选择【零代码开发】\n  b. 选择[【Notebook开发】](https://ai.baidu.com/ai-doc/AISTUDIO/Blopive5g)\n5. 模型训练微调后上传至模型库并公开\n6. 模型上传完成后提交模型链接\n7. 专业评委对「微调前的模型」与「微调后的模型」效果进行对比评分\n8. 等待公布最终获奖名单\n\n\n# 活动模型\n参与活动的模型为指定模型[【文心一言极速版】](https://aistudio.baidu.com/modelsdetail/714?modelId=714 \"【文心一言极速版】\")</br>\n模型零代码训练教程请点击查看，[有代码教程点击查看](https://ai.baidu.com/ai-doc/AISTUDIO/Blopive5g)</br>\n注意事项：模型训练提供3次免费次数</br>\n\n# 活动评选机制\n将对所提交模型的模型效果进行统一评分，由模型生成效果（90%）、模型介绍完整度（5%）、模型介绍丰富度（5%）三部分组成，最终根据综合得分进行排名。\n![](https://ai-studio-static-online.cdn.bcebos.com/ef73835f-d01e-481d-8f10-ff67cc7824e9.png)\n\n# 活动奖项\n![](https://ai-studio-static-online.cdn.bcebos.com/b281aba2-787c-4f56-8d5d-1fe35cd3726e.jpg)\n\n# 活动细则说明\n## 提交作品要求\n1. 必须提交训练微调后的模型链接\n2. 所提交作品不可抄袭，一经查验立即除名\n\n## 活动参与要求\n1. 每个参与者可以提交多个模型，最终以模型为单位进行评选。\n2. 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径参与活动，一经发现取消获奖资格。\n3. 鼓励参与者对项目进行外部宣传，但严禁任何数据作弊行为，存在数据异常的队伍将被立即取消资格。\n4. 本活动不收取任何报名费用。\n5. 百度在法律法规许可范围内对本赛事规则享有解释权。"
+    },
+    {
+      "tabName": "颁奖公示",
+      "tabKey": "task-definition",
+      "md": "[飞桨星河社区五周年实践活动颁奖公示](https://aistudio.baidu.com/blog/detail/6)"
+    },
+    {
+      "tabName": "活动模型",
+      "tabKey": "related-material",
+      "md": "# 参与活动的模型为指定模型[【文心一言极速版】](https://aistudio.baidu.com/modelsdetail/714?modelId=714 \"【文心一言极速版】\")</br>\n模型零代码训练教程请点击查看，[有代码教程点击查看](https://ai.baidu.com/ai-doc/AISTUDIO/Blopive5g)</br>\n注意事项：模型训练提供3次免费次数</br>"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 请点击链接进行提交[https://paddle.wjx.cn/vm/PhbA7hx.aspx# ](https://paddle.wjx.cn/vm/PhbA7hx.aspx# )\n\n# [点击进入活动答疑交流、查看应用排名榜单](https://aistudio.baidu.com/community/channel/105)\n# 扫码加入活动福利抽奖社群\n![分组 1.png](https://bj.bcebos.com/v1/ai-studio-match/file/a606929213634990b5788bdc3641bfa8eb6c6ab7578e4a37a586af53fad64caa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-09T03%3A00%3A10Z%2F-1%2F%2F1b783b735e9b41c10754d6e6d09c7efa6379047850e00521b1c974b08623a76e)"
+    }
+  ],
+  "processList": [],
+  "tags": "模型微调",
+  "reward": "iPhone 15 Pro等",
+  "signupCount": 216,
+  "startTime": "2023/11/17",
+  "endTime": "2023/12/19",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/41fea3f7d6a1428b82b6564e59bfee8a8622f969d0c145998f9abe682e40c96a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A53Z%2F-1%2F%2F7f8c4ad3a0d26e2f16ab5f96a2bf9930dab1b5dc21cc75b3b1784b772ec6837b",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/88fdea119afe46a4b46e64b1489adda677e6dfc0c96247dbb998801f4fdc5db3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A54Z%2F-1%2F%2F0eab661a9387bde1e8444a383ebc346b09b7b09d45354941c06ec3fe3246c3e3",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

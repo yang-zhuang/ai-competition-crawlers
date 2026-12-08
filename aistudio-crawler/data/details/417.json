@@ -1,0 +1,87 @@
+{
+  "id": 417,
+  "matchName": "百度网盘AI夏令营实训场",
+  "matchAbs": "此次赛题专为夏令营选手打造，让选手们寓教于乐，通过实操演练提升输出优秀代码模型的能力。",
+  "statusCode": 1,
+  "createTime": "2022-07-21 23:44:30",
+  "updateTime": "2022-09-14 11:10:12",
+  "matchKey": "",
+  "processId": 1217,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 夏令营活动背景\n为深度加强百度网盘AI大赛核心校园用户选手间的沟通交流，培养真正出色积极的AI青年，百度网盘将打造深度成长体验式的夏令营活动。此次夏令营活动于8月16日至8月19日于北京举办，云集通过积极参赛、技术硬核的20名左右来自全国各地的AI大赛中坚力量。此次赛题专为夏令营选手打造，让选手们寓教于乐，通过实操演练提升输出优秀代码模型的能力。\n# 主办方介绍\n**百度网盘AI大赛-图像处理挑战赛**是 **[百度网盘开放平台](https://pan.baidu.com/union)** 面向开发者发起的图像处理挑战赛事，旨在基于个人云存储的生态能力开放，通过比赛机制，鼓励选手结合当下的前沿图像处理与计算机视觉技术，设计合适模型，并提升模型的效果，助力互联网用户更便捷的进行数字生活、学习和工作，为中国开源生态建设贡献力量。\n\n本次图像处理挑战赛以线上比赛的形式进行，参赛选手在规定时间内提交基于评测数据集产出的结果文件，榜单排名靠前并通过代码复查的队伍可获得相应奖励。[百度网盘开放平台](https://pan.baidu.com/union) 致力于为全球AI开发者和爱好者提供专业、高效的AI学习和开发环境，挖掘培养AI人才，助力技术产业生态发展。\n# 活动赛题介绍\n基于百度飞桨PaddleGAN框架，实现将小组成员的面部进行完美融合，诞生小组的『新成员』，并生成动态视频，让『新成员』获得\"新生\"。\n参考图如下：\n![人脸合成图片.png](https://bj.bcebos.com/ai-studio-match/file/16736c26bb984dca87d65fc2c6b8e65601f27b2b8ce14e09b28715b99f70773e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe3fcabd0c6ab48abf883e90bb5de0910d663a2255143941f4112ac2d3daa9d3e)\n# 赛程赛制\n选手于2022年8月17日参加此次比赛，小组在PaddleGAN编写代码，将每组成员的面部融合到一起，并生成动态视频。各组依次展示“新成员”，组间互投（每组2票，投给不同小组）得出最高人气组，最终将获得相应徽章奖励。\n# 参赛对象\n此次比赛主要面对参加百度网盘AI大赛校园夏令营活动学生开放。\n# 参赛要求\n1.支持以个人或团队形式参赛，每个参赛队伍人数最多不超过7人，允许跨单位自由组队，但每人只能参加一支队伍；\n\n2.参赛选手报名须保证所提供的个人信息真实、准确、有效。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1217,
+      "matchId": 417,
+      "processName": "1",
+      "startTime": "2022-08-17 08:00:00",
+      "endTime": "2022-08-17 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-08-17 08:00:00",
+      "signupDeadline": "2022-08-17 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "计算机视觉",
+  "reward": "算力",
+  "signupCount": 19,
+  "startTime": "2022/08/17",
+  "endTime": "2022/08/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/95913dd3199e4d82bd05d8c21af0b3656c797cdda64c4bb9adf44f7d37329975?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A04Z%2F-1%2F%2Fdb6d47898ce23699647946f91e0b51b45d2afc3d61c977e9015296fbc6438077",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/84a36b1802cf49c8b7437fa606f74bb91a43758c8fd84d6798ef89126143cdd1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A12Z%2F-1%2F%2Fa23d41921844927f4b632bdd686680ace9568aae18a08473be352a92c2fc4f25",
+  "forumUrl": "",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 7,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,113 @@
+{
+  "id": 1480,
+  "matchName": "华南师范大学第七届人工智能算法挑战赛",
+  "matchAbs": "精准完成表格语义关系提取是赋能数据集成、数据清洗与知识发现等下游任务的关键钥匙。针对真实场景下标定数据获取困难的痛点，研究如何在少样本（Few-Shot）条件下高效实现表格语义关系提取任务，不仅能大幅降低标注成本，更是提升现代数据流水线智能化水平的核心突破口。",
+  "statusCode": 1,
+  "createTime": "2026-04-17 11:48:12",
+  "updateTime": "2026-07-07 00:36:28",
+  "matchKey": "",
+  "processId": 5727,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题背景**\n\n精准完成表格语义关系提取是赋能数据集成、数据清洗与知识发现等下游任务的关键钥匙。针对真实场景下标定数据获取困难的痛点，研究如何在少样本（Few-Shot）条件下高效实现表格语义关系提取任务，不仅能大幅降低标注成本，更是提升现代数据流水线智能化水平的核心突破口。\n\n# **参赛对象**\n华南师范大学全体全日制在校本科生\n\n# **活动组织**\n主办单位：华南师范大学学生会\n\n承办单位：华南师范大学计算机学院学生会\n\n技术支持：百度飞桨\n\n# **报名方式**\n可自行组队报名参赛，队伍人数不多于3人，每人只能报名1支队伍。\n\n⭐参加活动，你将收获：\n\n1. 百度电子版证书 \n\n2. 校级奖状&参赛证明\n\n3. 精美礼品\n\n平台报名截止时间：2025年5月23日23:59\n\n# **初赛时间**\n2025年4月30日10:00至2025年5月30日23:59\n\n# **决赛时间**\n\n6月4日下午（具体时间地点将另行通知）\n\n# **提交次数**\n比赛期间选手每天最多可提交 3 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录。\n\n# **参赛要求**\n① 为了方便参赛团队能够利用百度的算力快速训练，推荐选手使用飞桨平台，生成端到端深度学习模型。\n\n② 队伍名称格式为：SCNU_队伍名，如SCNU_0000，SCNU_1111。参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等\n字样，否则成绩自动取消。\n\n③ 队伍必须要有成功提交结果的记录才有参赛证明。\n\n④ 建议参赛队伍自行安装好竞赛所用的相关软件和工具，并自主运用软件工具去测试数据得出成果。本次大赛秉持着“公平、公正、公开”的原则，参赛学生要遵守比赛规则，对违反参赛规则和评奖工作规定的评价结果，组织方不予承认。\n\n# **比赛咨询群**\n![IMG_7421.jpeg](https://bj.bcebos.com/v1/ai-studio-match/file/1f85daad947549118bb358f3766e6f3505e9674f33f34ac7a29149d732ed8b7b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-20T08%3A59%3A36Z%2F-1%2F%2F33fbe3b82e5d2bf86101275469aa211c306c865505cae9cf861d927714faee30)\n\n\n\n群名称：第七届华南师范大学人工智能挑战赛选手咨询群\nQ群号：940744030"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n\n精准完成表格语义关系提取是赋能数据集成、数据清洗与知识发现等下游任务的关键钥匙。针对真实场景下标定数据获取困难的痛点，研究如何在少样本（Few-Shot）条件下高效实现表格语义关系提取任务，不仅能大幅降低标注成本，更是提升现代数据流水线智能化水平的核心突破口。\n\n# 任务\n\n给定一组表格、一个候选关系集合以及目标列对，要求通过表格的数据从候选关系集合中去预测给定目标列对之间的关系类型，表示这两列之间的关系。\n\n输入：目标列对（Subject，Object）、候选关系集合\n\n输出：Subject，Object，预测的关系类型\n\n# 数据集\n\n我们将比赛数据集划分为训练集和测试集，训练集共38699条数据，测试集共4068条数据。本次数据集包含563个候选关系，每个表格中包含两列数据。\n\n| 数据集 | 候选关系 | 总计  |\n| ------ | -------- | ----- |\n| 训练集 | 563      | 38699 |\n| 测试集 | 563      | 4068 | \n\n## 输入输出样例\n\n**Input：**\n\n示例表格 table1：\n\n| Subject                   | Object                   |\n| ---------------------- | --------------------- |\n| Jobcenter              | Enzo Cormann          |\n| The Boy Who Cried Wolf | Gosho Aoyama          |\n| Iter Italicum          | Paul Oskar Kristeller |\n\n```json\n候选关系集合：{area, author, brand, date of birth}\n目标列对：{Subject, Object }\n```\n\n**Output：**\n\n\n| Subject                   | Object                  | Label\n| ---------------------- | --------------------- | --------------------- |\n| Jobcenter              | Enzo Cormann          | author                  |\n| The Boy Who Cried Wolf | Gosho Aoyama          | author                  |\n| Iter Italicum          | Paul Oskar Kristeller | author                  |\n\n\n# 评价方式\n\n我们将采用一种结合少样本重要性和预测准确性的评价方式，具体而言，我们将少样本重要性与关系类型的样本数量进行关联，某关系类型的样本数据越少表示其少样本重要性越高并赋予更高权重。\n\n**少样本重要性权重**如下：\n\n```\n           countsₘₐₓ - countsₘ + countsₘᵢₙ × 0.1\nm_weights = ──────────────────────────────────────────\n                  countsₘₐₓ + countsₘᵢₙ × 0.1\n```\n\n其中 countsₘₐₓ 表示样本数量最多的关系类型的样本个数，countsₘᵢₙ 表示样本数量最少的关系类型的样本个数，countsₘ 表示当前关系类型的样本个数，m_weights 表示当前关系类型的少样本重要性权重。为了保证每个少样本重要性权重均大于0，我们设置了约束项 countsₘᵢₙ × 0.1 来保证权重的有效性。\n\n**准确性计算规则**如下：\n\n```\n          m_correct\nm_score = ─────────\n           m_total\n```\n\n其中 m_score 表示关系类型 m 的准确性分数，m_correct 表示关系类型 m 中预测正确的数量，m_total 表示关系类型 m 中需要被正确预测的全部数量。\n\n**最终分数计算规则**如下：\n\n```\n               Σₘ (m_weights × m_score)\nScore_final = ──────────────────────────\n                    Σₘ m_weights\n```\n\n# Baseline\n\n本次比赛采用 Bert-base-uncased 模型进行训练并推理。\n\nBaseline Score: 0.66135\n\nDataset & Baseline 链接：https://github.com/nanhuiNana/tableSematicRelationshipExtraction\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "1. 答案写在csv文件中，命名为submission.csv；\n2. 编码格式用UTF-8；\n3. submission.txt文件表头为三列，分别为Subject、Object和Label；\n4. 从第二行开始，每一行均包含三列数据，其中第一列和第二列需要预测关系的两列，第三列为前两列的预测关系；结果示例：\n<div style=\"text-align: center;\">\n\n\n  <table style=\"margin: 0 auto; border-collapse: collapse; text-align: center;\">\n    <tr>\n      <th style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Subject</th>\n      <th style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Object</th>\n\t\t<th style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Label</th>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">1954 Liège–Bastogne–Liège</td>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">236</td>\n\t\t<td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">event distance</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Pillory of Cerva</td>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Portugal</td>\n\t\t<td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">country</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Kecak</td>\n      <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">Bali</td>\n\t  <td style=\"border:1px solid #ccc; padding: 8px 16px; text-align: center;\">country</td>\n    </tr>\n  </table>\n</div>\n\n5. 每一行需要严格按照推理时的文件顺序进行预测；\n6. 最终提交submission.csv文件。\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5728,
+      "matchId": 1480,
+      "processName": "决赛",
+      "startTime": "2026-07-11 00:00:00",
+      "endTime": "2026-07-12 00:00:00",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 0,
+      "tokenStartTime": "2026-07-11 18:00:00",
+      "signupDeadline": "2026-07-10 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    },
+    {
+      "id": 5727,
+      "matchId": 1480,
+      "processName": "初赛",
+      "startTime": "2026-04-30 10:00:00",
+      "endTime": "2026-07-10 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2026-04-30 10:00:00",
+      "signupDeadline": "2026-07-10 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 1200,
+      "evalType": 5
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "电子版获奖证书",
+  "signupCount": 146,
+  "startTime": "2026/04/30",
+  "endTime": "2026/07/10",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/ad0bada75b544b4ca427e182da09e0077a0a6c43e6ac41df83f163d07b11dd8e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-20T08%3A20%3A32Z%2F-1%2F%2Ff49ac4ae7f6620887addddee0a9c3428a4f8d343e3ee7d627f05eb5e2e576630",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a5bc90cc989d471eafdac142553fe500ba4e4754ddc24082bf843c258a6d4414?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-20T09%3A03%3A31Z%2F-1%2F%2F7a9d4482a2923a12d2a9571144e383ced472fa35e8d523d96287d6153b403c30",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

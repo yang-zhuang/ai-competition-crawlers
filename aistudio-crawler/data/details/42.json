@@ -1,0 +1,107 @@
+{
+  "id": 42,
+  "matchName": "百度人工智能开源大赛",
+  "matchAbs": "本次大赛设立了面向观点型问题的机器阅读理解任务，个人参赛者需要给出答案段落摘要所包含的是非观点极性。",
+  "statusCode": 1,
+  "createTime": "2020-08-10 18:00:08",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "machine learning",
+  "processId": 138,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛背景\r\n在北京市政府、中关村科技园区管理委员会的指导下，百度联合中国人工智能产业发展联盟举办百度人工智能开源大赛。按照“以赛引才，以赛促用，以赛兴业”的基本思路，聚焦人工智能“基础研究”+“产融结合”，力争将该赛事打造成北京地区人工智能开源领域的顶级赛事，形成业界标杆，促进开发者使用百度飞桨人工智能开源平台实现算法创新和应用落地，引导人工智能产业健康发展。\r\n\r\n本次评测将竞赛任务聚焦于预测答案段落摘要中所表述的是非观点极性，将基于DuReader的中文是非观点型问题阅读理解数据集为选手提供样例数据、训练数据集和全新的测试数据集，旨在为研究者和开发者提供学术和技术交流的平台， 进一步提升机器阅读理解的研究水平，推动语言理解和人工智能领域技术和应用的发展。\r\n\r\n诚邀学术界和工业界的研究者和开发者参加本次竞赛！  \r\n\r\n# 赛程安排\r\n|时间|进程|\r\n|---|---|\r\n|2020/8/10|启动竞赛报名，发放比赛训练集和验证集|\r\n|2020/9/3|开放评测入口和排行榜，发放比赛测试集数据|\r\n|2020/9/15|报名及比赛结果提交截止|\r\n|2020/9/18|发布入围榜单，比赛前20名提交数据和源代码（含注释文档notebook），用以审核|\r\n|2020/9/21|发布获奖队伍榜单，前11名晋级，接收系统报告|\r\n|2020/9/25|获奖团队提交系统报告截止|\r\n|2020/9月底|举行颁奖典礼及成果展示|\r\n\r\n# 奖金设置\r\n竞赛的每个任务都将分别评出一等奖1名，二等奖2名，三等奖3名，优胜奖5名。\r\n主办方将为获奖者颁发相应荣誉证书。\r\n\r\n|名称|数量|奖项|\r\n|---|---|---|\r\n|一等奖|1名|50000元 + 荣誉证书|\r\n|二等奖|2名|15000元 + 荣誉证书|\r\n|三等奖|3名|5000元 + 荣誉证书|\r\n|优胜奖|5名|价值1000元的京东卡 + 荣誉证书|\r\n\r\n# 其他奖励\r\n获奖团队可推荐在北京市、中关村科技园区管理委员会、中国信息通信研究院、中国人工智能产业发展联盟等组织的相关会议上发表研究成果。\r\n优先推荐参与相关行业会议。\r\n\r\n# 限制条款\r\n大赛组委会和百度内部员工不得获奖。\r\n\r\n# 注册报名\r\n竞赛网站将于2020年8月10日正式开放注册报名，请及时关注。\r\n\r\n完成报名后可以下载训练数据集。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题简介\r\n机器阅读理解(Machine Reading Comprehension)是指让机器阅读文本，然后回答和阅读内容相关的问题。阅读理解是自然语言处理和人工智能领域的重要前沿课题，对于提升机器智能水平、使机器具有持续知识获取能力具有重要价值，近年来受到学术界和工业界的广泛关注。\r\n\r\n本次竞赛设立了面向观点型问题的机器阅读理解任务，旨在为研究者提供开放的学术交流平台，进一步提升阅读理解的研究水平，推动语言理解和人工智能领域技术和应用的发展。面向观点型问题的机器阅读理解源于真实的应用场景：在智能搜索问答等产品中，针对用户输入的观点型问题，搜索引擎首先会检索相关候选文档，然后从候选文档中抽取出能够回答用户问题的答案段落摘要，最后给出答案段落摘要所包含的是非观点。本次任务聚焦于预测答案段落摘要中所表述的是非观点极性。\r\n\r\n![图片](https://ai.bdstatic.com/file/6D2E5409F5B046B987CE6DFF79AA52D1)\r\n\r\nFigure 1 面向观点型问题的机器阅读理解技术在智能搜索问答中的应用示例\r\n\r\n# 评价指标\r\n竞赛基于测试集人工标注的观点答案，采用答案分类的准确率（Accuracy）作为评价指标：\r\n\r\n![图片](https://ai.bdstatic.com/file/F1CAF05ED4BE462287A4B5D006FF78CF)\r\n\r\n# 竞赛测试数据集及使用规定\r\n本次竞赛提供基于DuReader的中文是非观点型问题阅读理解数据集。DuReader是一个面向真实应用的、开放域的、最大规模的中文问答阅读理解数据集。DuReader的优势是数据来源真实：DuReader的问题是百度搜索中用户提出的真实问题，文档来自于百度搜索和百度知道，并且答案都是人工标注的。本次竞赛的数据集来自DuReader中的观点型问题，包含7万问答对以及人工标注的答案段落摘要和相应的是非观点极性。\r\n\r\n本次竞赛将为选手提供样例数据、训练数据集和测试数据集。其中样例数据同赛题一起发布，选手通过报名审核后可在竞赛官网下载。训练数据集将于正式开赛后统一发放，选手可使用赛事主办方提供的训练数据集进行训练，模型所使用的数据和字段不做限制。测试数据集将分别发放，其中个人赛和团体选拔赛的测试数据集将于评测入口开放前一周发放，邀请赛测试数据集不发放。\r\n\r\n在本次竞赛中不允许使用额外的有标注的是非观点训练数据，至于少量的人工标注规则、其他启发式规则数据等需要在竞赛报告中体现。\r\n\r\n# 竞赛数据范围\r\n数据集范围：所有问题均为搜索引擎中按照用户行为分布的观点类的问题，对应的文档为搜索引擎搜索出来的网页，答案片段摘要是经过人工标注的回答此问题的答案片段，是非观点极性是此答案片段摘要相对于问题的观点极性。\r\n\r\n是非观点极性：所有极性均在{“ Yes”, “No“, “Depends“}集合中，对应的含义为：\r\n\r\nYes：肯定观点，肯定观点指的是答案给出了较为明确的肯定态度。有客观事实的从客观事实的角度出发，主观态度类的从答案的整体态度来判断。\r\n\r\nNo：否定观点，否定观点通常指的是答案较为明确的给出了与问题相反的态度。\r\n\r\nDepends：无法确定/分情况，主要指的是事情本身存在多种情况，不同情况下对应的观点不一致；或者答案本身对问题表示不确定，要具体具体情况才能判断。\r\n\r\n# 结果提交\r\n本次比赛要求必须使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。 \r\n\r\n单赛段结果提交, 需要使用GUI图形化提交模式，每日提交上限5次，提交额度用尽后, 当日内将无法继续提交结果。\r\n\r\n个人参赛者在竞赛期间所提交的代码、报告、材料、数据等信息或文件均独立完成，如有作弊行为，将被终止参赛资格或取消成绩。\r\n\r\n# 代码审核\r\n本次竞赛主办方有权要求所有最终赛段的参赛者提交源代码供审查。确认参赛者工作的独创性和以及是否符合其他比赛要求，审查不通过者，取消名次。\r\n\r\n# 交流沟通\r\n本次竞赛主办方建立了技术讨论群，供参赛选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。\r\n\r\nQQ群号：1057267280\r\n\r\n加群链接：https://jq.qq.com/?_wv=1027&k=WbL9SEnX"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 样例数据发布\r\n\r\n本次大赛样例数据已正式发布，点击 [此处](https://aistudio.baidu.com/aistudio/datasetDetail/19654) 下载样例数据集，格式.json。\r\n\r\n# 官方基线系统\r\n\r\n观点型问题阅读理解基线系统正式发布，该系统在观点型数据集上使用预训练模型ERNIE进行微调，模型基于飞桨PaddlePaddle完成。\r\n\r\n地址：[https://aistudio.baidu.com/aistudio/projectdetail/247636](https://aistudio.baidu.com/aistudio/projectdetail/247636)\r\n\r\n# 官方赛事经验分享\r\n\r\n地址：https://www.bilibili.com/video/BV1et4y1i7G4"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 任务输入输出格式\r\n\r\n1.任务输入数据：\r\n\r\n对于给定的一个观点型问题q，通过q使用搜索引擎检索出的候选文档集合D=d1, d2, ..., dn，以及人工抽取答案P。要求参评系统自动对问题、候选文档以及答案段落摘要进行分析，输出每个答案段落摘要所表述的是非观点极性A。其中，A分为三类 {Yes, No, Depends}，此三类对应字符串明文，输出的答案与测试集中进行全匹配，请注意其中的大小写。下图给出了一个示例。\r\n\r\n提供的训练、开发及测试集合将会以对应的一个文档形式提供。其中文档中的每一行为一个样本的数据，数据为json格式化信息，文档编码为utf-8。json数据具体格式如下：\r\n\r\n```\r\n{\r\n    \"documents\":[\r\n        {\r\n            \"title\":\"香蕉能放冰箱吗 香蕉剥皮冷冻保存_健康贴士_保健_99健康网\",\r\n            \"paragraphs\":[\r\n                \"本文导读:.............\"\r\n            ]\r\n        }\r\n    ],\r\n    \"yesno_answer\":\"No\",\r\n    \"question\":\"香蕉能放冰箱吗\",\r\n    \"answer\":\"香蕉不能放冰箱，香蕉如果放冰箱里，会更容易变坏，会发黑腐烂。\",\r\n    \"id\":293  \r\n}\r\n```\r\n其中各字段的意义为：\r\n- id：为样本的唯一编号，类型为int；\r\n\r\n- question：用户提出的是非观点类问题，类型为string；\r\n\r\n- answer 为人工从相关文档中提取出的答案片段，类型为string；\r\n\r\n- yesno_answer：为答案对应的是非观点极性，类型为string，并且仅有三个合法的值，其集合为：{“ Yes”, “No“, “Depends“}；\r\n\r\n- documents：为搜索引擎根据question检索找到的含有答案来源的相关文档，类型为数组，其中每个文档会含有对应的的页面title（string格式）及段落内容（列表格式）；\r\n\r\n2.任务输出数据：\r\n\r\n竞赛输出结果期望保存在一个文本文件中，其中每个样本的结果为一个json数据，编码为utf-8， json数据格式如下（已将一条json数据分行展开）：\r\n\r\n```\r\n{\r\n    \"yesno_answer\":\"No\",\r\n    \"id\":293\r\n}\r\n```\r\n<u>其中：输出中的id和yesno_answer字段均必须存在。</u>\r\n\r\n- id为测试集中提供的样本编号，类型int。用于匹配问题和答案信息，该信息必须和测试集中提供的保持一致；\r\n\r\n- yesno_answer：为答案对应的是非观点极性，类型为string，对应内容为集合{“ Yes”, “No“, “Depends“}的其中一个，且大小写应完全一致。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 138,
+      "matchId": 42,
+      "processName": "百度人工智能开源大赛",
+      "startTime": "2020-08-10 20:00:00",
+      "endTime": "2020-09-15 23:55:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-09-03 14:00:00",
+      "signupDeadline": "2020-09-15 23:55:00",
+      "columns": "{\"zh\":[\"score\",\"acc\"],\"en\":[\"score\",\"acc\"]}",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "机器阅读理解",
+  "reward": "￥100,000",
+  "signupCount": 826,
+  "startTime": "2020/08/10",
+  "endTime": "2020/09/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/e864b872-fd9c-427d-a764-d50fd3fcdac1.png",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum/topic/list/195",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 954,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

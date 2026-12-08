@@ -1,0 +1,97 @@
+{
+  "id": 92,
+  "matchName": "全球开放数据应用创新大赛：口腔图像重要部位实例分割精度提升方案",
+  "matchAbs": "本赛题来自2021全球开放数据应用创新大赛算法赛道，报名人数以大赛官网（https://www.sodic.com.cn/）数据为准。本页面中的“提交结果、我的团队、排行榜、讨论区”页签不提供相应服务，请移步大赛官网注册、登录后，在大赛官网进行相关操作。",
+  "statusCode": 1,
+  "createTime": "2021-06-04 16:39:49",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 284,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 赛题背景\n2021全球开放数据应用创新大赛在4月至8月期间举行，以“未来城市、智慧湾区”为主题，立足湾区、面向全球，围绕“我为群众办实事”，聚焦社区、城区和湾区发展中普遍存在的痛点、难点问题，聚焦城市发展和乡村振兴、民生服务和营商环境优化等各方需要，邀请全国乃至全球人士参与数据资源开发利用，广泛征集未来城市以及城市间协同发展的场景开发创意和解决方案，推动湾区城市群协同发展，向中国共产党建党100周年献礼。\n\n本赛题是2021全球开放数据应用创新大赛算法赛道中的“口腔图像重要部位实例分割精度提升方案”赛题。\n\n口腔重要部位的检测分割对于咽拭子机器人智能采样有着至关重要的作用。此外，通过口腔某些部位的图像检测，可以实现如扁桃体炎等口腔疾病的检测和预防，在医学上有重要的应用价值。\n\n## 参赛对象及要求\n\n**参赛对象**\n\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。直接参与大赛策划、组织、技术服务的工作人员、专家等相关人士禁止参赛，禁止委托他人参赛或违规指导参赛团队。\n\n**参赛要求**\n\n支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n\n## 赛程赛制\n\n\n| 时间 | 日程 |\n| -------- | -------- | \n| 2021/04/20     | 大赛正式启动，选手可登陆大赛官网报名     | \n| 2021/04/20-06/28    | 报名、组队、提交初赛A榜作品     | \n| 2021/06/28      | 截止提交初赛A榜作品     | \n| 2021/06/30     | 开放初赛B榜，提交初赛B榜作品     | \n| 2021/07/01-07/15     | 初赛作品代码审查     | \n| 2021/07/16    | 公布决赛入围名单     | \n| 2021/07/17-08/05     | 决赛答辩材料准备     | \n| 2021/08/06-08/07     | 决赛答辩评审     | \n| 2021/08/08     | 公布决赛获奖名单     | \n| 2021/08/28     | 大赛成果分享会     | \n| 2021/09     | 赛后系列活动     | \n\n（以上赛程安排均以北京时间为准。）\n\n## 奖项设置\n\n\n| 名称 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖    | 1支    | 10万元     |\n| 二等奖    | 1支    | 5万元     |\n| 三等奖    | 1支    | 2万元     |\n\n## 参赛方式及规则\n\n1. 经大赛组织者审核通过后，**您将获得百度飞桨为本赛题提供的部分算力支持**，助您获得更优训练结果。**请注意，正式的比赛报名和结果提交均需在大赛官网赛题页面（[https://www.sodic.com.cn/competitions/900011](https://www.sodic.com.cn/competitions/900011)） 完成**；\n2. 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；\n3. 每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n4. 赛事交流QQ群：925446138\n\n\n![交流群.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/dc0f7f8f3698484f825443be25f369e3ba644db0638a4d93999767fe55ba3123?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-06-01T07%3A39%3A06Z%2F-1%2F%2Fd0f38cab0a2d7407811e5fc1ad4b994fa02bd6d80d72b3c2f4500fc94265fd98)\n\n**说明：详细规则见大赛官网**（[https://www.sodic.com.cn/](https://www.sodic.com.cn/)）\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 赛题介绍\n口腔重要部位的检测分割对于咽拭子机器人智能采样有着至关重要的作用。此外，通过口腔某些部位的图像检测，可以实现如扁桃体炎等口腔疾病的检测和预防，在医学上有重要的应用价值。\n## 数据简介\n口腔图像数据以及口腔重要部位标签。\n## 数据说明/数据描述\n图像数据为RGB图像，尺寸为640×480，标签为json的COCO格式，使用utf-8编码。\n## 数据下载\n请移步大赛官网赛题页面，点击“赛题数据”：[https://www.sodic.com.cn/competitions/900011/datasets](https://www.sodic.com.cn/competitions/900011/datasets)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "\n#  **提交结果请移步大赛官网赛题页面**，提交要求、评测标准、评审流程及标准等详见“评审规则”板块：\n\n[https://www.sodic.com.cn/competitions/900011/evaluation](https://www.sodic.com.cn/competitions/900011/evaluation )\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 284,
+      "matchId": 92,
+      "processName": "初赛",
+      "startTime": "2021-09-30 16:35:30",
+      "endTime": "2021-10-02 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 0,
+      "tokenStartTime": "2021-09-30 16:35:30",
+      "signupDeadline": "2021-06-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "图像识别",
+  "reward": "￥170,000",
+  "signupCount": 0,
+  "startTime": "2021/06/04",
+  "endTime": "2021/08/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/d6ebf21968b94e2c9b3f4e3cb3e8698f1f9e3b1e8ac5403a81614ed59b90ac53?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A42Z%2F-1%2F%2Fedd2a2b5230fdcc261bfb324a3e7640931ac05f73729a226b305f83671beb160",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/5ae4648cd61342e3889754ede2217db2f5267de6fd844017a25f755733f484fe?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A55Z%2F-1%2F%2Fd3b51c574e0661b82c10d6039ec77f30ed9e3f472bbb5974458961a506581979",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 14,
+  "signupType": 2,
+  "signupLink": "https://www.sodic.com.cn/competitions/900011",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,183 @@
+{
+  "showSubmit": false,
+  "race": {
+    "raceId": 532499,
+    "referUrl": "",
+    "raceListStatus": 4,
+    "agreement": "欢迎报名参加天池大数据竞赛（以下简称“大赛”），在接受本协议之前，请您仔细阅读本协议的全部内容（特别是以**粗体**标注的内容，**包括但不限于免除或者限制阿里云责任的条款、对参赛者权利进行限制的条款、司法管辖的条款等**）。如果您对本协议的条款有疑问的，请通过阿里云客服渠道进行询问，阿里云将向您解释条款内容。如果您不同意本协议的任意内容，或者无法准确理解阿里云对条款的解释，请不要进行任何后续操作。否则，表示您已接受本协议内容并同意受本协议约束。届时您不应以未阅读本协议内容或者未获得阿里云对您问询的解答等理由，主张本协议无效，或要求撤销本协议。\nWelcome to sign up for Tianchi Big Data Contest (the “Contest”). This Agreement states the terms and conditions of the Contest. Please review this Agreement carefully, especially the terms in bold, including without limitation to the liabilities exemption or restriction clauses to Aliyun (defined hereunder), the restriction of rights clauses to You (also defined hereunder), the Jurisdiction clauses. If you have any queries about the terms of this Agreement, please consult through the public channel of Aliyun Customer Service, and Aliyun will further elaborate and clarify the terms to you. If you do not agree to any part of this Agreement, or if you cannot accurately understand any terms, please refrain from any further actions. Otherwise, you will be deemed to have accepted all of the content and agreed to be bound by this Agreement. At that time, you should not claim that this Agreement is invalid or request to revoke this Agreement on the grounds of not having reviewed this Agreement or not receiving Aliyun's response to your inquiry.\n\n**天池大数据竞赛参赛协议**\n**Tianchi Big Data Contest Agreement**\n\n**1. 立约目的 Purpose**\n\n鉴于参赛者自愿报名参加天池大数据竞赛（**大赛具体详情以天池平台本次大赛展示页及报名页的公示内容为准**）；参赛者将在参赛期间可能持续获得天池平台及/或大赛举办方（**大赛举办方名单详见天池平台本次大赛展示页的公示内容**）提供的信息和材料（以下统称“保密信息”），因此为了规范大赛参赛行为，保障各方合法权益，特拟定本协议。\n**Whereas**, You voluntarily sign up the Contest, the details of the regulations and the application form of which will be posted on the website https://tianchi.aliyun.com (the “Site”);\n**Whereas**, You may constantly get information and materials (**collectively the “Confidential Information”**) through the Site from Aliyun and/or Sponsor (**the list of Sponsor of the Contest is subject to the Contest announcement displayed on the Site**) during the Contest period, therefore, in order to regulate the behavior of the contestants and protect the legitimate rights and interests of all parties, this agreement is hereby formulated.\n\n**2. 签约主体 Parties**\n\n本协议由天池平台（域名：https://tianchi.aliyun.com ）的服务提供方阿里云计算有限公司及/或其关联公司（以下简称“阿里云”或“我们”）与大赛参赛者（以下简称“参赛者”或“您”）签署。除非您与阿里云就本次大赛有另一份书面协议，否则我们在比赛上的关系受此协议管辖。\nThis Agreement is a legal agreement between contestant (“Contestant” or “You”) and Alibaba Cloud Computing Co., Ltd. and/or its affiliated companies (“Aliyun” or “We”). Unless You have another written agreement with Aliyun regarding this Contest, our relationship on the Contest is governed by this Agreement.\n\n**3. 协议适用范围和更新 Scope of Agreement and Update**\n\n**本协议内容包括协议正文以及所有阿里云已经发布的或将来可能发布的大赛相关的各类规则、通知、公告等（以下合称“规则”）。所有规则为协议不可分割的组成部分，与协议正文具有同等法律效力。阿里云有权根据需要不时地制定、修改本协议和/或各类规则，如有任何变更，阿里云将以网站公示的方式进行公告，不再单独通知您。变更后的协议和规则一经公布即自动生效，成为本协议的一部分。如您不同意相关变更，应当在5日内以书面形式向阿里云提出终止参赛；如您继续参赛的，则视为您对修改后的协议和规则不持异议并同意遵守. \nThis Agreement includes the main text of the Agreement and all rules, notices, announcements, etc. related to the Contest that Aliyun has issued or may issue in the future (hereinafter collectively referred to as the “Rules”). All Rules are an integral part of the Agreement and have the same legal effect as the main text of the Agreement. We reserves the right to update or make changes to this Agreement and publish Rules from time to time as necessary. If there are any changes, Aliyun will announce them on the website and will not notify you separately. Your continued participance of the Contest after such changes will indicate your acceptance of such changes.**\n\n**4. 知识产权及数据保护 Intellectual Property Rights (IPR) and Data Protection**\n\n4.1 参赛者应保证其在大赛过程中所产出的所有研究成果未侵犯任何第三方的知识产权、商业秘密及其他合法权益，如第三方基于此等成果向阿里云及/或阿里云的关联公司及/或大赛举办方提出索赔、诉讼等的，参赛者应承担阿里云由此承担的全部责任及损失。\nContestant represents and warrants that the Derivative Works of Contestant do not infringe or misappropriate any IPR and other rights of third parties in effect at the time of delivery to Aliyun; In the case that there are any claim, action, demand, suit, or proceeding against Aliyun brought by a third party to the extent the Claim is based on a claim that the Derivative Works infringes any Intellectual Property Right of such third party in effect , Contestant shall reimburse Aliyun for all costs and expenses incurred by Aliyun in connection with such Claim.\n4.2 在大赛过程中参赛者独立开发的算法、模型等研究成果（如有）的知识产权依法归参赛者所有。然而，参赛选手特此授予阿里云一项非排他性的、全球范围的、永久的、不可撤销的、免费的可再许可(通过多层)的许可，以遍于阿里云可以出于任何和所有目的使用参赛者的知识产权。The IPR of any algorithms, models, and other research results (if any) independently developed by the Contestant during the competition shall be owned by the Contestant in accordance with the applicable law. However, the Contestant hereby does grant to Aliyun a non-exclusive, worldwide, perpetual, irrevocable, free sublicensable (through multiple tiers)license to practice the Contestant IP for any and all purposes.\n4.3 如大赛服务提供方有意取得参赛者在本次大赛中独立开发的依约定享有完整知识产权的研究成果，参赛者同意大赛举办方及/或其方关联公司在同等条件下享有优先受让权，相关转让事宜由双方另行协商确定。\nIf Aliyun intends to acquire the research results that the Contestant independently developed in the Contest with the complete IPR as stipulated in the agreement, the Contestant agrees that Aliyun shall enjoy priority in obtaining the assignment under equal conditions, and the relevant assignment shall be determined by mutual agreement.\n4.4 为向您提供大赛服务，我们可能会出于赛事运营、赛后回访、工作机会沟通等目的，收集、处理您的必要个人信息，但我们会采取充分的措施保证您的信息安全。如您希望进一步了解，我们如何使用、保护您的个人信息，可以参见《阿里云官网法律声明及隐私权政策》。\nTo provide you with Contest services, we may collect and process your necessary personal information for the purpose of competition operation, post-competition feedback, job opportunities communication, and other related purposes. However, we will take sufficient measures to ensure the security of your information. If you would like to learn more about how we use and protect your personal information, please refer to the \"Aliyun Legal Statement and Privacy Policy\".\n\n**5. 保密 Confidentiality**\n\n5.1 参赛者同意阿里云或大赛举办方向参赛者披露或提供的全部信息（包括但不限于大赛初赛、复赛等各阶段向参赛者直接提供的或通过天池平台开放给参赛者下载的大赛数据、算法（如有）、模型（如有）、代码（如有）等）、参赛者所知悉的阿里云或大赛举办方未公开的信息及阿里云或大赛举办方从第三方处获得但应承担保密责任的信息，均属于保密信息，参赛者同意对上述保密信息承担保密义务。参赛者应有意识地保护上述保密信息，并采取所有必要的保密措施，不得向公众披露此等保密信息或向第三方披露此等保密信息。\nYou agree that all information disclosed or provided by the Aliyun or Sponsor to you, including but not limited to the data, algorithms (if any), models (if any), and code (if any) related to the Contest that are directly provided for you or made available for downloading to you through Tianchi in all phases including the preliminary round and semi-finals of the Contest, the non-public information of the Aliyun or Sponsor of which you become aware, and the information that the Aliyun or Sponsor obtains from any third party and is obliged to keep confidential shall be confidential information, and that you are obliged to maintain the confidentiality of such confidential information. You shall consciously protect the aforementioned confidential information and take all necessary confidentiality measures, and shall not disclose such confidential information to the public or third parties.\n5.2 为了避免不必要的争议，秘密信息中不包括：（a）不违反本协议而已为公众普遍知晓的信息；（b）参赛者在从阿里云或大赛举办方接到信息以前已拥有或已知但没有义务为其保密的信息；（c）参赛者自第三方获得而又无义务为之保密的信息。\nTo avoid disputes, confidential information does not include information that (a) is or becomes generally available to and known by the public other than as a result of any violation of this Agreement; (b) was in possession of or known by the Participant having no obligation of confidentiality with respect thereto prior to the receipt thereof from the Aliyun or Sponsor; or (c) is obtained from any third party by the Participant having no obligation of confidentiality with respect thereto.\n5.3 阿里云或大赛举办方无须对上述保密信息的真实性、适用性、完整性和合理性承担责任，也无须对参赛者对保密信息的使用行为承担任何责任。\nAliyun or Sponsor is not liable for the authenticity, applicability, integrity, and rationality of the aforementioned confidential information, nor is it liable for your use of the confidential information.\n5.4 参赛者保证仅按照阿里云或大赛举办方的指定要求在指定区域及系统内使用保密信息于参赛的合理目的使用，参赛者不得以不符合阿里云或大赛举办方要求的方式获取、使用保密信息，不得对大赛提供的保密信息进行逆向工程、反编译、试图破译源代码及潜在信息，也不得以任何形式向任何第三方泄露、披露、传播、出售、转让或用于任何商业用途及其用途等。\nYou warrant that you shall use confidential information only for purposes reasonably contemplated by this Agreement in the specified territory and system according to the Aliyun’s or Sponsor’s requirements, and that you shall not access or use the confidential information in a manner inconsistent with the Aliyun’s or Sponsor’s requirements, nor reverse engineer, decompile, or attempt to derive the source code or underlying information of, the confidential information, nor divulge, disclose, transmit, sell, or transfer to any third, or use for any commercial or other purposes the confidential information in any way.\n5.5 参赛者保证所有基于阿里云或大赛举办方提供的保密信息所开展的竞赛都是非盈利性的学术研究，参赛者不得对该等保密信息或基于保密信息的参赛成果、产出物进行出售、转让或用于任何商业活动，本协议另有约定的除外。\nYou warrant that all Contests carried out based on the confidential information provided by the Aliyun or Sponsor are non-profit academic research, and that you shall not sell, transfer, or use for any commercial activities such confidential information or the Contest results or products based on such confidential information, unless otherwise specified herein.\n5.6 本协议终止的，参赛者应当按照阿里云或大赛举办方的要求对于其所提供的保密信息进行归还或删除，并向阿里云或大赛举办方书面确认已完成上述行为。  \nUpon termination of this Agreement, you shall, at the request of the Organizer, return or delete the confidential information provided by the Aliyun or Sponsor, and confirm in writing with the Aliyun or Sponsor such return or deletion.\n5.7 参赛者在本协议项下的保密义务并不随本协议的终止而随之终止，参赛者仍需遵守本协议之保密条款，履行保密义务，直到阿里云及大赛举办方同意其解除此项义务，或保密信息的秘密性全部丧失时为止。\nYour obligation of confidentiality hereunder shall survive the termination of this Agreement. You shall still abide by the confidentiality provisions herein and fulfill your obligation of confidentiality until the Aliyun and Sponsor agree to relieve you from such obligation or the confidential information is no longer confidential.\n5.8 参赛者应当妥善保管大赛参赛账号（登录名+密码），并对其使用及其遗失自行承担责任。若参赛账号遭到未获授权的使用，或者发生其他任何安全问题时，应立即通知阿里云及大赛举办方。参赛账号仅限于参赛者本人使用，不得将参赛账号以任何形式向任何第三方转让、出租、出借、出售、披露、泄露等。参赛者应妥善保管参赛账号，并对使用参赛账号所进行的行为承担全部责任。如大赛举办方根据其判断认为参赛账号存在异常活动的，阿里云或大赛举办方可以单方暂停或终止该账号登陆天池平台或参赛；参赛者违反本协议约定的，阿里云或大赛举办方可以单方取消参赛者的参赛资格及终止账号的参赛权限。\nYou shall properly keep the username and password of your Contest account (\"Account\"), and shall be responsible for the use and loss thereof. In case of any unauthorized use or other security issues of your Account, you shall immediately notify the Aliyun and Sponsor. Your Account shall be used only by yourself, and shall not be transferred, leased, lent, sold, disclosed, or divulged to any third party in any way. You shall properly keep your Account, and take full responsibility for all activities that occur under your Account. If the Aliyun or Sponsor believes, in its judgment, that any abnormal activity occurs under your Account, it may unilaterally suspend or terminate the permission of using your Account to log on to Tianchi or participate in the Contest. If you violate the provisions of this Agreement, the Aliyun or Sponsor may unilaterally disqualify you from participating in the Contest and terminate related permission granted to your Account.\n\n**6. 违规处理 Handling of Violations**\n\n参赛者应本着诚实、公平的态度参加比赛，如在以下情况出现违规，阿里云或大赛举办方有权取消参赛者的参赛资格，情节严重者将通报参赛者所在单位并追究其违法责任。\nYou shall participate in the Contest in an honest and fair manner. Aliyun or Sponsor has the right to disqualify any Participant who violates any of the following provisions from participating in the Contest and, if the circumstances are serious, report the violation to the employer of the Participant and take legal action against the Participant.\n6.1 账号使用：参赛者有义务保证账号信息的真实性和有效性，且账号仅限于参赛者本人使用；参赛者禁止使用多账号参赛，同一参赛者不可使用多个账号进行提交、刷分操作；如根据判断认为参赛账号存在异常或违背正常使用条例，阿里云或大赛举办方可以单方面暂停或终止该账号登录大赛平台。\nUse of Account: You are obliged to ensure the authenticity and validity of your Account information, and your Account shall be used only by yourself. It is prohibited to use multiple Accounts in the Contest, and the same Participant must not use multiple Accounts for submission and score-cheating operations. If the Aliyun or Sponsor believes, in its own judgment, that any abnormal activity occurs under your Account or your Account violates the rules for use, the Aliyun or Sponsor may unilaterally suspend or terminate the permission of using your Account to log on to the Contest platform.\n6.2 比赛成果：严禁参赛者之间相互抄袭。如不同参赛者提交结果高度相似，经判定存在抄袭行为的，阿里云或大赛举办方将取消相关参赛者的参赛资格，相关参赛成绩无效。\nContest results: Participants are prohibited to plagiarize the results of others. If the results submitted by different Participants are highly similar and deemed to involve plagiarism, Aliyun or Sponsor will disqualify the related Participants from participating in the Contest, and their contest results will be invalidated.\n6.3 数据使用：对于大赛提供的数据（数据集），参赛者须仅在比赛场景下使用，如使用比赛之外的任何数据应获得大赛举办方许可。对于不提供下载的比赛数据，参赛者不得以任何形式擅自复制、下载或获取。参赛者如发现任何出现数据未授权访问的可能，应立即通知阿里云并积极提供相关信息。\nUse of data: Data (datasets) provided by the Organizer must be used only in scenarios of the Contest, and use of any data for any other purposes shall be subject to the consent of the Organizer. Any contest data not available for downloading shall not be copied, downloaded, or acquired in any way without the consent of the Organizer. You shall notify the Aliyun of any possible unauthorized access to data immediately after becoming aware of it and actively provide relevant information.\n6.4 代码分享：在大赛举办期间，未经阿里云同意，参赛者禁止公开分享与赛事相关的数据、模型和代码；大赛结束之后，参赛者可以在拥有模型和代码的知识产权的情况下自行选择公开分享，但需要确保此类公开共享不会侵犯任何第三方的知识产权、商业秘密及其他合法权益。\nCode sharing: During the Contest, public sharing of any data, model, or code related to the Contest is prohibited without the consent of the Aliyun. After the end of the Contest, you may, in your sole discretion, publicly share any model or code of which you enjoy the intellectual property rights, provided that such public sharing will not infringe upon the intellectual property rights, trade secrets, or other legitimate rights and interests of any third party. \n6.5 参赛者若在参赛过程中发现相关规则漏洞或技术漏洞，有义务及时告知资委会相关漏洞的信息，资委会将对提供相关信息的参赛者表示相关感谢；若参赛者利用相关漏洞进行参赛，经判断查证后，成绩将会被判断为无效成绩。\nYou are obliged to promptly inform the organizing committee of any rule or technical vulnerabilities you have found during your participation in the Contest. The committee will express gratitude to any Participant who provides relevant vulnerability information. However, Aliyun will invalidate the results of any Participant who is found and confirmed to have exploited vulnerabilities in the Contest.\n\n**7. 违约责任 Indemnification**\n\n**7.1 参赛者违反本协议中承诺、保证条款或义务的任一内容，或阿里云根据其判断认为参赛者的参赛行为存在异常的，阿里云均有权就其情节，根据自己的独立判断并单方采取以下措施中的一种或多种：（1）限制/中止参赛者参赛；（2）取消参赛者参赛资格，终止本协议；（3）追究参赛者的法律责任；（4）其他阿里云认为适合的处理措施。阿里云依据前述约定采取措施而造成的参赛者损失由参赛者自行承担。In case any breach by Contestant of its warranties or obligations, Aliyun shall be entitled to take one or more of the following measures based on its independent judgment: (i) suspend/cease the Contestant to participate; and/or (ii) disqualified Contestant from the Contest and terminate the Agreement; and/or (iii) claim reimburse to Contestant; and/or (iv) other legitimate measures. The Contestant shall be responsible for any losses caused by the above-mentioned measures taken by Aliyun.**\n7.2 参赛者承诺：阿里云有权随时对参赛者是否存在违约进行审查，参赛者不可撤销的认可阿里云的违约审查结果及阿里云的证据（包括但不限于阿里云通过技术方式收集的证据等）；参赛者违反本协议任一约定导致的阿里云及/或阿里云关联公司及/或大赛举办方的损失均由参赛者予以赔偿。Contestant acknowledge that Aliyun is entitled to audit Your performance in the Contest for the sole purpose of verifying adherence to the terms and conditions hereunder and hereby You irrevocably acknowledge the validity, **accuracy and of audit result and the proof provided by Aliyun; Contestant shall reimburse Aliyun and/or its affiliate and/or Sponsor for any loss or damage due to the default of Contestant.**\n**7.3 参赛者同意，阿里云疏于行使、怠于行使权利参赛者同意，阿里云疏于行使、怠于行使权利不得解释为或视为阿里云放弃本协议的权利，也不得以任何方式影响本协议的全部或任何部分的有效性，更不得损害阿里云采取后续行动的权利。Contestant acknowledge that failure or neglect by Aliyun to enforce at any time any of the provisions hereof shall not be construed nor shall be deemed to be a waiver of Aliyun’s rights hereunder nor in any way affect the validity of the whole or any part of this Agreement nor prejudice Aliyun’s rights to take subsequent action.**\n\n**8. 期限与终止 Term and Termination**\n\n8.1 发生下列情形，本协议终止：The Agreement shall terminate in any of the following circumstances:\n（1）大赛举办结束或终止；The Contest rounded off or stopped；\n（2） 因参赛者参赛成绩排名靠后并按照参赛规则未能入围继续进行比赛的；You score/rank are not high enough to get pass for the subsequent contest；\n（3）参赛者违反本协议约定被取消参赛资格的；Your breach of the Agreement goes to such an extent as to disqualify from Contest;\n（4）参赛者退赛的；You drop out；\n（5）本协议约定的其他终止情形。Other conditions.\n8.2 参赛者同意阿里云有权提前7日通过天池平台网站公告或电子邮件等告知参赛者的方式提前终止本次大赛。**Contestant acknowledge that Aliyun is entitled to terminate the Contest upon 7 days prior Site announcement or email to You.**\n\n**9. 法律适用及争议解决 Jurisdiction**\n\n9.1 本服务协议及大赛相关的所有事宜均受中华人民共和国（中国香港、中国澳门和中国台湾除外）法律管辖。This Agreement shall be governed by and construed in accordance with the laws of PRC (except Chinese Hong Kong, Chinese Macao and Chinese Taiwan), without reference or giving effect to any conflict of laws or other principles which would result in the application of a different body of law.\n9.2 在执行本服务协议过程中如发生纠纷，双方应及时协商解决。协商不成时，任何一方应向杭州市西湖区人民法院提起诉讼。Both Parties hereby irrevocably and unconditionally consent to submit to the exclusive jurisdiction of the courts of Xihu district, Hangzhou China for any actions or proceedings arising out of or relating to this undertaking and waive any objection we may now or hereafter have to venue or convenience of forum.\n\n**10. 其他 Miscellaneous**\n\n10.1 参赛者知悉并同意阿里云或大赛举办方享有与其就参赛作品优先展开进一步合作的权益，具体合作模式由相关方另行协商确定。\nContestant acknowledges and agrees that Aliyun or Sponsor has the right to prioritize further cooperation with them regarding the Contest results, and the specific cooperation model shall be determined by mutual agreement.\n10.2 若本协议任一条款因违反法律法规而无效或无法履行，则除该无效或无法履行部分以外，本协议的其他部分仍然有效。In the event that any provision of this Agreement is prohibited by any law governing its construction, performance or enforcement, such provision shall be ineffective to the extent of such prohibition without invalidating thereby any of the remaining provisions of the Agreement.\n10.3 如果任何条款在性质上或其他方面理应地在本协议终止时继续存在，那么应视为继续存在的条款，这些条款包括但不局限于保证条款、保密条款、知识产权条款、法律适用及争议解决条款。The provisions of Sections 4, 5, 7, 8 and 9 shall survive the expiration or termination of this Agreement.\n10.4 本协议有中、英两种版本，如二者之间有任何差异，以中文版本为准。This Agreement is prepared in Chinese and English. In case of any conflict between the two language versions, the Chinese version shall prevail.",
+    "raceStartTime": "2026-07-03 00:00:00",
+    "bonus": 200000,
+    "highlightEn": "",
+    "teamCount": 516,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532499/WB02138154/pezhntqimli8mfmc.png",
+    "finalPicEn": "",
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532499/WB02138154/eypouyte1inplojw.png",
+    "highlight": "",
+    "submitFormId": 63,
+    "needInviteCode": false,
+    "raceEndTime": "2026-10-18 23:59:59",
+    "visualTab": 1,
+    "tagsList": [
+      {
+        "tagId": 153,
+        "tagType": "RACE",
+        "tagNameCn": "计算机视觉‌",
+        "tagName": "CV"
+      }
+    ],
+    "finalNameEn": "",
+    "name": "CSIG图像图形技术挑战赛-赛道一：生成式图像增强可控性挑战",
+    "currency": 0,
+    "information": "# 赛道一：生成式图像增强可控性挑战\n\n## 赛题方向\n\n### 背景\n\n当前基于AIGC的图像增强方法在复杂场景下常面临可控性不足的问题，易导致细节失真或过度处理，难以在提升画质的同时保持内容真实自然。本赛题聚焦于提升生成式模型在挑战性场景（如小人脸、文字、密集绿植、钟表、鸟类等）下的可控增强能力，旨在实现既\"清晰\"又\"真实\"的图像质量提升。\n\n### 目标\n\n请使用AIGC模型对输入图像中具有挑战性的场景元素（如小人脸、文字、密集绿植、钟表、鸟类等）进行高质量、可控的图像增强。要求在显著提升图像清晰度的同时，保持增强结果的真实性与自然感，避免引入伪影或失真。处理前后需确保图像内容一致，分辨率不变，色彩与结构自然协调。最终结果将依据其与理想高质量参考图像（Ground Truth）的接近程度进行评分。\n\n## 赛题详情\n\n### 初赛\n\n本赛题数据包括以下部分：\n\n- **验证集（evaluation）**：共5组数据对，每组包含输入图像及对应的参考图（Ground Truth），供参赛者验证算法效果，此部分结果无需提交。\n- **测试集（test）**：共100组低质量图像（Ground Truth不公开），涵盖小人脸、文字、密集绿植、钟表、鸟类五类挑战场景，分辨率均为4K。\n\n请针对测试集（test）中的100组图像进行画质增强处理，并提交处理后的结果图像。提交时请确保图像名称与输入图像严格一一对应，无需提交其他文件或验证集结果。\n\n### 决赛\n\n进入决赛的队伍准备自己的方案展示（PPT），现场介绍生成式模型的可控性设计思路与实验结果，并现场处理决赛提供的20组测试图像并计算分数，主要考察在小人脸、文字、密集绿植、钟表、鸟类等场景的生成可控性。整体分数由评委提问打分与现场测试计算分数共同组成。\n\n## 考核指标\n\n模型需采用**Diffusion架构**，为全面评估增强质量，本赛题使用多项有参考和无参考指标计算综合得分。\n\n本赛题的评价指标通过增强后图像和Ground Truth的比较计算得到，使用多项有参考和无参考指标进行综合评估。其综合得分 Score 为各项指标的**加权平均值**（具体计算指标方法在决赛入围名单时公布）。\n\n最终排名根据综合得分排序得到。\n\n## 提交作品要求\n\n### 初赛\n\n100组测试图像的处理结果（jpg格式）；上传网站进行判分计算并排序，初赛截止时前10名队伍进入决赛。\n\n**提交要求：**\n\n1. 处理结果请严格与对应测试图名称匹配，且不要包含中文符号。例如，测试组为\"case1\"，则提交的处理结果应命名为\"case1.jpg\"。\n2. 提交的所有材料须存储到 `output_dir` 文件夹内，并打包为 `.zip` 后缀的压缩文件，压缩文件应当按照以下样例的目录格式：\n\n```\nmy_work.zip\n└── output_dir\n    ├── case1.jpg\n    ├── case2.jpg\n    ├── case3.jpg\n    ├── case4.jpg\n    └── .....\n```\n\n**作品命名规范**：`技术领域+作品名称+团队/个人名称+联系方式`\n\n示例：`赛题一_xxx作品_xx队_13000000000.zip`\n\n> - 【命名规范】作品名请尽量简洁，且不要包含汉字状态下的符号\n> - 【格式大小】限上传格式为zip的文件，且大小 <= 10GB\n\n### 决赛\n\n1. 方案综述材料一份（PPT格式），用作现场展示。\n2. 决赛现场获得的新测试图像20组的处理结果，现场算分排序。",
+    "introduction": "# 2026\"Camera学术之星\"影像算法技术竞赛\n**让影像更精彩，发掘Camera学术之星**\n\n## 赛事介绍\n\nCSIG图像图形技术挑战赛是由中国图像图形学会（CSIG）主办的系列赛事，旨在促进图像图形技术及相关产业的发展和应用，解决企业面临的技术难题，扩大企业宣传面，帮助企业吸引更多的优秀人才。为推动国内高等院校、科研院所在Camera及其相关领域在读学生的培养，选拔优秀人才，中国图像图形学会、华为终端有限公司携手举办第三届\"Camera学术之星\"影像算法技术竞赛与研讨会。\n\n\n\n## 赛程安排\n\n大赛设置2个赛道，每个赛道设置赛题1道，每个赛道设置初赛和决赛两个赛程。\n\n初赛采用刷分打榜的形式，提交测试图片判分排序；决赛采用现场答辩+现场测图评分的模式。\n\n### 1. 报名时间\n\n**2026年7月3日 - 2026年9月20日18:00**\n\n所有参赛者在该日期间内，于大赛官网进行注册报名和组队，并接受参赛资格审核。\n\n- **个人参赛**：参赛者点击页面右上方\"立即报名\"按钮即可报名大赛。已有阿里云账号的选手可直接登录阿里云账号进行报名，尚未注册阿里云账号的选手需要先注册后报名。\n\n- **组队参赛**：参赛者报名成功之后，在大赛页面左侧\"我的团队\"页签中选择创建队伍或加入已有团队，创建团队的选手即为队长，队长拥有添加团队成员、审批队员申请加入等权限。每个团队人数最多3人，且每位参赛者仅可加入一支队伍。\n\n### 2. 作品提交\n\n**开始时间待定 - 截止时间2026年9月20日18:00**\n\n所有参赛者须在该日期间内，在大赛官网按照要求，合规地提交参赛作品，且在初赛阶段内最多提交总次数为10次。\n\n### 3. 赛事评审\n\n**2026年9月中下旬**\n\n专家根据团队提交的最终作品，按照初赛评审标准进行打分及评审，每个赛道将各评选出10组晋级决赛（共计20组），学生需配合组委会提交相应材料或证明。\n\n### 4. 公布晋级决赛名单\n\n**2026年9月30日**\n\n每赛道评选10组晋级决赛，由大赛组委会公布晋级决赛团队名单。\n\n### 5. 线下路演\n\n**2026年10月**\n\n决赛采取现场答辩的评审方式。（如不参加现场答辩，视为自动放弃获奖资格）\n\n### 6. 颁奖及闭幕\n\n**2026年10月中旬**\n\n现场答辩评出最终排名后，大赛组委会将举办颁奖典礼及闭幕仪式。\n\n> **注意**：大赛赛程时间可能根据实际情况调整、延长，请参赛者不定时关注大赛官方信息。\n\n## 参赛要求\n\n国内高等院校及科研院所在读学生，含全日制本科生、硕士研究生、博士研究生。\n注意：点击完成[<span style=color:blue>在线学生认证</span>](https://university.aliyun.com/action/tianchi?spm=a2c22.12281949.0.0.24143b74stkXig&utm_content=g_1000404840)后即可<span style=color:#ff6a00>免费领取赛事算力支持代金券 300元/年</span>，用于抵扣购买阿里云公共及AI产品。\n\n## 报名及组队要求\n\n1. **报名时间**：2026年7月1日14:00 - 2026年9月15日18:00\n2. **组队说明**：每个团队人数最多3人，每位参赛者仅可加入一支队伍且只能组队1次。\n3. **队长权限**：创建团队的选手即为队长，拥有添加团队成员、审批队员申请加入等权限\n4. **信息要求**：参赛者须确保报名信息准确有效，否则会被取消参赛资格及奖励\n\n## 奖项设置\n\n| 奖项 | 名额（每个赛题） | 奖金 |\n| --- | --- | --- |\n| 一等奖 | 1个团队 | 每个团队3万元 |\n| 二等奖 | 2个团队 | 每个团队2万元 |\n| 三等奖 | 3个团队 | 每个团队1万元 |\n\n> **说明**：以上奖金为税前奖金，中国图像图形学会将按照相关税收政策完税后发放给参赛选手。\n\n## 赛事交流\n\n参赛选手交流群（仅作为选手之间讨论和交流）：请扫描大赛官网二维码，进入交流群。大赛重要节点通知会在群内第一时间告知，请所有报名选手务必加群。\n\n<img src=  https://img.alicdn.com/imgextra/i2/O1CN01fo9EQT1XLSVxX18Lv_!!6000000002907-2-tps-291-272.png width=300>\n\n\n## 组织单位\n\n- **主办单位**：中国图像图形学会\n- **独家赞助**：华为终端有限公司\n  官方联络邮箱info@csig.org.cn\n## 注意事项\n\n1. 参赛者所提交的代码和文档等数字资产，知识产权归参赛选手所有。所有华为方需求的资料或代码仅用于比赛公平性验证。\n2. 本赛事提供的所有待处理图像信息，所有权归华为方，仅用作本赛事使用，禁止作为商用用途或者学术发表。\n3. 赛事评价会对入围决赛的参赛作品做人工主观审核，若识别到明显违反一般人对图像相似度的主观认知，但考核指标异常高的作品，将被取消参赛资格。\n4. 参赛者的处理过程不得采用商用图像处理软件，包括华为图库、Photoshop、美图秀秀等修图软件或者豆包、通义千问、ChatGPT等商用AI产品。若经证实，将被取消参赛资格。\n5. 所有提交成果必须为参赛团队原创，不得直接复制他人代码、模型或方案。入围决赛的参赛者，在入围前需提供对参赛算法为本团队原创的必要性证明，如算法说明文档等。若引用借鉴，或采用三方成果作为预训练、预处理数据，需要在证明材料中做出显著申明。若不满足上述要求，将被取消参赛资格。\n6. 在同一赛题内，每人只能属于一支参赛队伍，若出现同一参赛选手在多支参赛队伍，将取消所有包含该选手的参赛队伍资格。\n7. 预赛阶段参赛者所使用的所有计算资源产生的费用，由参赛者自行承担。\n8. 参赛团队应当确保所有人对成果做出贡献。入围决赛的参赛者，在入围前需提供对组内分工贡献的说明。若不满足上述要求，将被取消决赛资格。\n9. 赛事路演（2026年10月）：决赛采取现场答辩的评审方式。（如不参加现场答辩，视为自动放弃获奖资格）\n----\n\n本次赛事由第三方主办，本平台仅提供技术支持。赛事规则、奖金发放及争议解决均由主办方负责。参与者需自行承担风险，本平台不对赛事结果、数据安全及潜在损失承担责任。请参赛者仔细阅读并同意主办方条款。"
+  },
+  "showLeaderBoard": true,
+  "relatedRaces": [
+    {
+      "raceId": 532500,
+      "referUrl": "",
+      "raceStartTime": "2026-07-01 00:00:00",
+      "bonus": 200000,
+      "highlightEn": "",
+      "teamCount": 401,
+      "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532500/WB02138154/xvsnf0ilyhh5fkm7.png",
+      "isSeries": 0,
+      "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532500/WB02138154/r8chxo6jj44y8y45.png",
+      "highlight": "",
+      "raceEndTime": "2026-10-18 23:59:59",
+      "visualTab": 1,
+      "tagsList": [
+        {
+          "tagId": 153,
+          "tagType": "RACE",
+          "tagNameCn": "计算机视觉‌",
+          "tagName": "CV"
+        }
+      ],
+      "name": "CSIG图像图形技术挑战赛-赛道二：生成式图像增强轻量模型设计挑战",
+      "currency": 0,
+      "introduction": "CSIG图像图形技术挑战赛是由中国图象图形学学会（CSIG）主办的系列赛事，旨在促进图像图形技术及相关产业的发展和应用，解决企业面临的技术难题，扩大企业宣传面，帮助企业吸引更多的优秀人才。为推动国内高等院校、科研院所在Camera及其相关领域在读学生的培养，选拔优秀人才，中国图象图形学学会、华为终端有限公司携手举办第三届\"Camera学术之星\"影像算法技术竞赛与研讨会。"
+    }
+  ],
+  "raceTabs": [
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 1,
+      "id": 900,
+      "state": true,
+      "title": "初赛复核",
+      "content": "# 初赛复核通知\n大赛初赛已结束，当前进入人工检查复核阶段。根据大赛规则，严禁跨团队参赛、调用商用AI服务、使用修图软件等违规行为。最终每个赛道将筛选出符合规则且排名前10的队伍晋级决赛。\n\n## 一、决赛预选名单及材料提交\n每个赛道初赛排名前40名的团队进入决赛预选名单。请进入预选名单的团队于9月27日21:00前登录平台上传以下材料：\n1. 推理工程、模型权重及环境依赖文件（requirements）；\n2. 一页PPT方案简介。\n提交入口：\n<img src=https://static.tianchi.aliyun.com/tianchi/race/images/prod/532499/WB02138154/338pv9solrfal708.png width=400>\n\n请务必按时、完整提交，以免影响参赛资格。\n## 二、实名认证\n参加比赛的队伍（包括队长及全体队伍成员）需要在2026年9月25日中午12:00前完成实名认证（认证入口：天池官网-右上角个人中心-认证-支付宝实名认证，或直接访问 https://tianchi.aliyun.com/home/identification 进行实名认证 ），未完成认证的参赛队伍将被取消比赛资格。\n## 三、决赛安排\n决赛将于10月17日、10月18日在东莞松山湖举行。入围决赛的团队须到现场参加模型推理及答辩。\n\n请各参赛团队及时关注平台通知，提前做好参赛准备。",
+      "contentEn": ""
+    },
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 2,
+      "id": 872,
+      "state": true,
+      "title": "算力支持",
+      "content": "## 1 、算力资源\n###  （1）300元代金券\n\n- **适用人群**：在校大学生、研究生和博士生等用户，完成在线学生认证后即可<span style=color:#ff6a00>免费领取代金券 300元/年</span>，用于抵扣购买阿里云公共及AI产品。\n\n- **领取地址**：[天池领券中心](https://university.aliyun.com/action/tianchi?spm=a2c22.12281949.0.0.24143b74stkXig&utm_content=g_1000404840)\n\n###  （2）5折优惠券\n\n- **适用人群**：高校教师（含博士后）及科研团队等在线提交申请，可<span style=color:#ff6a00>免费领取优惠券5折/年</span>，用于购买阿里云公共及AI产品。\n\n- **领取地址**：[天池领券中心](https://university.aliyun.com/action/tianchi?spm=a2c22.12281949.0.0.24143b74stkXig&utm_content=g_1000404840)\n\n\n\n##  2、AI编码工具\n- **工具介绍**：Qoder兼容 Visual Studio Code、Visual Studio、JetBrains IDEs 等主流编程工具，并提供 Lingma IDE，开发者可以自由选择。\n\n- **下载地址**：https://qoder.com/zh",
+      "contentEn": ""
+    },
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 3,
+      "id": 895,
+      "state": true,
+      "title": "提交次数公告",
+      "content": "# 2026Camera学术之星影像算法技术竞赛公告\n\n公告  \n  \n近期，组委会在复核选手提交结果过程中发现部分作品存在以下问题，现统一说明并提醒如下：  \n  \n一、关于参赛队伍独立性与成果原创性  \n复核发现，部分队伍提交结果存在较高相似度。根据赛事规则，每位选手仅限参加一支队伍，严禁跨队参与、共享或复制他人成果。  \n请各参赛队伍自行核查成员参与情况及成果来源。后续如发现相关违规行为，将按赛事规则取消参赛资格。  \n  \n二、关于闭源 AI 产品的使用  \n复核发现，部分提交图片存在调用闭源 API 生成的疑似痕迹。根据赛事规则，比赛期间禁止使用商用图像处理软件及商用、闭源 AI 产品，违规者将取消参赛资格。  \n请各参赛队伍及时自查。决赛入围名单确定前，组委会将对相关提交进行统一审核与验证，未通过审核的队伍将按规则取消资格。  \n  \n三、关于赛题二质量模型与测速模型一致性  \n针对部分提交中质量模型与测速模型不一致的情况，现进一步明确：  \n1. 加速分评估的是实际参赛模型的推理效率，不接受 Identity、空模型等与质量任务无关的模型参与测速。  \n2. 质量推理与测速环节可采用不同的 Patch Size、Overlap 等推理配置，但必须基于同一模型主体，不得针对测速环节单独规避或跳过实际计算。  \n3. 后续组委会将对提交模型进行复核，必要时将要求参赛队伍提供 Checkpoint、推理代码等材料进行验证。  \n4. 经确认存在上述违规行为的，将取消对应提交成绩；多次违规者将取消参赛资格。  \n  \n四、关于提交次数调整  \n根据组委会对各参赛队伍失败提交情况的统计，并按照赛事规则，今日已统一为两个赛道的所有参赛队伍增加 5 次提交机会。欢迎大家继续迭代模型、优化方案，突破更好的效果。  \n  \n请各参赛队伍自觉遵守赛事规则，共同维护公平、公正的竞赛环境。  \n  \n松山湖等你来战！",
+      "contentEn": ""
+    },
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 4,
+      "id": 897,
+      "state": true,
+      "title": "时间调整公告",
+      "content": "公告\n\n各位参赛者：\n\n因测评程序调整，2026“Camera学术之星”影像算法技术竞赛赛道二（生成式图像增强轻量模型设计挑战）即日起暂停提交，恢复时间另行通知。调整期间，已完成测评的历史提交成绩将同步刷新。\n\n为降低本次调整对参赛备赛节奏的影响，经组委会研究决定，两个赛道的初赛作品提交截止时间统一延长至2026年9月20日18:00。\n\n请各位参赛者留意官网及交流群后续通知。由此带来的不便，敬请谅解。\n\n大赛组委会\n2026年9月4日",
+      "contentEn": ""
+    },
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 5,
+      "id": 906,
+      "state": true,
+      "title": "决赛咨讯",
+      "content": "# 【CSIG挑战赛】华为终端：2026\"Camera学术之星\"影像算法技术竞赛决赛将于10月17-18日举办\n> **原文链接**：https://mp.weixin.qq.com/s/lKUzjfMRZRVs-AJ9a0Vkkw\n>\n\n---\n\n由中国图像图形学会主办的第七届CSIG图像图形技术挑战赛—华为终端：2026\"Camera学术之星\"影像算法技术竞赛初赛顺利收官，经过激烈角逐，共20支队伍入围线下决赛。\n\n本次大赛设置 **\"生成式图像增强可控性挑战\"** 和 **\"生成式图像增强轻量模型设计挑战\"** 两大赛道，旨在推动国内高等院校、科研院所在Camera及其相关领域在读学生的培养，选拔优秀人才。决赛定于**2026年10月17-18日**在**东莞松山湖华为欧洲小镇**举办，采取现场操作+答辩的形式，由评委专家组对参赛队伍进行现场打分，依据综合评分评选出大赛一、二、三等奖，并现场颁奖。\n\n## 直播渠道\n\n10月18日决赛开幕式、决赛答辩及颁奖环节将全程直播，请关注以下直播渠道：\n\n- **直播地址1（CSIG 视频号直播）**：中国图像图形学会CSIG，将在10月18日 08:30 直播\"华为学术之星影像算法技术竞赛决赛\"（可在视频号预约）\n- **直播地址2（蔻享学术直播）**\n\n- **直播地址3（华为B站）**：<http://live.bilibili.com/21930801>\n\n## 决赛入围名单\n\n### 赛道一：生成式图像增强可控性挑战（共10支队伍，按队长姓氏拼音排序）\n\n| 队伍名称 | 姓名 | 学校 |\n| --- | --- | --- |\n| SUATSR | 陈俊烨、严振铭、周雨荷 | 深圳理工大学 |\n| kangking | 陈竺、吴康城 | 华中科技大学 |\n| HIT-AIIA | 高贵增、骆彦、张艺卓 | 哈尔滨工业大学、中国人民大学 |\n| 11111 | 龚燕飞、张芷菡 | 浙江大学、江苏科技大学 |\n| HUSTEEE | 王宏伟 | 华中科技大学 |\n| EVA | 武显瑾 | 华中科技大学 |\n| 奶龙 | 谢欧阳 | 浙江大学 |\n| VEPG | 张丰凯、周昭润 | 南京理工大学 |\n| 1010 | 张朱昊、汪李鑫 | 南京大学 |\n| XJU第一少年团 | 赵文彪、史龙堃、梁嘉亮 | 新疆大学 |\n\n\n### 赛道二：生成式图像增强轻量模型设计挑战（共10支队伍，按队长姓氏拼音排序）\n\n| 队伍名称 | 姓名 | 学校 |\n| --- | --- | --- |\n| SUAT | 华泽宇、林春艺、吴锐洛 | 深圳理工大学 |\n| book思议 | 黄永康、杨天娇 | 哈尔滨医科大学 |\n| 跑就对了 | 李佳俊、凌楷翔、朱颜 | 上海交通大学 |\n| 喵喵喵 | 缪文浩、陈健颖 | 中国科学院大学 |\n| PZRRR | 潘埑睿 | 浙江大学 |\n| tralalero | 肖阳、黄达、施诚 | 华中科技大学 |\n| 冲冲冲 | 张伟岸、吴亭静 | 华南理工大学 |\n| 三小只 | 朱荣琦、罗嘉杨、杨东勋 | 华南理工大学、新加坡国立大学（National University of Singapore） |\n| 南京小分队 | 朱世昌、王一涵、巫柯 | 南京理工大学 |\n| 末日松茸 | 朱新哲、杨自烁 | 南京理工大学 |\n\n\n\n![决赛日程原图](https://mmbiz.qpic.cn/sz_mmbiz_png/ROvMMM7wwZKxThjChkap812DwuxeuNNSx0kWugv65ADRbtmY6HfdrtRibmM5Hor6WWZOHu74ztrj0F4nk9uibsys7alvPKd9ib6xIYPoqMp7ls/640?wx_fmt=png&from=appmsg)\n\n## 奖项设置\n\n- 每个赛题分别设置一等奖1队，二等奖2队，三等奖3队。\n- 奖金（税前）：一等奖3万元/队，二等奖2万元/队，三等奖1万元/队。\n- 获奖团队可获得对应奖项获奖证书和奖杯。\n- 两个赛题的冠军队伍，将受邀参加第七届CSIG图像图形技术挑战赛总决赛。\n- 华为将为优秀参赛者提供面试和实习机会。\n\n\n\n\n---\n\n2026\"Camera学术之星\"影像算法技术竞赛，不仅是一场技术比拼，更是一次学术与创新的深度交融。我们期待与各位参赛者一同，将前沿思想与算法代码汇聚成光，照亮计算影像的未来之路。预祝各位参赛选手在决赛中斩获佳绩，让我们共同探索视觉感知的边界，携手为图像图形技术发展注入新的智慧与活力！\n\n---\n\n*主办单位：中国图象图形学会（CSIG）　合作单位：华为终端有限公司*",
+      "contentEn": ""
+    },
+    {
+      "raceId": 532499,
+      "titleEn": "",
+      "rank": 6,
+      "id": 910,
+      "state": true,
+      "title": "决赛获奖",
+      "content": "# 【CSIG挑战赛】华为终端：2026\"Camera学术之星\"影像算法技术竞赛圆满收官，获奖名单正式揭晓！\n\n- **公众号**：中国图像图形学会CSIG\n- **发布时间**：2026年10月20日 18:26\n- **原文链接**：https://mp.weixin.qq.com/s/YV9uwJrFGXAMDoRXd4WVjw\n\n---\n\n\n2026年10月17-18日，由中国图像图形学会主办的第七届CSIG图像图形技术挑战赛-华为终端：2026\"Camera学术之星\"影像算法技术竞赛决赛在东莞华为松山湖研发基地成功举办。\n\n\n本届大赛旨在推动国内高等院校、科研院所在Camera及其相关领域在读学生的培养，选拔优秀青年人才。大赛自2026年7月启动，吸引来自国内外260所高校的912支队伍、1143名精英参与角逐，选手来自北京大学、上海交通大学、南京大学、浙江大学、香港科技大学、澳门大学、新加坡国立大学等，共20支队伍入围线下决赛。选手们凭借优越的算法性能与创新的解决方案，展现了其在生成式图像等前沿领域的技术积淀，彰显出我国青年科技人才在图像图形领域的无限潜力。\n\n中国图像图形学会副理事长、华南理工大学金连文教授，中国图像图形学会理事、竞赛与培训工作委员会主任委员、华中科技大学桑农教授，电子科技大学顾舒航教授，南京理工大学潘金山教授，上海交通大学张宇伦副教授，曹杰彰副教授以及来自华为终端的技术专家共同担任本次大赛决赛评委。\n\n\n\n决赛现场\n\n10月18日上午举行的决赛开幕式上，华为终端Camera部张熙部长致开幕词。他指出，本次大赛初衷是搭建一个产学研融合的开放平台，邀请老师和同学们对真实业务问题进行探索交流，携手推动图像算法发展。通过此次大赛，期待各位同学在创新思路、落地可行性、性能优化等方面展示最新成果，共同探索影像算法的未来。\n\n\n\n\n金连文教授对参与决赛的嘉宾、评委、选手和导师表示欢迎和感谢，他指出，CSIG图像图形技术挑战赛是由学会主办的系列赛事，已与30余家业内知名企业、高校及科研院所合作，为推动我国图像图形技术及相关产业的发展和应用做出了积极贡献。本次华为影像算法大赛搭建了一个连接学术前沿与产业应用、激发青年创新潜能、促进产学研用协同发展的平台，赛事吸引力和国际影响力进一步彰显。\n\n\n随后，桑农教授与张熙部长共同敲响开赛锣，宣布决赛启动。\n决赛答辩环节，生成式图像增强可控性、生成式图像增强轻量模型设计两大赛道的入围选手分别答辩，答辩环节全程直播。各队伍围绕算法创新、图像优化及改进方向等维度进行了详细阐述，在场评委通过针对性的提问与点评，为参赛选手提供了宝贵的指导。\n\n\n\n10月17日下午，决赛入围队伍在赛前进行现场操作比试，针对赛题提供的测试数据，现场进行算法优化与模型调试，对生成式图像增强的可控性和轻量化，分别进行处理。\n\n\n10月18日下午，大赛颁奖典礼隆重举行。本次大赛共2支队伍斩获一等奖，4支队伍获得二等奖，6支队伍获得三等奖。嘉宾评委分别为获奖团队颁奖。\n\n\n\n\n两个赛道获得一等奖的团队分别发表获奖感言。\n\n\n华为招聘HR章颖涛现场介绍了华为业务板块、产业布局、人才发展路径以及招聘政策。\n\n\n张熙部长作总结致辞，对专家评委和参加决赛的同学表示感谢，他表示，决赛中，所有选手都通过自己的知识积累和灵活应变交出了一份优秀的答卷，希望本次大赛能够成为各位同学迈向产业界的新起点，并鼓励同学们以此为契机，在影像算法领域持续深耕，让创新思想在更广阔的舞台上绽放光彩。\n\n\n颁奖典礼后，与会人员一同参观美丽的华为小镇。\n\n\n本届大赛不仅是一次技术的比拼，更是一次产学研深度融合的实践。从命题设计、平台支持到赛事评审，学会与华为终端通力协作、全力保障，确保赛事高质量推进。中国图像图形学会将继续携手学术界与产业界，为青年科技人才搭建更广阔的创新舞台，为我国图像图形领域发展持续注入新动能！\n\n---\n\n## 获奖名单\n\n\n**赛道一：生成式图像增强可控性挑战**\n\n| 奖项 | 队伍 | 成员 | 学校 |\n| --- | --- | --- | --- |\n| 一等奖 | 1010 | 张朱昊、汪李鑫 | 南京大学 |\n| 二等奖 | HUSTEEE | 王宏伟 | 华中科技大学 |\n| 二等奖 | VEPG | 张丰凯、周昭润 | 南京理工大学 |\n| 三等奖 | SUATSR | 陈俊烨、严振铭、周雨荷 | 深圳理工大学 |\n| 三等奖 | 11111 | 龚燕飞、张芷菡 | 浙江大学 |\n| 三等奖 | XJU第一少年团 | 赵文彪、史龙堃、梁嘉亮 | 新疆大学 |\n\n**赛道二：生成式图像增强轻量模型设计挑战**\n\n| 奖项 | 队伍 | 成员 | 学校 |\n| --- | --- | --- | --- |\n| 一等奖 | 跑就对了 | 李佳俊、凌楷翔、朱颜 | 上海交通大学 |\n| 二等奖 | SUAT | 华泽宇、林春艺、吴锐洛 | 深圳理工大学 |\n| 二等奖 | 末日松茸 | 朱新哲、杨自烁 | 南京理工大学 |\n| 三等奖 | 三小只 | 朱荣琦、罗嘉杨、杨东勋 | 华南理工大学 |\n| 三等奖 | book思议 | 黄永康、杨天娇 | 哈尔滨医科大学 |\n| 三等奖 | 南京小分队 | 朱世昌、巫柯、王一涵 | 南京理工大学 |\n\n主办单位：中国图像图形学会（CSIG）；合作单位：华为终端有限公司",
+      "contentEn": ""
+    }
+  ],
+  "signed": false,
+  "currentSeasonId": 0,
+  "showEvaluateRank": true,
+  "showMyScore": false,
+  "raceTimeline": [
+    {
+      "raceId": 532499,
+      "startTimeAlias": "",
+      "startTimeAliasEn": "",
+      "name": "初赛",
+      "timePointConfig": [
+        {
+          "name": "报名截止",
+          "nameEn": "Apply Deadline",
+          "time": "2026-09-20 17:59:59"
+        },
+        {
+          "name": "提交结果截止",
+          "nameEn": "Upload Result Deadline",
+          "time": "2026-09-20 17:59:59"
+        }
+      ],
+      "startTime": "2026-07-03 00:00:00",
+      "endTimeAlias": "",
+      "endTimeAliasEn": "",
+      "nameEn": "",
+      "endTime": "2026-09-20 23:59:59"
+    }
+  ],
+  "showSubmitCode": false,
+  "relatedCourses": "",
+  "showTimeRank": false,
+  "relatedBanners": [],
+  "showStsSubmit": false,
+  "raceSeasons": [
+    {
+      "hasLeaderBoard": true,
+      "applyEndTime": "Sun Sep 20 17:59:59 CST 2026",
+      "seasonId": 1823,
+      "sourceType": 0,
+      "seasonName": "初赛",
+      "seasonNameEn": "",
+      "seasonNum": 0,
+      "applyStartTime": "Fri Jul 03 00:00:00 CST 2026",
+      "permissionMask": "0101001000"
+    },
+    {
+      "hasLeaderBoard": true,
+      "applyEndTime": "Sat Oct 17 23:59:59 CST 2026",
+      "seasonId": 1906,
+      "sourceType": 0,
+      "seasonName": "决赛",
+      "seasonNameEn": "",
+      "seasonNum": 1,
+      "applyStartTime": "Sat Oct 17 00:00:00 CST 2026",
+      "permissionMask": "0101001000"
+    }
+  ],
+  "showNotebookLab": false
+}

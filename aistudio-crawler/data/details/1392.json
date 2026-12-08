@@ -1,0 +1,87 @@
+{
+  "id": 1392,
+  "matchName": "星河产业应用创新奖 - 智能建筑赛道",
+  "matchAbs": "“星河产业应用创新奖”智能建筑赛道通过与区域政府、香港理工大学建筑及房地产学系、广东省工程勘察设计行业协会数字化分会、产业赋能中心的深度合作，聚焦重点核心产业，促进 AI 技术在建筑领域的规模化应用与商业化落地。其立足于建筑行业数字化转型需求，致力搭建技术与产业对接的平台，助力形成区域与全国范围的创新示范效应。",
+  "statusCode": 1,
+  "createTime": "2025-09-26 17:13:39",
+  "updateTime": "2025-11-25 10:05:56",
+  "matchKey": "",
+  "processId": 5257,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "智能建筑赛道介绍",
+      "tabKey": "introduction",
+      "md": "**“星河产业应用创新奖”由深度学习技术及应用国家工程研究中心、中国人工智能产业发展联盟等联合指导评选，已成功举办五年。2025 年，星河应用创新奖增设“AI+建筑”行业赛道，与香港理工大学建筑及房地产学系、广东省工程勘察设计行业协会数字化分会深度合作，立足建筑行业智能化转型需求，致力搭建技术与产业对接的平台，推动 AI+建筑领域的前沿技术、创新模式与丰富的商业场景、产业集群深度结合，加速优秀项目的落地转化与规模化应用。**\n\n\n### 赛道联合举办单位\n\n指导单位：深度学习技术及应用国家工程研究中心、中国人工智能产业发展联盟\n\n联合评选单位：香港理工大学建筑及房地产学系、广东省工程勘察设计行业协会数字化分会\n\n**报名问卷：[星河产业应用创新奖智能建筑赛道](https://paddle.wjx.cn/vm/rQ3ELmg.aspx# )**\n\n\n### 智能建筑赛道赛程赛制\n\n**一、参赛要求**\n\n1.参赛主体：\n\n面向全行业的科研机构、企事业单位、高等院校、创业团队，不限参赛者年龄、身份、国籍。申报企业及项目应符合国家法律法规和国家产业政策、经营规范，社会信誉良好，无不良记录，不侵犯任何第三方知识产权。\n\n2.项目领域：\n\n属于“AI + 建筑”范畴，运用人工智能技术（如机器学习、自然语言处理、计算机视觉、知识图谱、生成式 AI 等）解决建筑领域的实际问题或创造新的价值。\n应用场景包括但不限于：\n\n* 智能勘察\n\n* 智能设计\n\n* 智慧工程\n\n* 智能运维\n\n3.报名条件：\n\n* 参评项目要求使用飞桨或文心大模型技术，解决智慧建筑实际业务场景问题。\n\n* 参评项目要求已在产业中实际落地应用，并取得良好效果。\n\n* 参评项目须提交应用方案 + 产品体验 Demo，缺一不可。\n\n\n4.提交内容：\n\n* 应用方案：提交内容包括不限于企业及团队介绍、申报项目概述、技术方案介绍、产品 Demo 展示等，命名格式为【AI 建筑】+ 方案名称 + 企业名称，示例：【AI 建筑】基于文心大模型自动生成建筑检测报告 - 百度。\n\n* 应用 Demo 提交：产品体验 Demo 包括不限于产品链接、视频 Demo、星河社区 Demo 。\n\nPPT模版下载链接链接:「 [提交方案模板下载](https://pan.baidu.com/s/1WawmPhVy_mqkkuB5XIDGRw?pwd=8ujv) 」；提取码: 8ujv\n\n**二、赛程赛制**\n\n整体项目排期\n\n\n|时间|安排|说明|\n| ---- | ---- | ---- |\n|10.10-11.28|报名提交|参赛报名，线上/线下宣讲|\n|11.29-11.30|材料初审|智能建筑赛道选出前20%进入复赛|\n|12.01-12.05|技术验证|完成技术审核、数据引入、对公验证等|\n|12.06-12.15|复赛评审|专家评审，排名前20%进入决赛|\n|12.16-12.30|决赛路演|通过线下答辩遴选赛道第一名|\n\n\n\n\n线上初筛：参赛者需提交企业/团队介绍、项目概述、技术实现方案、产品 Demo 或案例成效等材料，材料完整且符合要求的项目进入线下评审。\n\n线下复赛：由建筑行业专家、人工智能技术专家、高校代表及产业投资人等组成评审团，对项目进行综合评审。\n\n评审维度：产品创新性、技术成熟度、应用实效、数据支撑能力、可推广性及行业贡献。\n\n晋级说明：评选出“AI + 建筑”赛道优秀项目（前 20%）进入全国复赛。\n\n\n\n**三、评选标准**\n\n\n\n| 评选维度 | 评选占比 | 具体内容 |\n| -------- | -------- | -------- |\n| 数据价值 | 20% | 数据来源的稀缺性与权威性，数据加工的合理性、对齐深度、创新性，数据使用的合法性与伦理考量，数据与应用场景是否有效结合解决了行业痛点、是否构建了数据飞轮。 |\n| 开源创新 | 20% | 在产品研发、技术突破、场景应用、商业模式等方面的成果有鲜明的创新内涵、创新思路和创新举措。 |\n| 技术应用 | 20% | 项目所采用的技术代表当前或未来的发展趋势，能够充分运用飞桨或文心大模型进行自主研发和落地，同时与其他先进技术相融合，实现创新突破。 |\n| 业务价值 | 20% | 项目具有市场竞争力，能满足用户需求并提升用户体验，为企业和行业带来明显的经济效益，具有较高的商业价值或商业潜力。 |\n| 行业影响 | 20% | 在行业内具有一定的示范和借鉴意义，成为推动行业关键场景数字化的催化剂，具有一定的社会效益，能够为社会带来正向影响和价值。 |\n\n\n\n**四、参赛权益**\n\n\n各赛道TOP1：除享受赛事所有权益外，提供10000元奖金激励和至少2亿tokens的大模型API资源包。\n\nTOP50权威榜单权益：荣登《星河产业应用创新奖》2025 Top50 权威榜单，可享受区域产业政策扶持、AI技能进阶培训、影响力打造、深度创业辅导等全方位的陪伴式生态服务。\n\n（1）全域流量曝光矩阵\n\n* 百度AI/飞桨/文心/星河社区AI Studio矩阵为期2次专项报道\n\n* 百度世界大会、WAVE SUMMIT等大会C位展台推荐\n\n\n（2）产学研用生态赋能计划\n\n* 全国8大飞桨赋能中心免费工位及产品展示空间\n\n* 提供2次国家及地方人工智能标杆案例推荐机会\n\n* 百度校招/500+顶尖企业合作伙伴社招内推名额\n\n\n（3）AI技术护航计划\n\n* 免费提供5次针对获奖项目1对1的资深技术专家指导\n\n* 优秀项目企业免考核认证为百度AI技术伙伴\n\n* ERNIE-4.5系列模型API折扣申请\n\n\n（4）资本加速通道\n\n* 免费参与年度Demo Day创投会路演\n\n* 提供项目优先推荐，获投资人定向推送"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "方式一：报名时在问卷中上传参评方案 [星河产业应用创新奖智能建筑赛道]( https://paddle.wjx.cn/vm/rQ3ELmg.aspx# )\n\n方式二：如暂时无法提交参评方案，请于11月28日前将方案发送至邮箱 **PP-awards@baidu.com**\n\n温馨提示：为了尽快完成材料审核，确保您的方案通过材料初审环节，请提前提交参评方案，我们将在**2个工作日内**反馈审核结果和建议。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5257,
+      "matchId": 1392,
+      "processName": "星河产业应用创新奖 智能建筑赛道",
+      "startTime": "2025-10-01 00:00:00",
+      "endTime": "2025-12-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-10-11 00:00:00",
+      "signupDeadline": "2025-11-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "飞桨、文心大模型",
+  "reward": "¥ 10,000+特色权益",
+  "signupCount": 17,
+  "startTime": "2025/09/28",
+  "endTime": "2025/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/85a6d275805c49fdaa639511cf879e7076fcda86802b4faeab289a2db01f7315?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-09T09%3A06%3A37Z%2F-1%2F%2Ff81961b600426ca6d6bf044cf5230f6a055bfc575b49c96507286b049fcac077",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/c847133ecdf44ad08417a613fa36861f2bc1fb678fb94462be6cecf4e4cf12e8?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-14T03%3A10%3A42Z%2F-1%2F%2F5b09f69206fc1db1a3466137ffb731c979e6ec701f3162a55e3f091deec9203d",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

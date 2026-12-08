@@ -1,0 +1,87 @@
+{
+  "id": 1390,
+  "matchName": "星河产业应用创新奖 智慧教育行业赛道",
+  "matchAbs": "“星河产业应用创新奖”“AI+教育”赛道行业分赛，聚焦人工智能技术与教育现代化的深度融合，推动AI在教育领域的规模化应用与生态创新。",
+  "statusCode": 1,
+  "createTime": "2025-09-25 18:48:57",
+  "updateTime": "2025-11-28 22:33:34",
+  "matchKey": "",
+  "processId": 5185,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# <span style=\"color:#00008B\">一、赛事介绍</span>\n &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; “星河产业应用创新奖”是在深度学习技术及应用国家工程研究中心、中国人工智能产业发展联盟等国家级权威机构联合指导下的重要行业奖项。该奖项旨在**遴选并表彰将人工智能技术与企业实际业务深度融合的优秀产业应用产品及方案**，着力推动AI技术转化为新质生产力。  \n\t&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2025年，奖项特设 **“AI + 教育”赛道行业分赛**，立足西南、辐射全国。本赛道围绕智慧教育的发展需求，**聚焦人工智能技术与教育现代化的深度融合**，面向**科技企业、教育机构、科研团队及创业者**，构建技术赋能与教育实践对接的桥梁，推动AI在教育领域的规模化应用与生态创新，赋能西南区域教育高质量发展与人才培养模式创新。\n\n# <span style=\"color:#00008B\">二、赛程赛制</span>\n|时间|安排|说明|\n| ---- | ---- | ---- |\n|09.30 - 11.28|报名提交|参赛报名，线上/线下宣讲|\n|11.29 - 11.30|线上初审|线上初赛，参评材料初审|\n|12.06 - 12.15|线下复赛|技术验证，专家评审，排名前20%进入决赛|\n|12.16 - 12.30|决赛路演|通过线下答辩遴选赛道第一名|\n\n# <span style=\"color:#00008B\">三、参赛要求</span>\n## <span style=\"color:#191970\">参赛主体</span>\n面向致力于教育科技创新的科研机构、企事业单位、高等院校、创业团队及广大教师开发者群体，不限参赛者年龄、身份、国籍。申报单位及项目须符合国家法律法规与产业政策，经营规范，社会信誉良好，无不良记录，且不侵犯任何第三方知识产权。\n\n## <span style=\"color:#191970\">项目领域</span>\n属于“AI + 智慧教育”范畴，运用人工智能技术（如机器学习、自然语言处理、计算机视觉、知识图谱、生成式AI等）赋能教育各环节，提升教学效率、个性化学习体验或教育管理智能化水平。典型应用场景包括但不限于：\n- 智能教学助手与AI导师\n- 个性化学习路径规划与自适应学习\n- AI课程内容生成与智能备课\n- 作业自动批改与学情分析\n- 课堂教学行为分析与质量评估\n- 教育机器人与智能教育硬件\n- 虚拟仿真实验与沉浸式学习\n- 教育大数据分析与教育决策支持\n\n## <span style=\"color:#191970\">报名条件</span>\n- 参评项目需基于飞桨或文心大模型进行开发，解决智慧教育中的实际业务问题。\n- 参评项目要求已在产业中实际落地应用，并取得良好效果\n- 参评项目须提交应用方案+产品体验Demo，缺一不可\n\n## <span style=\"color:#191970\">提交内容</span>\n- **应用方案**：提交内容包括不限于企业及团队介绍、申报项目概述、技术方案介绍、产品Demo展示等，命名格式为【智慧教育+方案名称+单位名称】，示例：【智慧教育】基于文心大模型实现作业自动批改与学情分析-百度。 \n- **产品Demo**：产品体验Demo包括不限于产品链接、视频Demo、星河社区Demo等。  \n- **PPT模版下载链接**：[提交方案模版下载](https://pan.baidu.com/s/1WawmPhVy_mqkkuB5XIDGRw?pwd=8ujv)；提取码: 8ujv\n\n## <span style=\"color:#191970\">提交方式</span>\n- 方式一：报名时在问卷中上传参评方案 [星河产业应用创新奖智慧教育行业赛道 ](https://paddle.wjx.cn/vm/wL2uTDU.aspx#)\n- 方式二：如暂时无法提交参评方案，请于11月28日前将方案发送至邮箱 PP-awards@baidu.com\n\n<span style=\"color:#FF0000\">**温馨提示**：为了尽快完成材料审核，确保您的方案通过材料初审环节，请提前提交参评方案，我们将在2个工作日内反馈审核结果和建议。</span>\n\n# <span style=\"color:#00008B\">四、比赛权益</span>\n## <span style=\"color:#191970\">星河产业应用创新奖总决赛权益</span>\n各赛道TOP1：除享受赛事所有权益外，提供10000元奖金激励和至少2亿tokens的大模型API资源包。TOP50权威榜单权益荣登《星河产业应用创新奖》2025 Top50 权威榜单，可享受区域产业政策扶持、AI技能进阶培训、影响力打造、深度创业辅导等全方位的陪伴式生态服务。\n\n#### 全域流量曝光矩阵\n- 百度AI/飞桨/文心/星河社区AI Studio矩阵为期2次专项报道\n- 百度世界大会、WAVE SUMMIT等大会C位展台推荐\n\n#### 产学研用生态赋能计划\n- 全国7大飞桨赋能中心免费工位及产品展示空间\n- 提供2次国家及地方人工智能标杆案例推荐机会\n- 百度校招/500 + 顶尖企业合作伙伴社招内推名额\n\n#### AI技术护航计划\n- 免费提供2个月 1 对 1 的资深技术专家指导\n- 优秀项目负责人免考核认证为百度AI技术布道师\n- ERNIE - 4.5系列模型API折扣申请\n\n#### 资本加速通道\n- 免费参与年度Demo Day创投会路演\n- 提供项目优先推荐，获投资人定向推送\n\n# <span style=\"color:#00008B\">五、评选标准</span>\n|评选维度|评选占比|具体内容|\n| ---- | ---- | ---- |\n|数据价值|20%|数据来源的稀缺性与权威性，数据加工的合理性、对齐深度、创新性，数据使用的合法性与伦理考量，数据与应用场景是否有效结合解决了行业痛点、是否构建了数据飞轮。|\n|开源创新|20%|在产品研发、技术突破、场景应用、商业模式等方面的成果有鲜明的创新内涵、创新思路和创新举措。|\n|技术应用|20%|项目所采用的技术代表当前或未来的发展趋势，能够充分运用飞桨或文心大模型进行自主研发和落地，同时与其他先进技术相融合，实现创新突破。|\n|业务价值|20%|项目具有市场竞争力，能满足用户需求并提升用户体验，为企业和行业带来明显的经济效益，具有较高的商业价值或商业潜力。|\n|行业影响|20%|在行业内具有一定的示范和借鉴意义，成为推动行业关键场景数字化的催化剂，具有一定的社会效益，能够为社会带来正向影响和价值。|"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **<span style=\"color:red\">此入口无效，参评项目请按各赛道要求提交至问卷或邮箱。</span>**"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5185,
+      "matchId": 1390,
+      "processName": "参评项目请按要求提交至指定邮箱",
+      "startTime": "2025-09-25 18:48:26",
+      "endTime": "2025-11-28 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-09-25 18:48:26",
+      "signupDeadline": "2025-11-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "飞桨、文心大模型",
+  "reward": "¥10000元奖金&Token+算力资源",
+  "signupCount": 20,
+  "startTime": "2025/09/30",
+  "endTime": "2025/12/16",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/bdf29bbecd8147b1a61ff000c5e4ed0ad3844bcde6d941f9961b4388e160ca42?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-29T09%3A17%3A16Z%2F-1%2F%2F024a20658a7da5d854f808f320a84b99964086f9417ebddc9b49c65652e6e3c2",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/d2edd0bf78a341988458631f639c0aa2dc760c4dfe27406599ccd50fd0fecf4d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-29T09%3A22%3A22Z%2F-1%2F%2F6e02344212b0c78e6196a5a01372371fef11c4e8a628b39020fcfd4d826942a5",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

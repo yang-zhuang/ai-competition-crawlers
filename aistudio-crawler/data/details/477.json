@@ -1,0 +1,118 @@
+{
+  "id": 477,
+  "matchName": "2022 IKCEST第四届“一带一路”国际大数据竞赛：“一带一路”重点语种-法俄泰阿与中文互译",
+  "matchAbs": "重点关注法语、俄语、泰语、阿拉伯语和中文之间的翻译，鼓励参赛选手从数据、模型结构和训练方法等多方面进行技术探索",
+  "statusCode": 1,
+  "createTime": "2022-08-08 21:12:27",
+  "updateTime": "2022-12-28 16:21:59",
+  "matchKey": "",
+  "processId": 1336,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 2022IKCEST第四届“一带一路”国际大数据竞赛暨第八届百度&西安交大大数据竞赛\n\n# The 4th IKCEST “The Belt and Road” International Big Data Competition and the 8th Baidu & Xi’an Jiaotong University Big Data Competition\n\n\n# 竞赛背景 Background\n本届大数据竞赛在中国工程院、教育部高等学校大学计算机课程教学指导委员会及丝绸之路大学联盟的指导下由联合国教科文组织国际工程科技知识中心（IKCEST）、中国工程科技知识中心（CKCEST）、百度公司及西安交通大学共同主办，旨在放眼“一带一路”倡议沿线国家，通过竞赛方式挖掘全球大数据人工智能尖端人才，实现政府—产业—高校合力推动大数据产业研究、应用、发展的目标，进一步夯实赛事的理论基础与实践基础，加快拔尖AI创新人才培养。\n\nThe big data competition has been jointly organized by the International Knowledge Centre for Engineering Sciences and Technology under the auspices of UNESCO (IKCEST), the China Knowledge Centre for Engineering Sciences and Technology (CKCEST), Baidu, and Xi’an Jiaotong University. The Chinese Academy of Engineering, the Ministry of Education, and the Universities Alliance of the Silk Road are also involved. The aim is to identify top talent in the global big data and artificial intelligence sector, particularly talented individuals from Belt and Road countries, in an effort to help the government, industry, and higher education institutions jointly drive the research, application, and development of the big data industry, and cultivate innovative AI talent.\n\n# 赛程设置 Timeline\n**本次大赛分为初赛、复赛和决赛三个阶段。\nThe contest is comprised of the preliminary, semi-final, and final rounds**\n\n**1.初赛（2022年8月10日-2022年9月30日）**\n**Preliminary Round (August 10th, 2022 -September 30th, 2022)**\n\n1）8月10日，开放下载数据，发布大赛baseline，大赛正式启动；      \n2）8月25日，在线评测开放，每支队伍每天有5次在线评测机会，排行榜每日实时更新；          \n3）9月30日，初赛截止报名和提交，初赛排名前100名的队伍进入复赛（视实际情况进行适当增加或减少，晋级名单届时由大赛方决定）。            \n4）高性能免费GPU算力支持。              \n竞赛阶段选用飞桨开源深度学习平台，组委会将免费提供百度大脑AI Studio上100小时Tesla V100 GPU算力卡（价值1000元），选手自行登陆竞赛平台百度大脑AI Studio激活使用。                   \n初赛算力码申请地址[申请](https://aistudio.baidu.com/aistudio/questionnaire?activityid=844)      \n     \n1）August 10th – The data and baseline are available for download，the competition will be officially launched;                       \n2）August 25th –The online evaluation opens. Each team is allowed 5 online evaluations per day and the rankings will be updated daily in real time;                \n3）September 30th – The end of the preliminary round. The top 100 ranking teams in the preliminary round will enter the semi-final round (This number will increase or decrease based on the actual situation. The list of semi-finalists shall be determined by the organizers as soon as possible).   \n4）Free high-performance GPU computing power support.            \nThe PaddlePaddle Open Source Deep Learning Platform will be available in the preliminary round. Contestants can log into Baidu Brain AI studio to activate a 100-hour Tesla V100 GPU computing power card (worth 1,000 RMB) for free provided by the Organizing Committee.[Apply](https://aistudio.baidu.com/aistudio/questionnaire?activityid=844)                            \n\n**2.\t复赛（2022年10月10日-2022年11月15日）**\n**Semi-Final Round (October 10th, 2022 - November 15th, 2022)**\n\n1）10月10日，开放下载数据；             \n2）10月13日，在线评测开放，每支队伍每天有5次在线评测机会，排行榜每日实时更新；       \n3）11月15日，复赛截止，复赛队伍届时需按所给要求提供文档和代码；       \n4）11月25日，决赛名单公布，复赛成绩排名前16名的队伍进入决赛（视实际情况进行适当增加或减少，晋级名单届时由大赛方决定 ）。         \n\n1）October 10th– The data will be available for download;                 \n2）October 13th – The online evaluation opens. Each team is allowed 5 evaluation opportunities per day and the rankings are updated daily in real time;        \n3）November 15th – End of the semi-final round. The semi-finalists shall submit their files and codes in the required time;            \n4）November 25th– The finalists will be announced. The top 16 ranking teams from the semi-final round will enter the final round (May increase or decrease based on the actual situation. The list of finalists will be determined by the organizers as soon as possible).               \n\n**3. 决赛+颁奖仪式（预计2022年11月，详见通知）**           \n**Final Round and Award Ceremony (November 2022 See the notice for details.)**        \n\n决赛将以现场答辩会的形式进行，具体地点另行通知。        \nThe final round will be held in the form of an on-site defense session, and its location will be determined at a later date.                      \n\n# 竞赛规则 Rules\n\n**奖项设置（税前）奖金共计20万元人民币 Prizes (Before-Tax) Prize money amounts to RMB 200,000**\n\n国际特等奖：1支队伍（ 10万元人民币 )；颁发获奖证书        \n国际一等奖：2支队伍（各3万元人民币)；颁发获奖证书          \n国际二等奖：3支队伍（各1万元人民币)；颁发获奖证书           \n国际三等奖：10支队伍（各1千元人民币)；颁发获奖证书          \n国际优秀奖：取复赛成绩前90%；颁发获奖证书，证书显示国际获奖名次；            \n优秀指导教师奖：取复赛成绩前90%的所有赛队指导教师，均可获得“优秀指导教师”证书；                    \n\n百度校招绿色通道：进入决赛选手（限应届生）将有机会直接进入百度校招面试环节（免笔试）；进入复赛选手将有机会获得绿色内推通道（非应届生，可最多保持到第二年内推）。            \n\nInternational Special Prize: 1 team (RMB 100,000) and a prize certificate        \nInternational First Prize: 2 teams (RMB 30,000 each) and a prize certificate         \nInternational Second Prize: 3 teams (RMB 10,000 each) and a prize certificate         \nInternational Third Prize: 10 teams (RMB 1,000 each) and a prize certificate           \nInternational Excellence Prize: The top 90% of ranking teams from the semi-finals will earn a prize certificate showing their international rankings.                 \nExcellent Instructing Teacher Prize: Instructing teachers of the top 90% ranking teams from the semi-finals will earn an “Excellent Instructing Teacher” certificate.                                   \n\nThe Green Channel of Baidu's Campus Recruitment: Teams entering the finals (fresh graduates only) will gain access to the round of interviews for Baidu's campus recruitment (without a written examination). Teams entering the semi-finals (non-fresh graduates) will gain access to Baidu's green channel for internal recommendations and can hold onto this opportunity for up to two years.             \n\n\n# 参赛对象 Qualified Participants           \n1）参赛选手：大赛面向全球开放，高等院校、科研单位、企业、创客团队、个人等人员均可报名参赛，每队1-5人，但每队至少一名在校学生，请在竞赛官网报名组队。        \n2）指导教师：每支赛队可由0-2名指导老师进行指导，请到竞赛官网进行报名组队，选择身份为“教师”。            \n注：百度赛题组相关人员禁止参赛；最终解释权归大赛组委会所有。              \n\n1）Qualified Contestants: the contest is open to all institutes of higher learning, scientific research organizations, businesses, creative teams and individuals around the world. Each team shall have 1-5 members including at least one current student. Please register to form a team on the official website of the contest.           \n2）Instructing Teacher: each team can be instructed by 0-2 teachers. Please register and form a team on the official website of the contest and register the identity as the team’s \"teacher\".        \nNote: Individuals affiliated with the Baidu Contest Proposition Team are not allowed to participate in the contest. The ultimate power of interpretation is reserved by the Contest Organizing Committee.          \n\n# 报名方式 Application\n1）报名时间：2022年8月10日-2022年9月30日；          \n2）竞赛官网：请竞赛选手及指导教师在AI Studio和ikcest[官网](http://www.ikcest.org/bigdata2022)同时完成个人信息注册及报名，报名截止日期后无法组队或合并队伍；       \n3）竞赛官方交流方式： 报名后请加入QQ竞赛交流群： 713923520（请注明参赛队名，由管理员审核通过）；             \n4）参赛队名自己创意，但不得包含不文明字眼及“Baseline”，“官方”知名企业等带有误导性字眼，请认真填写队名；               \n5）为确保竞赛公平，每位参赛人员仅限报名一支队伍，每支队伍可指派一名指导教师；                \n6）保证参赛队员报名信息准确有效，否则取消参赛资格奖励       \n          \n1）Application Time: August 10th – September 30th, 2022;           \n2）Official Contest Website: [ikcest](http://www.ikcest.org/bigdata2022) The registration and application of contestants and instructing teachers should be completed before the registration deadline. After the deadline, no teams may be formed or merged;         \n3）The official contest communication channel: please join the QQ Contest Communication Group after applying: 713923520 (Please indicate the name of your team for evaluation and approval by the administrator);      \n4）Please create your own team name and ensure it contains no indecent or misleading words, such as \"Baseline\", \"official\", the names of a famous enterprise, etc. Please fill in your team name carefully;                       \n5）To ensure the fairness of the contest, each contestant can only join one team, and an instructing teacher can only be assigned to one team.            \n6）The information filled out on the application must be accurate and valid, otherwise the team’s qualification or any awards granted will be withdrawn.                 \n\n# 评审流程 Evaluation Process\n1）时间：从8月25日起，打分系统运行，每支队伍每天最多可以提交5次结果，实时更新排名；          \n2）评审方式：系统自动打分，评委确认结果；      \n3）复试成绩占总成绩90%，决赛成绩占总成绩10%。          \n\n1）Time: The rating system will be up and running from August 25th. Each team is allowed 5 evaluation opportunities per day and the ranking list will be updated in real time;                  \n2）Evaluation method: All submissions are automatically rated by the system with judges verifying the results;                                  \n3）Semi-final and final scores account for 90% and 10% of the total score separately.          \n     \n# 竞赛组织 Organization\n**指导单位 Advisers**\n\n中国工程院        \n教育部高等学校大学计算机课程教学指导委员会               \n丝绸之路大学联盟        \n\nChinese Academy of Engineering       \nUniversity Computer Course Teaching Guidance Committee of Ministry of Education        \nNational Institute of computer education      \nSilk Road University Alliance     \n\n**主办单位 Sponsors**       \n\n联合国教科文组织国际工程科技知识中心（IKCEST）              \n中国工程科技知识中心（CKCEST）      \n百度公司           \n西安交通大学           \n        \nInternational Knowledge Centre for Engineering Sciences and Technology under the Auspices of UNESCO (IKCEST)                                 \nChina Knowledge Centre for Engineering Sciences and Technology (CKCEST)                   \nBaidu       \nXi’an Jiaotong University         \n\n# 顾问委员会 Advisory Committee\n\n**主   席：**\n     \nRaj Reddy（图灵奖获得者，中国工程院外籍院士，卡耐基梅隆大学教授）        \n潘云鹤（中国工程院院士）                                   \n\nChairman: \n\nRaj Reddy (Turing Award winner, foreign academician at the Chinese Academy of Engineering, professor of Carnegie Mellon University)       \nPan Yunhe (Academician from the Chinese Academy of Engineering)            \n\n**委    员：**\n\nOtthein Herzog (德国工程院院士)       \nNarayanaswamy Balakrishnan(印度科学院院士)        \n郑南宁（中国工程院院士）      \nJan Eloff(南非比勒陀利亚大学教授)       \n王海峰（百度公司 首席技术官）      \n郑庆华（西安交通大学 常务副校长）                           \n\nCommittee Member: \n\nOtthein Herzog (Academician of German National Academy of Engineering Sciences (acatech))         \nNarayanaswamy Balakrishnan (Academician of the Indian National Science Academy)         \nZheng Nanning (Academician of the Chinese Academy of Engineering)      \nJan Eloff (Professor of the University of Pretoria, The Republic of South Africa)                              \nWang Haifeng (Chief technology officer at Baidu, Inc.)               \nZheng Qinghua (Executive Vice-president of Xi’an Jiaotong University)             \n\n# 组织委员会 Organizational Committee\n\n**主任：**\n\n刘 畅（中国工程院、IKCEST秘书处）             \n\n**副主任：**\n\n李轩涯（百度高校合作部总监）     \n锁志海（西安交通大学网络信息中心主任）         \n\n**秘书处：**\n\n计湘婷（秘书长、百度高校合作部副总监）        \n刘 俊（副秘书长、西安交通大学）     \n于思文（副秘书长、百度）      \n方 颖（副秘书长、IKCEST秘书处）                 \n\nDirector：                      \n\nLiu Chang (Chinese Academy of Engineering, IKCEST Secretariat)        \n\nDeputy Directors：                \n\nLi Xuanya (Director of the Baidu Campus Brand Department)          \nSuo Zhihai (Director of the Network Information Center, Xi’an Jiaotong University)         \n\nSecretariat：     \n\nJi Xiangting (Secretary General, Deputy Director of the Baidu Campus Brand Department)              \nLiu Jun (Deputy Secretary General, Xi’an Jiaotong University)        \nYu Siwen (Deputy Secretary General, Baidu, Inc.)             \nFang Ying (Deputy Secretary General, IKCEST Secretariat)     \n\n注：竞赛组委会有权调整比赛时间并享有竞赛规则的最终解释权                 \n\n# 反作弊说明\n\n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。                  \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。        \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。               \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。                          \n\n## 竞赛官方交流方式\n\n**报名后请加入竞赛QQ交流群：713923520（请注明参赛队名，由管理员审核通过）**\n\nThe official contest communication channel:                   \n\nplease join the QQ Contest Communication Group after applying：713923520 (Please indicate the name of your team for evaluation and approval by the administrator);                         \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/6a816fcd94e61541d18bf5bd0cf45b32.png\" alt=\"图\" width=\"200\" height=\"270\">    \n\n**注:竞赛组委会有权调整比赛时间并享有竞赛规则的最终解释权**\n\nNote: The Contest Organizing Committee reserves the right to adjust the contest timeline and has the final right of interpretation for the rules.                    "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# “一带一路”重点语种法俄泰阿与中文互译\n# Mutual Translation Between French, Russian, Thai, Arabic and Chinese, Major Languages of the Belt and Road Initiative\n\n# 背景 Background \n\n机器翻译是使用计算机进行自动翻译以实现不同语言间的转换。机器翻译技术已经广泛应用到日常的生活中，同时也是文化交流和国际贸易等行业所需要的重要技术。\n\nMachine translation involves the use of computers to realize the conversion between different languages without human intervention. Machine translation technology is widely used in daily life and is of great importance in cultural exchange and international trade, etc.\n\n近年来，一带一路”战略对翻译的需求日益增长。面向国家重大需求，提升“一带一路“重要语言的机器翻译质量具有重要意义。同时，”一带一路“涉及的语言大部分语言资源稀缺，低资源语言机器翻译是国际公认难题和前沿领域。本次翻译比赛将重点关注法语、俄语、泰语、阿拉伯语和中文之间的翻译，鼓励参赛选手从数据、模型结构和训练方法等多方面进行技术探索，促进技术进步，服务国家需求。\n\nIn recent years, the Belt and Road Initiative has brought about increased demand for translation. Facing the great demand of our country, it is important to improve the quality of machine translation in major languages of the \"Belt and Road Initiative\". Meanwhile, most of the languages involved in the \"Belt and Road Initiative\" are low-resource languages; translating those low-resource languages is an internationally recognized challenge and one of the frontiers of research. This competition focuses on the mutual translation between French, Russian, Thai, Arabic and Chinese, and encourages participants to carry out technological exploration, focusing on the aspects of data, model structure and training methods, aiming at promoting technology development and serving current needs.\n\n# 任务描述 Task Description\n\n机器翻译技术是在互为翻译的平行句对上进行训练，自动学习语言间映射关系和语言知识，从而实现不同语言的翻译。本次比赛提供的训练数据是中法、中俄、中泰和中阿双语平行句对，但是不限制参赛队伍使用外部的双语和单语数据。测试集合一共包括8个翻译方向，分别是中到法、法到中、中到俄、俄到中、中到泰、泰到中、中到阿和阿到中。\n\nMachine translation systems are often trained using sentence-aligned parallel corpora, which allows the translation model to learn the mapping relationships and language knowledge between languages, thus enabling translation between different languages. The training data provided in this competition are four sets of parallel sentence pairs (Chinese-French, Chinese-Russian, Chinese-Thai and Chinese-Arabic), and there is no restriction on participants using external bilingual or monolingual data. The test set involves eight directions from Chinese to French, French to Chinese, Chinese to Russian, Russian to Chinese, Chinese to Thai, Thai to Chinese, Chinese to Arabic and Arabic to Chinese.\n\n翻译模型从翻译方向上可以划分为一对一模型（一种语言翻译到另一种语言）、多对一模型（多种语言翻译到一种语言）、一对多模型（一种语言翻译到多种语言）和多对多（多种语言翻译到多种语言）模型，本次比赛不限制参赛队伍使用的翻译模型。\n\nTranslation models can be divided into one-to-one models (translating from one language to another), many-to-one models (translating from multiple languages to one language), one-to-many models (translating from one language to multiple languages) and many-to-many models (translating from multiple languages to multiple languages). No limit is set on the translation model that the participants may use in the competition. \n\n# 数据集 Datasets\n\n本次比赛提供4份互为翻译的平行句对，分别是中法、中俄、中泰和中阿，同时鼓励参赛队伍使用其他公开可获取的双语数据和单语数据构建训练数据，但是在决赛的评审材料中需要提供外部数据的来源。\n\nThe competition offers four sets of parallel sentence pairs (Chinese-French, Chinese-Russian, Chinese-Thai and Chinese-Arabic), and participating teams are encouraged to use other open bilingual and monolingual datasets to construct their training data, but sources of external data should be included in the materials for the final round assessment. \n\n## 初赛阶段 Preliminary Round\n\n提供中法、中俄、中泰各10万句对作为训练数据。测试数据为中到法、法到中、中到俄、俄到中、中到泰和泰到中翻译方向的源语言，每个翻译方向一共1000句。测试集文本每一行是一句待翻译的源语言，参赛队伍上传的结果文本的每一行就是对应的目标译文。\n\n100,000 parallel sentence pairs of each language pair (Chinese-French, Chinese-Russian, and Chinese-Thai) are provided as training data. The test data consist of 1000 sentences of source language in each translation direction from Chinese to French, French to Chinese, Chinese to Russian, Russian to Chinese, Chinese to Thai and Thai to Chinese. Each line of the test set is a sentence to be translated, and each line of the result text uploaded by participants should be their corresponding translation.\n\n## 复赛阶段 Semi-Final Round\n\n提供中阿5万句对作为训练数据。测试数据为中到阿和阿到中翻译方向的源语言，每个翻译方向一共1000句。测试集文本每一行是一句待翻译的源语言，参赛队伍上传的结果文本的每一行就是对应的目标译文。\n\n50,000 Chinese-Arabic sentence pairs are provided as training data. The test data consist of 1000 sentences of source language in each translation direction from Chinese to Arabic and Arabic to Chinese. Each line of the test set is a sentence to be translated, and each line of the result text uploaded by participants should be their corresponding translation.\n\n## 评分标准 Scoring Criteria\n\n本次比赛所采用的评价指标为BLEU，也是机器翻译主流的自动评价指标。自动指标排名是计算所有翻译方向在测试集上的BLEU平均值排序得到。专家会参考自动指标排名、技术方案和现场陈述进行最终的排名。\n\nThe evaluation metric used in this competition is BLEU, a mainstream automatic evaluation metric for machine translation. The automatic evaluation ranking is obtained by calculating the average BLEU score of all translation directions on the test set. The experts will determine the final ranking according to the automatic evaluation ranking, technical solutions and presentation on the spot.\n\n# 基线系统 Baseline\n本次赛事的基线系统基于飞桨[PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP)的机器翻译示例，链接如下：        \n[https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/machine_translation/transformer ](https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/machine_translation/transformer )\n\n关于如何使用基线系统，赛事官方提供了readme文件，链接如下：          \n[https://dataset-bj.cdn.bcebos.com/qianyan/baseline_readme.txt.zip](https://dataset-bj.cdn.bcebos.com/qianyan/baseline_readme.txt.zip)\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交格式\n1.翻译结果文件命名       \n各翻译方向结果文件需按指定方式命名。          \n法文-中文方向：fr_zh.rst                     \n俄文-中文方向：ru_zh.rst            \n泰文-中文方向：th_zh.rst             \n中文-法文方向：zh_fr.rst              \n中文-俄文方向：zh_ru.rst                 \n中文-泰文方向：zh_th.rst                \n\n2.翻译结果文件格式        \n翻译结果文件按行存储目标端句子。        \n\n3.打包提交         \n将所有翻译结果文件压缩为单个zip文件，参考如下操作：      \nzip trans_result.zip *.rst            \n\n# 提交注意事项The Rules of Submission\n参赛者可在系统中使用额外资源，也可使用ensemble模型或多模型融合系统，但以上情况均需明确地在决赛中进行说明。       \nThe external resources and ensembled models are allowed to be used upon the explicit statements in the system descriptions.        \n\n初赛测试集供参赛队伍自助验证模型效果，提交结果后将在排行榜页面“在线评估结果排行榜”中显示成绩和排名。         \nTest set 1 is provided for online model evaluation. After submission, the results will be posted on the online evaluation leaderboard.              \n\n在线评估提交限制：每个参赛团队每日最多提交5个在线评估系统。每个系统每天最多提交一次系统结果进行在线评测，如果新提交结果好于之前提交结果，排行榜中的成绩将自动进行更新覆盖。参赛团队不允许通过注册多个账号进行提交，违反规则的团队会被取消成绩。                              \nEach participating team can submit up to two systems. The results of each system can be submitted at most once a day for online evaluation. The best result of each system will be shown on the leaderboard.                 \n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1336,
+      "matchId": 477,
+      "processName": "复赛阶段 Semi-Final Round",
+      "startTime": "2022-10-10 00:00:00",
+      "endTime": "2022-11-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-10-13 00:00:00",
+      "signupDeadline": "2022-09-30 23:59:59",
+      "columns": "{\"en\":[\"score\",\"ar_zh_bleu\",\"zh_ar_bleu\"],\"zh\":[\"score\",\"ar_zh_bleu\",\"zh_ar_bleu\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 1335,
+      "matchId": 477,
+      "processName": "初赛阶段 Preliminary Round",
+      "startTime": "2022-08-10 16:00:00",
+      "endTime": "2022-09-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-08-25 00:00:00",
+      "signupDeadline": "2022-09-30 23:59:59",
+      "columns": "{\"en\":[\"score\",\"zh_th_bleu\",\"zh_fr_bleu\",\"zh_ru_bleu\",\"ru_zh_bleu\",\"fr_zh_bleu\",\"th_zh_bleu\"],\"zh\":[\"score\",\"zh_th_bleu\",\"zh_fr_bleu\",\"zh_ru_bleu\",\"ru_zh_bleu\",\"fr_zh_bleu\",\"th_zh_bleu\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "机器翻译",
+  "reward": "￥200000",
+  "signupCount": 3125,
+  "startTime": "2022/08/10",
+  "endTime": "2022/11/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/5e2ff0aec0614c6bae0d704e8584816f3dcbbce19e794ce49deb49719a32771b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A08Z%2F-1%2F%2F37f2239b6a75c0a1589e558d3baff15bd7dabd2c8aeb5fcddd4a33789f9bb8c9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/95ea1945ef714a8481269609c9dc2d6c8cb1fdb362fa40c5b0779a6ad6ca32de?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A14Z%2F-1%2F%2Fda09a8503f0cea3f69b8d69a79a35215b4a6ab51793cf0334dacff30a5a4ef52",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1575,
+  "teamUserLimit": 7,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/477?activityId=1575",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

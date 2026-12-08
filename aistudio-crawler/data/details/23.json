@@ -1,0 +1,102 @@
+{
+  "id": 23,
+  "matchName": "MarTech Challenge Track 3 创意专家banner自动化",
+  "matchAbs": "针对网站Banner、海报封面，视频广告中的品牌投放，采用AI优化师来降低人工成本。",
+  "statusCode": 1,
+  "createTime": "2020-01-02 19:57:12",
+  "updateTime": "2021-05-12 11:43:53",
+  "matchKey": "optimization",
+  "processId": 82,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# MarTech Challenge in Baidu AI Studio\r\n\r\nMarTech技术已经被广泛应用于商业广告分析与挖掘中，在搜索广告，信息流广告，营销预测，反欺诈发现，商品购买预测，智能创意生成中有广泛的应用。\r\n\r\n三个Track分别结合MarTech领域中的3个重要环节展开，分别包括用户购买预测（商业决策），点击反欺诈（风险控制）以及智能创意生成（创意物料）。\r\n\r\n**特别提示**：本次赛题命题人正在优化中，预计10月15日正式启动报名，发布参赛细则。\r\n\r\n# Track 3：创意专家Banner自动化\r\n\r\n在广告投放中除了CTR/CVR预估，广告位置选择，DMP用户画像识别以外，还有个重要工作就是创意物料的制作，我们预测未来将有更多创意物料是通过AI来生成的。不论是网站Banner、海报封面，还是视频广告中的品牌投放，都可以采用AI优化师来降低人工成本。\r\n\r\n创意Banner自动化适用于各种信息流广告物料生成，Banner广告物料，以及 [百度创意专家](http://chuangyi.baidu.com/)，更好分发到不同网站Banner，实现不同尺寸大小的适配，以及千人千面的呈现效果。\r\n\r\n\r\n# 比赛任务\r\n\r\n用户提供一个样本 => 自动生成10个banner并进行智能裁剪。\r\n大标题，引导语\r\n\r\n文字：分成一行标题，两行描述，点击链接\r\n标题：不超过14个汉字或28个字符\r\n描述第1行：不超过20个汉字或40个字符，最少8个字符\r\n描述第2行，不超过20个汉字或40个字符，最少8个字符\r\n添加图标：课选择为文字，或60*60的jpg图表\r\n点击链接：不超过1024个字符\r\n显示链接：不超过35个字符\r\n\r\n图片：\r\n1）横幅尺寸：468 x 60，728 x 90,960 x 90,960 x 60,640 x 60,460 x 60,580 x 90,760 x 90\r\n2）矩形尺寸：250 x 250,200 x 200,336 x 280,300 x 250,360 x 300\r\n3）竖幅尺寸：120 x 600,160 x 600\r\n\r\n悬浮形式：\r\n1）侧栏尺寸：120 x 270\r\n2）按钮尺寸：120 x 120\r\n3）视窗尺寸：300 x 250,250 x 200\r\n\r\n贴片形式：\r\n1）尺寸：400 x 300\r\n2）大小：55kb以内\r\n3）格式：JPG"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "陆续发布中，敬请期待..."
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "陆续发布中，敬请期待..."
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 82,
+      "matchId": 23,
+      "processName": "Track 3",
+      "startTime": "2020-08-10 00:00:00",
+      "endTime": "2020-09-30 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 0,
+      "tokenStartTime": "2020-08-10 00:00:00",
+      "signupDeadline": "2020-09-30 00:00:00",
+      "columns": "",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "创意优化",
+  "reward": "特别礼包",
+  "signupCount": 30,
+  "startTime": "2020/10/15",
+  "endTime": "2020/11/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/4c077fb2-d3a9-41e6-80b6-4a50e7d16a01.png",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=254",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 758,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

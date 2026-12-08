@@ -1,0 +1,196 @@
+{
+  "id": 242,
+  "title": "客户画像",
+  "titleEn": "",
+  "totalBonus": "总奖金：5万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/133aea14-0f03-4a12-81dc-119b4083c6ab.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n经过多年的发展与沉淀，目前国家电网积累了全网4亿多客户档案数据和海量供电服务信息，以及公司营销、电网生产等数据，如何从海量的用户数据中发掘对停电事件、供电稳定相关事件具有敏感性的客户群体，并对客户停电敏感度进行量化排名对于电网企业的客户满意度、电力服务水平、用电客户黏性的提升以及供电抢修工作的路线优化都有着至关重要的作用。\n\n提供安全、平稳、方便、可靠的供电服务是电力公司的核心宗旨，优质的服务有利于树立电力企业信誉及知名度、提高电力企业效益。电网公司的电费敏感客户往往对由用电引发的电量、电价、电费、缴费、欠费复电等电力服务具有强烈反应。如何快速定位电费敏感客户，对于降低客户投诉率，提升客户满意度，树立供电企业良好的服务形象具有重要的作用。\n\n#### 赛题名称\n\n客户画像\n\n#### 赛题背景\n\n随着电力体制改革向纵深推进，售电侧逐步向社会资本放开，当下的粗放式经营和统一式客户服务内容及模式，难以应对日益增长的个性化、精准化客户服务体验要求。如何充分利用现有数据资源，深入挖掘客户潜在需求，改善供电服务质量，增强客户黏性，对公司未来发展至关重要。对电力服务具有较强敏感度的客户对于电费计量、供电质量、电力营销等各方面服务的质量及方式上往往具备更高的要求，成为各级电力公司关注的重点客户。经过多年的发展与沉淀，目前国家电网积累了全网4亿多客户档案数据和海量供电服务信息，以及公司营销、电网生产等数据，可以有效的支撑海量电力数据分析。因此，国家电网公司希望通过大数据分析技术，科学的开展电力敏感客户分析，以准确地识别敏感客户，并量化敏感程度，进而支撑有针对性的精细化客户服务策略，控制电力服务人工成本、提升企业公众形象。\n\n#### 赛题任务\n\n在初赛中，参赛者需要以电力用户的95598工单数据、供电抢修服务数据、停电信息数据为基础，结合对受理工单文本内容的分析挖掘，建立客户停电敏感度模型，对客户对于停电事件的敏感程度进行量化分析，确定用户对停电事件是否敏感。\n\n在复赛中，参赛者需要以电力用户的95598工单数据、电量电费营销数据等为基础，综合分析电费敏感客户特征，建立客户电费敏感度模型，对电费敏感用户的敏感程度进行量化评判，帮助供电企业快速、准确的识别电费敏感客户，从而对应的提供有针对性的电费、电量提醒等精细化用电服务。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项\n\n奖金：总奖金5万，具体奖项待定\n\n#### 交流QQ群\n\nQQ群：536229838\n\n#### 组织单位\n\n主办方：国家电网\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。\n",
+  "cmptDataDescription": "**初赛**\n\n1、竞赛数据\n\n本赛题提供的数据清单如下：\n\n| 文件 | 说明 | \n| -------- | :----: | \n|arc_s_95598_wkst.tsv|\t95598工单信息|\n|arc_s_95598_wkst_handle.tsv|\t95598工单处理信息|\n|arc_s_fault_handle.tsv|\t故障处理信息|\n|s_comm_rec.tsv|\t客户通话信息记录|\n|s_region_outrage.tsv|\t停电事件信息|\n|s_info_oversee.tsv|\t催办督办信息|\n|TrainLabel.csv|\t训练集客户列表以及标注结果。以”95598工单信息（arc_s_95598_wkst）“表中的”CALLING_NO“作为客户标志，1表示停电敏感，0表示不敏感。|\n|Test.csv|\t训练集客户列表（需要参赛者判断是否停电敏感的CALLING_NO列表）|\n\n各信息之间关联关系如下：\n\n1）95598工单信息arc_s_95598_wkst_train）字段ID与客户通话信息表（s_comm_rec）字段APP_NO关联；\n\n2）95598工单信息（arc_s_95598_wkst_train）字段APP_NO与故障处理数据(arc_s_fault_handle_train) 字段APP_NO关联\n\n3）95598工单信息（arc_s_95598_wkst_train）字段ACCEPT_CONTENT中提取停电信息编号与停电事件信息（s_region_outrage_train）字段POWEROFF_ID关联。\n\n各信息表所含字段如下：\n\n95598工单信息  arc_s_95598_wkst.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|工作单受理唯一标识号|VARCHAR2(16 CHAR)|是|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|ID|工单唯一标识|NUMBER(16)|是|该工单唯一标识|\n|BUSI_TYPE_CODE|业务类型编码|VARCHAR2(8 CHAR)|是|对受理业务类型进行分类编码，引用《国家电网公司营销管理代码类集》的“客户服务业务受理类别编码”方式代码，包括：001 故障报修、002 业扩报装、003 业务咨询、004 信息查询、005 投诉、006 举报、007 表扬、008 建议、009 意见、010 订阅信息、011 有偿服务、999 其他|\n|URBAN_RURAL_FLAG|城乡类别标志|VARCHAR2(8 CHAR)|否|对城乡类别进行分类编码，编码规则如下: 01 城市 02 郊区 03 特殊边远山区|\n|ORG_NO|供电单位编码|VARCHAR2(16 CHAR)|是|供电单位唯一标识，对供电单位进行分类编码，编码规则引用《国家电网公司营销管理代码类集》的“供电单位编码”。|\n|HANDLE_TIME|工作单受理时间|DATE|是|工作单受理时间|\n|ACCEPT_CONTENT|工作单受理内容|VARCHAR2(4000 CHAR)|否|工作单受理内容描述。记录客户叙述的内容。|\n|HANDLE_OPINION|受理意见|VARCHAR2(4000 CHAR)|否|受理意见，受理部门对该业务受理的初步受理意见。|\n|CALLING_NO|主叫号码|VARCHAR2(256 CHAR)|是|主叫号码|\n|ELEC_TYPE|用电类别|-|-|用电类别 100大工业用电 101中小化肥 102 其他优待 200 居民生活用电 201    乡村居民生活用电 202 城镇居民生活用电 203 中小学教学用电 300 农民生产用电 301 农民排灌 302 贫困县农业排灌用电 400一般工商业 401 非居民照明 402 非工业 403 普通工业 404普通工业中小化肥 405商业用电 500趸售 501 大工业 502 普工、非普工业 503 非居民、商业用电 504 居民生活用电 505    农业生产用电 900其它用电|\n|PROV_ORG_NO|所属省（市）公司供电单位编码|VARCHAR2(16 CHAR)|否|所属省（市）公司供电单位编码|\n|CITY_ORG_NO|所属市（区）公司供电单位编码|VARCHAR2(16 CHAR)|否|所属市（区）公司供电单位编码|\n\n\n95598工单处理信息  arc_s_95598_wkst_handle.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|工作单受理唯一标识号|VARCHAR2(16 CHAR)|是|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|ORG_NO|供电单位编码|VARCHAR2(16 CHAR)|是|供电单位编码，一般是指的用户的直接供电管理单位，也可以是大客户管理中心等由于管理原因产生的客户管理单位|\n|BUSI_TYPE_CODE|受理业务类型编码|VARCHAR2(8 CHAR)|是|对受理业务类型进行分类编码，包括：  001 故障报修、002 业扩报装、003 业务咨询、004 信息查询、005 投诉、006 举报、007 表扬、008 建议、009 意见、010 订阅信息、011 有偿服务、999 其他|\n|HANDLE_STATUS_MODE|处理情况|VARCHAR2(4000 CHAR)|是|处理情况，处理情况描述。|\n|HANDLE_OPINION|承办意见|VARCHAR2(4000 CHAR）|是|承办意见，处理部门的意见|\n|CONS_OPINION|客户意见|VARCHAR2(4000 CHAR)|是|客户意见|\n|HANDLE_FINISH_TIME|处理完成时间|DATE|是|处理完成时间|\n\n客户通话信息表   s_comm_rec.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO\t|工作单受理唯一标识号|\tVARCHAR2(16 CHAR)|\t是\t|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|COMM_NO|\t通讯号码|\tVARCHAR2(256 CHAR)|\t是\t|通讯号码|\n|REQ_BEGIN_DATE\t|申请的提交时间|\tDATE|\t否|\t申请的提交时间|\n|REQ_FINISH_DATE\t|服务请求结束时间|\tDATE|\t是\t|服务请求结束时间|\n|ORG_NO\t|供电单位\t|VARCHAR2(16 CHAR)\t|是\t|供电单位|\n|BUSI_TYPE_CODE\t|受理业务类型\t|VARCHAR2(8 CHAR)\t|是|\t受理业务类型，为用户拨打95598时业务类别按键选择|\n|WKST_BUSI_TYPE_CODE\t|工单业务类型\t|VARCHAR2(8 CHAR)\t|是|\t工单业务类型|\n\n故障处理信息  arc_s_fault_handle.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|\t申请编号\t|VARCHAR2(16 CHAR)|\t是|\t申请编号|\n|DISPACH_TIME|\t派工时间|\tDATE|\t是|\t派工时间|\n|ARRIVAL_TIME\t|到达现场时间|\tDATE|\t是|\t到达现场时间|\n|FAULT_TYPE_CODE\t|故障类型编码|\tVARCHAR2(16 CHAR)|\t是|\t对故障类型进行分类编码，需对《国家电网公司营销管理代码类集》的“客户报修分类与代码”进行修改： 01 高压故障 0101 高压计量设备 0102 高压线路 02 低压故障 0201 低压线路 0202 进户装置 03 电能质量 99 其他 具体参考代码标准设计说明书|\n|REASON\t|故障原因编码|\tVARCHAR2(32 CHAR)|\t是\t|对故障原因进行编码，编码规则如下: 001  自然灾害 002  外力破坏 003  客户内部原因 004  计划停限电 005  过负荷 006  设备缺陷 007  设计及施工质量问题 999  其他|\n|FAULT_DESC|\t故障现象编码|\tVARCHAR2(8 CHAR)\t|是|\t对故障现象进行分类编码，可自行编码 如： 01  单户停电 02  电线冒火 03  大面积停电|\n|EQUIP_PR_CODE|\t故障设备产权属性|\tVARCHAR2(8 CHAR)\t|是|\t对故障设备产权属性进行编码，编码规则如下： 01 供电企业产权 02 客户产权|\n|RCV_TIME\t|接单时间\t|DATE\t|是|\t接单时间，故障接受时间|\n|TEL\t|联系电话|\tVARCHAR2(32 CHAR)|\t是|\t联系电话，进行客户回访的联系电话。|\n|ORG_NO\t|供电单位\t|VARCHAR2(16 CHAR)|\t是|\t供电单位|\n|PROV_ORG_NO|\t所属省（市）公司供电单位编码|\tVARCHAR2(16 CHAR)|\t是|\t所属省（市）公司供电单位编码|\n|CITY_ORG_NO|\t所属市（区）公司供电单位编码|\tVARCHAR2(16 CHAR)|\t是|\t所属市（区）公司供电单位编码|\n\n停电事件信息  s_region_outrage.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|POWEROFF_ID|\t停电信息的唯一标识|\tNUMBER(16)|\tY\t|停电信息的唯一标识,采用序列方式编码.|\n|APP_NO\t|申请编号|\tVARCHAR2(16 CHAR)|\tY\t|申请编号|\n|START_TIME|\t停电开始时间|\tDATE|\tY|\t停电开始时间|\n|STOP_DATE\t|停电结束时间|\tDATE\t|Y|\t停电结束时间|\n|ORG_NO|\t停电所属供电单位|\tVARCHAR2(16 CHAR)\t|Y\t|停电所属供电单位|\n|TYPE_CODE\t|停电类型\t|VARCHAR2(8 CHAR)|\tY|\t描述停电的类型。 01    计划停电 02    临时停电 03    故障停电 04    有序用电停电|\n|POWEROFF_REASON\t|停电原因\t|VARCHAR2(256 CHAR)|\tY|\t停电原因,描述停电的具体原因。|\n|POWER_TIME|\t现场送电时间\t|DATE|\tY\t|现场送电时间|\n\n催办督办信息  s_info_oversee.tsv\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO\t|工作单受理唯一标识号|\tVARCHAR2(16 CHAR)\t|　-|\t工作单受理唯一标识号，为序列号，由序列自动生成。|\n|OVERSEE_TIME|\t催办督办时间|\tDATE|\tY|\t催办督办时间|\n|OVERSEE_RESON|\t催办督办原因|\tVARCHAR2(256 CHAR)|\tY|\t催办督办原因|\n|OVERSEE_CONTENT|\t催办督办内容|\tVARCHAR2(4000 CHAR)|\tY|\t催办督办内容|\n|OVERSEE_APP_NO|\t被催办督办工单编号|\tVARCHAR2(16 CHAR)|\tY|\t被催办督办工单编号|\n|ORG_OR_DEPT\t|被催办督办单位或部门|\tVARCHAR2(16 CHAR)|\tY|\t被催办督办单位或部门|\n|APP_BUSI_TYPE_CODE|\t被催办督办工单类型\t|VARCHAR2(8 CHAR)|\tY|\t被催办督办工单类型|\n|ORG_NO|供电单位|\tVARCHAR2(16 CHAR)|\tY\t|供电单位|\n\n**复赛**\n\n1、竞赛数据\n\n本赛题提供的数据清单如下：\n\n| 文件 | 说明 | \n| -------- | :----: | :---: | :---: |:---:|\n|00_ARC_S_95598_WKST_TRAIN/TEST.TSV|95598工单信息|\n|01_S_COMM_REC.TSV|客户通话信息记录|\n|02_S_REGION_OUTRAGE.TSV|停电事件信息|\n|03_S_INFO_OVERSEE.TSV|催办督办信息|\n|04_C_CONS.TXT|用电客户信息表|\n|05_C_CONS_PRC.TSV|用户电价信息表|\n|06_CONT_INFO.TSV|低保户信息表|\n|07_C_RCA_CONS.TSV|费控用户信息表|\n|08_A_RCVED_FLOW.TSV|实收电费信息表|\n|09_ARC_A_RCVBL_FLOW.TSV|应收电费信息表|\n|10_C_METER_READ.TSV|运行电能表示数|\n|11_C_METER.TSV|运行电能信息表|\n|12_A_PAY_FLOW.TSV|收费记录|\n\n各信息之间关联关系如下：\n\n1）95598工单信息(arc_s_95598_wkst）字段ID与客户通话信息表（s_comm_rec）字段APP_NO关联；\n\n2）95598工单信息（arc_s_95598_wkst）字段ACCEPT_CONTENT中提取停电信息编号与停电事件信息（s_region_outrage）字段POWEROFF_ID关联\n\n3）95598工单信息（arc_s_95598_wkst）字段cust_no与用电客户信息表（C_CONS）中cons_no关联。\n\n各信息表包含的字段如下：\n\n95598工单信息  00_ARC_S_95598_WKST\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|工作单受理唯一标识号|VARCHAR2(16 CHAR)|是|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|ID|工单唯一标识|NUMBER(16)|是|该工单唯一标识|\n|BUSI_TYPE_CODE|业务类型编码|VARCHAR2(8 CHAR)|是|对受理业务类型进行分类编码，引用《国家电网公司营销管理代码类集》的“客户服务业务受理类别编码”方式代码，包括：  001 故障报修、002   业扩报装、003 业务咨询、004 信息查询、005 投诉、006 举报、007   表扬、008 建议、009 意见、010 订阅信息、011 有偿服务、999   其他|\n|URBAN_RURAL_FLAG|城乡类别标志|VARCHAR2(8 CHAR)|否|对城乡类别进行分类编码，编码规则如下:01 城市 02 郊区 03 特殊边远山区|\n|ORG_NO|供电单位编码|VARCHAR2(16 CHAR)|是|供电单位唯一标识，对供电单位进行分类编码，编码规则引用《国家电网公司营销管理代码类集》的“供电单位编码”。|\n|HANDLE_TIME|工作单受理时间|DATE|是|工作单受理时间|\n|ACCEPT_CONTENT|工作单受理内容|VARCHAR2(4000 CHAR)|否|工作单受理内容描述。记录客户叙述的内容。|\n|HANDLE_OPINION|受理意见|VARCHAR2(4000 CHAR)|否|受理意见，受理部门对该业务受理的初步受理意见。|\n|CALLING_NO|主叫号码|VARCHAR2(256 CHAR)|是|主叫号码|\n|ELEC_TYPE|用电类别|VARCHAR2(8 CHAR)|否|用电类别100    大工业用电101    中小化肥102    其他优待200    居民生活用电201    乡村居民生活用电202    城镇居民生活用电203    中小学教学用电300    农民生产用电301    农民排灌302    贫困县农业排灌用电400    一般工商业401    非居民照明402    非工业403    普通工业404    普通工业中小化肥405    商业用电500    趸售501    大工业502    普工、非普工业503    非居民、商业用电504    居民生活用电505    农业生产用电900    其它用电|\n|CUST_NO|客户编号|VARCHAR2(16 CHAR)|否|客户的唯一标识|\n|PROV_ORG_NO|所属省（市）公司供电单位编码|VARCHAR2(16 CHAR)|否|所属省（市）公司供电单位编码|\n|CITY_ORG_NO|所属市（区）公司供电单位编码|VARCHAR2(16 CHAR)|否|所属市（区）公司供电单位编码|\n\n客户通话信息表   01_S_COMM_REC\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|工作单受理唯一标识号|VARCHAR2(16 CHAR)|是|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|HANDLE_ID|工单处理编号|NUMBER(16)|是|工单处理编号|\n|COMM_NO|通讯号码|VARCHAR2(256 CHAR)|是|通讯号码|\n|REQ_BEGIN_DATE|申请的提交时间|DATE|否|申请的提交时间|\n|REQ_FINISH_DATE|服务请求结束时间|DATE|是|服务请求结束时间|\n|ORG_NO|供电单位|VARCHAR2(16 CHAR)|是|供电单位|\n|BUSI_TYPE_CODE|受理业务类型|VARCHAR2(8 CHAR)|是|受理业务类型，为用户拨打95598时业务类别按键选择|\n|WKST_BUSI_TYPE_CODE|工单业务类型|VARCHAR2(8 CHAR)|是|工单业务类型|\n\n停电事件信息  02_S_REGION_OUTRAGE\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|POWEROFF_ID|停电信息的唯一标识|NUMBER(16)|Y|停电信息的唯一标识,采用序列方式编码.|\n|APP_NO|申请编号|VARCHAR2(16 CHAR)|Y|申请编号|\n|START_TIME|停电开始时间|DATE|Y|停电开始时间|\n|STOP_DATE|停电结束时间|DATE|Y|停电结束时间|\n|ORG_NO|停电所属供电单位|VARCHAR2(16 CHAR)|Y|停电所属供电单位|\n|TYPE_CODE|停电类型|VARCHAR2(8 CHAR)|Y|描述停电的类型。01 计划停电02临时停电03故障停电04有序用电停电|\n|POWEROFF_REASON|停电原因|VARCHAR2(256 CHAR)|Y|停电原因,描述停电的具体原因。|\n|POWER_TIME|现场送电时间|DATE|Y|现场送电时间|\n|POWEROFF_AREA|停电范围|VARCHAR2(4000)|Y|停电范围|\n|POWEROFF_SCOPE|停电区域|VARCHAR2(4000)|Y|停电区域|\n\n催办督办信息  03_S_INFO_OVERSEE\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|APP_NO|工作单受理唯一标识号|VARCHAR2(16 CHAR)|-|工作单受理唯一标识号，为序列号，由序列自动生成。|\n|OVERSEE_TIME|催办督办时间|DATE|Y|催办督办时间|\n|CUST_NO|客户编号|VARCHAR2(16 CHAR)|Y|客户的唯一标识。|\n|CUST_NAME|来电客户姓名|VARCHAR2(256 CHAR)|Y|客户姓名，不一定是注册客户|\n|OVERSEE_RESON|催办督办原因|VARCHAR2(256 CHAR)|Y|催办督办原因|\n|OVERSEE_CONTENT|催办督办内容|VARCHAR2(4000 CHAR)|Y|催办督办内容|\n|OVERSEE_APP_NO|被催办督办工单编号|VARCHAR2(16 CHAR)|Y|被催办督办工单编号|\n|ORG_OR_DEPT|被催办督办单位或部门|VARCHAR2(16 CHAR)|Y|被催办督办单位或部门|\n|APP_BUSI_TYPE_CODE|被催办督办工单类型|VARCHAR2(8 CHAR)|Y|被催办督办工单类型|\n|ORG_NO|供电单位|VARCHAR2(16 CHAR)|Y|供电单位|\n\n用电客户信息表 04_c_cons\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16char)|是|用户编号:用电客户的外部标识引用国家电网公司营销管理代码类集:5110.1 用电客户编号规则|\n|CONS_ID|用户标识|NUMBER(16)|是|用户标识:本实体记录的唯一标识，产生规则为流水号|\n|CONS_SORT_CODE|用户分类|VARCHAR2(8char)|是|用户分类:用户一种常用的分类方式，方便用户的管理01 高压，02  低压非居民，03  低压居民|\n|CONTRACT_CAP|合同容量|NUMBER(16,6)|是|合同容量:合同约定的本用户的容量|\n|ELEC_ADDR|用电地址|VARCHAR2(256char)|是|用电地址:用电客户的用电地址|\n|ELEC_TYPE_CODE|用电类别|VARCHAR2(8char)|是|用电类别:用电客户的用电类别分类；引用国家电网公司营销管理代码类集:5110.4 用电类别；大工业用电，中小化肥，居民生活用电，农业生产用电，贫困县农业排灌用电|\n|HEC_INDUSTRY_CODE|高耗能行业类别|VARCHAR2(8char)|是|高耗能行业类别:依据国家最新的高耗能行业划分|\n|LODE_ATTR_CODE|负荷性质|VARCHAR2(8char)|是|负荷性质:负荷的重要程度分类；引用国家电网公司营销管理代码类集:5110.44负荷类别分类与代码：一类，二类，三类|\n|ORG_NO|供电单位编号|VARCHAR2(16char)|是|供电单位编号:供电单位编码，一般是指的用户的直接供电管理单位，也可以是大客户管理中心等由于管理原因产生的客户管理单位|\n|STATUS_CODE|用户状态|VARCHAR2(8char)|否|用户状态:用电客户的状态说明，说明客户是否处于业扩变更中或已销户；引用国家电网公司营销管理代码类集:5110.9 客户状态标志代码；正常用电客户，当前新装客户，当前变更客户，已销户客户|\n|TRADE_CODE|行业分类|VARCHAR2(8char)|否|行业分类:用电客户的行业分类代码；引用国标GB/T  4754-2002|\n|URBAN_RURL_FLAG|城乡类别|VARCHAR2(8char)|否|城乡类别：城市、农村、特殊边远地区|\n\n用户电价信息表 05_C_CONS_PRC\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_ID|用户标识|NUMBER(16)|是|用户标识:考虑到用户电价和用电客户关联的性能，冗余放置用户标识|\n|ORG_NO|供电单位代码|VARCHAR2(16 char)|是|供电单位的代码|\n|TS_FLAG|是否执行峰谷标志|VARCHAR2(8 char)|是|是否执行峰谷标志:是否执行峰谷标志：是、否，当此标志为否时，即使用户安装分时表，执行的电价也是分时电价，计费时仍按照基准时段的单价计费|\n\n低保户信息表 06_CONT_INFO\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16char)|是|用户编号|\n|APPR_OPINION|申请状态|VARCHAR2(256)|是|申请状态|\n|CONT_TYPE|低保户类型|VARCHAR2(8)|是|低保户类型|\n|STATUS|用户状态|VARCHAR2(8char)|是|用户状态|\n\n费控用户信息表 07_C_RCA_CONS\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16char)|是|用户编号：用电客户的外部标识|\n|CONS_STATUS|费控用户状态|VARCHAR2(8char)|是|费控用户状态：费控用户的状态，01正常、02预警、03停电|\n|ORG_NO|供电单位编码|VARCHAR2(16char)|是|供电单位：供电单位编码，一般是指的用户的直接供电管理单位，也可以是大客户管理中心等由于管理原因产生的客户管理单位|\n|RCA_FLAG|费控标志|VARCHAR2（8char）|是|费控标志：描述是否为远程实时费控用户，0否、1是|\n\n实收电费信息表   08_A_RCVED_FLOW\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16)|是|用户编号|\n|ORG_NO|供电单位编号|VARCHAR2(16)|是|供电单位编号|\n|RCVED_YM|实收年月|VARCHAR2(6)|是|实收年月|\n|RCVED_DATE|实收日期|VARCHAR2(8)|是|实收日期|\n|THIS_RCVED_AMT|本次实收电费|NUMBER(18,2)|是|本次实收电费|\n|THIS_PENALTY|本次实收违约金|NUMBER(18,2)|否|本次实收违约金|\n|OWE_AMT|金额|NUMBER(18,2)|是|金额|\n|RCVBL_YM|应收年月|VARCHAR2(18)|是|应收年月|\n|RCVBL_PENALTY|应收违约金|NUMBER(18,2)|-|应收违约金|\n\n应收电费信息表  09_ARC_A_RCVBL_FLOW\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16)|是|用户编号|\n|YMRCVBL_YM|应收年月|VARCHAR2(6)|是|应收年月|\n|ORG_NO|供电单位编号|VARCHAR2(16)|是|供电单位编号|\n|PAY_CODE|缴费方式|VARCHAR2（8）|是|缴费方式|\n|T_PQ|总电量|NUMBER(16)|是|总电量|\n|RCVBL_AMT|应收金额|NUMBER(18,2)|是|应收金额|\n|RCVED_AMT|实收金额|NUMBER(18,2)|是|实收金额|\n|STATUS_CODE|费用状态|VARCHAR2（8）|是|费用状态|\n|RCVBL_PENALTY|应收违约金|NUMBER(18,2)|否|应收违约金|\n|RCVED_PENALTY|实收违约金|NUMBER(18,2)|否|实收违约金|\n|RISK_LEVEL_CODE|风险等级|VARCHAR2（8）|否|风险等级|\n|OWE_AMT|电费金额|VARCHAR2（１６）|否|电费金额|\n|CONS_SORT_CODE|用户分类|VARCHAR2（8）|否|用户分类|\n|ELEC_TYPE_CODE|用电类别|VARCHAR2（8）|否|用电类别|\n|CTL_MODE|费控方式|VARCHAR2（8）|否|费控方式|\n\n运行电能表示数   10_C_METER_READ\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|METER_ID|电能表标识|NUMBER(16)|是|电能表标识:本实体记录的唯一标识号，取自营销设备域的电能表信息实体。|\n|ORG_NO|供电单位代码|VARCHAR2(16 char)|是|供电单位的代码|\n\n运行电能信息表 11_C_METER\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_ID|用户标识|NUMBER(16)|是|用户标识:本实体记录的唯一标识，产生规则为流水号|\n|METER_ID|电能表标识|NUMBER(16)|是|电能表标识:本实体记录的唯一标识号，取自营销设备域的电能表信息实体。|\n|ORG_NO|供电单位编号|VARCHAR2(16 char)|是|供电单位编号:供电管理单位的代码|\n|SORT_CODE|电能表类别|VARCHAR2(8 char)|是|电能表类别，引用代码“电能表类别”，包括：01，有功表02，无功表03，多功能表04，复费率表05，需量表06，预付费表07，长寿命技术表08，亚长寿命技术表09，有功+无功表|\n|TYPE_CODE|电能表类型|VARCHAR2(8)|是|电能表类型，引用代码“电能表类型”，包括：|\n\n收费记录 12_A_PAY_FLOW\n\n| 字段代码 | 字段名称 | 数据类型 | 是否非空 | 字段说明 |\n| -------- | :----: | :---: | :---: |:---:|\n|CONS_NO|用户编号|VARCHAR2(16)|是|用户编号|\n|ORG_NO|供电单位的代码|VARCHAR2(16)|是|供电单位的代码|\n|CHARGE_YM|收费年月|VARCHAR2(6)|是|收费年月|\n|CHARGE_DATE|收费日期|DATE|是|收费日期|\n|PAY_MODE|缴费方式|VARCHAR2(8)|是|缴费方式|\n\n#### 任务描述\n\n初赛：\n基于以上提供的电力用户的95598工单数据、供电抢修服务数据、停电信息数据，以及给定的敏感用户清单，建立敏感用户识别模型，识别出测试集中所有的停电敏感用户。\n\n复赛：\n基于复赛各项数据，以及给定的电费敏感用户清单，建立敏感用户识别模型，识别出测试集中所有的电费敏感用户。\n\n#### 评分方式\n\n本赛题综合考虑敏感用户识别的准确率、召回率，最终采用F1 Score进行评价。\n\nTP\t模型判断为停电敏感且实际停电敏感\nTN\t模型判断为非停电敏感且实际非停电敏感\nFP\t模型判断为停电敏感但实际非停电敏感\nFN\t模型判断为非停电敏感但实际停电敏感\n\n准确率： P = $\\frac{TP}{TP+FP}$\n\n召回率： R = $\\frac{TP}{TP+FN}$\n\nF1 Score: F1 =$\\frac{2*P*R}{P+R}$\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明\n\n1）提交数据为测试集敏感用户列表，采用txt格式，每行一个敏感用户电话号码。\n\n2）文件采用“无BOM-UTF8”编码 。如\n18911111111\n18922222222\n13833333333\n17044445555\n010-12345678\n\n",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 60,
+  "teams": 920,
+  "users": 812,
+  "submits": 1150,
+  "race": {
+    "id": 60,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1281,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1281,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 30,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1240,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2016-12-23T14:00:00+08:00",
+        "startTime": "2016-11-15T00:00:00+08:00",
+        "scheduleId": 1240,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2016-12-09T23:59:59+08:00",
+        "listBEndTime": "2016-12-23T14:00:00+08:00",
+        "maxSubmitCount": 30,
+        "listAStartTime": "2016-11-15T00:00:00+08:00",
+        "listBStartTime": "2016-12-10T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/133aea14-0f03-4a12-81dc-119b4083c6ab.png",
+    "organizers": [
+      {
+        "id": 26,
+        "name": "国家电网",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 26,
+      "from": "race",
+      "name": "国家电网",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1153,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1153,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 30,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1209,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1209,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": "2016-12-23T14:00:00+08:00",
+      "maxSubmitCount": 30,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2016-12-10T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 40579,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 242,
+      "userId": 7586207
+    },
+    {
+      "id": 40580,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 242,
+      "userId": 7590971
+    },
+    {
+      "id": 40581,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 242,
+      "userId": 7590090
+    },
+    {
+      "id": 40582,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 242,
+      "userId": 7590922
+    },
+    {
+      "id": 40583,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 242,
+      "userId": 7590976
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

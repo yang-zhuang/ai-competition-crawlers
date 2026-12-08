@@ -1,0 +1,97 @@
+{
+  "id": 495,
+  "matchName": "vLoong能源AI挑战赛——异常检测赛",
+  "matchAbs": "本赛题旨在更好地检验电池安全问题，促进智慧能源领域技术发展，比赛募集到的优秀异常检测方案，将应用于车辆预警、故障模式识别等多种场景。",
+  "statusCode": 1,
+  "createTime": "2022-09-05 15:30:14",
+  "updateTime": "2022-10-16 10:59:04",
+  "matchKey": "",
+  "processId": 1662,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/653417364bca423f9160badeb974678424a07d7f8c9a4508acda537b558dfb4c?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T09%3A42%3A02Z%2F-1%2F%2F47bcb2540b293fd2898f21081ff05eb4614dfddbd954cf9cdf96eccb38edba2d\" width = \"1150\" alt=\"未标题-2.png\" align=center /><br>  \n# 【比赛背景】\n\n汽车产业正在经历巨大变革，新能源汽车市场规模持续扩大，电池安全问题日益引发重视。 电池异常检测面临着汽车数据质量差，检出率低，误报率高，大量无效报警无法直接自动化运维等问题。\n      \n为了更好的检验电池安全问题，**比赛通过募集优秀异常检测方案，使用特征提取、参数优化、异常对比等手段对实车数据进行处理，优化异常检测结果，以便更好的应用于车辆预警、故障模式识别等多种场景。**\n\n# 【赛程赛制】\n  \n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/fc73fcb1c1f24541a4681cc560af1801ecc6c9abc85445c185744b3e1ea1bc9e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-08T07%3A27%3A04Z%2F-1%2F%2F3dcb471cf41042674b7301dba90daa7647732b30c9bbc7cf90cddc50afc43901\" width = \"800\" alt=\"未标题-2.png\" align=center /><br>   \n  \n1、**报名**：在本页面完成报名的同学，请务必添加比赛社群，所有大赛相关信息都会在群中及时同步；  \n2、**赛题**：在本页面完成报名后，可在「数据集介绍」页面（报名后可见）查看数据要求并下载数据；  \n3、**福利**：参赛选手可先跑通赛事组提供的参考算法进行实验，以便更好的理解赛题；跑通后可发邮件至 [vLoong@thinkenergy.tech](https://) 联系工作人员，邮件模板见“[邮件提交规范](https://github.com/thinkenergy/vloong-Anomaly-detection/blob/master/%E9%82%AE%E4%BB%B6%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83.md)”，经邮件确认后可以分配 **专属导师** ，一对一贴身提供答疑指导；  \n4、**提升**：参赛选手需基于主办方提供的数据和赛题任务进行优化和实现，参赛者可在主办方提供的参考算法上持续调参优化或自由使用任意数据加工处理、特征提取、异常检测算法或工具；  \n5、**AUC**：参赛选手优化目标为AUC，最终按照核验后AUC排名确认奖项；  \n6、**提交**：本次比赛采用**AB榜**形式，**A榜**数据为“部分测试集”数据，选手可以多次提交结果文件刷分（每人每天最多可以提交50次），A榜实时更新以方便选手了解比赛排名情况。按照官方 [REPO 提交规范_异常检测](https://github.com/thinkenergy/vloong-Anomaly-detection/blob/master/REPO%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83_%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B.md) 中的文档和规范，参赛选手需在「提交结果」页面的不同提交入口完成**结果文件**和**参赛代码**提交（A榜 top20 队伍需提交代码）；  \n7、**评审**：组委会在全部提交完成后7个工作日内验证A榜选手AUC结果，验证中如需修改会及时与选手沟通，组委会验证后AUC排名会更新在**B榜**，B榜排名即为比赛最终成绩（**选手所用的数据为“训练集”和“部分测试集”，组委会核验使用的数据是“全量测试集”，最终核验后AUC值可能与选手提交结果不一致**）；  \n8、**发奖**：最终提交检测精度、代码规范、Repo文档、PR代码符合要求后，将公示最终比赛结果，**依据最终AUC排名瓜分万元现金大奖！**\n     \n**参考代码：**[https://aistudio.baidu.com/aistudio/projectdetail/4522476](https://aistudio.baidu.com/aistudio/projectdetail/4522476?contributionType=1&sUid=2217750&shared=1&ts=1662708418099)\n\n# 【比赛时间】\n| 时间 | 日程 | \n| -------- | -------- | \n| 2022/9/14 0:00:00 | 发布比赛，开启报名入口，发布训练集数据和A榜测试集数据，开放A榜评测入口 | \n| 2022/10/15 23:59:59 | 关闭报名入口 | \n| 2022/10/15 23:59:59 | 比赛结果提交截止，关闭A榜评测入口 | \n| 2022/10/16 00:00:00-2022/10/18 23:59:59 | A榜榜单TOP20队伍提交代码复查材料（请提前准备，预期视为放弃） | \n| 2022/10/19 00:00:00-2022/10/26 23:59:59 | 赛事组线下验证，审查作品代码，复现成绩 | \n| 2022/10/28 | 公布B榜（最终排名榜单） | \n\n# 【奖项设置】\n| 奖金 | 数量 | 奖金（税前） |\n| -------- | -------- | -------- |\n| 一等奖 | 1名 | 5千元人民币+荣誉证书|\n| 二等奖 | 2名 | 2千元人民币+荣誉证书|\n| 三等奖 | 3名 | 5百元人民币+荣誉证书|\n\n特别注意：以上所有提及金额均为税前金额。\n\n**其他奖励 ：**   \n比赛中表现优异的同学有机会获得**昇科能源实习绿色通道**和加入**vLoong Studio人才计划**机会。\n\n**vLoong Studio**由昇科能源与欧阳明高院士工作站联合设立，旨在研发前沿AI for Smart Energy技术，探索AI技术在新能源领域的应用，促进学科交叉，实现AI技术产业化落地，培养高级电池AI人才。\n\n## **邀请拉新福利**  \n**邀请3支队伍报名且均完成跑通参考代码并邮件提交 ，即可领取车模/体重秤1个，数量合计50个，数量有限，先到先得。**  \n**备注：加入比赛交流群，了解活动详细规则**   \n\n![640.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/d4231150d1c54aeea3c291f7fbdda266c14ef7c501dc423b914eb86e9b00be04?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-14T05%3A08%3A06Z%2F-1%2F%2F542ef0058596ec1e5c61a9acba6b7f7e77e5ba627266d99e1aced790993d55be)\n\n# 【参赛对象及要求】\n**参赛对象：**  \n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。    \n  \n**参赛要求：**    \n（1）支持以个人或团队（线下自由组队）的形式参赛，队伍人数最多不超过3人，**建议编程达人、数据挖掘爱好者、跨单位/院校组队参赛**，每人只能参加一支队伍。如果是多人团队，则需确认一名队长，负责沟通事宜。  \n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。  \n（3）大赛所提供的数据集和平台仅限于此次大赛使用，不得用于其他任何目的。若因违反此规定而给数据提供方或平台提供方造成损失的，参赛队伍所在单位和选手须承担全部责任。  \n（4）参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。  \n（5）参赛队伍可在参赛期间随时上传测试集的预测结果，比赛管理系统会定时更新各队伍的当前最高成绩与当前最新榜单排名情况。  \n（6）官方交流报名群\n\n![异常检测海报2.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/869b407642194feea781f61b09379592c4ee8ec06fde45b89fa0507f26124f8c?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T09%3A47%3A55Z%2F-1%2F%2F275c00e0e7537b8761ea17e6b40d7f28cfb8252b0953e84c685b32e003e5bce8)\n# 【参赛须知补充】\n- **公平竞技**： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n- **组织声明**： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n- **基线模型**： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；\n- **作品产权**： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n# 【反作弊说明】\n- 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n- 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n- 主办方将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n# 【其他】\n本次比赛不收取任何报名费用。\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 【赛题背景】\n\n新能源车辆电池的故障检测对于及时发现车辆问题、排除隐患、保护人的生命财产安全有着重要意义。新能源电池的故障是多种多样的，包括热失控、析锂、漏液等，本次比赛数据中包含了多种故障类型，但在数据中统一标注为故障标签“1”，不做进一步的区分。  \n     \n一般故障检测都会面临故障标签少的问题，在本次比赛中，我们对数据进行了筛选，正常数据和故障数据的比例不是非常悬殊，即便如此，常规的异常检测算法依然会是一个非常好的选择。  \n       \n电池的数据是一种时序数据，在数据中的‘timestamp’列是该数据的时间戳，理解时序数据的处理方式可能会对异常检测有更好的效果。除此之外，发生异常的数据可能看起来很“正常”，需要提取更多的特征来进行分析。\n\n\n# 【比赛任务】\n\n**1. 具体任务：**    \n本次赛题任务为“挑选出异常的电池数据”，选手在训练集对数据进行分析，选取特征，训练并优化模型等，最终需要检出测试集中的异常充电数据，保证较高的检出和较低的误报，评分会使用综合指标AUC。    \n   \n**2. 重点关注：**\n- 应该充分利用训练集的数据，合理划分数据并检验效果，比如把带标签训练集分为“训练部分/测试部分”，或者尝试使用交叉验证\n- 选手需要保证结果复现的稳定性\n\n\n# 【评测指标】\n\n**评价指标：AUC**    \n  \nAUC概念：AUC（area under curve)是一个模型的评价指标，用于分类任务，被定义为ROC曲线下与坐标轴围成的面积，取值范围在0.5和1之间。AUC越接近1.0，检测方法真实性越高;等于0.5时，则真实性最低，无应用价值。这个指标想表达的含义是随机抽出一对样本（一个正样本，一个负样本），然后用训练得到的分类器来对这两个样本进行预测，预测得到正样本的概率大于负样本概率的概率。  \n  \nAUC计算方法：通过直接统计预测label的逆序对数来实现，在有M个正样本，N个负样本的数据集里，一共有M*N对样本，统计这M*N对样本里，正样本的预测概率大于负样本预测概率的个数，计算公式如下：  \n\n![image.png](https://bj.bcebos.com/v1/ai-studio-match/file/c73871f634bb448dbd1e1d410c75ca9f3ae8954d1bf3495ea38285423b7d8498?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A31%3A57Z%2F-1%2F%2F8d44b2005c499fe6aeb3cba2287f7b2c86359984b78b63d25d3c5ea455424e73)\n![image (1).png](https://bj.bcebos.com/v1/ai-studio-match/file/b2835166a7fd4652807cd8f1fe8ec9175a7a54f59e114a0b88b88775d6a7883b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A32%3A06Z%2F-1%2F%2F0807d4f784f3c76f4aa1686faf6e72b557a1b2816728a525fa2bd661fdc66341)\n\n"
+    },
+    {
+      "tabName": "官方基线",
+      "tabKey": "related-material",
+      "md": "### 基线代码\n[https://aistudio.baidu.com/aistudio/projectdetail/4522476](https://aistudio.baidu.com/aistudio/projectdetail/4522476) "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 【提交内容及格式】\n参赛选手需要提交保存有测试集结果的csv文件，csv文件需要包含两列：['file_name','score'],(必须命名为该列名）  \nfile_name：为每个pkl文件的名称，如：11990.pkl  \nscore：为每个pkl文件的得分。  \n选手提交的file_name 需要和测试集中的文件名对应，不能有缺失\n\n# 【提交示例】\n\n![image (2).png](https://bj.bcebos.com/v1/ai-studio-match/file/0eb0a2782bfd4dc3bba8fcfadeb044cb60d905ffb5424e009f6b607bd5ce090e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A33%3A11Z%2F-1%2F%2Ff19e09361380a6afbecd2c91cce4a248ac06ab3d2e069da23998c70c9db9f077)"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1453,
+      "matchId": 495,
+      "processName": "A榜",
+      "startTime": "2022-09-14 00:00:00",
+      "endTime": "2022-10-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-14 00:00:00",
+      "signupDeadline": "2022-10-15 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "能源 电池 异常检测",
+  "reward": "¥10,000+精美礼品",
+  "signupCount": 256,
+  "startTime": "2022/09/14",
+  "endTime": "2022/10/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/df1f2895739e488db654ea9ce6ca07801e3cf1b2251a42329a6004c636486ad1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A09Z%2F-1%2F%2F54602a27089fd653dcd42ea3b287691a394c261aa28802a202ba2ca1b91dc2f4",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/7000d4d5c3494131a7c83b55ea5ad57e60e6cdac23344106afa8572c6cabdbd9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A15Z%2F-1%2F%2F1bcb7346decb802c29d9e0da5f660665d35fa2f01c7fd823bcb1e7f425c69124",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

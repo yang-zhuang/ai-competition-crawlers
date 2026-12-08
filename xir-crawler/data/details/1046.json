@@ -1,0 +1,250 @@
+{
+  "id": 1046,
+  "title": "「TuGraph for AI」RAG在智能问答场景中的落地",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/e103422913641d5f166db620a1be9b17084eb743.jpg",
+  "icon2": null,
+  "rewardType": 1,
+  "reward": "50000",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n\n## 赛题介绍\n\n**• 赛题背景**\n\nTuGraph-DB是由蚂蚁集团开发的一款领先的分布式国产高性能图数据库。它构建了一套全面的图技术体系，涵盖了图存储、图计算、图学习和图研发平台等关键组件。\n为了进一步提升TuGraph-DB的用户体验和技术支持能力，本次比赛旨在开发一个智能问答助手。这个助手将能够准确回答用户关于TuGraph-DB的各类问题，包括使用方法、功能特性、技术细节等，从而为TuGraph-DB的用户和开发者提供更好的支持。\n\n**• 赛题任务**\n\n参赛者需要开发一个智能问答系统，能够准确回答关于TuGraph-DB的各类问题。（详情请切换到“数据与评测”标签页查看）\n\n## 赛题合作\n\n**• 蚂蚁技术研究院**\n\n蚂蚁技术研究院致力做有用、有想象力的科研。面向数字化、智能化未来，瞄准世界科技前沿，推进关键核心技术攻关，促进“产学研用”深度融合，为做强做大做优我国数字经济努力贡献力量。\n\n## 赛程规划\n\n该赛题采用初赛、复赛、决赛的“三级赛制”，具体赛程安排如下：\n\n> **2024/09/14-11/27，初赛阶段**\n ▪ 2024/09/14（12:00），发布大赛赛题，选手可登录大赛官网报名；\n ▪ 2024/09/25（12:00），发布数据、开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜；\n ▪ 2024/11/08（12:00），截止报名组队；\n ▪ 2024/11/13（24:00），截止初赛作品提交；初赛最终排行榜排名前10的队伍进入复赛；\n\n> **2024/11/18-11/27，复赛阶段**\n ▪ 2024/11/18-11/24，复赛作品提交及评测。测试数据不公开，参赛者按要求提交源代码及模型，平台自动评测。复赛期间每日每队最多可提交1次，评测结果在次日更新，各队伍仅可查看评估是否成功，不可查看具体分数。提交截止后，对各队伍提交的代码模型进行审核，并以所有提交记录中的最高成绩作为队伍最终复赛分数。若团队没有进行复赛提交或提交代码模型不合格，则无法晋级后续比赛，如入围复赛队伍中符合要求的队伍不满5支，将按照初赛成绩排名顺延联系后面队伍提交与评测。\n ▪ 2024/11/27（暂定），公布复赛最终成绩。\n\n> **2024/12/09-12/29，决赛阶段**\n ▪ 2024/12/09-12/13，各赛题线上决赛评审；\n ▪ 2024/12/28-12/29，大赛总决赛线下评审、颁奖典礼。\n\n\n\n## 获奖名单\n\n|奖项|获奖团队|\n|:----:|:----:|\n|一等奖|放学后茶会（ID:342669）<br>拟入围总决赛|\n|二等奖|BIT-RAG（ID:337652）<br>央视频AI实验室（ID:338147）|\n|三等奖|rag勇敢冲（ID:336649）<br>新的风暴已经出现（ID:336371）|\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|奖金（税前）|证书/奖杯|\n|:----:|:----:|:----:|:----:|\n|一等奖|本赛题1支团队|人民币20,000元|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|二等奖|本赛题2支团队|人民币10,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|三等奖|本赛题2支团队|人民币5,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n\n\n\n**• 赛事奖项**\n\n|奖项|详情|说明|\n|:----:|:----:|:----:|\n|CCF BDCI综合奖项|综合特等奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）<br>最佳算法能力奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳商业价值奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳创新探索奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>可参与该奖项的评审|\n|CCF BDCI优秀指导老师|CCF BDCI优秀指导老师奖（由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>指导老师可获得该奖项|\n|参赛特别奖|参赛过程中将根据参赛团队周榜、邀请等活动可获得特别奖项。|/|\n|落地与孵化机会|创业孵化：优秀团队可获得由政府、投资机构投提供的融资、孵化支持；<br/>落地应用：优秀团队可获得由大赛各合作单位提供的项目成果应用、试点机会。|/|\n|特别贡献奖|在大赛组织工作中做出突出贡献的个人或单位可获得。|/|\n|优秀合作伙伴奖|对大赛组织做出重要支持的合作单位可获得。|/|\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n",
+  "cmptDataDescription": "## 赛题任务\n\n参赛者需要开发一个智能问答系统，能够准确回答关于TuGraph-DB的各类问题。问题主要分为以下四类：\n\n**1.基于单个文档或代码段的问题**：这类问题旨在测试系统的基础检索能力和对单一信息源的理解能力。例如，\"如何在TuGraph-DB中创建一个新的图实例？\"这类问题通常可以在单个文档中找到直接答案。\n\n**2.需要综合多个文档或代码段的问题**：这类问题考察系统的信息整合能力和跨文档推理能力。例如，\"TuGraph-DB在处理大规模图数据时有哪些优化策略？\"回答这个问题可能需要从多个文档中提取信息并进行综合。\n\n**3.无法回答的问题**：这类问题测试系统识别信息边界的能力。例如，询问TuGraph-DB当前不支持的功能或文档中未提及的内容。系统应该能够准确识别这些情况并给出恰当的回应，如：暂不支持该功能。\n\n**4.代码理解类任务**：这类问题考察系统对TuGraph-DB特定语法和代码的理解能力。包括解释GQL（Graph Query Language）语句。例如，\"请解释以下GQL查询的功能：[具体GQL查询]\"\n\n\n## 赛题提示\n\n1.由于数据取自真实场景，因此问题可能是简略的、口语化的、不完整的，比如：“想将关系型数据库数据导入图库”里面缺少了“TuGraph-DB”，完整的问题应该为“如何将关系型数据库数据导入TuGraph-DB中？”。建议选手对该情形进行专门设计。\n\n2.本次比赛不提供训练语料，建议选手搜集TuGraph-DB相关公开外部语料，比如：\n• TuGraph-DB使用文档：详细介绍了TuGraph-DB的各项功能、使用方法、最佳实践等。\n• TuGraph-DB开源代码：包含TuGraph-DB的源代码，可用于理解底层实现和回答技术细节问题。\n• TuGraph微信公众号文章（ID：TuGraph）\n\n3.在大语言模型选择上，参赛选手还需要考虑模型占用显存大小，以及推理效率。\n\n4.建议使用RAG相关技术，以增强大语言模型TuGraph-DB相关知识。                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        \n\n## 数据说明\n\n比赛只提供验证集，其中包含50条问答数据，每条数据包括三个字段：\n• id：问题编号\n• input_field：输入问题\n• output_field：标准答案\n测试数据集将只提供id和input_field，不提供output_field，总共包含450条问答数据。其中初赛测试数据为250条，复赛测试数据为200条。\n对于训练数据，参赛者可以使用自构建数据或其他开源数据集。\n\n## 提交要求\n\n**测试集预测结果文件**：所有参赛队伍在初赛阶段需要提交一个JSONL格式的文件，文件命名为answer.jsonl，其中包含对测试集中每个问题的回答。每条数据应包含以下两个字段：\n• id：对应的问题编号\n• output_field：模型预测的答案\n\n### 项目源代码：\n进入复赛的队伍需要提供问答系统的源代码、环境依赖、模型参数文件（需要上传到魔搭社区）、训练数据以及Prompts。此外，还需要包含一个详细介绍实现方案的README.md文件、一个环境配置文件install.sh脚本，以及一个能够运行后输出预测结果的run.sh脚本（请注意确保你的run.sh可执行）。所有文件放在一个名为submit.zip的压缩文件中。每支队伍每天可提交1份代码、模型，最终取最优结果作为队伍的最终成绩。超出时间限制的提交，视为无效提交。\n\n测试环境目录结构如下：\n```\n.\n└── submit\n|   ├── install.sh\n|   ├── run.sh （注意不要超时）\n|   ├── download.py （可选，如果需要下载模型）\n|   └── your_project\n|       └── README.md\n|       └── output （模型输出位置）\n|           └── answer.jsonl\n└── test2.jsonl（由主办方添加）\n```\n其中install.sh脚本应进行完整的环境配置和模型下载（如果使用本地模型），run.sh脚本应读取作为参数的测试数据文件夹路径（test2.jsonl）并进行测试集的回答，最后将回答结果输出到/submit/your_project/output/answer.jsonl文件中（绝对路径）。评测时会首先运行install.sh，在完成环境配置和模型下载后运行run.sh脚本，将结果输出到answer.jsonl，最后由主办方进行评测。\ntest2.jsonl中包含问题的id、以及对应问题，格式如下：\n```\n{\"id\": \"TEST2-1\", \"input_field\": \"xxxx\"}\n{\"id\": \"TEST2-2\", \"input_field\": \"xxxx\"}\n{\"id\": \"TEST2-3\", \"input_field\": \"xxxx\"}\n```\nanswer.jsonl中包含问题的id，以及对应问题的输出结果，格式如下：\n```\n{\"id\": \"TEST2-1\", \"output_field\": \"xxxx\"}\n{\"id\": \"TEST2-2\", \"output_field\": \"xxxx\"}\n{\"id\": \"TEST2-3\", \"output_field\": \"xxxx\"}\n```\n### 环境配置\n评测服务器的pip使用清华源\n\n### 模型下载\n模型下载推荐通过上传至魔搭社区并运行python download.py下载的方式，download.py样例如下：\n```\nfrom modelscope import HubApi\nfrom modelscope import snapshot_download\n\napi=HubApi()\napi.login('YOUR_MODELSCOPE_SDK_ACCESS_TOKEN')\n\n# download your model, the model_path is downloaded model path.\nmodel_path =snapshot_download(model_id='the_model_id', cache_dir='./', revision='the_model_version')\n```\n\n## 评测方式\n\n比赛测评分为初赛、复赛、决赛三个阶段。\n\n**初赛阶段**：参赛者需要读取包含自然语言问题描述与对应数据库id的测试文件，使用大语言模型对问题进行回答，并将预测结果按照样例格式输出到命名为answer.jsonl的文件中并提交。初赛阶段在线评测程序将会实时反馈分数与排名，排名前10的选手将会进入复赛。\n\n**复赛阶段**：不公开测试数据，参赛者按要求提交源代码及模型，平台自动评测。复赛期间每日每队最多可提交1次，评测结果在次日更新，各队伍仅可查看评估是否成功，不可查看具体分数。提交截止后，对各队伍提交的代码模型进行审核，并以所有提交记录中的最高成绩作为队伍最终复赛分数，前5名进入决赛。\n\n**决赛阶段**：采用线上答辩形式进行，5支队伍依次展示作品思路，回答评委提出的问题，所有队伍结束路演答辩后，评委结合各队伍的模型线上客观效果排名、作品创新性及应用价值、答辩表现等进行打分，根据所有评委打分的和计算各队伍的最终决赛成绩，根据排名确定单赛题奖项。\n\n## 评测标准\n\n评测采用基于语义相似度的方法，具体来说：使用Sentence Transformer将模型生成的答案和标准答案转换为句子嵌入表示，然后计算这两个嵌入表示之间的余弦相似度（并归一化为[0,1]）作为分数。\n\n## 评测环境\n复赛测试的阿里云服务器规格与时间限制如下：\n\n<table>\n    <tr>\n        <td>规格族</td>\n        <td>GPU 计算型 gn6v</td>\n    </tr>\n    <tr>\n        <td>实例规格</td>\n        <td>ecs.gn6v-c10g1.20xlarge</td>\n    </tr>\n    <tr>\n        <td>vCPU</td>\n        <td>82vCPU</td>\n    </tr>\n    <tr>\n        <td>内存</td>\n        <td>336 GiB</td>\n    </tr>\n    <tr>\n        <td>GPU/FPGA</td>\n        <td>8 * NVIDIA V100</td>\n    </tr>\n    <tr>\n        <td>GPU显存</td>\n        <td>8 * 16 GB</td>\n    </tr>\n    <tr>\n        <td>CUDA驱动</td>\n        <td>CUDA 版本 12.4.1 / Driver版本 550.90.07 / CUDNN 版本 9.2.0.82</td>\n    </tr>\n    <tr>\n        <td>时间限制</td>\n        <td>推理时间不超过1小时</td>\n    </tr>\n</table>\n\n",
+  "cmptFaq": "### 平台使用\n\n> **非大陆用户如何实名认证？**\n> 非大陆用户可以通过“海外实名认证”渠道人工完成实名认证\n\n> **如何组队？组队需要注意什么？**\n> 所有报名参加同一赛题的参赛者，可进行组队操作；每队1-5人，不可重复组队；报名之后，默认自己为一队。\n在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请：\n ▪ 我的队伍：可查看及编辑队伍名，查看队友信息；\n ▪ 参赛队伍：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n ▪ 组队申请：可以查看并处理其它队伍发送给本队伍的组队申请。\n ▪ 每队1-5人，不可重复组队，一旦组队不可撤销，加入别的队伍则成为别的队伍成员，本队消失。\n",
+  "typeId": 1,
+  "cmptAgreement": "",
+  "startTime": "2024-09-13T16:00:00.000Z",
+  "subTitle": "本次比赛旨在开发一个智能问答助手。这个助手将能够准确回答用户关于TuGraph-DB的各类问题，包括使用方法、功能特性、技术细节等，从而为TuGraph-DB的用户和开发者提供更好的支持。",
+  "endTime": "2024-12-29T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 1,
+  "raceId": 235,
+  "teams": 1884,
+  "users": 2023,
+  "submits": 2316,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 445,
+      "code": "a0216",
+      "nameCn": "大语言模型",
+      "nameEn": "Large Language Model"
+    }
+  ],
+  "industries": [
+    {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+    },
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2437,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-11-13T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-09-14T00:00:00+08:00",
+      "scheduleId": 2437,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2024-11-13T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-09-25T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 20
+    },
+    {
+      "id": 2438,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2024-12-03T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-11-26T00:00:00+08:00",
+      "scheduleId": 2438,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-12-03T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 1,
+      "listAStartTime": "2024-11-26T12:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 10
+    },
+    {
+      "id": 2439,
+      "sort": 2,
+      "title": "决赛",
+      "endTime": "2024-12-29T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-12-09T00:00:00+08:00",
+      "scheduleId": 2439,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-12-29T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-12-09T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 20
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

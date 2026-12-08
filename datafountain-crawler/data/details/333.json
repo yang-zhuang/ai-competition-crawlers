@@ -1,0 +1,285 @@
+{
+  "id": 333,
+  "title": "海上风场SCADA数据缺失智能修复",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-01-09/%E9%87%91%E9%A3%8E-588097.jpg",
+  "rewardType": 1,
+  "reward": "1000000",
+  "cmptDescription": "\n#### 大赛介绍\n\n2019数字中国创新大赛（Digital China Innovation Contest, DCIC 2019）由福建省数字福建建设领导小组办公室、福建省工业和信息化厅、福州市人民政府、中国电子信息产业发展研究院、数字中国研究院和中国互联网投资基金联合主办，第十二届全国政协副主席王钦敏担任大赛总顾问。作为第二届数字中国建设峰会的重要组成部分，本届赛事分为大数据、人工智能、工业互联网三大类算法题，旨在解决数字经济建设发展中的痛点、难点，推动新一代信息技术和传统产业的深入融合，助力数字中国建设。\n\n**建设“数字中国”已成为国家战略**  \n中共中央总书记习近平在主持中共中央政治局第二次集体学习时曾强调，推动实施国家大数据战略，加快完善数字基础设施，推进数据资源整合和开放共享，保障数据安全，加快建设数字中国，更好服务我国经济社会发展和人民生活改善。“数字中国”的建设和发展，涵盖了国民经济以及社会运行的方方面面，将会对我国未来的发展带来深远的影响。\n**数字经济成为经济增长新动能**\n当今，数字经济正深刻改变着人类的生产和生活方式，发展数字经济已经成为全球共识，我国在数字经济发展方面已经取得优异成绩。习近平主席曾指出，中国数字经济发展将进入快车道，中国要加大投入，推动互联网和实体经济深度融合，加快传统产业数字化、智能化，做大做强数字经济，拓展经济发展新空间。\n**新一代信息技术的创新应用，将会成为推进数字中国战略顺利实施的关键驱动力**\n作为建设数字中国和推动数字经济发展的核心技术，大数据、人工智能、工业互联网等新一代信息技术的创新应用，特别是与工业、金融、农业、零售业、医疗等传统行业的深度融合，将成为传统产业转型升级、商业模式创新的关键因素。\n**高端专业核心赛事推动“数字中国”建设**\n作为数字中国建设峰会的高端专业核心赛事，“2019数字中国创新大赛”将有力推动新一代信息技术和传统产业的深度融合，加速“数字中国”建设的进程。\n\n#### 赛题名称\n\n海上风场SCADA数据缺失智能修复\nGoldwind: The Estimation of SCADA Data Loss in Offshore Wind Farm\n\n#### 赛题背景\n\n 由于风电场（尤其海上风电场）地处偏远，人工维护困难，远程数据监控系统（SCADA）能够远程获取风机运行状态数据，是风电场健康运行的保障。但是SCADA系统往往受到传感器失效、网络阻塞等各种因素的影响，导致数据的缺失。我们希望通过大数据分析，利用已知数据对缺失的部分数据进行估计，尽量挽回由于数据缺失带来的损失。\n(Wind farm (especially the offshore wind farm) is located in remote areas and difficult to maintain manually. The Supervisory Control and Data Acquisition (SCADA) system can obtain operating status data of wind turbine remotely, thus ensuring the healthy operation of the wind farm. However, SCADA system is often affected by various factors such as sensor failure and network congestion, resulting in data loss. We hope to use the known data to estimate the missing part of the data through big data analysis, and try to recover the loss caused by the missing data.)\n\n### 赛题任务\n\n我们抽取某一海上风电场实际SCADA数据，并人为地去除其中的部分数据，包括但不限于删去某个时间段的全部数据、某台机组在某段时间的数据、某台机组在某段时间的部分字段信息等等，参赛者需要利用剩余数据对删去的数据进行恢复，最终以恢复的准确度为评价基准。\n(We extract actual SCADA data of a certain offshore wind farm and artificially remove some of the data, including but not limited to deleting all data of a certain time period, data of a certain turbine at a certain time, some fields of a certain turbine at a certain time, etc. The applicant needs to use the remaining data to recover the deleted data, and the accuracy of the recovery shall be the final evaluation benchmark.)\n\n#### 大赛赛程\n\n2018年11月-12月中旬 筹备工作启动\n> 成立大赛组委会、筹备工作启动\n\n2018年12月20日 召开新闻发布会\n> 召开新闻发布会、大赛启动仪式\n\n2018年12月 赛题确认\n> 确认赛题\n\n2019年1月10日 第一批赛题发布，大赛报名启动\n> 发布第一批两道赛题，大赛正式启动报名、下载数据\n\n2019年1月22日 第二批赛题发布\n> 发布第二批四道赛题，第二批赛题正式启动报名、下载数据\n\n2019年1月10号12:00:00 - 3月13号23:59:59  初赛A榜\n> 可持续报名，作品实时评测\n\n2019年3月14号00:00:00 - 3月16号23:59:59  初赛B榜\n> 报名截止，作品定时评测\n\n2019年4月上旬  分区决赛\n> 北区：北京 （大数据A赛题、人工智能A赛题、）\n东区：上海（工业互联网A赛题、人工智能B赛题）\n南区：福州（大数据B赛题 ）\n西区：西安（工业互联网B赛题）\n\n2019年4月中旬 专家辅导、作品优化\n\n2019年4月下旬 总决赛及颁奖典礼\n\n#### 晋级规则 \n\n单赛题前十名经过反作弊审核及代码复现后进入分区决赛。\n单赛题分区决赛前三名进入全国总决赛。\n\n#### 奖池奖项\n\n（1）单赛题奖\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 本赛题1支团队 | 每支队伍8万元 |\n| 二等奖 | 本赛题1支团队 | 每支队伍5万元 |\n| 三等奖 | 本赛题1支团队 | 每支队伍3万元 |\n| 周冠军 | 本赛题每周榜冠军团队 | 精美礼品一份|\n\n\n（2）DCIC单项奖\n 2019数字中国创新大赛（DCIC）将从6道赛题的优秀参赛者中选出4支优秀队伍颁发 “DCIC单项奖”。\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 单项奖 | 4支团队 | 每支队伍1万元 |\n\n（3）权威证书\n单赛题一二三等奖，及DCIC单项奖获奖团队，都可以获得由组委会颁发的权威纸质证书。\n\n(4)人才激励\n【校招】\n1.实习offer：所有进入半决赛的赛队成员，可提供金风科技实习offer；\n2.免笔试：所有进入半决赛的赛队成员，进入金风科技校园招聘免笔试绿色通道；\n3.直达终面：所有进入决赛的赛队成员，直接进入金风科技校园招聘终面环节。\n【社招】\n1.所有进入半决赛的赛队成员，直接进入金风科技社会招聘终面环节；\n2.所有进入决赛的赛队成员，直通终面，提供人工智能、大数据相关重大核心项目工作机会。\n \n参观邀请函：所有进入决赛团队成员均可获得，金风风场参观/金风总部参观邀请函\n\n#### 交流QQ群\n\nDCIC2019-海上风场SCADA数据缺失估计 ：712446897\n最新最全的赛事信息、竞赛分享，敬请关注DataFountain官方公众号：一碗数据汤\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-03-11/image-655695.png)\n\n#### 周榜激励\n【 周榜单激励计划 】\n【活动时间】\n1月21号00:00:00 - 3月3日23:59:59（初赛A榜期间）\n【活动规则】\n\n（1）A榜开榜两周后，开启周榜单激励计划。本赛题周榜单开启时间为：1月21号- 3月3号，每周一上午，公布本周一0点时排行榜信息。第二周、第三周处于农历新年假期期间，故2月12日统一公布第二周、第三周周榜单。\n\n（2）本赛题周榜单共计6周，分别为：\n第一周：1月21日-1月27日，1月28日公布周榜单。\n第二周：1月28日-2月3日，2月12日公布周榜单。\n第三周：2月4日-10日，2月12日公布周榜单。\n第四周：2月11日-2月17日，2月18日公布周榜单。\n第五周：2月18日-2月24日，2月25日公布周榜单。\n第六周：2月25日-3月3日，3月4日公布周榜单\n\n（3）排行榜Top1团队即为“周冠军团队”，经代码及方案审核后，每周“周冠军团队”可获得由出题企业提供的精美礼品一份（具体名单待定）。\n\n（4）本赛题奖品为大赛纪念品一套，包含太阳能风机模型、U盘、马克杯。\n\n#### 大赛活动\n\n2018年12月20日 召开新闻发布会\n\n> 在北京召开的“2018中国软件大会”上正式对外进行大赛新闻发布，拟邀请工业和信息化部领导、院士专家，指导单位、主办单位、承办单位、协办单位代表，投融资机构代表，大数据、人工智能、工业互联网主导企业，主流及专业新闻媒体等参加。\n\n2019年1月 赛题发布，大赛报名启动\n\n> 大赛报名启动，同期大赛官网公布赛题。符合参赛条件的企业和高校登录大赛官方网站统一注册报名。报名企业和团队应提交完整报名材料，并对所填信息的准确性和真实性负责。大赛官方网站是报名参赛的唯一渠道，其他报名渠道均无效。比赛将通过参赛作品方案在线提交结合现场演示答辩方式进行。\n\n2019年3月 分区决赛\n\n> 参赛选手以组报名，每组1-5人，按赛题进行筛选，大赛初赛阶段，每道赛题在线竞技前10名赛队在四个城市进行分区决赛，各分赛区决赛阶段采用作品讲解和作品现场演示两个环节，评审专家现场打分，并按分数高低决定分\n\n2019年4月下旬 总决赛及颁奖典礼\n\n> 全国总决赛的名称为“2019数字中国创新大赛 (Digital China Innovation Contest, DCIC 2019) ”总决赛，在“2019数字中国建设峰会上”举办总决赛及颁奖典礼。由大赛组委会组织的现场集中式的竞赛，采用作品讲解和作品现场演示两个环节，评审专家现场打分，并按分数高低决定奖项归属。\n\n#### 参赛对象\n秉承开放、共享的精神，本次大赛面向社会各界开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及有志于大数据、人工智能、工业互联网技术与研究者，均可以个人身份组队报名参加，海外参赛者亦可报名参与。 \n备注：通常因数据来自企业内部,为避免公平性问题，禁止企业自身员工参加本企业赛题，其他赛题可自由参赛。\n\n#### 报名规则\n1.比赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性，组委会承诺会对其中涉及个人隐私的内容予以保密； \n2.参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导； \n3.参赛人员的年龄、国籍不限，但每位参赛者仅能参与一支团队； \n4.参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案； \n5.大赛组委会成员和其他直接参与大赛策划、组织、技术服务提供、评审的工作人员、专家及其直系亲属不得参加大赛，组织单位相关人员可以参与大赛但无获奖资格； \n6.参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但入围分区决赛之后，不允许再变更成员； \n7.所有团队成员成功报名并组建队伍后，创新方案赛可以提交作品方案，大赛期间可以不限次数提交，但最新提交的方案将作为最终评审作品。\n\n#### 报名办法\n统一使用大赛竞赛平台（www.datafountain.cn）进行网上报名，报名前需注册平台，填写基础信息并通过实名认证，报名并组建队伍（单人参赛也需要建立单人队伍）后即可下载数据用于比赛。\n\n#### 赛题规则\n大赛全程皆设A、B榜，A榜期间为实时评测，每天有3次评测机会，提交作品文件后，系统将在特定时间内给出结果；B榜期间为定时评测，每天有3次提交机会，但仅对最后一次作品进行评测。\n组委会将构建参赛团队和企业的沟通渠道，参赛者对于题目有任何疑惑，或对数据有任何建议，可与组委会、企业进行实时交流。在题目磋商期，题目描述将越来越清晰，DF平台也将会定期更新常见问题解答（FAQ）以提高赛题质量与可参与度。 \n\n#### 组织单位\n大赛主办单位：福建省数字福建建设领导小组办公室、福建省工业和信息化厅、福州市人民政府、中国电子信息产业发展研究院、数字中国研究院\n大赛承办单位：数字中国创新大赛组委会\n官方竞赛平台：DataFountain\n大赛协办单位：深交所创新创业投融资服务平台（V-Next）、中国联通东南研究院、中国大数据产业生态联盟、中国开源软件推进联盟、人工智能产业创新联盟 、中国工业软件产业发展联盟\n\n#### 企业简介\n作为国内最早进入风力发电设备制造领域的企业，新疆金风科技股份有限公司（“金风科技”）经过二十年发展，逐步成长为国内领军和全球领先的风电整体解决方案提供商，已实现“A+H”两地上市。\n金风科技拥有自主知识产权的1.5MW、2S、2.5S、3S和6S永磁直驱系列化机组，代表着全球风力发电领域最具前景的技术路线，两次荣获美国麻省理工学院《科技评论》杂志评选出的“全球最具创新能力企业50强”。金风科技在国内风电市场占有率连续七年排名第一，在全球风电市场连续三年名列前三，在行业内多年保持领先地位。\n除风电机组销售外，金风科技积极开拓风电场开发、风电服务业务等盈利模式，成功通过市场验证。在节能环保领域，金风科技快速积累水务环保资产，培育智慧水务整体解决方案，致力于成为国际化的清洁能源和节能环保整体解决方案的领跑者。\n作为最早走出国门的国内风电企业之一，金风科技多年来积极推进国际化战略，以“以本土化推进国际化”的宗旨，不仅在美洲、澳洲、欧洲等重点目标市场取得多项突破，同时在非洲、亚洲等新兴市场积极布局，参与国际市场竞争。截至目前，国际业务已遍布全球六大洲。\n金风科技以“为人类奉献白云蓝天，给未来留下更多资源”为企业使命。截至2017年12月31日，金风科技全球累计风电装机容量超过44GW，装机台数超过28000台，相当于每年可为社会节约标准煤约3122万吨，减少二氧化碳排放约9007万吨，相当于再造约4922万立方米森林。",
+  "cmptDataDescription": "#### 数据下载\n如报名后数据仍显示“暂不支持下载”，请选手检查个人资料页并**完善个人信息**，**绑定手机及邮箱**以及**完成实名认证**后方可下载数据。\n\n#### 数据及评分更新日志\n2019/1/15 **评分方式**说明更新。\n\n#### 数据背景\n\n本赛题使用的数据来源于实际海上风电场运营期间产生的远程监控数据（也称SCADA数据），包含机组运行状态密切相关的传感器数据和报警信息等，每隔一定时间周期（大约为7秒）记录一次。该数据主要用于机组的运行状态监控、故障诊断分析以及机组性能优化等方面。\n\n#### 数据规则\n鼓励参赛团队扩大数据，可以使用外部数据进行更深入的研究，但须说明数据获取方式。对于特别需要的数据，参赛团队可以向组委会申请获取。\n\n#### 文件清单和使用说明\n\n用于竞赛的SCADA数据经过筛选清洗之后，被人为删除部分数据后剩余的部分称为训练集，可作为模型训练的基础数据。该训练集同时也是测试集，删除部分的数据用于检验模型估计的精度。初赛时A/B榜的数据格式相同，只是选择的风电场可能不是同一个风电场。公开的数据集包括：\n\n1)经过人为删减之后的数据集，按照机组编号和时间划分为不同的子目录，参赛者可以按需组合这些文件，具体文件目录结构类似如下：\n|文件名称|文件类型|\n| :----: | :----:  |\n|201807.csv|训练文件，各个机组下的数据记录文件|\n|template_submit_result.csv|提交模板文件|\n\n2）训练文件：201807.csv\n公开的训练数据集将有部分值为空缺，需参赛者计算之后填入结果，其中如果删除的是整行数据，训练数据中直接跳过这些行，不保留空白行。训练文件格式如下：\n\n|_ts|wtid|var001|var002|var003|var004|var005\t|var006\t|var007\t|var008\t|……|\n| :----: | :----:  | :----: | :----:  |:----:  |:----:  |:----:  |:----:  |:----:  |:----:  |:----:  |\n|2018-08-03T21:12:36.993+08:00\t|A|B|？|D|？|F|？|H|？|J|\n\n所有的数据缺失行与template_submit_result.csv文件中一一对应。\n\n3)字段说明：\n为公平起见，训练数据集的变量名称和含义对参赛者也是不可见的，仅公布每个变量的数据类型和取值范围，取值范围如下：\n|字段名\t|样例数据\t|数据类型|\t最大值|\t最小值\n| :----: | :----:  | :----:  | :----:  | :----:  |\n|ts\t|27:37.2|\tdatetime|\tx\t|x\n|wtid\t|1\t|int|\tx|\tx\n|var001|\t415.38\t|double\t|1000\t|0\n|var002\t|50.4\t|double|\t300\t|-100\n|var003\t|104.09|\tdouble|\t300\t|-100\n|var004|\t1186\t|double|\t3000\t|0\n|var005|\t415.38\t|double|\t1000|\t0\n|var006|\t40.59|\tdouble|\t300|\t-100\n|var007|\t40.5\t|double|\t300\t|-100\n|var008\t|0\t|double|\t100\t|-100\n|var009|\t59\t|double|\t100\t|0\n|var010\t|-0.29|\tdouble|\t1\t|-1\n|var011\t|40.59|\tdouble|\t300\t|-100\n|var012|\t34.54\t|double|\t300|\t-100\n|var013\t|0.04|\tdouble\t|1\t|0\n|var014\t|40.5|\tdouble|\t300|\t-100\n|var015\t|172.8\t|double|\t400\t|-400\n|var016|\t0\t|enum|\t1000\t|0\n|var017|\t58.99|\tdouble|\t100\t|0\n|var018|\t41.9|\tdouble|\t300\t|-100\n|var019\t|-0.18|\tdouble|\t100\t|-100\n|var020\t|0\t|enum|\t1000\t|0\n|var021\t|51.09\t|double|\t300\t|-100\n|var022\t|40.29\t|double\t|300|\t-100\n|var023\t|0\t|double\t|1\t|-1\n|var024\t|107.4\t|double\t|300\t|-100\n|var025\t|-0.01\t|double\t|100\t|-100\n|var026\t|0.04\t|double\t|100\t|-100\n|var027\t|9.69\t|double\t|100\t|0\n|var028\t|29.54\t|double\t|300\t|-100\n|var029\t|40.29\t|double\t|300\t|-100\n|var030\t|49.79\t|double\t|300\t|-100\n|var031\t|-5.63\t|double\t|100\t|-100\n|var032\t|0\t|double\t|1\t|0\n|var033\t|44.29\t|double\t|300|\t-100\n|var034\t|1328.82\t|double\t|9000|\t0\n|var035\t|95.5\t|double\t|300\t|-100\n|var036\t|34.5\t|double\t|300\t|-100\n|var037\t|41.59\t|double\t|300\t|-100\n|var038\t|414.51\t|double\t|1000|\t0\n|var039\t|0.05\t|double\t|1\t|-1\n|var040\t|100.3\t|double|\t300\t|-100\n|var041\t|0\t|double|\t1\t|-1\n|var042\t|1190\t|double\t|3000|\t0\n|var043\t|1484\t|double\t|9000|\t0\n|var044\t|29.54\t|double\t|100\t|0\n|var045\t|106.5\t|double\t|300\t|-100\n|var046\t|1194\t|double\t|3000|\t0\n|var047\t|0\t|enum|\t1000|\t0\n|var048\t|29.62\t|double\t|100\t|0\n|var049\t|-0.01\t|double\t|1\t|-1\n|var050\t|1\t|double\t|1|\t0\n|var051\t|41.5\t|double|\t300|\t-100\n|var052\t|108.09\t|double\t|300\t|-100\n|var053\t|1\t|bool|\t1|\t0\n|var054\t|-15\t|double|\t1000|\t-1000\n|var055\t|40.7\t|double|\t300|\t-100\n|var056\t|233.56\t|double|\t400|\t-400\n|var057\t|40.59\t|double|\t300|\t-100\n|var058\t|-0.05\t|double|\t1|\t-1\n|var059\t|-0.15\t|double|\t100|\t-100\n|var060\t|49.95\t|double|\t100\t|0\n|var061\t|174.01\t|double|\t400\t|-400\n|var062\t|42.4\t|double|\t300\t|-100\n|var063\t|59.15\t|double|\t100\t|0\n|var064\t|29.49\t|double|\t100\t|0\n|var065\t|-0.2\t|double|\t100\t|-100\n|var066|\t0\t|bool\t|1\t|0\n|var067|32.79\t|double|\t300|\t-100\n|var068|\t16.66\t|double\t|100\t|0\n\n\n#### 作品要求 \n参赛者需严格按照提交模板文件（template_submit_result.csv）内内容提交，行数量以及顺序不能更改，提交文件命名无要求，编码采用UTF-8编码格式，每个值之间的间隔符为英文半角逗号\",\"，提交csv文件格式如下所示，每行对应一条有缺失数据的记录（如果一行数据中有部分数据已知，可以直接拷贝已知数据也可随便填入其他内容，评测时自动忽略该部分内容）：\n|_ts|\twtid|\tvar001|\tvar002|\tvar003\t|var004\t|var005\t|var006\t|var007\t|var008\t|……|\n| :----: | :----:  | :----: | :----:  |:----:  |:----:  |:----:  |:----:  |:----:  |:----:  |:----:  |\n|2018-08-03T21:12:36.993+08:00\t|1|\t|\t|\t|\t||\n\n#### 评分方式\n最终结果的评分采用如下计算公式：\n$$F=\\frac{1}{N} \\sum _{i=1}^N \\frac{1}{M_i}\\sum _{j=1}^{M_i} f_{i,j}(x_{i,j},\\hat{x}_{i,j})$$\n\n其中N为带有缺失数据的行数，$M_i$为第i行缺失数据的个数，$x_{i,j}$为第i行第j个缺失数据的真值，$\\hat{x}_{i,j}$为第i行第j个缺失数据的估计值，$f_{i,j}(x_{i,j},\\hat{x}_{i,j})$为第i行第j个缺失数据估计的得分，其形式跟$x_{i,j}$的数据类型有关，具体如下：\n1)当$x_{i,j}$为浮点数值型变量时：\n $$ f_{i,j}(x_{i,j},\\hat{x}_{i,j}) = e^{-\\frac{100|x_{i,j}-\\hat{x}_{i,j}|}{max(|x_{i,j}|,10^{-15})}}$$\n\n2)当$x_{i,j}$为枚举或布尔型变量时：\n$$\n  f_{i,j}(x_{i,j},\\hat{x}_{i,j}) =\n\\begin{cases}\n1,  & {\\hat{x}_{i,j}=x_{i,j}} \\\\\n0, & {\\hat{x}_{i,j}\\neq x_{i,j}}\n\\end{cases}\n$$",
+  "cmptFaq": "\n#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\nQ：什么是AB榜？\n\n>A：A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n>A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n>A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；\nDCIC2019-海上风场SCADA数据缺失估计 ：712446897\n\n",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2019-01-09T15:45:00.000Z",
+  "endTime": "2019-03-16T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 117,
+  "teams": 833,
+  "users": 908,
+  "submits": 5933,
+  "race": {
+    "id": 117,
+    "title": "2019数字中国创新大赛 （DCIC 2019）",
+    "reward": " ",
+    "endTime": "2019-04-30T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1412,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-03-16T23:59:59+08:00",
+        "startTime": "2019-01-10T00:00:00+08:00",
+        "scheduleId": 1412,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-03-13T23:59:59+08:00",
+        "listBEndTime": "2019-03-16T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-01-10T00:00:00+08:00",
+        "listBStartTime": "2019-03-14T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-01-09/%E8%BD%AF%E4%BB%B6%E5%A4%A7%E8%B5%9Bbanner-917691.jpg",
+    "organizers": [
+      {
+        "id": 94,
+        "name": "福建省数字福建建设领导小组办公室",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 95,
+        "name": "福建省工业和信息化厅",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 96,
+        "name": "福州市人民政府",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 97,
+        "name": "中国电子信息产业发展研究院",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 98,
+        "name": "数字中国研究院",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 100,
+        "name": "中国互联网投资基金",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 93,
+        "name": "数字中国创新大赛组委会",
+        "role": 3,
+        "roleName": "承办单位",
+        "roleNameEn": "cheng-ban organizer"
+      }
+    ],
+    "startTime": "2019-01-09T23:45:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 6,
+      "code": "a0103",
+      "nameCn": "异常检测",
+      "nameEn": "Abnormal detection"
+    },
+    {
+      "id": 7,
+      "code": "a0104",
+      "nameCn": "回归预测",
+      "nameEn": "Regression prediction"
+    }
+  ],
+  "industries": [
+    {
+      "id": 109,
+      "code": "b05",
+      "nameCn": "电力",
+      "nameEn": "Electricity power"
+    },
+    {
+      "id": 114,
+      "code": "b10",
+      "nameCn": "工业",
+      "nameEn": "Industry"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 94,
+      "from": "race",
+      "name": "福建省数字福建建设领导小组办公室",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 95,
+      "from": "race",
+      "name": "福建省工业和信息化厅",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 96,
+      "from": "race",
+      "name": "福州市人民政府",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 97,
+      "from": "race",
+      "name": "中国电子信息产业发展研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 98,
+      "from": "race",
+      "name": "数字中国研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 100,
+      "from": "race",
+      "name": "中国互联网投资基金",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 93,
+      "from": "race",
+      "name": "数字中国创新大赛组委会",
+      "role": 3,
+      "roleName": "承办单位",
+      "roleNameEn": "cheng-ban organizer"
+    },
+    {
+      "id": 92,
+      "from": "competition",
+      "name": "金风科技",
+      "role": 8,
+      "roleName": "出题单位",
+      "roleNameEn": "chu-ti organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1418,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2019-03-16T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2019-01-10T00:00:00+08:00",
+      "scheduleId": 1418,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2019-03-13T23:59:59+08:00",
+      "listBEndTime": "2019-03-16T23:59:59+08:00",
+      "maxSubmitCount": 3,
+      "listAStartTime": "2019-01-10T00:00:00+08:00",
+      "listBStartTime": "2019-03-14T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 241,
+    "cmptId": 333,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2023-05-29T02:18:26.000Z"
+  },
+  "avatar": [
+    {
+      "id": 83666,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/mFUUGGaBJYZbb7IfL0Fno8N2WL17ucVCQAlfhp3h.png",
+      "cmptId": 333,
+      "userId": 7584202
+    },
+    {
+      "id": 83687,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/6f28bd66-154c-414e-93ac-9601caf15bae.jpg",
+      "cmptId": 333,
+      "userId": 7632152
+    },
+    {
+      "id": 83767,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/22f78523-27ef-4f10-b509-4503cd7c317b.jpg",
+      "cmptId": 333,
+      "userId": 7632217
+    },
+    {
+      "id": 83802,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/eb9467cf-b720-4d48-8463-ff93d638001b.jpg",
+      "cmptId": 333,
+      "userId": 7628100
+    },
+    {
+      "id": 83811,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/a942c398-fab2-4650-bddb-137aa7fea7c9.jpg",
+      "cmptId": 333,
+      "userId": 7632263
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

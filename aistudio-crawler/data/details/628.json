@@ -1,0 +1,97 @@
+{
+  "id": 628,
+  "matchName": "浙江工业大学：花样滑冰选手骨骼点动作识别",
+  "matchAbs": "2021 CCF BDCI 基于飞桨实现花样滑冰选手骨骼点动作识别赛题再开放，旨在探索基于骨骼点的细粒度人体动作识别方法，要求参赛选手构建基于骨骼点的时空细粒度动作识别模型，完成测试集的动作识别任务。",
+  "statusCode": 1,
+  "createTime": "2022-09-28 23:55:42",
+  "updateTime": "2023-06-26 13:55:36",
+  "matchKey": "",
+  "processId": 1683,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": " # 赛题背景\n人体运动分析是近几年众多领域研究的热点问题。在学科交叉研究方面，人体运动分析涉及到计算机科学、运动人体科学、环境行为学和材料科学等。随着相关研究的逐步深入以及计算机视觉、5G通信的飞速发展，人体运动分析技术已应用于自动驾驶、影视创作、安防异常事件监测和体育竞技分析、康复等实际场景，人体运动分析已成为人工智能领域研究的前沿课题，此类研究也将在竞技体育、运动康复、日常健身等方面发挥非常重大的意义。    \n         \n然而，目前的研究数据普遍缺少细粒度语义信息，导致现存的分割或识别任务缺少时空细粒度动作语义模型。相较于图片细粒度研究，时空细粒度语义的人体动作具有动作类内方差大、类间方差小等特点，这将导致由细粒度语义产生的一系列问题，而利用粗粒度语义的识别模型进行学习也难以获得理想的结果。        \n       \n \n  \n  \n   \n# 赛程赛制  \n（1）比赛时间为2022年10月15日—2023年6月30日；    \n（2）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向浙江工业大学开放，相关课程人员均可报名参赛。 \n      \n## 参赛要求          \n（1）每个队伍参赛人数2-5人；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“飞桨学习赛”—“飞桨学习赛：XXX” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) \n              \n               \n                           \n     \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n   \n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛任务\n花样滑冰与其他运动项目相比，其动作类型的区分难度更大，这对识别任务来说是极大的挑战。对于花样滑冰动作识别任务，主要难点如下：         \n(1) 花样滑冰运动很难通过一帧或几帧图像中的人物姿态去判断动作类别；  \n(2) 花样滑冰相同大类、不同小类的两个动作类别仅存于某几帧的细微差异，判别难度极高。然而，其他帧的特征也必须保留，以便用于大类识别以及“多义帧”处理等情况。  \n    \n基于现实场景的应用需求以及图深度学习模型的发展，本次比赛旨在通过征集各队伍建立的高精度、细粒度、意义明确的动作识别模型，探索基于骨骼点的时空细粒度人体动作识别新方法。本次比赛将基于评价指标Accuracy对各队伍提交结果的评测成绩进行排名，Accuracy得分越高，则认为该模型的动作识别效果越好。    \n         \n**1.类别定义：**      \n花样滑冰动作包括3个大类，分别为跳跃、旋转和步法，每个大类又包含很多小类。例如，跳跃大类包含：飞利浦三周跳（3Filp）和勾手三周跳（3Lutz）2个小类。然而，这2类跳跃的判别性仅在于一些个别帧的差异。此外，如果想就跳跃小类（3Filp或3Lutz）与旋转小类进行区别，对大部分帧的特征加以使用才能产生较好的判别性。    \n**2.多义帧：**     \n花样滑冰动作不同类别中相似的帧，甚至存在个别帧的特征相同等情况。      \n**3.具体任务：**      \n参赛选手利用比赛提供的训练集数据，构建基于骨骼点的细粒度动作识别模型，完成测试集的动作识别任务。模型识别效果由指标Accuracy排名决定，Accuracy得分越高，则认为该模型的动作识别效果越好。      \n\n# 特别鸣谢\n特别鸣谢**刘胜蓝老师**为本次比赛提供赛题和数据集。  \n    \n刘胜蓝老师是大连理工大学创新创业学院副教授，Human Perception Computing（HPC）团队负责人，中国自动化学会混合智能专业委员会委员。主要研究方向涉及以人为中心的感知计算，机器学习以及数据可视化等领域。博士毕业论文获辽宁省优秀博士学位论文。  \n    \n刘胜蓝老师已发表论文50余篇，其中，以第一作者及通讯作者在AAAI等顶级会议、IEEE汇刊以及数据领域顶级期刊Scientific Data发表论文二十余篇，获大连市青年科技之星荣誉称号，累计获得辽宁省学术成果奖6项。  \n    \n目前，刘胜蓝老师是国际期刊Neurocomputing的编委，并在ICONIP2017、ICONIP2020（CCF C类会议）本领域学术会议上受邀组织相关Special Session，同时也是IEEE Transactions on Pattern Analysis and Machine Intelligence、IEEE Transactions on Neural Networks and Learning Systems、IEEE Transactions on Cybernetics、ACM Computing Surveys、Information Sciences、Neural Networks等多个SCI检索期刊的审稿人。\n\n\n# 数据集介绍\n本次比赛数据集旨在借助花样滑冰选手的视频图像研究人体运动。由于花样滑冰选手动作切换速度十分迅速，如希望准确判断一个动作的类别，只靠随机抽取的几帧很难出色地完成任务。     \n         \n尽管目前人体运动分析研究领域主流的视频数据集较多，规模也较大，如视频识别数据集：Kinetics、 Moments in Time、UCF101等，视频分割数据集：Breakfast、Epic Kitchens、Salads50等。然而，以上数据集大多缺乏人体运动的特性（Kinetics有部分运动特性，但不够专业，且类别有限）。举例来看，若对UCF101数据集选取子集，遮挡住数据中人物并留下场景，目标检测结果的准确率仅下降较小幅度，这说明该视频数据不太关注人的运动，也无法体现视频分析的特性。相比之下，本次比赛数据集旨在借助花样滑冰选手的视频图像研究人体运动。在花样滑冰运动中，人体姿态和运动轨迹相较于其他运动呈现出复杂性强、类别众多等特点，有助于开展对细粒度图深度学习新模型、新任务的研究。    \n           \n在本次比赛**最新发布的**数据集中，所有视频素材均从2017-2020 年的花样滑冰锦标赛中采集得到。源视频素材中视频的帧率被统一标准化至每秒30 帧，图像大小被统一标准化至1080 * 720 ，以保证数据集的相对一致性。之后通过2D姿态估计算法Open Pose，对视频进行逐帧骨骼点提取，最后以.npy格式保存数据集。**请各位选手基于本次比赛最新发布的训练集数据训练模型，并基于本次比赛最新发布的测试集数据提交对应结果文件。**   \n\n# 评价指标\n$$ Accuracy= 100 × \\frac{True}{Total number of samples} $$    \n其中，   \n1.Accuracy（准确率）：对于给定的测试集数据，预测正确的样本数与实际总样本数之比；  \n2.True：对于给定的测试集数据，预测正确的样本数量；   \n3.Total Number of Samples：对于给定的测试集数据，实际总样本数量。  \n\n \n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 赛题讲解视频\n1.**飞桨官方基线讲解**，[点击观看](https://www.bilibili.com/video/BV1w3411172G)   \n            \n2.**飞桨高层API教程**，[点击观看](https://www.bilibili.com/video/BV1Hh411H75i)\n# FSD数据集论文:  \n**[1]** Liu S, Liu X, Huang G, et al. FSD-10: A fine-grained classification dataset for figure skating[J]. Neurocomputing, 2020, 413: 360-367.    \n**[2]** Liu S, Zhang A, Li Y, et al. Temporal Segmentation of Fine-grained Semantic action: A Motion-Centered Figure Skating Dataset[C]//AAAI Conference on Artificial Intelligence. 2021, 35(3): 2163-2171.  \n\n# TCN-Based骨骼点行为识别方法:\n**[3]** Kim T S, Reiter A. Interpretable 3d human action analysis with temporal convolutional networks[C]//2017 IEEE conference on computer vision and pattern recognition workshops (CVPRW). IEEE, 2017: 1623-1631.  \n\n# GCN-Based骨骼点行为识别方法:\n**[4]** Yan S, Xiong Y, Lin D. Spatial temporal graph convolutional networks for skeleton-based action recognition[C]//AAAI Conference on Artificial Intelligence. 2018.  \n\n# PaddleVideo飞桨视频模型开发套件\n**PaddleVideo是飞桨视频模型开发套件，旨在帮助开发者更好的进行视频领域的学术研究和产业实践。**     \n**GitHub地址：[https://github.com/PaddlePaddle/PaddleVideo](https://github.com/PaddlePaddle/PaddleVideo)**   \n     \n**PaddleVideo特性**    \n* 更多的数据集和模型结构：PaddleVideo 支持更多的数据集和模型结构，包括Kinectics400、NTU-RGB+D、YoutTube8M等数据集，模型结构涵盖了视频分类模型TSN、TSM、SlowFast、TimeSformer、ST-GCN和视频定位模型BMN等。\n\n* 更高指标的模型算法 PaddleVideo 提供更高精度的模型结构解决方案，在基于TSM标准版改进的PP-TSM上，在Kinectics400数据集上达到2D网络SOTA效果，Top1 Acc 76.16% 相较标准版TSM模型参数量持平，且取得更快的模型速度。\n\n* 更快的训练速度 PaddleVideo 提供更快速度的训练阶段解决方案，包括混合精度训练，分布式训练，针对Slowfast模型的Multigrid训练策略，OP融合策略以及更快的数据预处理模块等。\n\n* 全流程可部署 PaddleVideo 提供全流程的预测部署方案，支持PaddlePaddle2.0动转静功能，方便产出可快速部署的模型，完成部署阶段最后一公里。\n\n* 丰富的应用案例 PaddleVideo 提供了基于行为识别和动作检测技术的多个实用案例，包括FootballAction和VideoTag。\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n1.本次比赛要求参赛选手必须提交使用**飞桨（PaddlePaddle）深度学习框架** 训练的模型；    \n2.结果文件命名：**submission.csv**；  \n3.结果文件格式：csv文件格式，所有提交内容需要放在**1个submission.csv文件**中；   \n4.结果文件内容：submission.csv须包含**2个字段**，每个字段的信息如下：   \n|字段名\t|类型\t|取值范围\t|字段解释|\n|--|--|--|--|\n|sample_index\t|int\t|0-627 |测试样本序号|\n|predict_category\t|int\t|0-29\t|预测动作类别|\n          \n5.结果文件提交示例：  \n|sample_index\t|predict_category|\n|--|--|\n|0\t|7|\n|1\t|21|\n|2\t|0|\n|3|\t15|\n|4\t|29|\n|...|...|\t\n|627|26|\n\n# 提交注意事项\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架**训练的模型提交结果。  \n2.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。   \n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1683,
+      "matchId": 628,
+      "processName": "浙江工业大学：花样滑冰选手骨骼点动作识别",
+      "startTime": "2022-10-15 00:00:00",
+      "endTime": "2023-06-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-10-15 00:00:00",
+      "signupDeadline": "2023-06-30 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "骨骼点识别",
+  "reward": "课程训练",
+  "signupCount": 39,
+  "startTime": "2022/10/15",
+  "endTime": "2023/06/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e488d0b5e31140b3ae00e303ef7837189c5da15dcf1040fa856459aa5590147a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A20Z%2F-1%2F%2Fb024d73e159b63be12309fe26c00e7e2591de1992d268108771153fdef838c34",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a5125f74c97348e580b808a13bd3c6a46d6435cd5def471c997193cff947efaa?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A24Z%2F-1%2F%2F910ffadf498b131eb2624ae2682f353036ee7172b63632e9972c57f40c633292",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

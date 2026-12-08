@@ -1,0 +1,92 @@
+{
+  "id": 329,
+  "matchName": "哈工大暑期学校比赛",
+  "matchAbs": "当今世界，大量信息存储在结构化和半结构化知识库中。当前，需要通过SQL查询语句与数据库进行交互来使用这些数据，这需要使用者对编程语言非常了解且熟练使用。所以，高效且简单的结构化数据查询工具是必要的，且要适用于对SQL等编程语言不擅长的使用者。语义解析是让机器自动将用户输入的自然语言问题转成可与数据库操作的SQL语句，降低结构化数据使用的门槛和成本，同时提升结构化数据使用的价值和效率。",
+  "statusCode": 1,
+  "createTime": "2022-06-07 16:07:54",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 1028,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## （一）比赛背景\nText-to-SQL语义解析技术竞赛由哈尔滨工业大学本科生院主办，由百度公司提供平台与算力支持，旨在培养学生团队协作的能力，丰富校园气氛，推动人工智能知识体系下的人才培养。\n\n## （二）参赛对象及要求\n1.\t哈尔滨工业大学暑期学校学生，不限院系，不限专业\n2.\t参赛者以团队形式报名，每支参赛队伍人数最多不超过 3人，允许跨年级、跨专业组队。\n3.\t各个参赛队员不可重复组队\n\n## （三）参赛方式及规则\n1. 所有参赛选手都必须在百度大脑AI Studio平台注册报名；\n2. 参赛者在规定时间内须使用深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛；\n3. 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过3人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n4. 队伍名的设定不得违反中国法律法规或社会公序良俗，且参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n5. 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；\n6. 除主办方提供的数据集外，参赛选手不得使用任何其他渠道的标注数据，否则视为作弊行为；\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "给定自然语言表述的问题及其对应的数据库D，要求参评的语义解析系统自动生成SQL queries。\n\n输入/输出：\n\t\n\t输入：自然语言问题及数据库D\n\t输出：问题对应的SQL queries\n\t\n\n# 数据描述\n训练文件train.json，每条数据包含以下字段：\n\t\n* \tquestion：自然语言问题\n* \tquestion_toks：自然语言问题中的单词\n* \tdb_id：问题有关的数据库id\n* \tquery：与问题有关的SQL query\n* \tquery_toks：出现在SQL query中的单词\n* \tsql： SQL query 的语法树形式\n\t\n数据库表格文件 tables.json，包含数据库中的如下信息：\n\t\n* \tdb_id：数据库的id\n* \ttable_names_original：数据库中保存的表格原始名字\n* \ttable_names：数据库中经过清洗后的表格名字\n* \tcolumn_names_original：数据库中属性的原始名字\n* \tcolumn_names：数据库中经过清洗之后的属性名字\n* \tcolumn_types：属性的类型\n* \tforeign_keys：数据库中的外键\n* \tprimary_keys：数据库中的主键\n\n# 评测指标\n各参赛系统生成的SQL query与测试集人工标注的标准SQL query进行子句精确匹配，以子句平均准确率作为该SQL query的准确率。我们将预测的SQL query与标准SQL query中的子句分解成若干子子句，通过子句间的精确匹配来计算准确率，可以消除由子句成分顺序错误带来的准确率影响。\n\n# 基线系统\nAIStudio 基线系统：https://aistudio.baidu.com/aistudio/projectdetail/4144254\n\n# 测试集及基线系统的checkpoint\n链接：https://pan.baidu.com/s/16GFZrqYpc4hmPbhSN17Oxw \n提取码：74kp"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "提交文件以predicted_sql.txt 命名，每一行为一条SQL语句\n\n# 提交注意事项\n\n1.结果文件总行数应为1000行\n\n2.结果文件命名应为predicted_sql.txt，每一行为一条SQL语句\n\n3.本次比赛要求参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果；\n\n4.自动评审规则：每支队伍每天参与评测的提交次数不超过3次，排行榜将按照评测分数从高到低排序，并且实时更新。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1028,
+      "matchId": 329,
+      "processName": "决赛",
+      "startTime": "2022-08-01 00:00:00",
+      "endTime": "2022-08-15 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-08-01 00:00:00",
+      "signupDeadline": "2022-08-10 16:00:00",
+      "columns": "{\"en\":[],\"zh\":[]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "语义解析",
+  "reward": "待补充",
+  "signupCount": 28,
+  "startTime": "2022/07/15",
+  "endTime": "2022/08/16",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/3851e570edce46f0a1879eb1b9250d223934bea9de8a4e7897a12e1e709bd078?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A59Z%2F-1%2F%2Fab6dbd3ec1ea15dce0983bac69d39211d134627f8bb410c377f388a48e5f1465",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/bf4994107bae4c98bc18aa8ab62b275244f72f8696b34d63851ef9ceb2d21d02?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A08Z%2F-1%2F%2F013787a9322d81ac2c65ae1a7574e49fc35350935ebcbecfe14be0ff4ed098ff",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

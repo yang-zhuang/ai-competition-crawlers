@@ -1,0 +1,92 @@
+{
+  "id": 520,
+  "matchName": "湖北经济学院智慧导盲校内算法赛",
+  "matchAbs": "基于2022年计算机设计大赛人工智能挑战赛智慧导盲组初赛阶段进行复现，帮助同学了解飞桨框架，并学会使用PaddleDetection套件进行模型训练及参数调优，为以后的其他比赛积累相关经验",
+  "statusCode": 1,
+  "createTime": "2022-09-08 17:21:54",
+  "updateTime": "2022-10-29 20:18:52",
+  "matchKey": "",
+  "processId": 1452,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 湖北经济学院校内智慧导盲算法赛\n\n以今年计设智慧导盲赛为题，让本校同学了解并接触飞桨，通过本次比赛让同学们积累调参经验，为以后参加相关比赛积累经验   \n  \n# 赛程  \n\n\n| 时间 | 进程 | \n| -------- | -------- | \n| 2022/9/8 23:00:00       | 开始比赛报名，开放数据评测入口     | \n| 2022/11/30 23:59:59     | 截止比赛报名    | \n| 2022/12/2 00:00:00     | 关闭评测入口    | "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "要求参赛者利用提供的训练数据，在统一的计算资源下，实现一个能够识别盲道、红绿灯（红灯状态）、红绿灯（绿灯状态）、红绿灯（不亮灯状态）、障碍物的深度学习模型，不限制深度学习任务。\n\n### **数据集描述**\n\n本次比赛数据集包括1万张左右可以直接用于训练的影像数据，飞桨官方采用矩形检测框标注方法，对这些图片数据标注了盲道、红绿灯（红灯状态）、红绿灯（绿灯状态）、红绿灯（不亮灯状态）、障碍物的区域和类别，其中标注数据以json的方式存储。选手报名之后，可在「数据集介绍」tab中下载数据集。\n数据已经转化为coco格式，训练集与验证集8：2，组织结构如下：\n\n![1.png](https://bj.bcebos.com/v1/ai-studio-match/file/a9269913f132406cb874a05844d2e229499a0205d84743ddba4f94444fb5fd07?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A55%3A00Z%2F-1%2F%2Fdfbd5fa3aefcf04e2eb9d590af6a57599f7c10a7f6762cdf52040aea8fcd4df8)\n\n### **提交要求**\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。 选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n![2.png](https://bj.bcebos.com/v1/ai-studio-match/file/f48538c4dc5a4fb2b86a086656aeb835062d45f57eb8469ab18138ffc529798d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A55%3A41Z%2F-1%2F%2F6d1680001177daf0c224864b3c2d37ddf822b2f5060525579fe45674b16642a2)\n\n### **评分规则**\nFPS：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。 F1-score：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n\n![5.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/931c58b826f54799a23bf5e4d6f7c4e33c1fc05a7dfe401ea8a47c582e4f6a94?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A57%3A07Z%2F-1%2F%2Fac83f292f96169ecd5fd7f4d693e52b612f85b69cef2ea60d883b4a9fbd10aca)\n\n**提交后平台评测说明**\n\n平台已开放评测！\n\n### **平台评测配置环境**\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\npredict.py data.txt result.json\n\n1）predict.py输入：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n![3.png](https://bj.bcebos.com/v1/ai-studio-match/file/5d60a32903da45938d9051c2d4c857e13687eff4842e4456999a4662f58f7615?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A58%3A40Z%2F-1%2F%2Fde3cd4a22907e9f1a1bd7861052463b0441834cf62004e74ca5e7158008e53f7)\n\n2）predict.py输出：预测结果需保存到result.json文件，格式要求如下：\n\n![4.png](https://bj.bcebos.com/v1/ai-studio-match/file/dd0facf51a684cbba1ba80013568e7f31759d7fd6cdc46e1a4626f285c0f5d87?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A59%3A09Z%2F-1%2F%2Fd7f07427335fb741a7ad8530921f5cba58447a7dcf9c27271f4446fd248d3ecd)\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n3）FPS值：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "### **提交要求**\n选手每日可提交3次结果文件。  \n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。  \n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。  \n其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：  \n![2.png](https://bj.bcebos.com/v1/ai-studio-match/file/f48538c4dc5a4fb2b86a086656aeb835062d45f57eb8469ab18138ffc529798d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A55%3A41Z%2F-1%2F%2F6d1680001177daf0c224864b3c2d37ddf822b2f5060525579fe45674b16642a2)\n\n### **评分规则**\nFPS：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。 F1-score：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n\n![5.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/931c58b826f54799a23bf5e4d6f7c4e33c1fc05a7dfe401ea8a47c582e4f6a94?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A57%3A07Z%2F-1%2F%2Fac83f292f96169ecd5fd7f4d693e52b612f85b69cef2ea60d883b4a9fbd10aca)\n\n**提交后平台评测说明**\n\n平台已开放评测！\n\n### **平台评测配置环境**\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\npredict.py data.txt result.json\n\n1）predict.py输入：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n![3.png](https://bj.bcebos.com/v1/ai-studio-match/file/5d60a32903da45938d9051c2d4c857e13687eff4842e4456999a4662f58f7615?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A58%3A40Z%2F-1%2F%2Fde3cd4a22907e9f1a1bd7861052463b0441834cf62004e74ca5e7158008e53f7)\n\n2）predict.py输出：预测结果需保存到result.json文件，格式要求如下：\n\n![4.png](https://bj.bcebos.com/v1/ai-studio-match/file/dd0facf51a684cbba1ba80013568e7f31759d7fd6cdc46e1a4626f285c0f5d87?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-09T06%3A59%3A09Z%2F-1%2F%2Fd7f07427335fb741a7ad8530921f5cba58447a7dcf9c27271f4446fd248d3ecd)\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n3）FPS值：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1452,
+      "matchId": 520,
+      "processName": "湖北经济学院智慧导盲算法校内赛",
+      "startTime": "2022-09-08 23:59:59",
+      "endTime": "2022-12-02 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-08 23:59:59",
+      "signupDeadline": "2022-11-30 23:59:59",
+      "columns": "{\"en\":[\"score\",\"F1 Score\",\"FPS\"],\"zh\":[\"score\",\"F1 Score\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "计算机视觉",
+  "reward": "证书 + 百度周边礼品",
+  "signupCount": 39,
+  "startTime": "2022/09/08",
+  "endTime": "2022/12/02",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7dd0ffdc3fc54560937a0b6362bce65c77b18fb4066f456ab876830dcfb6f00c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A11Z%2F-1%2F%2Fb52d032260d3cb8f83bb805607946a294179c985277adfce68ddfc3932d4bb80",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/86001a41747842b4b10299ac0f36f48e14c4b27593fb40a28310b6f115140da4?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A17Z%2F-1%2F%2Fcd5f7380dfa66f42c290b18d42d5e2af12d9ab89a341014815cad59bf5634507",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

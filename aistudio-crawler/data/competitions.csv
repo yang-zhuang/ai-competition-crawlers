@@ -1,0 +1,641 @@
+﻿编号,比赛名称,状态,类型码,标签,奖池,报名人数,开始时间,结束时间,正文字数,正文板块数,链接,正文文件
+1251,飞桨星河社区 ERNIE Hackathon,已结束,1,大模型应用,100000,320,2024-10-22 17:40:00,2024-11-30 23:59:59,2412,4,https://aistudio.baidu.com/aistudio/competition/detail/1251,赛事正文/1251.md
+1255,飞桨星河社区 Robotics Hackathon,已结束,1,大模型应用,100000,177,2024-10-22 18:00:00,2024-11-30 23:59:59,3523,4,https://aistudio.baidu.com/aistudio/competition/detail/1255,赛事正文/1255.md
+1265,“上地UPSIDE”2024人工智能创新创业挑战赛（报名截止：11月15日）,已结束,1,人工智能、创新创业,115万奖金,64,2024-10-29 00:00:00,2024-12-31 23:59:59,1615,2,https://aistudio.baidu.com/aistudio/competition/detail/1265,赛事正文/1265.md
+1249,FlagEval大模型角斗场评测大赛,已结束,1,大模型评测,礼品+证书,724,2024-09-05 12:00:00,2024-11-05 23:59:59,3920,2,https://aistudio.baidu.com/aistudio/competition/detail/1249,赛事正文/1249.md
+1253,飞桨星河社区 Agent Hackathon,已结束,1,大模型应用,100000,205,2024-10-22 17:40:00,2024-11-30 23:59:59,1673,4,https://aistudio.baidu.com/aistudio/competition/detail/1253,赛事正文/1253.md
+1261,飞桨多模态大模型套件PaddleMIX开发大赛,已结束,1,1,150000,16,2024-10-25 00:00:00,2024-12-31 23:59:59,3647,5,https://aistudio.baidu.com/aistudio/competition/detail/1261,赛事正文/1261.md
+1259,科学计算工具组件开发大赛,已结束,1,开源大赛,250000,42,2024-10-24 13:46:54,2024-12-31 13:46:54,5134,6,https://aistudio.baidu.com/aistudio/competition/detail/1259,赛事正文/1259.md
+1222,星河产业应用创新奖-飞桨产业实践方向,已结束,1,OCR、信息抽取等,定制权益,19,2024-08-30 00:00:00,2024-12-31 23:59:59,15361,4,https://aistudio.baidu.com/aistudio/competition/detail/1222,赛事正文/1222.md
+1214,第二届全球AI药物研发算法大赛,已结束,1,生物计算,12w奖金,656,2024-07-11 00:00:00,2024-12-31 23:59:59,10408,6,https://aistudio.baidu.com/aistudio/competition/detail/1214,赛事正文/1214.md
+1419,星河超级个体Hackathon,已结束,1,大模型应用,¥100000奖励池,417,2025-10-24 16:00:00,2025-12-17 01:00:00,2897,4,https://aistudio.baidu.com/aistudio/competition/detail/1419,赛事正文/1419.md
+1016,2025年华电电科院新能源算法竞赛,已结束,1,故障诊断、时序预测,总计超100万元奖金池，各赛道40万元,35,2025-10-17 00:00:00,2025-11-30 23:59:59,6905,5,https://aistudio.baidu.com/aistudio/competition/detail/1016,赛事正文/1016.md
+1406,星河产业应用创新奖-行业场景应用赛,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,59,2025-10-14 11:00:57,2025-12-31 11:00:57,4186,4,https://aistudio.baidu.com/aistudio/competition/detail/1406,赛事正文/1406.md
+1210,ComfyUI模版积分赛,已结束,1,ComfyUI,精美奖品+运行时长,144,2024-06-06 00:00:00,2024-07-03 23:59:59,1652,4,https://aistudio.baidu.com/aistudio/competition/detail/1210,赛事正文/1210.md
+1233,星河产业应用创新奖-新能源场景方向,已结束,1,飞桨,定制权益,15,2024-08-30 23:59:59,2025-02-01 23:59:59,6008,4,https://aistudio.baidu.com/aistudio/competition/detail/1233,赛事正文/1233.md
+1220,星河产业应用创新奖-大模型应用,已结束,1,飞桨、文心大模型,定制权益,154,2024-08-30 00:00:00,2024-12-30 00:00:00,5563,3,https://aistudio.baidu.com/aistudio/competition/detail/1220,赛事正文/1220.md
+1212,2024CSIG-飞桨、工银瑞信金融科技挑战赛,已结束,1,AI量化投资与可视化,5w奖金,544,2024-07-08 00:00:00,2024-12-31 23:59:59,5731,5,https://aistudio.baidu.com/aistudio/competition/detail/1212,赛事正文/1212.md
+1392,星河产业应用创新奖 - 智能建筑赛道,已结束,1,飞桨、文心大模型,"¥ 10,000+特色权益",17,2025-09-28 00:00:00,2025-12-31 23:59:59,2607,4,https://aistudio.baidu.com/aistudio/competition/detail/1392,赛事正文/1392.md
+1425,星河产业应用创新奖 - 法律服务赛道,已结束,1,飞桨、文心大模型,"¥ 10,000+特色权益",28,2025-11-03 15:00:00,2025-12-31 23:59:59,2130,4,https://aistudio.baidu.com/aistudio/competition/detail/1425,赛事正文/1425.md
+1186,文心智能体大赛,已结束,5,智能体,瓜分百万奖励,1054,2024-05-14 10:00:00,2024-06-25 23:59:59,4016,5,https://aistudio.baidu.com/aistudio/competition/detail/1186,赛事正文/1186.md
+1196,2024 IKCEST第六届“一带一路”国际大数据竞赛暨第十届百度&西安交大大数据竞赛,已结束,1,CV与大模型,20w奖金,4793,2024-06-20 00:00:00,2024-11-27 23:59:59,32206,5,https://aistudio.baidu.com/aistudio/competition/detail/1196,赛事正文/1196.md
+1245,千帆杯AI原生应用创意挑战赛——工作流组件常规赛下期,已结束,1,AI原生应用,千元京东卡、百度周边等,26,2024-09-02 10:42:12,2024-09-22 23:59:59,3460,2,https://aistudio.baidu.com/aistudio/competition/detail/1245,赛事正文/1245.md
+1231,2024星河产业应用创新奖-电力场景方向,已结束,1,AI+电力行业应用,定制权益,20,2024-08-15 00:00:00,2024-12-31 00:00:00,5535,4,https://aistudio.baidu.com/aistudio/competition/detail/1231,赛事正文/1231.md
+1192,百度商业AI技术创新大赛赛道三：行业智能体搭建,已结束,5,智能体搭建,三赛道共69万元,589,2024-05-27 00:00:00,2024-08-28 12:00:00,4707,5,https://aistudio.baidu.com/aistudio/competition/detail/1192,赛事正文/1192.md
+1198,千帆杯AI原生应用创意挑战赛——新手训练营,已结束,3,AI原生应用,百度精美周边,86,2024-05-31 11:21:22,2024-06-30 23:59:59,2297,2,https://aistudio.baidu.com/aistudio/competition/detail/1198,赛事正文/1198.md
+1200,千帆杯AI原生应用创意挑战赛——知识库/数据库常规赛,已结束,1,AI原生应用,千元京东卡、百度周边等,35,2024-06-12 00:00:00,2024-07-11 23:59:59,4055,2,https://aistudio.baidu.com/aistudio/competition/detail/1200,赛事正文/1200.md
+1247,千帆杯AI原生应用创意挑战赛——新手训练营&AI加速器「任务规划」主题练习赛,已结束,1,AI原生应用,百度精美周边,36,2024-09-02 00:00:00,2024-10-09 23:59:59,1872,2,https://aistudio.baidu.com/aistudio/competition/detail/1247,赛事正文/1247.md
+1188,百度商业AI技术创新大赛赛道一：基于大模型的广告检索,已结束,1,自然语言处理,三赛道共69万元,1992,2024-05-27 00:00:00,2024-08-28 12:00:00,13472,6,https://aistudio.baidu.com/aistudio/competition/detail/1188,赛事正文/1188.md
+1190,百度商业AI技术创新大赛赛道二：广告图片描述生成,已结束,1,多模态大语言模型,三赛道共69万元,814,2024-05-27 00:00:00,2024-08-28 12:00:00,5041,5,https://aistudio.baidu.com/aistudio/competition/detail/1190,赛事正文/1190.md
+1194,千帆杯AI原生应用创意挑战赛-教育生态行业赛,已结束,1,AI原生应用,200000,105,2024-05-20 16:37:13,2024-07-05 23:59:59,5556,4,https://aistudio.baidu.com/aistudio/competition/detail/1194,赛事正文/1194.md
+1229,星河产业应用创新奖-新商业场景方向,已结束,1,飞桨、文心大模型,特色权益,4,2024-08-30 16:09:56,2024-12-30 16:09:56,7217,3,https://aistudio.baidu.com/aistudio/competition/detail/1229,赛事正文/1229.md
+1239,文化传媒场景-古联数字：中华先贤创意应用,已结束,1,飞桨、文心大模型,定制权益,12,2024-08-29 18:59:59,2024-12-31 23:59:59,10980,4,https://aistudio.baidu.com/aistudio/competition/detail/1239,赛事正文/1239.md
+1171,LIC·2024 语言与智能技术竞赛,已结束,1,大模型应用开发,"¥140,000",812,2024-04-26 18:00:00,2024-07-31 23:59:59,6056,4,https://aistudio.baidu.com/aistudio/competition/detail/1171,赛事正文/1171.md
+1241,文化传媒场景-新华网研究院：未来之梦、未来之车智能体,已结束,1,飞桨、文心大模型,定制权益,4,2024-08-29 13:21:49,2024-12-31 23:59:59,8327,4,https://aistudio.baidu.com/aistudio/competition/detail/1241,赛事正文/1241.md
+1224,星河产业应用创新奖-智能体应用方向,已结束,1,文心智能体,定制权益,17,2024-08-30 00:00:00,2024-12-31 23:59:59,6529,3,https://aistudio.baidu.com/aistudio/competition/detail/1224,赛事正文/1224.md
+1226,星河产业应用创新奖-卓越文心导师方向,已结束,1,文心大模型,定制权益,2,2024-08-29 23:59:59,2024-12-31 23:59:59,4398,2,https://aistudio.baidu.com/aistudio/competition/detail/1226,赛事正文/1226.md
+1182,2024中国软件杯”大学生软件设计大赛——智能编辑器赛道,已结束,1,小模型与大语言模型,教育部榜单赛事,576,2024-04-25 00:00:00,2024-07-19 23:59:59,4826,5,https://aistudio.baidu.com/aistudio/competition/detail/1182,赛事正文/1182.md
+1169,2024中国软件杯”大学生软件设计大赛——飞桨小汪赛道,已结束,1,CV与大语言模型,教育部榜单赛事,521,2024-04-12 09:14:36,2024-07-18 23:59:59,4411,5,https://aistudio.baidu.com/aistudio/competition/detail/1169,赛事正文/1169.md
+1115,星河社区传播大使·星河社区五周年,已结束,1,内容创作,瓜分2w现金奖池,273,2023-11-17 00:00:00,2023-12-19 23:59:59,2318,3,https://aistudio.baidu.com/aistudio/competition/detail/1115,赛事正文/1115.md
+1345,LIC·2025语言与智能技术竞赛——人民日报健康客户端赛道一,已结束,1,文心大模型、飞桨,"135,000",251,2025-06-20 18:00:00,2025-11-15 23:59:59,7426,5,https://aistudio.baidu.com/aistudio/competition/detail/1345,赛事正文/1345.md
+1404,星河产业应用创新奖-技术算法赛道,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,20,2025-10-14 10:58:54,2025-12-31 10:58:54,4272,4,https://aistudio.baidu.com/aistudio/competition/detail/1404,赛事正文/1404.md
+1405,星河产业应用创新奖-科学智能论文赛道,已结束,1,飞桨科学计算,¥10000元奖金&Token+算力资源,17,2025-10-14 10:59:39,2025-12-31 10:59:39,4484,4,https://aistudio.baidu.com/aistudio/competition/detail/1405,赛事正文/1405.md
+1103,飞桨 x 文心大模型 x Founder Park AGI Hackathon 大模型黑客松,已结束,1,大模型应用,"¥100,000",247,2023-11-21 08:00:00,2023-12-17 23:59:59,5012,4,https://aistudio.baidu.com/aistudio/competition/detail/1103,赛事正文/1103.md
+1133,龙源电力第一届新能源智能算法竞赛,已结束,1,故障预警、功率预测等,700万+,519,2024-01-11 00:00:00,2024-08-20 23:59:59,10476,4,https://aistudio.baidu.com/aistudio/competition/detail/1133,赛事正文/1133.md
+1153,《大模型零代码应用开发》组队打榜赛-4月,已结束,1,大模型提示词应用,小度智能屏X10等,418,2024-04-03 16:00:19,2024-04-29 14:30:00,1429,4,https://aistudio.baidu.com/aistudio/competition/detail/1153,赛事正文/1153.md
+1235,“百度搜索·文心智能体创新大赛”技术赛道：基于多工具调用的开放域问答智能体构建,已结束,1,智能体技术,12w奖金,1008,2024-08-29 15:00:00,2024-11-20 23:59:59,15186,6,https://aistudio.baidu.com/aistudio/competition/detail/1235,赛事正文/1235.md
+1143,第十九届全国大学生智能汽车竞赛：百度智慧交通组创意赛,已结束,1,OCR+Det+文心,教育部榜单赛事,763,2024-01-21 00:00:00,2024-06-30 23:59:59,5469,5,https://aistudio.baidu.com/aistudio/competition/detail/1143,赛事正文/1143.md
+1263,2024CSIG-飞桨、工银瑞信金融科技挑战赛-复赛,已结束,1,AI量化投资与可视化,5w奖金,48,2024-10-26 08:00:00,2024-11-30 23:59:59,5661,5,https://aistudio.baidu.com/aistudio/competition/detail/1263,赛事正文/1263.md
+1131,PaddleOCR 算法模型挑战赛 - 赛题一：OCR 端到端识别任务,已结束,1,通用 OCR 模型,"￥200,000",426,2024-01-11 00:00:00,2024-04-30 23:59:59,6777,4,https://aistudio.baidu.com/aistudio/competition/detail/1131,赛事正文/1131.md
+1138,PaddleOCR 算法模型挑战赛 - 赛题二：通用表格识别任务,已结束,1,通用 OCR 模型,"￥100,000",245,2024-01-12 00:00:00,2024-04-30 23:59:59,5462,4,https://aistudio.baidu.com/aistudio/competition/detail/1138,赛事正文/1138.md
+1107,零代码Prompt应用大赛·星河社区五周年,已结束,1,零代码应用开发,索尼PS5最新版等,672,2023-11-09 00:00:00,2023-12-11 00:00:00,4676,5,https://aistudio.baidu.com/aistudio/competition/detail/1107,赛事正文/1107.md
+1141,第十九届全国大学生智能汽车竞赛：百度完全模型组竞速赛,已结束,1,目标检测,教育部榜单赛事,1778,2024-01-21 00:00:00,2025-03-11 23:59:59,7348,6,https://aistudio.baidu.com/aistudio/competition/detail/1141,赛事正文/1141.md
+1237,CIKM2024: AI辅助的先进空气动力学-优化汽车设计以实现最佳性能,已结束,1,AI+流体力学,1w美元,11,2024-08-20 18:07:46,2024-09-15 23:00:00,2827,4,https://aistudio.baidu.com/aistudio/competition/detail/1237,赛事正文/1237.md
+1125,基于文心大模型智能阅卷平台设计-第十五届中国大学生服务外包创新创业大赛,已结束,1,大模型与计算机视觉,国赛奖项,443,2024-01-01 23:59:59,2024-07-01 23:59:59,7858,6,https://aistudio.baidu.com/aistudio/competition/detail/1125,赛事正文/1125.md
+1127,文心一言插件设计与开发-第十五届中国大学生服务外包创新创业大赛,已结束,1,API工程与大模型,国赛奖项,353,2024-01-02 00:00:00,2024-07-01 00:00:00,5130,6,https://aistudio.baidu.com/aistudio/competition/detail/1127,赛事正文/1127.md
+1109,星河AIGC创作大师·星河社区五周年,已结束,1,AI绘画,千元京东卡,279,2023-11-17 00:00:00,2023-12-19 23:59:59,3537,4,https://aistudio.baidu.com/aistudio/competition/detail/1109,赛事正文/1109.md
+1121,“飞桨杯”重庆市第二届人工智能创新大赛-A赛道：Agent社会行为模拟赛道,已结束,1,三大赛项,学会盖章+奖金+奖品,295,2023-12-21 00:00:00,2024-05-05 23:59:59,5620,5,https://aistudio.baidu.com/aistudio/competition/detail/1121,赛事正文/1121.md
+1111,开发教程征集·星河社区五周年,已结束,1,开发教程,Macbook Pro M3等,95,2023-11-17 00:00:00,2023-12-19 23:59:59,2610,5,https://aistudio.baidu.com/aistudio/competition/detail/1111,赛事正文/1111.md
+1119,“飞桨杯”重庆市第二届人工智能创新大赛-B赛道：网页生成prompt指令设计赛道,已结束,1,三大赛项,学会盖章+奖金+奖品,242,2023-12-16 00:00:00,2024-05-01 23:59:59,4091,5,https://aistudio.baidu.com/aistudio/competition/detail/1119,赛事正文/1119.md
+1113,文心一言模型训练微调大师·星河社区五周年,已结束,1,模型微调,iPhone 15 Pro等,216,2023-11-17 00:00:00,2023-12-19 23:59:59,2354,4,https://aistudio.baidu.com/aistudio/competition/detail/1113,赛事正文/1113.md
+1117,最强玩家 你pick哪款应用？,已结束,1,AI应用体验,小度最新版智能音箱等限定礼品,90,2023-11-20 10:00:00,2023-12-20 23:59:59,2340,2,https://aistudio.baidu.com/aistudio/competition/detail/1117,赛事正文/1117.md
+1402,星河产业应用创新奖-智能硬件赛道,已结束,1,飞桨、文心大模型,¥10000元&Token+算力资源,11,2025-10-14 00:00:59,2025-12-31 00:00:59,3860,4,https://aistudio.baidu.com/aistudio/competition/detail/1402,赛事正文/1402.md
+132,第十七届全国大学生智能汽车竞赛：智慧交通组创意赛线上资格赛,已结束,1,目标检测,教育部榜单赛事,1361,2022-03-04 10:00:00,2024-10-31 23:59:59,7945,7,https://aistudio.baidu.com/aistudio/competition/detail/132,赛事正文/132.md
+1091,PaddlePaddle Hackathon 5th 大模型应用与创意赛·星河社区五周年,已结束,1,大模型应用,"¥100,000",337,2023-09-28 10:57:40,2023-12-22 23:59:59,4141,4,https://aistudio.baidu.com/aistudio/competition/detail/1091,赛事正文/1091.md
+1123,“飞桨杯”重庆市第二届人工智能创新大赛-C赛道：无人驾驶赛道,已结束,1,三大赛项,学会盖章+奖金+奖品,167,2023-12-21 00:00:00,2024-03-16 23:59:59,4800,5,https://aistudio.baidu.com/aistudio/competition/detail/1123,赛事正文/1123.md
+1105,飞桨星河社区 X 智海Mo平台 AI 大模型创意应用大赛,已结束,1,大模型，应用开发,6万元,854,2023-10-30 18:14:42,2023-12-25 23:59:59,4025,5,https://aistudio.baidu.com/aistudio/competition/detail/1105,赛事正文/1105.md
+1099,文心一言Prompt模版应用赛,已结束,1,Prompt,文心一言专业版体验卡,135,2023-10-24 23:59:59,2023-10-31 23:59:59,555,4,https://aistudio.baidu.com/aistudio/competition/detail/1099,赛事正文/1099.md
+1040,PaddlePaddle&文心大模型——AGI Foundathon 大模型创业松活动,已结束,1,大模型应用,创业孵化启动金,787,2023-09-11 19:30:00,2023-11-11 23:59:59,17073,6,https://aistudio.baidu.com/aistudio/competition/detail/1040,赛事正文/1040.md
+1093,2023 CCF BDCI 文心一言插件设计与开发,已结束,1,大语言模型、插件开发,10万,630,2023-10-07 00:00:00,2023-12-17 23:59:59,7081,6,https://aistudio.baidu.com/aistudio/competition/detail/1093,赛事正文/1093.md
+1073,PaddlePaddle Hackathon 飞桨黑客马拉松第五期,已结束,1,框架开发、大模型应用,"￥500,000",487,2023-09-13 17:00:00,2023-12-22 23:59:00,9846,4,https://aistudio.baidu.com/aistudio/competition/detail/1073,赛事正文/1073.md
+998,2023大模型应用创新挑战赛,已结束,1,大模型,¥10万,2624,2023-06-20 00:00:00,2023-08-07 23:59:59,10702,5,https://aistudio.baidu.com/aistudio/competition/detail/998,赛事正文/998.md
+1044,第2届·百度搜索创新大赛——搜索答案组织,已结束,1,问答搜索,8万2千元,730,2023-08-02 00:00:00,2023-12-02 23:59:59,3189,6,https://aistudio.baidu.com/aistudio/competition/detail/1044,赛事正文/1044.md
+1046,第2届·百度搜索创新大赛——基于向量交集的TopK搜索,已结束,1,大数据搜索,8万2千元,509,2023-08-02 00:00:00,2023-12-02 23:59:59,2292,6,https://aistudio.baidu.com/aistudio/competition/detail/1046,赛事正文/1046.md
+1067,第2届·百度搜索创新大赛——AI应用设计,已结束,1,应用开发,8万2千5百元,344,2023-09-06 14:49:25,2023-12-02 23:59:59,2716,6,https://aistudio.baidu.com/aistudio/competition/detail/1067,赛事正文/1067.md
+1030,2023IKCEST第五届“一带一路”国际大数据竞赛,已结束,1,NLP与跨模态,¥20万,4146,2023-07-10 10:00:00,2023-10-20 23:59:59,25272,5,https://aistudio.baidu.com/aistudio/competition/detail/1030,赛事正文/1030.md
+1032,2023CSIG-飞桨、工银瑞信金融科技挑战赛,已结束,1,AI量化投资与可视化,5万元奖金,566,2023-07-14 10:00:00,2023-09-24 23:59:59,8642,5,https://aistudio.baidu.com/aistudio/competition/detail/1032,赛事正文/1032.md
+1050,第2届·百度搜索创新大赛——可控图片生成算法挑战,已结束,1,图像生成,8万5千元,423,2023-08-02 00:00:00,2023-12-02 11:59:59,2588,6,https://aistudio.baidu.com/aistudio/competition/detail/1050,赛事正文/1050.md
+956,第二届广州·琶洲算法大赛,已结束,1,时序预测、视觉、推荐,300万+,1845,2023-04-25 00:00:00,2023-09-30 23:59:59,13230,2,https://aistudio.baidu.com/aistudio/competition/detail/956,赛事正文/956.md
+1012,The First Global AI Drug Development Competition,已结束,1,生物计算,"￥200,000",1105,2023-05-30 00:00:00,2023-08-31 23:59:59,16202,6,https://aistudio.baidu.com/aistudio/competition/detail/1012,赛事正文/1012.md
+1022,百度网盘AI大赛-美颜祛斑祛痘,已结束,1,图像处理,¥20000+特别礼包,1064,2023-06-26 18:00:00,2023-09-20 23:59:59,9471,4,https://aistudio.baidu.com/aistudio/competition/detail/1022,赛事正文/1022.md
+1064,百度网盘AI大赛——祛法令纹,已结束,1,图像处理,¥20000+特别礼包,1173,2023-09-14 18:00:00,2023-11-30 23:59:59,10618,4,https://aistudio.baidu.com/aistudio/competition/detail/1064,赛事正文/1064.md
+1058,2023CSIG-飞桨、工银瑞信金融科技挑战赛-复赛,已结束,1,AI量化投资与可视化,5万元奖金,67,2023-08-12 00:00:00,2023-09-04 23:59:59,7708,5,https://aistudio.baidu.com/aistudio/competition/detail/1058,赛事正文/1058.md
+976,视频语义理解评测,已结束,4,多模态模型,¥65000,514,2023-05-17 00:00:00,2023-08-30 23:59:59,35342,7,https://aistudio.baidu.com/aistudio/competition/detail/976,赛事正文/976.md
+974,大语言模型评估,已结束,4,大语言模型评估,¥65000,481,2023-05-17 00:00:08,2023-09-11 23:59:59,45808,7,https://aistudio.baidu.com/aistudio/competition/detail/974,赛事正文/974.md
+911,中国软件开源创新大赛：飞桨框架任务挑战赛,已结束,1,框架开发,"¥160,000",570,2023-04-23 12:00:00,2023-10-31 23:59:59,3903,4,https://aistudio.baidu.com/aistudio/competition/detail/911,赛事正文/911.md
+776,PaddlePaddle Hackathon 飞桨黑客马拉松第四期,已结束,1,框架开发、模型开发,"￥1000,000",1708,2023-02-20 18:00:00,2023-05-22 18:00:00,8808,6,https://aistudio.baidu.com/aistudio/competition/detail/776,赛事正文/776.md
+860,飞桨黑客马拉松第四期：用LoRA、DreamBooth黑科技画你所想——AIGC趣味模型创意赛,已结束,1,Python、NLP,"¥3,000+特别礼品",578,2023-02-28 13:47:57,2023-05-20 13:47:57,5564,5,https://aistudio.baidu.com/aistudio/competition/detail/860,赛事正文/860.md
+952,基于复杂场景的输电通道隐患目标检测算法,已结束,1,视觉检测,20万+，另设百万大奖,1064,2023-04-25 00:00:00,2023-09-30 23:59:59,28748,6,https://aistudio.baidu.com/aistudio/competition/detail/952,赛事正文/952.md
+850,百度网盘AI大赛——版式分析场景,已结束,1,图像处理,¥10000+特别礼包,288,2023-03-31 18:00:00,2023-06-16 12:00:00,9298,5,https://aistudio.baidu.com/aistudio/competition/detail/850,赛事正文/850.md
+887,“中国软件杯”大学生软件设计大赛——龙源风电赛道,已结束,1,时序预测,教育部榜单赛事,2071,2023-03-24 23:59:59,2023-08-01 23:59:59,3024,5,https://aistudio.baidu.com/aistudio/competition/detail/887,赛事正文/887.md
+889,“中国软件杯”大学生软件设计大赛——3D智慧医疗,已结束,1,图像分割,教育部榜单赛事,1456,2023-03-22 23:59:59,2023-08-01 23:59:59,4782,6,https://aistudio.baidu.com/aistudio/competition/detail/889,赛事正文/889.md
+882,第十八届全国大学生智能汽车竞赛：智慧交通组创意赛线上资格赛,已结束,1,敬请期待,教育部榜单赛事,1028,2023-03-21 19:00:00,2024-04-01 23:59:59,7692,6,https://aistudio.baidu.com/aistudio/competition/detail/882,赛事正文/882.md
+972,“中国软件杯”大学生软件设计大赛——大模型软件开发赛,已结束,1,大模型技术,教育部榜单赛事,953,2023-04-28 13:48:07,2023-08-01 23:59:59,875,5,https://aistudio.baidu.com/aistudio/competition/detail/972,赛事正文/972.md
+1388,星河产业应用创新奖 营销服务行业赛道,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,31,2025-09-15 11:04:53,2025-12-31 11:04:53,3895,4,https://aistudio.baidu.com/aistudio/competition/detail/1388,赛事正文/1388.md
+1363,科普智能体作品征集,已结束,5,文心智能体,9月科普月展示等权益,24,2025-07-07 16:10:07,2025-07-31 23:59:59,1864,4,https://aistudio.baidu.com/aistudio/competition/detail/1363,赛事正文/1363.md
+1427,星河产业应用创新奖-医疗健康赛道,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,14,2025-11-04 00:00:00,2025-12-31 00:00:00,2902,4,https://aistudio.baidu.com/aistudio/competition/detail/1427,赛事正文/1427.md
+1375,文心开源创新大赛-多模态赛道 ERNIE Hackathon -- Multimodal Track,已结束,1,大模型开发,"¥400,000 Cash&Coupon",541,2025-08-19 16:00:00,2025-11-24 15:00:00,10278,4,https://aistudio.baidu.com/aistudio/competition/detail/1375,赛事正文/1375.md
+1343,LIC·2025语言与智能技术竞赛——TVB赛道三,已结束,1,大模型,"135,000",87,2025-06-23 18:00:00,2025-08-04 23:59:59,6152,5,https://aistudio.baidu.com/aistudio/competition/detail/1343,赛事正文/1343.md
+1377,文心开源创新大赛-硬件赛道 ERNIE Hackathon - Hardware Track,已结束,1,硬件创新/边缘智能,"¥400,000 Cash&Coupon",187,2025-08-19 16:00:00,2025-11-24 15:00:00,15188,4,https://aistudio.baidu.com/aistudio/competition/detail/1377,赛事正文/1377.md
+1329,2025中国软件杯大学生软件设计大赛——飞桨小汪赛道,已结束,1,CV与大语言模型,教育部榜单赛事,434,2025-05-09 00:00:00,2025-07-28 23:00:00,8957,5,https://aistudio.baidu.com/aistudio/competition/detail/1329,赛事正文/1329.md
+1337,2025IKCEST第七届“一带一路”国际大数据竞赛暨 第十一届百度&西安交大大数据竞赛-torch,已结束,1,CV与大模型,20w奖金,4761,2025-06-12 00:00:00,2025-12-31 23:59:59,44682,5,https://aistudio.baidu.com/aistudio/competition/detail/1337,赛事正文/1337.md
+1360,2025IKCEST第七届“一带一路”国际大数据竞赛暨第十一届百度&西安交大大数据竞赛-Paddle,已结束,1,CV与大模型,20万奖金,501,2025-07-04 14:53:08,2025-12-31 23:59:59,45284,5,https://aistudio.baidu.com/aistudio/competition/detail/1360,赛事正文/1360.md
+1381,总奖金230万！2025人工智能创新创业大赛·通用AI场景应用需求赛,已结束,1,人工智能、创新创业,总奖金230万,20,2025-09-01 00:00:00,2025-10-31 23:59:59,1300,2,https://aistudio.baidu.com/aistudio/competition/detail/1381,赛事正文/1381.md
+1385,GitCode & 文心大模型 & 智源研究院AI 应用开发大赛,已结束,1,开源赛事、应用开发,"￥80,000总奖池 社区精美周边礼品",50,2025-09-04 10:35:44,2025-11-21 23:59:59,2254,4,https://aistudio.baidu.com/aistudio/competition/detail/1385,赛事正文/1385.md
+1315,MICCAI2025 Challenge: GAVE,已结束,1,CV,4000 USD,243,2025-04-18 00:00:00,2025-10-09 23:59:59,55594,6,https://aistudio.baidu.com/aistudio/competition/detail/1315,赛事正文/1315.md
+1274,AI应用场景挑战赛——DeepSeek专场,已结束,3,大模型,京东卡+开发资源,566,2025-02-14 10:00:00,2025-03-20 23:59:59,2735,4,https://aistudio.baidu.com/aistudio/competition/detail/1274,赛事正文/1274.md
+1297,第二十届全国大学生智能汽车竞赛：百度智慧交通组创意赛,已结束,1,OCR+Det+文心,教育部榜单赛事,362,2025-03-05 00:00:00,2025-07-25 23:59:59,5323,5,https://aistudio.baidu.com/aistudio/competition/detail/1297,赛事正文/1297.md
+1335,兴智杯-城市治理一网统管创新应用方案赛,已结束,1,行业赋能赛,8万元,3,2025-05-13 14:12:27,2025-11-30 23:59:59,4441,3,https://aistudio.baidu.com/aistudio/competition/detail/1335,赛事正文/1335.md
+1291,第二十届全国大学生智能汽车竞赛：百度完全模型组竞速赛,已结束,1,目标检测,教育部榜单赛事,1271,2025-03-03 00:00:00,2025-06-15 23:59:59,10383,6,https://aistudio.baidu.com/aistudio/competition/detail/1291,赛事正文/1291.md
+1333,兴智杯-国产AI开发套件应用创新挑战赛,已结束,1,软硬件生态,8万元,7,2025-05-13 10:54:38,2025-11-30 23:59:59,3205,3,https://aistudio.baidu.com/aistudio/competition/detail/1333,赛事正文/1333.md
+1331,兴智杯-国产全栈AI软硬件系统及解决方案适配挑战赛,已结束,1,软硬件生态,8万元,7,2025-05-12 14:04:56,2025-11-30 23:59:59,2974,3,https://aistudio.baidu.com/aistudio/competition/detail/1331,赛事正文/1331.md
+1271,香港教育大学AIREA 国际人工智能教育大赛飞桨赛道——在线视频课程智能推荐,已结束,1,飞桨,香港国际赛事+机票酒店赞助+奖金资源,103,2025-02-21 17:00:00,2025-07-18 23:59:59,31597,6,https://aistudio.baidu.com/aistudio/competition/detail/1271,赛事正文/1271.md
+1305,百度商业AI技术创新大赛赛道一：生成式广告推荐算法优化,已结束,1,推荐算法,三赛道共计: ￥42万,1311,2025-04-15 12:00:00,2025-08-31 12:00:00,8750,5,https://aistudio.baidu.com/aistudio/competition/detail/1305,赛事正文/1305.md
+1307,百度商业AI技术创新大赛赛道二：视频广告生成推理性能优化,已结束,1,多模态生成；推理加速,三赛道共计: ￥42万,734,2025-04-15 12:00:00,2025-08-31 12:00:00,4608,6,https://aistudio.baidu.com/aistudio/competition/detail/1307,赛事正文/1307.md
+1309,百度商业AI技术创新大赛赛道三：搜索场景AIGC视频产品优化,已结束,1,产品优化,三赛道共计: ￥42万,491,2025-04-17 12:00:00,2025-08-31 12:00:00,5414,5,https://aistudio.baidu.com/aistudio/competition/detail/1309,赛事正文/1309.md
+1319,MathorCup数学应用挑战赛-赛道A：汽车风阻预测,已结束,1,数学建模，算法,以大赛官网为准,700,2025-04-18 11:30:00,2025-04-22 09:00:00,6333,6,https://aistudio.baidu.com/aistudio/competition/detail/1319,赛事正文/1319.md
+1349,第十九届中国成都国际软件设计与应用大赛行业软件竞技赛——卫星互联网芯片设计与应用赛,已结束,1,飞桨、文心、芯片设计,¥ 64000奖金+人才培养权益,71,2025-07-16 13:00:00,2025-12-31 23:59:59,10003,4,https://aistudio.baidu.com/aistudio/competition/detail/1349,赛事正文/1349.md
+1287,龙源电力第二届新能源智能算法竞赛,已结束,1,故障预警、功率预测等,600万+,625,2025-03-05 00:00:00,2025-11-20 23:59:59,38130,4,https://aistudio.baidu.com/aistudio/competition/detail/1287,赛事正文/1287.md
+771,“中国软件杯”大学生软件设计大赛——飞桨小汪赛道,已结束,1,计算机视觉,教育部榜单赛事,2997,2023-03-03 08:00:00,2023-08-01 23:59:59,6195,5,https://aistudio.baidu.com/aistudio/competition/detail/771,赛事正文/771.md
+1341,飞桨开源夏季个人挑战赛开启：710道任务等你挑战，丰厚奖金等你拿！,已结束,1,开源贡献,万元奖金+开源贡献证书+限量款百度周边,5,2025-06-19 15:25:31,2025-06-30 23:59:59,1741,2,https://aistudio.baidu.com/aistudio/competition/detail/1341,赛事正文/1341.md
+760,第十八届全国大学生智能汽车竞赛：百度完全模型组竞速赛线上资格赛,已结束,1,目标检测,教育部榜单赛事,1611,2023-01-07 12:00:00,2023-06-25 00:00:00,7208,6,https://aistudio.baidu.com/aistudio/competition/detail/760,赛事正文/760.md
+648,IEEE  UV2022 Mathematical Modeling for Smart City,已结束,1,数学建模,学术礼包,343,2022-11-30 05:00:00,2022-12-23 11:59:59,8456,5,https://aistudio.baidu.com/aistudio/competition/detail/648,赛事正文/648.md
+650,IEEE UV2022 Innovative Proposal Competition,已结束,1,创新设计,学术礼包,142,2022-12-08 20:30:00,2023-01-31 17:00:00,9176,4,https://aistudio.baidu.com/aistudio/competition/detail/650,赛事正文/650.md
+522,清华AIR-百度Apollo车路协同自动驾驶算法挑战赛,已结束,1,计算机视觉目标检测,"¥80,000",795,2022-11-18 00:00:00,2023-03-23 23:59:59,9970,6,https://aistudio.baidu.com/aistudio/competition/detail/522,赛事正文/522.md
+664,第五届“中国法研杯”司法人工智能挑战赛,已结束,1,司法人工智能,"最高¥400,000",510,2022-10-21 03:25:21,2022-12-10 11:59:59,10606,4,https://aistudio.baidu.com/aistudio/competition/detail/664,赛事正文/664.md
+702,百度网盘AI大赛——表格检测,已结束,1,图像处理,¥10000+特别礼包,1910,2022-11-29 12:00:00,2023-03-17 12:00:00,9991,6,https://aistudio.baidu.com/aistudio/competition/detail/702,赛事正文/702.md
+704,百度网盘AI大赛——表格检测进阶：表格的结构化,已结束,1,图像处理,¥20000+特别礼包,480,2022-11-29 12:00:00,2023-03-17 12:00:00,9355,6,https://aistudio.baidu.com/aistudio/competition/detail/704,赛事正文/704.md
+706,百度网盘AI大赛——去水印模型冲刺赛,已结束,1,图像处理,¥10000+特别礼包,577,2022-11-29 12:00:00,2023-03-17 12:00:00,11531,6,https://aistudio.baidu.com/aistudio/competition/detail/706,赛事正文/706.md
+722,智慧医疗-第十四届中国大学生服务外包创新创业大赛百度赛道,已结束,1,图像分割与智慧医疗,国赛获奖证书,776,2022-11-27 20:00:00,2023-08-01 23:59:59,5858,6,https://aistudio.baidu.com/aistudio/competition/detail/722,赛事正文/722.md
+493,百度网盘AI大赛——图像处理挑战赛：文档图像超分,已结束,1,暂无,￥20000+特别礼包,1083,2022-09-21 12:00:00,2022-12-22 12:00:00,11550,6,https://aistudio.baidu.com/aistudio/competition/detail/493,赛事正文/493.md
+534,Unbiased Learning for Web Search,已结束,1,Web Search,"$6,500",187,2022-10-18 00:00:00,2023-01-21 23:59:59,11752,4,https://aistudio.baidu.com/aistudio/competition/detail/534,赛事正文/534.md
+536,Pre-training for Web Search,已结束,1,Web Search,"$6,500",215,2022-10-18 00:00:00,2023-01-21 23:59:59,18353,4,https://aistudio.baidu.com/aistudio/competition/detail/536,赛事正文/536.md
+660,百度搜索首届技术创新挑战赛：赛道一,已结束,1,机器理解,"302,000元与盖章证书",1171,2022-10-26 11:00:00,2022-12-25 23:59:59,5705,5,https://aistudio.baidu.com/aistudio/competition/detail/660,赛事正文/660.md
+674,百度搜索首届技术创新挑战赛：赛道二,已结束,1,推理优化,"302,000元与盖章证书",470,2022-10-26 11:00:00,2022-12-25 23:59:59,6485,5,https://aistudio.baidu.com/aistudio/competition/detail/674,赛事正文/674.md
+614,国家电网有限公司2022年人工智能竞赛公开赛-基建赛题,已结束,1,AI、电网建设生产,总奖金36万元及其他间接激励,1471,2022-10-01 02:00:00,2022-12-15 12:00:00,8258,6,https://aistudio.baidu.com/aistudio/competition/detail/614,赛事正文/614.md
+618,国家电网有限公司2022年人工智能竞赛公开赛-调度赛题,已结束,1,AI、电网建设生产,总奖金36万元及其他间接激励,1757,2022-10-01 02:00:00,2022-12-16 11:59:59,9465,6,https://aistudio.baidu.com/aistudio/competition/detail/618,赛事正文/618.md
+1321,华南师范大学第六届人工智能算法挑战赛,已结束,1,自然语言处理,电子版获奖证书,307,2025-05-05 21:00:00,2025-06-09 23:59:59,3648,5,https://aistudio.baidu.com/aistudio/competition/detail/1321,赛事正文/1321.md
+548,国家电网有限公司2022年人工智能竞赛公开赛-安监赛题,已结束,1,AI、电网建设生产,总奖金36万元及其他间接激励,2517,2022-10-01 02:00:00,2022-12-15 12:00:00,8320,6,https://aistudio.baidu.com/aistudio/competition/detail/548,赛事正文/548.md
+616,国家电网有限公司2022年人工智能竞赛公开赛-设备赛题,已结束,1,AI、电网建设生产,总奖金36万元及其他间接激励,1656,2022-10-01 02:00:00,2022-12-15 12:00:00,8732,6,https://aistudio.baidu.com/aistudio/competition/detail/616,赛事正文/616.md
+691,2022粤港澳大湾区新能源智能汽车大数据创新竞赛,已结束,1,新能源汽车、数据创新,总奖金5.8万元及其他间接激励,689,2022-11-07 00:00:00,2023-03-28 23:59:59,13083,6,https://aistudio.baidu.com/aistudio/competition/detail/691,赛事正文/691.md
+1281,温情家书·智慧传承AI创新应用大赛——人物家史故事征集,已结束,1,文心大模型、飞桨,免费家书/回忆录制作权益,78,2025-02-28 18:00:00,2025-09-30 23:59:59,4095,3,https://aistudio.baidu.com/aistudio/competition/detail/1281,赛事正文/1281.md
+1283,温情家书·智慧传承AI创新应用大赛——AI创新应用征集,已结束,1,文心大模型、飞桨,瓜分万元大奖+奖金资源双享,81,2025-02-28 18:00:00,2025-09-30 23:59:59,4066,3,https://aistudio.baidu.com/aistudio/competition/detail/1283,赛事正文/1283.md
+1468,挑战赛B榜-2026中国软件杯大学生软件设计大赛——文心小汪赛道,已结束,1,CV与多模态大模型,榜单国赛,420,2026-03-26 00:00:00,2026-08-31 00:00:00,8172,5,https://aistudio.baidu.com/aistudio/competition/detail/1468,赛事正文/1468.md
+1490,挑战赛A榜-2026中国软件杯大学生软件设计大赛——文心小汪赛道,已结束,1,CV与多模态大模型,国赛,30,2026-07-29 16:35:31,2026-08-01 09:00:00,8172,5,https://aistudio.baidu.com/aistudio/competition/detail/1490,赛事正文/1490.md
+538,“飞桨杯”重庆市首届人工智能创新大赛-A赛道：社交网络大数据谣言核查,已结束,1,三大赛项,学会盖章+高级奖品,598,2022-09-17 08:00:00,2022-12-01 11:59:59,6832,6,https://aistudio.baidu.com/aistudio/competition/detail/538,赛事正文/538.md
+540,“飞桨杯”重庆市首届人工智能创新大赛-B赛道：遥感影像智能分析,已结束,1,三大赛项,学会盖章+高级奖品,630,2022-09-16 20:00:00,2022-11-30 23:59:59,5986,6,https://aistudio.baidu.com/aistudio/competition/detail/540,赛事正文/540.md
+542,“飞桨杯”重庆市首届人工智能创新大赛-C赛道：无人驾驶赛,已结束,1,三大赛项,学会盖章+高级奖品,339,2022-09-17 08:00:00,2022-12-01 11:59:59,4882,6,https://aistudio.baidu.com/aistudio/competition/detail/542,赛事正文/542.md
+455,2022 CCF BDCI 基于文心CV大模型的智慧城市视觉多任务识别,已结束,1,CV，AutoDL,"￥50,000",5186,2022-08-29 00:00:00,2022-12-31 23:59:59,17712,7,https://aistudio.baidu.com/aistudio/competition/detail/455,赛事正文/455.md
+394,2022 CCF BDCI 基于文心NLP大模型的阅读理解可解释评测,已结束,1,阅读理解，可解释性,"￥50,000",2384,2022-08-29 00:00:00,2022-12-31 11:05:24,16390,7,https://aistudio.baidu.com/aistudio/competition/detail/394,赛事正文/394.md
+397,2022 CCF BDCI 模心智创-文心大模型智能创意赛,已结束,1,文心大模型,万元奖品+CCF证书,2766,2022-08-29 00:00:00,2022-12-23 23:59:59,24180,6,https://aistudio.baidu.com/aistudio/competition/detail/397,赛事正文/397.md
+473,“兴智杯”全国人工智能创新应用大赛：国产开发框架工程化应用赛,已结束,1,计算机视觉,"¥100,000",1080,2022-08-08 00:00:00,2022-11-01 11:59:59,7214,7,https://aistudio.baidu.com/aistudio/competition/detail/473,赛事正文/473.md
+472,“兴智杯”全国人工智能创新应用大赛：深度学习模型可解释性赛,已结束,1,自然语言处理,"¥100,000",521,2022-08-08 00:00:00,2022-11-01 11:59:59,6829,7,https://aistudio.baidu.com/aistudio/competition/detail/472,赛事正文/472.md
+439,兴智杯 全国人工智能创新应用大赛：百度飞桨论文复现赛,已结束,1,论文复现,"￥130,000",268,2022-08-04 10:00:00,2022-10-20 11:59:59,11717,7,https://aistudio.baidu.com/aistudio/competition/detail/439,赛事正文/439.md
+471,“兴智杯”全国人工智能创新应用大赛：基于大规模预训练模型的应用创新赛,已结束,1,大模型,"¥100,000",223,2022-08-08 00:00:00,2022-11-01 11:59:59,4941,6,https://aistudio.baidu.com/aistudio/competition/detail/471,赛事正文/471.md
+495,vLoong能源AI挑战赛——异常检测赛,已结束,1,能源 电池 异常检测,"¥10,000+精美礼品",256,2022-09-14 00:00:00,2022-10-29 11:59:59,6872,6,https://aistudio.baidu.com/aistudio/competition/detail/495,赛事正文/495.md
+477,2022 IKCEST第四届“一带一路”国际大数据竞赛：“一带一路”重点语种-法俄泰阿与中文互译,已结束,1,机器翻译,￥200000,3125,2022-08-10 16:00:00,2022-11-15 23:59:59,19105,6,https://aistudio.baidu.com/aistudio/competition/detail/477,赛事正文/477.md
+1317,“星光传承”—— 启航计划 & 黑客松获奖者经验分享激励计划,已结束,1,飞桨,开发资源和精美礼品,11,2025-04-10 18:04:06,2025-05-31 18:04:06,4025,5,https://aistudio.baidu.com/aistudio/competition/detail/1317,赛事正文/1317.md
+409,2022信创“大比武”——新型电力系统人工智能应用大赛,已结束,1,AI，新型电力系统,"¥725,000",1121,2022-07-27 00:00:00,2022-10-01 11:59:59,1769,5,https://aistudio.baidu.com/aistudio/competition/detail/409,赛事正文/409.md
+421,2022信创“大比武” -- 新型电力系统人工智能应用大赛：应用竞赛单元,已结束,1,AI，新型电力系统,"¥375,000",251,2022-07-28 11:59:59,2022-10-01 11:59:59,2932,6,https://aistudio.baidu.com/aistudio/competition/detail/421,赛事正文/421.md
+423,新型电力系统人工智能应用大赛赛题一：基于强化学习技术的源网荷储实时协同调度,已结束,1,AI，新型电力系统,"¥350,000",402,2022-07-28 11:59:59,2022-10-01 11:59:59,3712,6,https://aistudio.baidu.com/aistudio/competition/detail/423,赛事正文/423.md
+425,新型电力系统人工智能应用大赛赛题二：电力生产知识图谱多模式信息抽取,已结束,1,AI，NLP，电力,"¥350,000",280,2022-08-03 00:00:00,2022-10-01 11:59:59,5387,6,https://aistudio.baidu.com/aistudio/competition/detail/425,赛事正文/425.md
+479,百度网盘AI大赛——图像处理挑战赛:文档图片去遮挡,已结束,1,计算机视觉,"¥10,000+特别礼包",2179,2022-08-24 12:00:00,2022-10-22 11:59:59,9474,7,https://aistudio.baidu.com/aistudio/competition/detail/479,赛事正文/479.md
+327,百度网盘AI大赛——图像处理挑战赛：文档图像方向识别,已结束,1,计算机视觉,"¥50,000+特别礼包",666,2022-06-28 07:00:00,2022-09-15 11:59:59,9735,7,https://aistudio.baidu.com/aistudio/competition/detail/327,赛事正文/327.md
+347,百度网盘AI大赛——图像处理挑战赛： 通用场景手写文字擦除,已结束,1,计算机视觉,"¥50,000+特别礼包",697,2022-06-20 12:00:00,2022-09-15 11:59:59,12308,7,https://aistudio.baidu.com/aistudio/competition/detail/347,赛事正文/347.md
+349,百度网盘AI大赛——图像处理挑战赛： 模糊文档图像恢复,已结束,1,计算机视觉,"¥50,000+特别礼包",721,2022-06-20 12:00:00,2022-09-15 11:59:59,11032,7,https://aistudio.baidu.com/aistudio/competition/detail/349,赛事正文/349.md
+356,PaddlePaddle Hackathon 飞桨黑客马拉松第三期,已结束,1,框架开发,"￥500,000",362,2022-07-04 11:00:00,2022-10-01 11:59:59,6931,7,https://aistudio.baidu.com/aistudio/competition/detail/356,赛事正文/356.md
+406,飞桨论文复现挑战赛（第七期）,已结束,1,论文复现,"￥1,000,000",572,2022-07-21 12:00:00,2022-10-01 11:59:59,45448,7,https://aistudio.baidu.com/aistudio/competition/detail/406,赛事正文/406.md
+315,2022脑机接口算法挑战赛：脑纹识别,已结束,1,脑纹识别、脑机接口,"¥100,000",584,2022-06-15 00:00:00,2022-08-26 11:59:59,24339,7,https://aistudio.baidu.com/aistudio/competition/detail/315,赛事正文/315.md
+404,文本智能校对大赛,已结束,1,中文文本纠错,"¥140,000",684,2022-07-12 03:24:20,2022-09-01 03:24:20,7682,7,https://aistudio.baidu.com/aistudio/competition/detail/404,赛事正文/404.md
+313,航旅纵横-领域知识问答测评,已结束,1,自然语言处理-问答,"¥60,000",331,2022-06-02 02:00:00,2022-10-01 11:59:59,4234,6,https://aistudio.baidu.com/aistudio/competition/detail/313,赛事正文/313.md
+381,2022年第18届百度之星程序设计大赛,已结束,1,程序设计,"￥240,000",25265,2022-07-01 00:00:00,2022-11-30 00:00:00,367,2,https://aistudio.baidu.com/aistudio/competition/detail/381,赛事正文/381.md
+428,2022世界人工智能大会黑客马拉松：百度飞桨黑客马拉松,已结束,1,框架开发,"￥100,000",6,2022-07-27 12:00:00,2022-08-26 11:59:59,8668,6,https://aistudio.baidu.com/aistudio/competition/detail/428,赛事正文/428.md
+430,2022世界人工智能大会黑客马拉松：百度飞桨论文复现赛,已结束,1,论文复现,"￥100,000",17,2022-07-27 12:00:00,2022-08-26 11:59:59,11971,6,https://aistudio.baidu.com/aistudio/competition/detail/430,赛事正文/430.md
+255,CCKS2022基于知识图谱的优质文章识别,已结束,1,自然语言处理,"￥20,000",281,2022-05-25 00:00:00,2022-08-01 11:59:59,3172,5,https://aistudio.baidu.com/aistudio/competition/detail/255,赛事正文/255.md
+304,CCL2022视频看点抽取,已结束,1,自然语言处理,"￥20,000",272,2022-06-01 00:00:00,2022-10-01 11:59:59,3522,5,https://aistudio.baidu.com/aistudio/competition/detail/304,赛事正文/304.md
+361,第十一届“中国软件杯”大学生软件设计大赛产业创新赛,已结束,1,产学研创新,教育部榜单赛事,250,2022-06-26 01:30:00,2022-07-16 11:59:59,2835,4,https://aistudio.baidu.com/aistudio/competition/detail/361,赛事正文/361.md
+151,第十一届 “中国软件杯”大学生软件设计大赛遥感解译赛道,已结束,1,WEB和CV,教育部榜单赛事,1514,2022-03-19 04:00:00,2022-09-02 11:59:59,5838,7,https://aistudio.baidu.com/aistudio/competition/detail/151,赛事正文/151.md
+147,2022国际自主智能机器人大赛-线上初赛,已结束,1,机器人智能算法,"$30,000",436,2022-03-10 00:00:00,2022-08-10 23:59:59,10392,7,https://aistudio.baidu.com/aistudio/competition/detail/147,赛事正文/147.md
+238,2022国际自主智能机器人大赛-企业命题赛道一,已结束,1,机器人智能算法,"$1,000",147,2022-04-14 00:00:00,2022-08-31 23:59:59,5291,6,https://aistudio.baidu.com/aistudio/competition/detail/238,赛事正文/238.md
+277,第七届“创客中国”人工智能创新应用产业链赛道赛（百度）,已结束,1,智慧工业、生物医药,"￥225,000+资源赋能",132,2022-05-20 00:00:00,2022-11-01 11:59:59,3490,4,https://aistudio.baidu.com/aistudio/competition/detail/277,赛事正文/277.md
+299,2022中意青年未来时尚设计大赛,已结束,1,AI+纺织业,"￥660,000",147,2022-05-17 06:00:00,2022-08-01 11:59:59,2499,6,https://aistudio.baidu.com/aistudio/competition/detail/299,赛事正文/299.md
+240,第十一届 “中国软件杯”大学生软件设计大赛芯片质检赛道,已结束,1,目标检测与数据可视化,教育部榜单赛事,1055,2022-04-29 08:00:00,2022-08-21 11:59:59,3158,6,https://aistudio.baidu.com/aistudio/competition/detail/240,赛事正文/240.md
+249,中国软件开源创新大赛：开源任务挑战赛(顶会论文复现赛),已结束,1,论文复现,"¥160,000",192,2022-04-18 10:45:06,2022-12-01 11:59:59,15217,7,https://aistudio.baidu.com/aistudio/competition/detail/249,赛事正文/249.md
+279,第十一届 “中国软件杯”大学生软件设计大赛元宇宙赛道,已结束,1,人工智能与Unity,教育部榜单赛事,441,2022-05-09 08:00:00,2022-07-16 11:59:59,4151,5,https://aistudio.baidu.com/aistudio/competition/detail/279,赛事正文/279.md
+152,Baidu KDD CUP 2022,已结束,1,KDD,$35000,2490,2022-03-16 20:00:00,2022-07-19 20:00:00,28885,4,https://aistudio.baidu.com/aistudio/competition/detail/152,赛事正文/152.md
+205,飞桨论文复现挑战赛（第六期）,已结束,1,论文复现,"总计1,000,000",1537,2022-04-07 12:00:00,2022-06-07 11:59:59,65909,7,https://aistudio.baidu.com/aistudio/competition/detail/205,赛事正文/205.md
+133,第十届未来设计师·全国高校数字艺术设计大赛,已结束,1,数字艺术设计,"¥320,000",160,2022-03-15 10:49:24,2022-06-21 11:59:59,2267,3,https://aistudio.baidu.com/aistudio/competition/detail/133,赛事正文/133.md
+149,2022 CVPR track1：Supernet Track,已结束,1,超网络一致性,"$5,000",256,2022-03-22 00:00:00,2022-05-25 11:59:59,22440,7,https://aistudio.baidu.com/aistudio/competition/detail/149,赛事正文/149.md
+150,2022 CVPR track2：Performance Estimation,已结束,1,多任务模型性能预测,"$5,000",190,2022-03-22 00:00:00,2022-05-24 23:59:59,17658,7,https://aistudio.baidu.com/aistudio/competition/detail/150,赛事正文/150.md
+181,CVPR 2022 - SoccerNet-v3 Tracking challenge,已结束,1,视频理解MOT,"$1,000",156,2022-03-31 10:01:41,2022-06-01 02:59:59,5012,6,https://aistudio.baidu.com/aistudio/competition/detail/181,赛事正文/181.md
+139,香港置地2022年置慧杯：商业综合体能耗预测,已结束,1,能耗数据预测,"￥90,000+其他奖励",456,2022-04-01 00:00:00,2022-05-26 06:00:00,10754,7,https://aistudio.baidu.com/aistudio/competition/detail/139,赛事正文/139.md
+207,百度网盘AI大赛-图像处理挑战赛：文档检测优化赛,已结束,1,计算机视觉,"￥4,0000+特别礼包",503,2022-04-13 00:00:00,2023-06-01 11:59:59,11686,7,https://aistudio.baidu.com/aistudio/competition/detail/207,赛事正文/207.md
+209,百度网盘AI大赛-图像处理挑战赛：水印智能消除赛,已结束,1,计算机视觉,"￥4,0000+特别礼包",1749,2022-04-13 00:00:00,2022-06-01 11:59:59,11921,6,https://aistudio.baidu.com/aistudio/competition/detail/209,赛事正文/209.md
+218,AIWIN 世界人工智能创新大赛：中文保险小样本多任务竞赛,已结束,1,自然语言处理,"￥120,000",182,2022-04-18 00:00:00,2022-05-28 11:59:59,20803,5,https://aistudio.baidu.com/aistudio/competition/detail/218,赛事正文/218.md
+222,AIWIN 世界人工智能创新大赛：发债主体违约风险预测竞赛,已结束,1,数据挖掘,"￥120,000",164,2022-04-09 07:47:13,2022-05-28 11:59:59,138766,7,https://aistudio.baidu.com/aistudio/competition/detail/222,赛事正文/222.md
+228,启航计划2022年5G消息开发者马拉松,已结束,1,5G消息,"￥60,000",44,2022-04-25 01:04:00,2022-06-11 11:59:59,6001,5,https://aistudio.baidu.com/aistudio/competition/detail/228,赛事正文/228.md
+216,PaddlePaddle Hackathon 飞桨黑客马拉松第二期,已结束,1,开源开发,45万现金奖励,10,2022-04-08 02:36:35,2022-05-20 00:00:00,1282,7,https://aistudio.baidu.com/aistudio/competition/detail/216,赛事正文/216.md
+156,第十五届中国计算机设计大赛—智慧导盲组,已结束,1,计算机视觉,教育部榜单赛事,648,2022-03-30 20:00:00,2022-08-01 00:00:00,4760,5,https://aistudio.baidu.com/aistudio/competition/detail/156,赛事正文/156.md
+163,第十五届中国计算机设计大赛—智慧工厂/智慧校园组,已结束,1,人工智能嵌入式开发,教育部榜单赛事,274,2022-03-31 08:00:00,2022-08-02 06:00:00,2447,4,https://aistudio.baidu.com/aistudio/competition/detail/163,赛事正文/163.md
+726,千言：第二届面向事实一致性的生成评测比赛,已结束,4,文本生成,"35,000",691,2022-12-30 10:00:16,2023-07-06 23:59:59,7417,6,https://aistudio.baidu.com/aistudio/competition/detail/726,赛事正文/726.md
+432,千言数据集：知识对话评测,已结束,4,对话,千言定制大礼包,734,2022-07-25 16:10:43,2025-07-29 16:10:43,18866,6,https://aistudio.baidu.com/aistudio/competition/detail/432,赛事正文/432.md
+436,千言数据集：通用信息抽取任务评测,已结束,4,信息抽取,千言定制大礼包,841,2022-08-24 16:12:05,2025-08-14 16:12:05,13286,5,https://aistudio.baidu.com/aistudio/competition/detail/436,赛事正文/436.md
+443,千言数据集：中文情感分析可解释性评测,已结束,4,可信AI,千言定制大礼包,585,2022-07-27 11:57:44,2025-07-28 11:57:44,4215,5,https://aistudio.baidu.com/aistudio/competition/detail/443,赛事正文/443.md
+445,千言数据集：文本相似度可解释性评测（中文）,已结束,4,可信AI,千言定制大礼包,280,2022-12-01 11:58:14,2025-07-27 11:58:14,4065,4,https://aistudio.baidu.com/aistudio/competition/detail/445,赛事正文/445.md
+447,千言数据集：阅读理解可解释性评测（中文）,已结束,4,可信AI,千言定制大礼包,244,2022-12-01 11:58:36,2025-07-28 11:58:36,3947,5,https://aistudio.baidu.com/aistudio/competition/detail/447,赛事正文/447.md
+148,2022 NAACL同传Workshop：千言 - 机器同传,已结束,1,机器翻译,"$6,900",279,2022-03-07 10:07:26,2022-06-17 11:59:59,21132,7,https://aistudio.baidu.com/aistudio/competition/detail/148,赛事正文/148.md
+449,千言数据集：情感分析可解释性评测（英文）,已结束,4,可信AI,千言定制大礼包,219,2022-07-27 11:58:59,2025-07-28 11:58:59,11625,5,https://aistudio.baidu.com/aistudio/competition/detail/449,赛事正文/449.md
+451,千言数据集：文本相似度可解释性评测（英文）,已结束,4,可信AI,千言定制大礼包,203,2022-07-27 11:59:21,2025-07-28 11:59:21,12102,5,https://aistudio.baidu.com/aistudio/competition/detail/451,赛事正文/451.md
+453,千言数据集：阅读理解可解释性评测（英文）,已结束,4,可信AI,千言定制大礼包,202,2022-07-27 11:59:39,2025-07-28 11:59:39,11721,4,https://aistudio.baidu.com/aistudio/competition/detail/453,赛事正文/453.md
+137,2022数字中国创新大赛：卫星应用赛题——海上船舶智能检测,已结束,1,目标检测,"￥160,000",559,2022-02-10 11:36:30,2022-03-24 11:59:59,4760,5,https://aistudio.baidu.com/aistudio/competition/detail/137,赛事正文/137.md
+131,第十七届全国大学生智能汽车竞赛：百度完全模型组竞速赛线上资格赛,已结束,1,图像分割,教育部榜单赛事,979,2022-01-16 06:00:00,2022-06-13 11:59:59,8600,7,https://aistudio.baidu.com/aistudio/competition/detail/131,赛事正文/131.md
+1484,第二十一届全国大学生智能汽车竞赛：百度智慧交通组创意赛,已结束,1,OCR+Det+文心,国赛,332,2026-05-18 00:00:00,2026-07-31 00:00:00,6963,5,https://aistudio.baidu.com/aistudio/competition/detail/1484,赛事正文/1484.md
+1488,灵智江城，码上吃虾｜汉阳“知音数创”AI智能体创新大赛,已结束,1,人工智能、创新创业,总26万元,32,2026-05-20 00:00:00,2026-07-15 00:00:00,1842,4,https://aistudio.baidu.com/aistudio/competition/detail/1488,赛事正文/1488.md
+127,基于飞桨实现乒乓球时序动作定位大赛,已结束,1,时序动作定位,"¥20,000+特别礼包",491,2021-12-30 02:50:00,2022-03-12 11:59:59,10876,7,https://aistudio.baidu.com/aistudio/competition/detail/127,赛事正文/127.md
+134,百度网盘AI大赛：文档图像阴影消除,已结束,1,图像处理,网盘神秘大礼包,136,2022-01-18 07:37:23,2022-02-24 12:00:00,11038,7,https://aistudio.baidu.com/aistudio/competition/detail/134,赛事正文/134.md
+1478,PaddleOCR 全球衍生模型挑战赛,已结束,1,衍生模型,¥70000,71,2026-04-16 16:49:25,2026-06-05 23:59:59,3172,4,https://aistudio.baidu.com/aistudio/competition/detail/1478,赛事正文/1478.md
+128,百度网盘AI大赛：文档图像摩尔纹消除(赛题一),已结束,1,图像处理,"￥40,000",875,2021-12-06 00:20:32,2022-01-29 11:59:59,12477,7,https://aistudio.baidu.com/aistudio/competition/detail/128,赛事正文/128.md
+129,百度网盘AI大赛：手写文字擦除(赛题二),已结束,1,图像处理,"￥40,000",700,2021-12-06 00:32:09,2022-01-29 11:59:59,12237,7,https://aistudio.baidu.com/aistudio/competition/detail/129,赛事正文/129.md
+728,千言数据集：低资源翻译-法俄泰与中文互译（“一带一路”重点语种）,已结束,4,机器翻译,千言超级大礼包,4590,2022-11-29 15:15:07,2026-11-19 18:15:07,4440,6,https://aistudio.baidu.com/aistudio/competition/detail/728,赛事正文/728.md
+126,飞桨论文复现挑战赛（第五期）,已结束,1,论文复现,"总计1,000,000",1114,2021-11-22 10:00:00,2022-02-16 11:59:59,56151,7,https://aistudio.baidu.com/aistudio/competition/detail/126,赛事正文/126.md
+115,2021 CCF BDCI 基于飞桨实现花样滑冰选手骨骼点动作识别,已结束,1,人体骨骼点动作识别,"¥100,000",2697,2021-09-17 03:00:00,2022-01-01 11:59:59,10781,7,https://aistudio.baidu.com/aistudio/competition/detail/115,赛事正文/115.md
+116,2021 CCF BDCI 千言-问题匹配鲁棒性评测,已结束,1,问题匹配鲁棒性,"¥50,000",1062,2021-09-17 03:00:00,2022-01-01 11:59:59,7958,7,https://aistudio.baidu.com/aistudio/competition/detail/116,赛事正文/116.md
+106,飞桨论文复现挑战赛（第四期）,已结束,1,论文复现,"总计￥1,500,000",1495,2021-08-03 08:00:00,2021-10-01 11:59:59,54317,7,https://aistudio.baidu.com/aistudio/competition/detail/106,赛事正文/106.md
+124,AI创意派：百度认知AI创意赛-创意组,已结束,1,自然语言处理,"￥22,220+AI派大礼包",571,2021-11-09 11:47:58,2022-01-06 11:59:59,11692,7,https://aistudio.baidu.com/aistudio/competition/detail/124,赛事正文/124.md
+125,AI创意派：百度认知AI创意赛-创意开发组,已结束,1,自然语言处理,"¥105,000+AI派大礼包",248,2021-11-09 11:55:19,2022-01-06 11:59:59,12060,7,https://aistudio.baidu.com/aistudio/competition/detail/125,赛事正文/125.md
+108,国家电网调控AI创新大赛：电网厂站接线图识别,已结束,1,图像识别,"¥200,000",1082,2021-08-10 00:00:00,2021-10-27 11:59:59,7545,6,https://aistudio.baidu.com/aistudio/competition/detail/108,赛事正文/108.md
+123,2021“智荟杯”浦发百度高校极客挑战赛,已结束,1,智慧金融、强化学习,"¥440,000",92,2021-11-01 00:00:00,2022-02-01 11:59:59,5365,6,https://aistudio.baidu.com/aistudio/competition/detail/123,赛事正文/123.md
+666,千言数据集-航旅纵横：段落级答案抽取,已结束,4,自然语言处理-问答,千言定制大礼包,6031,2022-10-20 16:14:40,2026-10-22 16:14:40,2737,5,https://aistudio.baidu.com/aistudio/competition/detail/666,赛事正文/666.md
+668,千言数据集-航旅纵横：细粒度文本级答案抽取,已结束,4,自然语言处理-问答,千言定制大礼包,228,2022-10-20 16:15:15,2026-10-22 16:15:15,2986,5,https://aistudio.baidu.com/aistudio/competition/detail/668,赛事正文/668.md
+670,千言数据集-航旅纵横：篇章级答案检索,已结束,4,自然语言处理-问答,千言定制大礼包,111,2022-10-20 16:15:50,2025-10-23 16:15:50,2580,5,https://aistudio.baidu.com/aistudio/competition/detail/670,赛事正文/670.md
+109,国家电网调控AI创新大赛：电网运行信息智能检索,已结束,1,语义解析,"¥200,000",836,2021-08-10 00:00:00,2021-10-27 11:59:59,6028,6,https://aistudio.baidu.com/aistudio/competition/detail/109,赛事正文/109.md
+110,国家电网调控AI创新大赛：新能源发电预测,已结束,1,智能预测,"¥200,000",2501,2021-08-10 00:00:00,2021-10-27 11:59:59,7977,6,https://aistudio.baidu.com/aistudio/competition/detail/110,赛事正文/110.md
+111,国家电网调控AI创新大赛：电网运行组织智能安排,已结束,1,强化学习,"¥200,000",1071,2021-08-10 00:00:00,2021-10-27 11:59:59,9841,6,https://aistudio.baidu.com/aistudio/competition/detail/111,赛事正文/111.md
+550,千言数据集：对话共指消解评测,报名中,4,对话共指消解,千言定制大礼包,198,2022-10-13 14:53:04,2026-12-31 14:53:04,12791,5,https://aistudio.baidu.com/aistudio/competition/detail/550,赛事正文/550.md
+552,千言数据集：对话状态追踪评测,已结束,4,对话状态追踪,千言定制大礼包,105,2022-09-21 14:53:35,2025-09-24 14:53:35,6403,5,https://aistudio.baidu.com/aistudio/competition/detail/552,赛事正文/552.md
+554,千言数据集：任务型对话自然语言理解评测,已结束,4,自然语言理解,千言定制大礼包,119,2022-09-21 14:54:45,2025-09-24 14:54:45,4020,5,https://aistudio.baidu.com/aistudio/competition/detail/554,赛事正文/554.md
+556,千言数据集：生成式对话省略与共指消解联合建模评测,已结束,4,对话省略与共指消解,千言定制大礼包,120,2022-09-21 15:04:32,2025-09-24 15:04:32,4357,5,https://aistudio.baidu.com/aistudio/competition/detail/556,赛事正文/556.md
+558,千言数据集：基于对话历史的回复生成评测,已结束,4,对话回复生成,千言定制大礼包,103,2022-09-21 15:06:10,2025-09-24 15:06:10,5134,5,https://aistudio.baidu.com/aistudio/competition/detail/558,赛事正文/558.md
+672,千言数据集：视频看点抽取,已结束,4,自然语言处理,千言定制大礼包,202,2022-10-21 14:55:02,2026-10-29 14:55:02,3576,5,https://aistudio.baidu.com/aistudio/competition/detail/672,赛事正文/672.md
+708,千言数据集：中学语文阅读理解,已结束,4,阅读理解,千言定制大礼包,256,2022-11-14 13:03:55,2026-11-26 19:03:55,4657,5,https://aistudio.baidu.com/aistudio/competition/detail/708,赛事正文/708.md
+112,中意青年未来时尚设计大赛,已结束,1,AI+艺术设计时尚,"￥630,000+清华暑校资格",189,2021-08-12 00:00:00,2021-10-01 11:59:59,3834,6,https://aistudio.baidu.com/aistudio/competition/detail/112,赛事正文/112.md
+113,人工智能创新应用大赛：飞桨开源框架前沿模型复现专题赛,已结束,1,论文复现,参见比赛详情,167,2021-08-13 12:00:00,2021-10-01 11:59:59,12788,7,https://aistudio.baidu.com/aistudio/competition/detail/113,赛事正文/113.md
+98,AI创造营 ：Metaverse启动机之重构现世,已结束,1,创意赛,"¥30,000 + 超级大礼包",622,2021-07-09 00:00:00,2021-10-01 11:59:59,33487,7,https://aistudio.baidu.com/aistudio/competition/detail/98,赛事正文/98.md
+78,第三届中国AI+创新创业大赛：半监督学习目标定位竞赛,已结束,1,半监督学习,"¥50,000",740,2021-06-18 00:00:00,2021-08-21 11:59:59,4962,7,https://aistudio.baidu.com/aistudio/competition/detail/78,赛事正文/78.md
+94,中国软件开源创新大赛：开源任务挑战赛（顶会论文复现赛）,已结束,1,论文复现,参见比赛详情,315,2021-06-10 00:00:00,2021-10-27 11:59:59,10968,7,https://aistudio.baidu.com/aistudio/competition/detail/94,赛事正文/94.md
+91,2021国际大数据竞赛：基于车载影像的实时环境感知,已结束,1,图像识别,"￥200,000",4113,2021-05-29 03:42:32,2021-09-01 11:59:59,17887,6,https://aistudio.baidu.com/aistudio/competition/detail/91,赛事正文/91.md
+95,第二届湖南省研究生人工智能创新大赛,已结束,1,开放式赛题,超级大礼包,595,2021-06-11 12:00:00,2021-09-20 00:00:00,3116,6,https://aistudio.baidu.com/aistudio/competition/detail/95,赛事正文/95.md
+90,MICCAI2021 Contest : GAMMA,已结束,1,glaucoma,"u20ac4,000",566,2021-05-20 00:00:00,2021-10-01 23:59:59,45062,7,https://aistudio.baidu.com/aistudio/competition/detail/90,赛事正文/90.md
+75,轻量级文字识别技术创新大赛,已结束,1,OCR,"¥100,000",1364,2021-04-20 00:00:00,2021-08-09 11:59:59,6790,7,https://aistudio.baidu.com/aistudio/competition/detail/75,赛事正文/75.md
+77,『先导杯』计算应用大奖赛,已结束,1,目标检测,"￥540,000",0,2021-04-15 00:00:00,2021-07-16 11:59:59,4528,7,https://aistudio.baidu.com/aistudio/competition/detail/77,赛事正文/77.md
+81,AIWIN世界人工智能创新大赛：保险文本视觉认知问答任务,已结束,1,OCR & 智能问答,"120,000",62,2021-04-16 00:00:00,2021-07-09 00:00:00,3529,4,https://aistudio.baidu.com/aistudio/competition/detail/81,赛事正文/81.md
+79,AI ChatBot 创意赛,已结束,1,ChatBot,"¥10,000 + 超级大礼包",276,2021-04-12 10:08:57,2021-05-31 12:00:00,10936,5,https://aistudio.baidu.com/aistudio/competition/detail/79,赛事正文/79.md
+93,全球开放数据应用创新大赛：道路路面病害智能分析算法,已结束,1,图像识别,"￥170,000",0,2021-06-04 00:00:00,2021-08-29 11:59:59,2760,6,https://aistudio.baidu.com/aistudio/competition/detail/93,赛事正文/93.md
+92,全球开放数据应用创新大赛：口腔图像重要部位实例分割精度提升方案,已结束,1,图像识别,"￥170,000",0,2021-06-04 00:00:00,2021-08-29 11:59:59,2414,6,https://aistudio.baidu.com/aistudio/competition/detail/92,赛事正文/92.md
+97,第二届全球青少年图灵计划——高中组,已结束,1,图像分类,图灵青少年,34,2021-06-25 00:00:00,2021-09-02 11:59:59,4431,7,https://aistudio.baidu.com/aistudio/competition/detail/97,赛事正文/97.md
+76,飞桨论文复现挑战赛（第三期）,已结束,1,论文复现,"总计￥700,000",691,2021-04-01 10:00:00,2021-05-31 10:00:00,16604,7,https://aistudio.baidu.com/aistudio/competition/detail/76,赛事正文/76.md
+96,第二届全球青少年图灵计划——初中组,已结束,1,图像分类,图灵青少年,46,2021-06-25 00:00:00,2021-09-02 11:59:59,4432,7,https://aistudio.baidu.com/aistudio/competition/detail/96,赛事正文/96.md
+753,基于文心NLP大模型的阅读理解可解释评测（本赛事已结束，可前往同名比赛进行学习）,已结束,2,阅读理解，可解释性,无,107,2022-12-23 17:01:12,2023-02-28 23:08:19,11754,6,https://aistudio.baidu.com/aistudio/competition/detail/753,赛事正文/753.md
+755,基于文心CV大模型的智慧城市视觉多任务识别（本赛事已结束，可前往同名比赛进行学习）,已结束,2,CV，AutoDL,无,59,2022-12-23 17:12:33,2023-02-28 23:59:59,14749,6,https://aistudio.baidu.com/aistudio/competition/detail/755,赛事正文/755.md
+265,千言数据集：面向事实一致性的文本生成,已结束,4,文本生成,千言大礼包,284,2022-04-21 17:01:21,2026-05-31 17:01:21,7082,6,https://aistudio.baidu.com/aistudio/competition/detail/265,赛事正文/265.md
+130,千言数据集：问题匹配鲁棒性,已结束,4,文本相似度,特殊大礼包,479,2022-01-06 15:43:27,2026-01-31 23:59:59,12542,5,https://aistudio.baidu.com/aistudio/competition/detail/130,赛事正文/130.md
+136,飞桨学习赛：猫十二分类体验赛,已结束,3,图像分类,奖励积分,14921,2022-01-21 14:25:02,2024-12-31 23:59:59,5108,7,https://aistudio.baidu.com/aistudio/competition/detail/136,赛事正文/136.md
+155,飞桨学习赛：吃鸡排名预测挑战赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,数据挖掘、回归问题,无,20074,2022-04-26 14:22:40,2023-02-28 23:59:59,5124,7,https://aistudio.baidu.com/aistudio/competition/detail/155,赛事正文/155.md
+51,飞桨学习赛：MarTech Challenge 用户购买预测（本赛事已结束，可前往同名比赛进行学习）,已结束,2,购买预测,无,7432,2020-09-01 00:00:00,2023-02-28 23:59:59,9289,7,https://aistudio.baidu.com/aistudio/competition/detail/51,赛事正文/51.md
+73,「软件杯」大学生软件设计大赛-本科组：行人追踪,已结束,1,目标追踪,全国大学生竞赛,984,2021-03-07 00:00:00,2021-08-12 11:59:59,4679,7,https://aistudio.baidu.com/aistudio/competition/detail/73,赛事正文/73.md
+74,「软件杯」大学生软件设计大赛-高职组：电路板故障检测,已结束,1,电路板故障检测,全国大学生竞赛,89,2021-03-09 00:00:00,2021-08-12 11:59:59,5592,7,https://aistudio.baidu.com/aistudio/competition/detail/74,赛事正文/74.md
+114,飞桨学习赛：钢铁缺陷检测挑战赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像目标识别,无,2513,2021-08-26 13:49:47,2023-02-28 23:59:59,6332,7,https://aistudio.baidu.com/aistudio/competition/detail/114,赛事正文/114.md
+117,飞桨领航团开学季新人赛-猫十二分类问题,已结束,3,图像分类,特别礼包,907,2021-09-20 00:00:00,2021-12-01 06:59:59,4391,6,https://aistudio.baidu.com/aistudio/competition/detail/117,赛事正文/117.md
+20,飞桨学习赛：中文场景文字识别（本赛事已结束，可前往同名比赛进行学习）,已结束,2,中文OCR,无,3846,2019-12-27 00:00:00,2023-02-28 23:59:59,9152,7,https://aistudio.baidu.com/aistudio/competition/detail/20,赛事正文/20.md
+72,AI创造营 · 第一期,已结束,1,创意赛,"¥10,000+超级大礼包",548,2021-03-02 06:01:44,2021-04-01 11:59:59,12042,7,https://aistudio.baidu.com/aistudio/competition/detail/72,赛事正文/72.md
+52,飞桨学习赛：MarTech Challenge 点击反欺诈预测（本赛事已结束，可前往同名比赛进行学习,已结束,2,反欺诈预测,无,3506,2020-09-01 00:00:00,2023-02-28 23:59:58,8705,7,https://aistudio.baidu.com/aistudio/competition/detail/52,赛事正文/52.md
+59,飞桨学习赛：图神经网络入门节点分类（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图神经网络节点分类,无,1642,2020-11-26 00:00:00,2023-02-28 23:59:58,7970,7,https://aistudio.baidu.com/aistudio/competition/detail/59,赛事正文/59.md
+64,CVPR2021 NAS Track 1: Supernet Track,已结束,1,NAS;AutoDL,"USD $5,000",327,2021-03-01 09:00:00,2021-05-25 11:59:59,19408,7,https://aistudio.baidu.com/aistudio/competition/detail/64,赛事正文/64.md
+71,CVPR2021 NAS Track 2: Performance Prediction Track,已结束,1,NAS;AutoDL,"USD $5,000",294,2021-03-02 03:36:24,2021-05-25 11:59:59,17415,6,https://aistudio.baidu.com/aistudio/competition/detail/71,赛事正文/71.md
+68,第十六届全国大学生智能车竞赛线上资格赛：车道线检测,已结束,1,车道线识别,全国大学生竞赛,3022,2021-01-11 00:00:00,2021-12-01 12:00:00,7500,7,https://aistudio.baidu.com/aistudio/competition/detail/68,赛事正文/68.md
+245,飞桨学习赛：手机行为识别（本赛事已结束，可前往同名比赛进行学习）,已结束,2,数据挖掘,无,357,2022-04-15 13:44:16,2023-02-28 23:59:59,5228,7,https://aistudio.baidu.com/aistudio/competition/detail/245,赛事正文/245.md
+247,飞桨学习赛：英雄联盟大师预测（本赛事已结束，可前往同名比赛进行学习）,已结束,2,数据挖掘,无,390,2022-04-15 15:56:52,2023-02-28 23:59:59,5259,7,https://aistudio.baidu.com/aistudio/competition/detail/247,赛事正文/247.md
+63,飞桨学习赛：遥感影像地块分割（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像分割,无,646,2021-04-01 00:00:00,2023-03-01 00:00:00,10714,7,https://aistudio.baidu.com/aistudio/competition/detail/63,赛事正文/63.md
+80,飞桨学习赛：问答摘要与推理（本赛事已结束，可前往同名比赛进行学习）,已结束,2,自然语言处理,无,345,2021-08-25 00:00:00,2023-03-01 00:00:00,6013,7,https://aistudio.baidu.com/aistudio/competition/detail/80,赛事正文/80.md
+107,飞桨学习赛：中文新闻文本标题分类（本赛事已结束，可前往同名比赛进行学习）,已结束,2,文本分类,无,839,2021-08-25 00:00:00,2023-03-01 00:00:00,7211,7,https://aistudio.baidu.com/aistudio/competition/detail/107,赛事正文/107.md
+141,飞桨学习赛：个贷违约预测（本赛事已结束，可前往同名比赛进行学习）,已结束,2,二分类问题,无,452,2022-02-18 16:03:15,2023-02-28 23:59:59,6906,7,https://aistudio.baidu.com/aistudio/competition/detail/141,赛事正文/141.md
+142,飞桨学习赛：产品评论观点提取（本赛事已结束，可前往同名比赛进行学习）,已结束,2,信息抽取,无,266,2022-02-18 17:12:21,2023-02-28 23:59:59,5080,7,https://aistudio.baidu.com/aistudio/competition/detail/142,赛事正文/142.md
+61,螺旋桨RNA结构预测竞赛：Unpaired Probability Prediction,已结束,1,生物计算,"￥100,000",1012,2020-12-20 00:00:00,2021-06-01 11:59:58,9118,7,https://aistudio.baidu.com/aistudio/competition/detail/61,赛事正文/61.md
+138,飞桨学习赛：花样滑冰选手骨骼点动作识别（本赛事已结束，可前往同名比赛进行学习）,已结束,2,骨骼点识别,无,171,2022-07-29 16:02:22,2023-02-28 23:59:59,7776,7,https://aistudio.baidu.com/aistudio/competition/detail/138,赛事正文/138.md
+281,飞桨学习赛：文档图像阴影消除（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像处理,无,75,2022-05-09 12:38:52,2023-02-28 23:59:59,6168,7,https://aistudio.baidu.com/aistudio/competition/detail/281,赛事正文/281.md
+285,飞桨学习赛：文档图像摩尔纹消除（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像处理,无,55,2022-05-09 14:05:58,2023-02-28 23:59:59,8443,7,https://aistudio.baidu.com/aistudio/competition/detail/285,赛事正文/285.md
+415,飞桨学习赛：水印智能消除赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像处理,无,95,2022-07-21 23:02:27,2023-03-07 23:59:59,8854,7,https://aistudio.baidu.com/aistudio/competition/detail/415,赛事正文/415.md
+419,飞桨学习赛：文档检测优化赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像处理,无,45,2022-07-21 23:41:45,2023-02-28 23:59:59,8442,7,https://aistudio.baidu.com/aistudio/competition/detail/419,赛事正文/419.md
+54,2020 CCF BDCI 遥感影像地块分割,已结束,1,遥感影像分割,"¥100,000 + 特别礼包",2421,2020-10-13 00:00:00,2021-01-01 11:59:58,5346,7,https://aistudio.baidu.com/aistudio/competition/detail/54,赛事正文/54.md
+57,中石油 · 第二届梦想云创新大赛,已结束,1,图像分类,"￥300,000",436,2020-10-21 00:00:00,2020-11-21 11:59:58,4778,8,https://aistudio.baidu.com/aistudio/competition/detail/57,赛事正文/57.md
+146,飞桨学习赛：半监督学习目标定位（本赛事已结束，可前往同名比赛进行学习）,已结束,2,半监督学习,无,88,2022-02-28 18:48:46,2023-02-28 23:59:59,4449,7,https://aistudio.baidu.com/aistudio/competition/detail/146,赛事正文/146.md
+53,2020中国华录杯·数据湖算法大赛 — 飞桨赛道,已结束,1,车道线识别,"￥210,000",331,2020-09-22 00:00:00,2020-12-23 11:59:58,9191,8,https://aistudio.baidu.com/aistudio/competition/detail/53,赛事正文/53.md
+56,2020“智荟杯”浦发百度高校极客挑战赛,已结束,1,智慧金融,"¥ 630,000",15,2020-10-21 00:00:00,2020-12-12 11:59:58,4674,8,https://aistudio.baidu.com/aistudio/competition/detail/56,赛事正文/56.md
+83,千言数据集：实体链指,已结束,4,实体链指,特殊大礼包,668,2021-04-20 15:07:28,2026-01-31 00:00:00,5870,5,https://aistudio.baidu.com/aistudio/competition/detail/83,赛事正文/83.md
+84,千言数据集：低资源语言翻译,已结束,4,机器翻译,特殊大礼包,302,2021-04-20 16:19:20,2026-01-31 00:00:00,2242,5,https://aistudio.baidu.com/aistudio/competition/detail/84,赛事正文/84.md
+121,飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像分割,无,199,2021-10-27 11:29:16,2023-02-28 23:59:59,21926,7,https://aistudio.baidu.com/aistudio/competition/detail/121,赛事正文/121.md
+44,千言数据集：机器同传,已结束,4,机器同传,特殊大礼包,546,2020-08-25 00:00:00,2026-01-31 00:00:00,6972,4,https://aistudio.baidu.com/aistudio/competition/detail/44,赛事正文/44.md
+45,千言数据集：文本相似度,已结束,4,文本相似度,特殊大礼包,3097,2020-08-25 00:00:00,2026-01-31 00:00:00,3540,5,https://aistudio.baidu.com/aistudio/competition/detail/45,赛事正文/45.md
+46,千言数据集：信息抽取,已结束,4,信息抽取,特殊大礼包,2697,2020-08-25 00:00:00,2026-01-31 00:00:00,11825,5,https://aistudio.baidu.com/aistudio/competition/detail/46,赛事正文/46.md
+47,千言数据集：语义解析,已结束,4,语义解析,特殊大礼包,957,2020-08-25 00:00:00,2026-01-31 00:00:00,4033,5,https://aistudio.baidu.com/aistudio/competition/detail/47,赛事正文/47.md
+48,千言数据集：开放域对话,已结束,4,开放域对话,特殊大礼包,823,2020-08-25 00:00:00,2026-01-31 00:00:00,5369,5,https://aistudio.baidu.com/aistudio/competition/detail/48,赛事正文/48.md
+49,千言数据集：阅读理解,已结束,4,阅读理解,特殊大礼包,946,2020-08-25 00:00:00,2026-01-31 00:00:00,5032,5,https://aistudio.baidu.com/aistudio/competition/detail/49,赛事正文/49.md
+50,千言数据集：情感分析,已结束,4,情感分析,特殊大礼包,2182,2020-08-25 00:00:00,2026-01-31 00:00:00,10827,5,https://aistudio.baidu.com/aistudio/competition/detail/50,赛事正文/50.md
+65,2021语言与智能技术竞赛：多形态信息抽取任务,已结束,4,信息抽取,"￥100,000",2148,2021-03-10 00:00:00,2021-05-21 11:59:59,23338,6,https://aistudio.baidu.com/aistudio/competition/detail/65,赛事正文/65.md
+66,2021语言与智能技术竞赛：机器阅读理解任务,已结束,4,机器阅读理解,"￥100,000",1290,2021-03-10 00:00:00,2021-05-21 11:59:59,14879,6,https://aistudio.baidu.com/aistudio/competition/detail/66,赛事正文/66.md
+67,2021语言与智能技术竞赛：多技能对话任务,已结束,4,多技能对话,"￥100,000",862,2021-03-10 00:00:00,2021-05-17 11:59:59,20340,6,https://aistudio.baidu.com/aistudio/competition/detail/67,赛事正文/67.md
+85,飞桨学习赛：PALM病理性近视预测（本赛事已结束，可前往同名比赛进行学习）,已结束,2,疾病分类,无,136,2021-04-30 00:00:00,2023-02-28 23:59:59,8271,7,https://aistudio.baidu.com/aistudio/competition/detail/85,赛事正文/85.md
+86,飞桨学习赛：PALM眼底彩照中黄斑中央凹定位（本赛事已结束，可前往同名比赛进行学习）,已结束,2,结构定位,无,109,2021-04-30 00:00:00,2023-03-01 00:00:00,8048,7,https://aistudio.baidu.com/aistudio/competition/detail/86,赛事正文/86.md
+87,飞桨学习赛：PALM眼底彩照视盘探测与分割-原,已结束,2,结构分割,无,134,2021-04-30 00:00:00,2023-03-01 00:00:00,9254,7,https://aistudio.baidu.com/aistudio/competition/detail/87,赛事正文/87.md
+88,飞桨学习赛：PALM病理性近视病灶检测与分割（本赛事已结束，可前往同名比赛进行学习）,已结束,2,病灶分割,无,138,2021-04-30 00:00:00,2023-03-01 00:00:00,8559,7,https://aistudio.baidu.com/aistudio/competition/detail/88,赛事正文/88.md
+119,飞桨学习赛：多模态青光眼分级（GAMMA挑战赛任务一）（本赛事已结束，可前往同名比赛进行学习）,已结束,2,多模态图像分类,无,238,2021-10-27 10:41:04,2023-02-28 23:59:59,20136,7,https://aistudio.baidu.com/aistudio/competition/detail/119,赛事正文/119.md
+120,飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）（本赛事已结束，可前往同名比赛进行学习）,已结束,2,目标定位,无,119,2021-10-27 11:23:41,2023-02-28 23:59:59,20089,7,https://aistudio.baidu.com/aistudio/competition/detail/120,赛事正文/120.md
+318,2022可持续发展创新创意大赛,已结束,1,Innovation,￥100000,94,2022-06-02 00:00:00,2022-07-16 11:59:59,11299,4,https://aistudio.baidu.com/aistudio/competition/detail/318,赛事正文/318.md
+42,百度人工智能开源大赛,已结束,1,机器阅读理解,"￥100,000",826,2020-08-11 08:00:00,2020-10-01 11:55:00,4479,7,https://aistudio.baidu.com/aistudio/competition/detail/42,赛事正文/42.md
+43,EasyDL X 乌镇 产业智能创新大赛,已结束,1,EasyDL,"￥160,000",255,2020-08-21 00:00:00,2020-10-23 11:59:58,3041,6,https://aistudio.baidu.com/aistudio/competition/detail/43,赛事正文/43.md
+62,NAACL同传Workshop：千言 - 机器同传,已结束,4,机器同传,"$6,900",295,2020-12-28 00:00:00,2021-03-16 11:59:58,21604,7,https://aistudio.baidu.com/aistudio/competition/detail/62,赛事正文/62.md
+70,飞桨学习赛：量子电路合成（本赛事已结束，可前往同名比赛进行学习）,已结束,2,量子计算,无,274,2021-03-01 00:00:00,2023-03-01 00:00:00,21556,7,https://aistudio.baidu.com/aistudio/competition/detail/70,赛事正文/70.md
+161,CCKS2022通用信息抽取竞赛,已结束,4,信息抽取,"￥70,000",1049,2022-03-30 00:00:00,2022-08-01 11:59:59,13726,6,https://aistudio.baidu.com/aistudio/competition/detail/161,赛事正文/161.md
+39,2020百度之星开发者大赛：交通标识检测与场景匹配,已结束,1,目标检测,"￥120,000",2607,2020-05-20 00:00:00,2020-10-01 11:59:58,7445,7,https://aistudio.baidu.com/aistudio/competition/detail/39,赛事正文/39.md
+58,千言数据集：面向中文短文本的实体链指任务,已结束,4,知识图谱,"¥100,000",1131,2020-11-20 00:00:00,2021-02-01 11:59:58,7812,7,https://aistudio.baidu.com/aistudio/competition/detail/58,赛事正文/58.md
+36,2020国际大数据竞赛：高致病性传染病的传播趋势预测,已结束,1,数据挖掘,"￥200,000",4308,2020-05-01 00:00:00,2020-10-01 11:59:58,18083,6,https://aistudio.baidu.com/aistudio/competition/detail/36,赛事正文/36.md
+37,全国大学生智能汽车竞赛线上选拔赛：人流密度检测,已结束,1,目标检测,M型车模,1209,2020-05-07 12:00:00,2020-06-18 11:59:59,7055,6,https://aistudio.baidu.com/aistudio/competition/detail/37,赛事正文/37.md
+38,全国大学生智能汽车竞赛线上选拔赛：红绿灯检测,已结束,1,目标检测,M型车模,1216,2020-05-08 01:08:31,2020-06-18 11:59:59,8025,6,https://aistudio.baidu.com/aistudio/competition/detail/38,赛事正文/38.md
+41,睿聚杯2020全国高校法律科技创新大赛,已结束,1,文本匹配,"￥50,000",267,2020-07-10 06:28:39,2020-09-14 11:59:59,3605,6,https://aistudio.baidu.com/aistudio/competition/detail/41,赛事正文/41.md
+55,2020 CCF BDCI 千言：多技能对话,已结束,4,多技能对话,"¥50,000 + 特别礼包",540,2020-10-14 00:00:00,2021-01-01 11:59:58,9281,6,https://aistudio.baidu.com/aistudio/competition/detail/55,赛事正文/55.md
+22,MarTech Challenge Track 2 点击反欺诈预测,已结束,3,反欺诈预测,特别礼包,424,2020-05-10 12:00:00,2020-07-15 11:59:59,2993,6,https://aistudio.baidu.com/aistudio/competition/detail/22,赛事正文/22.md
+28,2020语言与智能技术竞赛：机器阅读理解任务,已结束,1,机器阅读理解,"￥70,000",1730,2020-03-10 00:00:00,2020-05-21 11:59:59,13785,6,https://aistudio.baidu.com/aistudio/competition/detail/28,赛事正文/28.md
+29,2020语言与智能技术竞赛：面向推荐的对话任务,已结束,1,面向推荐的对话,"￥70,000",1065,2020-03-10 00:00:00,2020-05-21 11:59:59,10790,6,https://aistudio.baidu.com/aistudio/competition/detail/29,赛事正文/29.md
+30,2020语言与智能技术竞赛：语义解析任务,已结束,1,语义解析,"￥70,000",738,2020-03-10 00:00:00,2020-05-21 11:59:59,8334,6,https://aistudio.baidu.com/aistudio/competition/detail/30,赛事正文/30.md
+31,2020语言与智能技术竞赛：关系抽取任务,已结束,1,关系抽取,"￥70,000",1392,2020-03-10 00:00:00,2020-05-21 11:59:59,11664,6,https://aistudio.baidu.com/aistudio/competition/detail/31,赛事正文/31.md
+32,2020语言与智能技术竞赛：事件抽取任务,已结束,1,事件抽取,"￥70,000",1206,2020-03-10 00:00:00,2020-05-21 11:59:59,12450,6,https://aistudio.baidu.com/aistudio/competition/detail/32,赛事正文/32.md
+99,千言数据集：低资源语言翻译-俄中翻译,已结束,4,机器翻译,特殊大礼包,135,2021-07-29 10:23:05,2026-01-31 00:00:00,1182,5,https://aistudio.baidu.com/aistudio/competition/detail/99,赛事正文/99.md
+100,千言数据集：低资源语言翻译-中俄翻译,已结束,4,机器翻译,特殊大礼包,126,2021-07-29 10:23:56,2026-01-31 00:00:00,1156,5,https://aistudio.baidu.com/aistudio/competition/detail/100,赛事正文/100.md
+101,千言数据集：低资源语言翻译-泰中翻译,已结束,4,机器翻译,特殊大礼包,104,2021-07-29 10:24:41,2026-01-31 00:00:00,1183,5,https://aistudio.baidu.com/aistudio/competition/detail/101,赛事正文/101.md
+102,千言数据集：低资源语言翻译-中泰翻译,已结束,4,机器翻译,特殊大礼包,108,2021-07-29 10:25:17,2026-01-31 00:00:00,1120,5,https://aistudio.baidu.com/aistudio/competition/detail/102,赛事正文/102.md
+103,千言数据集：低资源语言翻译-越中翻译,已结束,4,机器翻译,特殊大礼包,89,2021-07-29 10:25:56,2026-01-31 00:00:00,1176,5,https://aistudio.baidu.com/aistudio/competition/detail/103,赛事正文/103.md
+104,千言数据集：低资源语言翻译-中越翻译,已结束,4,机器翻译,特殊大礼包,110,2021-07-29 10:26:23,2026-01-31 10:26:23,1180,5,https://aistudio.baidu.com/aistudio/competition/detail/104,赛事正文/104.md
+105,千言：面向事实一致性的生成评测比赛,已结束,4,文本生成,"￥35,000",577,2021-07-30 10:30:17,2021-11-21 11:59:59,5063,6,https://aistudio.baidu.com/aistudio/competition/detail/105,赛事正文/105.md
+143,The Ace Land Cup 2022,已结束,1,AI Algorit,"CNY 90,000",65,2022-04-01 00:00:00,2022-05-26 06:00:00,31568,7,https://aistudio.baidu.com/aistudio/competition/detail/143,赛事正文/143.md
+145,飞桨学习赛：螺旋桨RNA结构预测竞赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,生物计算,无,56,2022-07-29 18:47:18,2023-02-28 23:59:59,10723,7,https://aistudio.baidu.com/aistudio/competition/detail/145,赛事正文/145.md
+157,2022语言与智能技术竞赛：段落检索,已结束,4,信息检索,"￥55,000",916,2022-03-30 00:00:00,2022-07-16 11:59:59,17224,6,https://aistudio.baidu.com/aistudio/competition/detail/157,赛事正文/157.md
+158,2022语言与智能技术竞赛：知识对话,已结束,4,对话,"￥55,000",731,2022-03-30 00:00:00,2022-07-16 11:59:59,22398,6,https://aistudio.baidu.com/aistudio/competition/detail/158,赛事正文/158.md
+159,2022语言与智能技术竞赛：情感可解释评测,已结束,4,模型可解释性,"￥55,000",738,2022-03-30 00:00:00,2022-07-16 11:59:59,13299,6,https://aistudio.baidu.com/aistudio/competition/detail/159,赛事正文/159.md
+160,2022语言与智能技术竞赛：视频语义理解,已结束,4,视频理解,"￥55,000",530,2022-03-30 00:00:00,2022-07-16 11:59:59,13093,6,https://aistudio.baidu.com/aistudio/competition/detail/160,赛事正文/160.md
+162,NLPCC 2022：对话文本分析,已结束,4,对话文本分析,NLPCC&CCF-NLP证书,114,2022-03-29 10:40:25,2022-05-31 11:59:59,13069,6,https://aistudio.baidu.com/aistudio/competition/detail/162,赛事正文/162.md
+198,厦门大学第一届人工智能创新驱动赛-驱动赛道：验证码识别,已结束,1,图像识别,厦门大学品牌赛事,107,2022-04-26 00:00:00,2022-06-21 11:59:59,3910,5,https://aistudio.baidu.com/aistudio/competition/detail/198,赛事正文/198.md
+243,厦门大学第一届人工智能创新驱动赛-驱动赛道：鸟的分类,已结束,1,图像分类,厦门大学品牌赛事,123,2022-04-26 00:00:00,2022-06-21 11:59:59,3769,5,https://aistudio.baidu.com/aistudio/competition/detail/243,赛事正文/243.md
+257,第三届华南师范大学人工智能挑战赛A题：产品评论观点提取,已结束,1,信息抽取,华师特色AI赛事,93,2022-05-01 09:00:00,2022-06-01 00:00:00,3856,7,https://aistudio.baidu.com/aistudio/competition/detail/257,赛事正文/257.md
+259,第三届华南师范大学人工智能挑战赛B题：中文新闻文本标题分类,已结束,1,文本分类,华师特色AI赛事,149,2022-05-01 09:00:00,2022-06-01 11:59:59,3425,7,https://aistudio.baidu.com/aistudio/competition/detail/259,赛事正文/259.md
+263,厦门大学第一届人工智能创新驱动赛-驱动赛道：遥感影像地块分割,已结束,1,图像分割,厦门大学品牌赛事,84,2022-04-26 00:00:00,2022-06-21 11:59:59,5333,7,https://aistudio.baidu.com/aistudio/competition/detail/263,赛事正文/263.md
+269,厦门大学第一届人工智能创新驱动赛-创新赛道,已结束,1,创新应用,厦门大学品牌赛事,166,2022-04-25 15:10:44,2022-06-20 23:59:59,2941,4,https://aistudio.baidu.com/aistudio/competition/detail/269,赛事正文/269.md
+271,燕山大学课程实训：个贷违约预测,已结束,1,二分类问题,燕山大学课程实训,48,2022-04-26 04:36:13,2022-06-26 11:59:59,5563,6,https://aistudio.baidu.com/aistudio/competition/detail/271,赛事正文/271.md
+273,燕山大学课程项目实训：信息抽取,已结束,1,信息抽取,燕山大学课程实训,14,2022-04-26 04:58:13,2022-06-26 11:59:59,11292,6,https://aistudio.baidu.com/aistudio/competition/detail/273,赛事正文/273.md
+289,云南大学课程实训：遥感影像地块分割,已结束,1,图像分割,云南大学课程实训,17,2022-05-11 04:52:42,2023-01-02 11:59:59,4962,7,https://aistudio.baidu.com/aistudio/competition/detail/289,赛事正文/289.md
+291,东华理工大学 商务智能与数据挖掘 课程实训,已结束,1,数据科学、深度学习,华东理工大学课程实训,54,2022-05-18 02:42:59,2022-06-26 11:59:59,1230,3,https://aistudio.baidu.com/aistudio/competition/detail/291,赛事正文/291.md
+293,河北工业大学课程实训：半监督学习目标定位,已结束,1,半监督学习,河北工业大学课程实训,27,2022-05-12 02:50:02,2023-01-01 11:59:59,3102,6,https://aistudio.baidu.com/aistudio/competition/detail/293,赛事正文/293.md
+295,浙大宁波理工学院课程实训：别玩手机,已结束,1,二分类,浙大宁波理工学院课程实训,95,2022-05-14 02:17:21,2022-06-01 11:59:59,1013,5,https://aistudio.baidu.com/aistudio/competition/detail/295,赛事正文/295.md
+307,江苏科大计算机学院课程实训,已结束,1,中文OCR,江苏科大计算机学院课程实训,10,2022-05-27 09:42:56,2022-12-31 09:42:56,3,4,https://aistudio.baidu.com/aistudio/competition/detail/307,赛事正文/307.md
+309,2022年重庆工程学院课程实训,已结束,1,机器人智能算法,课程得分,48,2022-07-04 08:30:00,2022-07-13 12:10:00,7005,5,https://aistudio.baidu.com/aistudio/competition/detail/309,赛事正文/309.md
+329,哈工大暑期学校比赛,已结束,1,语义解析,待补充,28,2022-07-16 04:00:00,2022-08-17 04:00:00,1701,5,https://aistudio.baidu.com/aistudio/competition/detail/329,赛事正文/329.md
+345,2022年广东省职工职业技能大赛-电力人工智能竞赛,已结束,1,目标检测、语义分割,颁发相关荣誉称号,60,2022-12-06 00:00:00,2022-12-10 06:30:00,3993,5,https://aistudio.baidu.com/aistudio/competition/detail/345,赛事正文/345.md
+379,四川省高校暑期实训挑战赛,已结束,1,数据挖掘,官方荣誉证书,83,2022-07-01 00:00:00,2022-07-09 11:59:59,4372,5,https://aistudio.baidu.com/aistudio/competition/detail/379,赛事正文/379.md
+383,浙江大学软件学院AI夏令营：手机行为识别,已结束,1,数据挖掘,AI夏令营,255,2022-06-30 00:00:00,2022-07-20 23:59:59,3570,6,https://aistudio.baidu.com/aistudio/competition/detail/383,赛事正文/383.md
+385,浙江大学软件学院AI夏令营：猫十二分类,已结束,1,图像分类,AI夏令营,220,2022-06-30 00:00:00,2022-07-21 11:59:59,3916,6,https://aistudio.baidu.com/aistudio/competition/detail/385,赛事正文/385.md
+387,浙江大学软件学院AI夏令营：中文新闻文本标题分类,已结束,1,文本分类,AI夏令营,157,2022-06-30 00:00:00,2022-07-21 11:59:59,3393,6,https://aistudio.baidu.com/aistudio/competition/detail/387,赛事正文/387.md
+389,浙江大学软件学院AI夏令营：钢铁缺陷检测挑战赛,已结束,1,图像目标识别,AI夏令营,162,2022-07-13 00:00:00,2022-07-21 11:59:59,4471,5,https://aistudio.baidu.com/aistudio/competition/detail/389,赛事正文/389.md
+391,浙江大学软件学院AI夏令营：多技能对话,已结束,1,多技能对话,AI夏令营,172,2022-07-13 00:00:00,2022-07-21 11:59:59,9571,5,https://aistudio.baidu.com/aistudio/competition/detail/391,赛事正文/391.md
+417,百度网盘AI夏令营实训场,已结束,1,计算机视觉,算力,19,2022-08-17 08:00:00,2022-08-18 11:59:59,1151,4,https://aistudio.baidu.com/aistudio/competition/detail/417,赛事正文/417.md
+434,千言数据集：视频语义理解评测,已结束,4,视频理解,千言定制大礼包,180,2022-07-25 16:11:33,2025-07-29 16:11:33,12925,6,https://aistudio.baidu.com/aistudio/competition/detail/434,赛事正文/434.md
+480,国网河南电力公司2022年人工智能技能竞赛实操比赛,已结束,1,计算机视觉,无,38,2022-08-17 00:00:00,2022-10-09 11:59:59,2468,6,https://aistudio.baidu.com/aistudio/competition/detail/480,赛事正文/480.md
+491,2022年广东省人工智能工程应用职业技能竞赛,已结束,1,人工智能工程应用,￥22，000,4,2022-08-26 00:00:00,2022-10-24 03:00:00,5879,6,https://aistudio.baidu.com/aistudio/competition/detail/491,赛事正文/491.md
+497,大连理工大学遥感影像地块分割校内赛,已结束,1,语义分割,百度周边礼品&科创积分,222,2022-09-15 08:00:00,2022-10-16 11:00:00,3491,6,https://aistudio.baidu.com/aistudio/competition/detail/497,赛事正文/497.md
+500,吉林大学实训赛：吃鸡排名预测挑战赛1班,已结束,1,数据挖掘、回归问题,学习礼包,6,2022-09-07 10:26:48,2022-12-02 11:59:59,3220,6,https://aistudio.baidu.com/aistudio/competition/detail/500,赛事正文/500.md
+502,吉林大学实训赛：吃鸡排名预测挑战赛2班,已结束,1,数据挖掘、回归问题,学习礼包,8,2022-09-08 03:28:41,2022-12-02 11:59:59,3221,6,https://aistudio.baidu.com/aistudio/competition/detail/502,赛事正文/502.md
+504,吉林大学实训赛：猫十二分类体验赛1班,已结束,1,图像分类,学习礼包,41,2022-09-08 03:35:36,2022-12-02 11:59:59,3817,6,https://aistudio.baidu.com/aistudio/competition/detail/504,赛事正文/504.md
+506,吉林大学实训赛：猫十二分类体验赛2班,已结束,1,图像分类,学习礼包,16,2022-09-08 03:46:41,2022-12-02 11:59:59,3818,6,https://aistudio.baidu.com/aistudio/competition/detail/506,赛事正文/506.md
+508,吉林大学实训赛：钢铁缺陷检测挑战赛1班,已结束,1,图像目标识别,学习礼包,19,2022-09-08 03:52:39,2022-12-02 11:59:59,4166,5,https://aistudio.baidu.com/aistudio/competition/detail/508,赛事正文/508.md
+510,吉林大学实训赛：钢铁缺陷检测挑战赛2班,已结束,1,图像目标识别,学习礼包,9,2022-09-08 03:58:15,2022-12-02 11:59:59,4167,5,https://aistudio.baidu.com/aistudio/competition/detail/510,赛事正文/510.md
+512,吉林大学实训赛：遥感影像地块分割1班,已结束,1,图像分割,学习礼包,7,2022-09-08 05:42:19,2022-12-02 11:59:59,9270,6,https://aistudio.baidu.com/aistudio/competition/detail/512,赛事正文/512.md
+514,吉林大学实训赛：遥感影像地块分割2班,已结束,1,图像分割,学习礼包,5,2022-09-08 06:19:50,2022-12-02 11:59:59,9271,6,https://aistudio.baidu.com/aistudio/competition/detail/514,赛事正文/514.md
+516,吉林大学实训赛：花样滑冰选手骨骼点动作识别1班,已结束,1,骨骼点识别,学习礼包,10,2022-09-08 07:02:24,2022-12-02 11:59:59,6573,6,https://aistudio.baidu.com/aistudio/competition/detail/516,赛事正文/516.md
+518,吉林大学实训赛：花样滑冰选手骨骼点动作识别2班,已结束,1,骨骼点识别,学习礼包,7,2022-09-08 07:09:39,2022-12-02 11:59:59,6572,6,https://aistudio.baidu.com/aistudio/competition/detail/518,赛事正文/518.md
+520,湖北经济学院智慧导盲校内算法赛,已结束,1,计算机视觉,证书 + 百度周边礼品,39,2022-09-09 11:00:00,2022-12-02 00:00:00,4704,5,https://aistudio.baidu.com/aistudio/competition/detail/520,赛事正文/520.md
+524,哈尔滨工业大学（威海）飞桨领航团猫十二分类,已结束,1,图像分类,飞桨荣誉证书,15,2022-09-17 00:00:00,2022-10-24 11:59:59,3845,6,https://aistudio.baidu.com/aistudio/competition/detail/524,赛事正文/524.md
+526,重庆邮电大学课程考核：猫十二分类,已结束,1,图像分类,课程考核,41,2022-09-14 16:37:50,2022-12-31 23:59:59,3845,6,https://aistudio.baidu.com/aistudio/competition/detail/526,赛事正文/526.md
+528,重庆邮电大学课程考核：钢铁缺陷检测,已结束,1,图像目标识别,课程考核,9,2022-09-14 16:39:53,2022-12-31 23:59:59,4259,5,https://aistudio.baidu.com/aistudio/competition/detail/528,赛事正文/528.md
+544,北京航空航天大学课程考核4：花样滑冰选手骨骼点动作识别,已结束,1,骨骼点识别,课程考核,19,2022-09-19 14:44:27,2022-12-31 23:59:59,6032,6,https://aistudio.baidu.com/aistudio/competition/detail/544,赛事正文/544.md
+546,北京航空航天大学课程考核5：乒乓球时序动作定位,已结束,1,时序动作定位,课程考核,17,2022-09-19 14:55:28,2022-12-31 23:59:59,7467,6,https://aistudio.baidu.com/aistudio/competition/detail/546,赛事正文/546.md
+566,北京航空航天大学课程考核1：文档检测优化,已结束,1,图像处理,课程考核,31,2022-09-21 17:39:09,2022-12-31 23:59:59,7063,6,https://aistudio.baidu.com/aistudio/competition/detail/566,赛事正文/566.md
+568,北京航空航天大学课程考核2:半监督学习目标定位,已结束,1,半监督学习,课程考核,22,2022-09-21 19:05:08,2022-12-31 23:59:59,2234,5,https://aistudio.baidu.com/aistudio/competition/detail/568,赛事正文/568.md
+570,北京航空航天大学课程考核3：水印智能消除,已结束,1,图像处理,课程考核,20,2022-09-21 19:12:51,2022-12-31 23:59:59,7679,6,https://aistudio.baidu.com/aistudio/competition/detail/570,赛事正文/570.md
+572,西南民族大学:猫十二分类,已结束,1,图像分类,课程训练,16,2022-09-23 12:21:49,2023-01-15 23:59:59,4086,6,https://aistudio.baidu.com/aistudio/competition/detail/572,赛事正文/572.md
+574,首都师范大学科研实训竞赛：猫十二分类,已结束,1,图像分类,课程训练,21,2022-10-20 00:00:00,2022-12-01 11:59:59,4088,6,https://aistudio.baidu.com/aistudio/competition/detail/574,赛事正文/574.md
+576,哈尔滨金融学院：猫十二分类,已结束,1,图像分类,课程训练,6,2022-09-24 02:34:28,2022-12-21 11:59:59,4090,6,https://aistudio.baidu.com/aistudio/competition/detail/576,赛事正文/576.md
+578,延安大学：猫十二分类,已结束,1,图像分类,课程训练,13,2022-10-01 00:00:00,2022-11-02 11:59:59,4085,6,https://aistudio.baidu.com/aistudio/competition/detail/578,赛事正文/578.md
+580,吉林农业大学：猫十二分类,已结束,1,图像分类,课程训练,38,2022-09-24 00:00:00,2022-11-12 11:59:59,4084,6,https://aistudio.baidu.com/aistudio/competition/detail/580,赛事正文/580.md
+582,吉林农业大学：MarTech Challenge 点击反欺诈预测,已结束,1,反欺诈预测,课程训练,38,2022-09-24 00:00:00,2022-11-12 11:59:59,7513,6,https://aistudio.baidu.com/aistudio/competition/detail/582,赛事正文/582.md
+584,吉林农业大学：遥感影像地块分割,已结束,1,图像分割,课程训练,39,2022-09-24 00:00:00,2022-11-12 11:59:59,9415,6,https://aistudio.baidu.com/aistudio/competition/detail/584,赛事正文/584.md
+586,吉林农业大学：中文场景文字识别,已结束,1,中文OCR,课程训练,41,2022-09-24 00:00:00,2022-11-12 11:59:59,8108,6,https://aistudio.baidu.com/aistudio/competition/detail/586,赛事正文/586.md
+588,中北大学：猫十二分类,已结束,1,图像分类,课程训练,192,2022-09-23 16:23:12,2023-03-08 23:59:59,4083,6,https://aistudio.baidu.com/aistudio/competition/detail/588,赛事正文/588.md
+590,汕尾职业技术学院：猫的十二分类挑战赛,已结束,1,图像分类,课程训练,115,2022-09-26 00:00:00,2022-10-16 11:59:59,4087,6,https://aistudio.baidu.com/aistudio/competition/detail/590,赛事正文/590.md
+592,暨南大学：猫十二分类,已结束,1,图像分类,图像分类,37,2022-09-24 00:00:00,2022-10-16 11:59:59,4084,6,https://aistudio.baidu.com/aistudio/competition/detail/592,赛事正文/592.md
+594,成都医学院：猫十二分类,已结束,1,图像分类,课程训练,13,2022-10-01 00:00:00,2022-12-31 23:59:59,4083,6,https://aistudio.baidu.com/aistudio/competition/detail/594,赛事正文/594.md
+596,贵州民族大学：MarTech Challenge 用户购买预测,已结束,1,购买预测,课程训练,31,2022-09-23 16:49:57,2022-12-31 23:59:59,8254,6,https://aistudio.baidu.com/aistudio/competition/detail/596,赛事正文/596.md
+598,江南大学飞桨领航团中文场景文字识别,已结束,1,中文OCR,飞桨荣誉证书,3,2022-10-07 00:00:00,2022-10-29 11:59:59,8109,6,https://aistudio.baidu.com/aistudio/competition/detail/598,赛事正文/598.md
+600,江南大学飞桨领航团Python编程赛,已结束,1,机器人智能算法,飞桨荣誉证书,17,2022-10-07 00:00:00,2022-10-29 11:59:59,8891,6,https://aistudio.baidu.com/aistudio/competition/detail/600,赛事正文/600.md
+602,广东理工职业学院：猫十二分类,已结束,1,图像分类,课程训练,3,2022-09-26 09:27:35,2022-12-01 11:59:59,4088,6,https://aistudio.baidu.com/aistudio/competition/detail/602,赛事正文/602.md
+604,同济大学：花样滑冰选手骨骼点动作识别,已结束,1,骨骼点识别,课程训练,10,2022-10-09 00:00:00,2022-12-16 11:59:59,6606,6,https://aistudio.baidu.com/aistudio/competition/detail/604,赛事正文/604.md
+606,西南林业大学：猫十二分类,已结束,1,图像分类,课程训练,29,2022-11-01 00:00:00,2022-12-31 23:59:59,4087,6,https://aistudio.baidu.com/aistudio/competition/detail/606,赛事正文/606.md
+608,浙大宁波理工学院：猫十二分类,已结束,1,图像分类,课程训练,12,2022-10-01 00:00:00,2022-11-21 11:59:59,4086,6,https://aistudio.baidu.com/aistudio/competition/detail/608,赛事正文/608.md
+610,浙大宁波理工学院：钢铁缺陷检测,已结束,1,图像目标识别,课程训练,2,2022-10-01 00:00:00,2022-11-21 11:59:59,4365,5,https://aistudio.baidu.com/aistudio/competition/detail/610,赛事正文/610.md
+612,云南工商学院：猫十二分类,已结束,1,图像分类,课程训练,57,2022-11-10 00:00:00,2022-12-30 23:59:59,4084,6,https://aistudio.baidu.com/aistudio/competition/detail/612,赛事正文/612.md
+622,成都信息工程大学：猫十二分类,已结束,1,图像分类,课程训练,49,2022-09-28 18:38:22,2022-11-30 23:59:59,4089,6,https://aistudio.baidu.com/aistudio/competition/detail/622,赛事正文/622.md
+624,北京信息科技大学：钢铁缺陷检测,已结束,1,图像目标识别,课程训练,13,2022-10-08 00:00:00,2022-11-01 11:59:59,4368,5,https://aistudio.baidu.com/aistudio/competition/detail/624,赛事正文/624.md
+626,浙江工业大学：遥感影像地块分割,已结束,1,图像分割,课程训练,36,2022-10-15 00:00:00,2023-06-30 23:59:59,9312,6,https://aistudio.baidu.com/aistudio/competition/detail/626,赛事正文/626.md
+628,浙江工业大学：花样滑冰选手骨骼点动作识别,已结束,1,骨骼点识别,课程训练,39,2022-10-15 00:00:00,2023-06-30 23:59:59,6605,6,https://aistudio.baidu.com/aistudio/competition/detail/628,赛事正文/628.md
+630,浙江工业大学:半监督学习目标定位,已结束,1,半监督学习,课程训练,33,2022-10-15 00:00:00,2023-06-30 23:59:59,2220,5,https://aistudio.baidu.com/aistudio/competition/detail/630,赛事正文/630.md
+632,南京传媒学院：猫十二分类,已结束,1,图像分类,课程训练,28,2022-09-29 11:49:32,2022-12-31 23:59:59,4094,6,https://aistudio.baidu.com/aistudio/competition/detail/632,赛事正文/632.md
+634,南京传媒学院：中文场景文字识别,已结束,1,中文OCR,课程训练,29,2022-09-29 13:00:31,2022-12-31 23:59:59,8113,6,https://aistudio.baidu.com/aistudio/competition/detail/634,赛事正文/634.md
+636,南京传媒学院：中文新闻文本标题分类,已结束,1,文本分类,课程训练,30,2022-09-29 13:08:06,2022-12-31 23:59:59,6171,6,https://aistudio.baidu.com/aistudio/competition/detail/636,赛事正文/636.md
+638,中国矿业大学：图神经网络入门节点分类,已结束,1,图神经网络节点分类,课程训练,5,2022-10-01 00:00:00,2022-12-01 11:59:59,6791,6,https://aistudio.baidu.com/aistudio/competition/detail/638,赛事正文/638.md
+640,中国矿业大学：PALM病理性近视预测,已结束,1,疾病分类,课程训练,3,2022-10-01 00:00:00,2022-12-01 11:59:59,7010,6,https://aistudio.baidu.com/aistudio/competition/detail/640,赛事正文/640.md
+642,中国矿业大学：螺旋桨RNA结构预测竞赛,已结束,1,生物计算,课程训练,6,2022-10-01 00:00:00,2022-12-01 11:59:59,9497,6,https://aistudio.baidu.com/aistudio/competition/detail/642,赛事正文/642.md
+644,浙江工业大学:PALM眼底彩照中黄斑中央凹定位,已结束,1,结构定位,课程训练,28,2022-10-15 00:00:00,2023-06-30 23:59:59,6882,6,https://aistudio.baidu.com/aistudio/competition/detail/644,赛事正文/644.md
+646,河海大学：猫十二分类,已结束,1,图像分类,课程训练,12,2022-10-01 00:00:00,2022-12-31 23:59:59,4084,6,https://aistudio.baidu.com/aistudio/competition/detail/646,赛事正文/646.md
+652,内蒙师范大学：猫十二分类,已结束,1,图像分类,课程训练,74,2022-10-01 00:00:00,2022-10-26 11:59:59,4607,6,https://aistudio.baidu.com/aistudio/competition/detail/652,赛事正文/652.md
+656,武汉理工大学领航团猫十二分类赛,已结束,1,图像分类,飞桨荣誉证书,59,2022-10-18 00:00:00,2022-11-19 11:59:59,4082,6,https://aistudio.baidu.com/aistudio/competition/detail/656,赛事正文/656.md
+658,安徽三联学院：猫十二分类,已结束,1,图像分类,课程训练,57,2022-10-12 14:49:49,2022-12-31 23:59:59,4604,6,https://aistudio.baidu.com/aistudio/competition/detail/658,赛事正文/658.md
+662,暨南大学：MarTech Challenge 用户购买预测,已结束,1,购买预测,课程训练,25,2022-10-20 00:00:00,2022-11-19 11:59:59,8253,6,https://aistudio.baidu.com/aistudio/competition/detail/662,赛事正文/662.md
+676,电子科技大学：手机行为识别,已结束,1,数据挖掘,课程训练,18,2022-10-24 00:00:00,2023-03-08 23:59:59,3354,6,https://aistudio.baidu.com/aistudio/competition/detail/676,赛事正文/676.md
+678,华南农业大学人工智能图像分类赛,已结束,1,图像分类,飞桨荣誉证书,77,2022-10-30 00:00:00,2022-12-05 11:59:59,3456,6,https://aistudio.baidu.com/aistudio/competition/detail/678,赛事正文/678.md
+687,西华大学：手机行为识别,已结束,1,数据挖掘,课程训练,27,2022-11-01 00:00:00,2022-12-01 11:59:59,3350,6,https://aistudio.baidu.com/aistudio/competition/detail/687,赛事正文/687.md
+689,湖北汽车工业学院：车道线识别赛,已结束,1,图像分割,课程训练,29,2022-11-01 00:00:00,2022-12-01 11:59:59,6895,6,https://aistudio.baidu.com/aistudio/competition/detail/689,赛事正文/689.md
+693,燕山大学第三届大数据与人工智能竞赛：基于文心NLP大模型的阅读理解可解释评测,已结束,1,阅读理解，可解释性,荣誉证书,51,2022-11-02 11:24:43,2022-12-11 11:59:59,11654,6,https://aistudio.baidu.com/aistudio/competition/detail/693,赛事正文/693.md
+695,飞桨学习赛：能源AI挑战赛——异常检测赛（本赛事已结束，可前往同名比赛进行学习）,已结束,2,能源 电池 异常检测,无,51,2022-11-02 17:05:41,2023-02-28 23:59:59,5474,6,https://aistudio.baidu.com/aistudio/competition/detail/695,赛事正文/695.md
+697,吉林农业大学遥感影像地块分割赛,已结束,1,图像分割,课程训练,66,2022-11-05 00:00:00,2022-12-19 11:59:59,9415,6,https://aistudio.baidu.com/aistudio/competition/detail/697,赛事正文/697.md
+699,吉林农业大学问答摘要与推理赛,已结束,1,自然语言处理,课程训练,61,2022-11-05 00:00:00,2022-12-19 11:59:59,4824,6,https://aistudio.baidu.com/aistudio/competition/detail/699,赛事正文/699.md
+710,广西科技大学第十届大学生科技节-百度人工智能大赛,已结束,1,创意赛事,获奖证书,355,2022-11-12 00:06:58,2022-12-09 23:59:59,475,4,https://aistudio.baidu.com/aistudio/competition/detail/710,赛事正文/710.md
+712,人机对话数据集公开榜,已结束,3,自然语言处理,特别礼包,0,2022-11-18 02:12:35,2022-11-19 02:12:35,283,4,https://aistudio.baidu.com/aistudio/competition/detail/712,赛事正文/712.md
+714,近视眼底病变数据集公开榜,已结束,3,眼科图像；CV,特别礼包,0,2022-11-18 07:41:54,2022-11-22 11:59:59,540,4,https://aistudio.baidu.com/aistudio/competition/detail/714,赛事正文/714.md
+716,青光眼数据集公开榜,已结束,3,眼科图像；CV,特别礼包,0,2022-11-18 07:50:37,2022-11-22 00:00:00,258,4,https://aistudio.baidu.com/aistudio/competition/detail/716,赛事正文/716.md
+718,视频精彩片段公开榜,已结束,3,计算机视觉,特别礼包,0,2022-11-18 08:45:39,2022-11-19 02:00:00,322,4,https://aistudio.baidu.com/aistudio/competition/detail/718,赛事正文/718.md
+720,机器自然语言理解公开榜,已结束,3,自然语言处理,特别礼包,0,2022-11-18 11:48:12,2022-11-22 11:59:59,651,4,https://aistudio.baidu.com/aistudio/competition/detail/720,赛事正文/720.md
+724,知识抽取公开榜,已结束,3,自然语言处理,特别礼包,0,2022-11-19 05:00:03,2022-11-19 06:13:03,375,4,https://aistudio.baidu.com/aistudio/competition/detail/724,赛事正文/724.md
+732,闽江学院人工智能实训赛：基于文心NLP大模型的阅读理解可解释评测,已结束,1,阅读理解，可解释性,荣誉证书,6,2022-12-05 10:40:19,2023-02-28 23:59:59,11810,6,https://aistudio.baidu.com/aistudio/competition/detail/732,赛事正文/732.md
+734,广州软件学院：MarTech Challenge 用户购买预测,已结束,1,购买预测,荣誉证书,24,2022-12-12 00:00:00,2023-01-20 23:59:59,8253,6,https://aistudio.baidu.com/aistudio/competition/detail/734,赛事正文/734.md
+736,飞桨班课程结业综合测试-遥感1,已结束,1,图像分割,课程训练,344,2022-12-12 10:47:28,2023-01-31 23:59:59,9412,6,https://aistudio.baidu.com/aistudio/competition/detail/736,赛事正文/736.md
+738,飞桨班课程结业综合测试-遥感2,已结束,1,图像分割,课程训练,1,2022-12-12 10:52:24,2023-01-31 23:59:59,9412,6,https://aistudio.baidu.com/aistudio/competition/detail/738,赛事正文/738.md
+740,飞桨班课程结业综合测试-遥感3,已结束,1,图像分割,课程训练,2,2022-12-12 10:55:43,2023-01-31 23:59:59,9412,6,https://aistudio.baidu.com/aistudio/competition/detail/740,赛事正文/740.md
+741,飞桨班课程结业综合测试-遥感4,已结束,1,图像分割,课程训练,1,2022-12-12 10:58:15,2023-01-31 23:59:59,9412,6,https://aistudio.baidu.com/aistudio/competition/detail/741,赛事正文/741.md
+744,飞桨班课程结业综合测试-文字识别1,已结束,1,中文OCR,课程训练,335,2022-12-12 11:03:57,2023-01-31 23:59:59,8105,6,https://aistudio.baidu.com/aistudio/competition/detail/744,赛事正文/744.md
+746,飞桨班课程结业综合测试-文字识别2,已结束,1,中文OCR,课程训练,3,2022-12-12 11:07:07,2023-01-31 23:59:59,8105,6,https://aistudio.baidu.com/aistudio/competition/detail/746,赛事正文/746.md
+748,飞桨班课程结业综合测试-文字识别3,已结束,1,中文OCR,课程训练,1,2022-12-12 11:09:53,2023-01-31 23:59:59,8105,6,https://aistudio.baidu.com/aistudio/competition/detail/748,赛事正文/748.md
+750,飞桨班课程结业综合测试-文字识别4,已结束,1,中文OCR,课程训练,3,2022-12-12 11:12:21,2023-01-31 23:59:59,8105,6,https://aistudio.baidu.com/aistudio/competition/detail/750,赛事正文/750.md
+752,华北理工大学人工智能实训赛：基于文心NLP大模型的阅读理解可解释评测,已结束,1,阅读理解，可解释性,荣誉证书,23,2023-01-11 00:00:00,2023-03-01 23:59:59,11811,6,https://aistudio.baidu.com/aistudio/competition/detail/752,赛事正文/752.md
+767,第四届CSIG图像图形技术挑战赛-AMD赛道：光照渲染及渲染优化,已结束,1,光线追踪图像处理仿真,双赛共10万元奖金+AMD显卡,169,2023-02-07 00:00:00,2023-09-24 23:59:59,12166,6,https://aistudio.baidu.com/aistudio/competition/detail/767,赛事正文/767.md
+773,海南科技职业大学“飞桨”杯人工智能创新大赛,已结束,1,深度学习,待写,2,2023-02-16 13:37:59,2023-05-01 13:37:59,8,6,https://aistudio.baidu.com/aistudio/competition/detail/773,赛事正文/773.md
+778,基于文心CV大模型的智慧城市视觉多任务识别,报名中,2,CV，AutoDL,奖励积分,1806,2023-02-16 05:00:00,2030-12-31 23:59:59,14236,6,https://aistudio.baidu.com/aistudio/competition/detail/778,赛事正文/778.md
+780,基于文心NLP大模型的阅读理解可解释评测,报名中,2,阅读理解，可解释性,奖励积分,891,2023-02-16 19:23:38,2030-12-31 23:59:59,11242,6,https://aistudio.baidu.com/aistudio/competition/detail/780,赛事正文/780.md
+782,飞桨学习赛：能源AI挑战赛——异常检测赛,报名中,2,能源 电池 异常检测,奖励积分,1621,2023-02-17 14:19:57,2030-12-31 23:59:59,4967,6,https://aistudio.baidu.com/aistudio/competition/detail/782,赛事正文/782.md
+783,飞桨学习赛：眼底OCT层分割（GOALS挑战赛任务一）,报名中,2,CV,奖励积分,552,2023-02-17 14:10:46,2030-12-31 23:59:59,23250,6,https://aistudio.baidu.com/aistudio/competition/detail/783,赛事正文/783.md
+784,飞桨学习赛：文档检测优化赛,报名中,2,图像处理,奖励积分,541,2023-02-17 14:06:31,2030-12-31 23:59:59,7938,6,https://aistudio.baidu.com/aistudio/competition/detail/784,赛事正文/784.md
+785,飞桨学习赛：水印智能消除赛,报名中,2,图像处理,奖励积分,401,2023-02-17 11:30:30,2030-12-31 23:59:59,8353,6,https://aistudio.baidu.com/aistudio/competition/detail/785,赛事正文/785.md
+786,飞桨学习赛：手写文字擦除,报名中,2,图像处理,奖励积分,254,2023-02-16 19:46:30,2030-12-31 23:59:59,7745,6,https://aistudio.baidu.com/aistudio/competition/detail/786,赛事正文/786.md
+787,飞桨学习赛：文档图像摩尔纹消除,报名中,2,图像处理,奖励积分,257,2023-02-16 00:00:00,2030-12-31 23:59:59,7933,6,https://aistudio.baidu.com/aistudio/competition/detail/787,赛事正文/787.md
+788,飞桨学习赛：乒乓球时序动作定位,报名中,2,时序动作定位,奖励积分,325,2023-02-16 19:32:00,2030-12-31 23:59:59,8131,6,https://aistudio.baidu.com/aistudio/competition/detail/788,赛事正文/788.md
+796,飞桨学习赛：文档图像阴影消除,已结束,2,图像处理,奖励积分,0,2023-02-17 14:40:16,2023-09-03 23:59:59,6168,6,https://aistudio.baidu.com/aistudio/competition/detail/796,赛事正文/796.md
+797,飞桨学习赛：英雄联盟大师预测,报名中,2,数据挖掘,奖励积分,3356,2023-02-17 14:42:49,2030-12-31 23:59:59,4647,6,https://aistudio.baidu.com/aistudio/competition/detail/797,赛事正文/797.md
+798,飞桨学习赛：手机行为识别,报名中,2,数据挖掘,奖励积分,650,2023-02-17 14:47:00,2030-12-31 23:59:59,4635,6,https://aistudio.baidu.com/aistudio/competition/detail/798,赛事正文/798.md
+799,飞桨学习赛：吃鸡排名预测挑战赛,报名中,2,数据挖掘、回归问题,奖励积分,1088,2023-02-16 23:59:59,2030-12-31 23:59:59,4513,6,https://aistudio.baidu.com/aistudio/competition/detail/799,赛事正文/799.md
+800,飞桨学习赛：半监督学习目标定位,报名截止,2,半监督学习,奖励积分,86,2023-02-16 23:59:59,2030-12-31 23:59:59,3947,6,https://aistudio.baidu.com/aistudio/competition/detail/800,赛事正文/800.md
+801,飞桨学习赛：螺旋桨RNA结构预测竞赛,报名中,2,生物计算,奖励积分,121,2023-02-17 15:28:39,2030-12-31 23:59:59,10219,6,https://aistudio.baidu.com/aistudio/competition/detail/801,赛事正文/801.md
+802,飞桨学习赛：产品评论观点提取,报名中,2,信息抽取,奖励积分,489,2023-02-16 23:59:59,2030-12-31 23:59:59,4475,6,https://aistudio.baidu.com/aistudio/competition/detail/802,赛事正文/802.md
+803,飞桨学习赛：个贷违约预测,报名中,2,二分类问题,奖励积分,1680,2023-02-17 15:53:16,2030-12-31 23:59:59,5829,6,https://aistudio.baidu.com/aistudio/competition/detail/803,赛事正文/803.md
+804,飞桨学习赛：花样滑冰选手骨骼点动作识别,报名中,2,骨骼点识别,奖励积分,188,2023-02-17 15:58:02,2030-12-31 23:59:59,7155,6,https://aistudio.baidu.com/aistudio/competition/detail/804,赛事正文/804.md
+805,飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）,报名中,2,图像分割,奖励积分,364,2023-02-17 16:02:32,2030-12-31 23:59:59,21104,6,https://aistudio.baidu.com/aistudio/competition/detail/805,赛事正文/805.md
+806,飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）,报名中,2,目标定位,奖励积分,301,2023-02-17 16:06:15,2030-12-31 23:59:59,19078,6,https://aistudio.baidu.com/aistudio/competition/detail/806,赛事正文/806.md
+807,飞桨学习赛：多模态青光眼分级（GAMMA挑战赛任务一）,报名中,2,多模态图像分类,奖励积分,1356,2023-02-16 23:59:59,2030-12-31 23:59:59,19163,6,https://aistudio.baidu.com/aistudio/competition/detail/807,赛事正文/807.md
+808,飞桨学习赛：钢铁缺陷检测挑战赛,报名中,2,图像目标识别,奖励积分,1494,2023-02-17 16:44:42,2030-12-31 23:59:59,5819,6,https://aistudio.baidu.com/aistudio/competition/detail/808,赛事正文/808.md
+809,飞桨学习赛：中文新闻文本标题分类,报名中,2,文本分类,奖励积分,988,2023-02-17 16:49:09,2030-12-31 23:59:59,6592,6,https://aistudio.baidu.com/aistudio/competition/detail/809,赛事正文/809.md
+810,飞桨学习赛：PALM病理性近视病灶检测与分割,报名中,2,病灶分割,奖励积分,127,2023-02-17 16:53:20,2030-12-31 23:59:59,7933,6,https://aistudio.baidu.com/aistudio/competition/detail/810,赛事正文/810.md
+811,飞桨学习赛：PALM眼底彩照视盘探测与分割,报名中,2,结构分割,奖励积分,102,2023-02-17 16:59:22,2030-12-31 23:59:59,8629,6,https://aistudio.baidu.com/aistudio/competition/detail/811,赛事正文/811.md
+812,飞桨学习赛：PALM眼底彩照中黄斑中央凹定位,报名中,2,结构定位,奖励积分,117,2023-02-17 17:06:53,2030-12-31 23:59:59,7538,6,https://aistudio.baidu.com/aistudio/competition/detail/812,赛事正文/812.md
+813,飞桨学习赛：PALM病理性近视预测,报名中,2,疾病分类,奖励积分,241,2023-02-17 17:10:18,2030-12-31 23:59:59,7623,6,https://aistudio.baidu.com/aistudio/competition/detail/813,赛事正文/813.md
+814,飞桨学习赛：问答摘要与推理,报名中,2,自然语言处理,奖励积分,250,2023-02-17 17:15:24,2030-12-31 23:59:59,5371,6,https://aistudio.baidu.com/aistudio/competition/detail/814,赛事正文/814.md
+815,飞桨学习赛：量子电路合成,报名中,2,量子计算,奖励积分,67,2023-02-17 17:18:14,2030-12-31 23:59:59,20914,6,https://aistudio.baidu.com/aistudio/competition/detail/815,赛事正文/815.md
+816,飞桨学习赛：遥感影像地块分割,报名中,2,图像分割,奖励积分,279,2023-02-17 17:21:23,2030-12-31 23:59:59,10075,6,https://aistudio.baidu.com/aistudio/competition/detail/816,赛事正文/816.md
+817,飞桨学习赛：图神经网络入门节点分类,报名中,2,图神经网络节点分类,奖励积分,182,2023-02-17 17:24:44,2030-12-31 23:59:59,7303,6,https://aistudio.baidu.com/aistudio/competition/detail/817,赛事正文/817.md
+818,飞桨学习赛：MarTech Challenge 点击反欺诈预测,报名中,2,反欺诈预测,奖励积分,493,2023-02-17 17:28:04,2030-12-31 23:59:59,8044,6,https://aistudio.baidu.com/aistudio/competition/detail/818,赛事正文/818.md
+819,飞桨学习赛：MarTech Challenge 用户购买预测,报名中,2,购买预测,奖励积分,1417,2023-02-16 23:59:59,2030-12-31 23:59:59,8623,6,https://aistudio.baidu.com/aistudio/competition/detail/819,赛事正文/819.md
+820,飞桨学习赛：中文场景文字识别,报名中,2,中文OCR,奖励积分,606,2023-02-17 17:34:41,2031-12-31 23:59:59,8516,6,https://aistudio.baidu.com/aistudio/competition/detail/820,赛事正文/820.md
+846,暨南大学校人工智能挑战赛——猫十二分类大赛,已结束,1,图像分类,学分,111,2023-02-21 08:00:00,2023-03-19 23:59:59,4662,6,https://aistudio.baidu.com/aistudio/competition/detail/846,赛事正文/846.md
+848,CVPR 2023 1st foundation model challenge-Track1,已结束,1,大模型,5000USD,1024,2023-03-28 15:00:00,2023-06-07 23:59:59,26962,6,https://aistudio.baidu.com/aistudio/competition/detail/848,赛事正文/848.md
+852,海南科技职业大学人工智能挑战赛——猫十二分类赛,已结束,1,图像分类,比赛证书及礼品,355,2023-02-24 15:30:33,2023-04-08 23:59:59,4835,6,https://aistudio.baidu.com/aistudio/competition/detail/852,赛事正文/852.md
+854,暨南大学人工智能挑战赛——研究生创新大赛,已结束,1,人工智能创意,学分,12,2023-02-26 10:12:47,2023-05-01 23:59:59,1985,6,https://aistudio.baidu.com/aistudio/competition/detail/854,赛事正文/854.md
+858,哈尔滨工业大学人工智能挑战赛,已结束,1,人工智能创意,待定,23,2023-02-27 18:19:36,2023-04-15 23:59:59,1998,6,https://aistudio.baidu.com/aistudio/competition/detail/858,赛事正文/858.md
+862,2023 成都信息工程大学：猫十二分类,已结束,3,图像分类,飞桨电子证书+百度周边,59,2023-03-01 11:34:32,2023-04-14 11:34:32,3811,6,https://aistudio.baidu.com/aistudio/competition/detail/862,赛事正文/862.md
+864,两江人工智能学院：猫十二分类算法学习挑战赛,已结束,3,图像分类,飞桨电子证书+百度周边,93,2023-03-24 00:00:00,2023-04-29 23:59:59,4817,6,https://aistudio.baidu.com/aistudio/competition/detail/864,赛事正文/864.md
+866,河北经贸大学人工智能金融实训赛：个贷违约预测,已结束,1,二分类问题,实训证书,124,2023-03-02 23:59:59,2023-06-02 23:59:59,5050,5,https://aistudio.baidu.com/aistudio/competition/detail/866,赛事正文/866.md
+869,机电飞桨领航团AI Day挑战赛：猫十二分类体验赛,已结束,3,图像分类,飞桨电子证书+百度周边,151,2023-03-08 00:00:00,2023-04-10 22:00:00,5602,6,https://aistudio.baidu.com/aistudio/competition/detail/869,赛事正文/869.md
+871,成都锦城学院——智慧导盲算法挑战赛,已结束,3,计算机视觉,官方证书+百度周边,37,2023-03-09 18:14:32,2023-03-31 18:14:32,4878,5,https://aistudio.baidu.com/aistudio/competition/detail/871,赛事正文/871.md
+873,浙大宁波理工学院电子创客DIY-AI Day挑战赛：猫十二分类体验赛,已结束,3,图像分类,飞桨电子证书+百度周边,41,2023-03-15 00:00:00,2023-05-01 00:00:00,5128,6,https://aistudio.baidu.com/aistudio/competition/detail/873,赛事正文/873.md
+875,西北工业大学人工智能挑战赛——开放创意赛道,已结束,1,人工智能创意,获奖证书,48,2023-03-15 00:00:00,2023-04-23 23:59:59,2280,6,https://aistudio.baidu.com/aistudio/competition/detail/875,赛事正文/875.md
+880,西北工业大学人工智能挑战赛——遥感解译赛道,已结束,1,WEB和CV,获奖证书,63,2023-03-19 00:00:00,2023-04-23 23:59:59,4289,6,https://aistudio.baidu.com/aistudio/competition/detail/880,赛事正文/880.md
+885,武昌工学院校内挑战赛,已结束,1,目标检测,证书,20,2023-03-24 15:00:00,2023-06-30 23:59:59,7320,6,https://aistudio.baidu.com/aistudio/competition/detail/885,赛事正文/885.md
+891,CVPR 2023 1st foundation model challenge-Track2,已结束,1,大模型,5000USD,484,2023-03-28 15:00:00,2023-05-17 23:59:59,24365,6,https://aistudio.baidu.com/aistudio/competition/detail/891,赛事正文/891.md
+893,广东东软学院赛题一：《绝地求生》终局排名预测,已结束,3,数据挖掘、回归问题,飞桨电子证书+周边,13,2023-04-10 00:00:00,2023-04-23 23:59:59,4801,6,https://aistudio.baidu.com/aistudio/competition/detail/893,赛事正文/893.md
+895,广东东软学院赛题二：英雄联盟大师预测,已结束,3,数据挖掘,飞桨电子证书+周边,19,2023-04-10 00:00:00,2023-04-24 00:00:00,4940,6,https://aistudio.baidu.com/aistudio/competition/detail/895,赛事正文/895.md
+897,阻塞性睡眠呼吸暂停低通气综合征评估（OSAHS评估）,已结束,1,时序预测,20万+，另设百万大奖,530,2023-04-25 00:00:00,2023-09-30 23:59:59,32289,6,https://aistudio.baidu.com/aistudio/competition/detail/897,赛事正文/897.md
+899,华南师范大学第四届人工智能算法挑战赛,已结束,1,文本检索,比赛证书及礼品,182,2023-04-19 00:00:00,2023-06-20 23:59:59,4672,5,https://aistudio.baidu.com/aistudio/competition/detail/899,赛事正文/899.md
+903,暨南大学校人工智能挑战赛-钢铁缺陷检测挑战赛,已结束,1,图像目标识别,学分,103,2023-03-30 21:07:46,2023-05-01 23:59:59,5243,6,https://aistudio.baidu.com/aistudio/competition/detail/903,赛事正文/903.md
+905,北京理工大学珠海学院CV挑战赛——猫十二分类赛,已结束,1,图像分类,学分,64,2023-04-04 12:00:00,2023-04-28 23:59:59,4687,6,https://aistudio.baidu.com/aistudio/competition/detail/905,赛事正文/905.md
+907,吕梁学院飞桨领航团猫十二分类算法学习挑战赛,已结束,3,图像分类,校级荣誉证书，科创学分0.1，百度周边,758,2023-04-04 10:50:33,2023-04-30 10:50:33,3931,6,https://aistudio.baidu.com/aistudio/competition/detail/907,赛事正文/907.md
+914,基于用户行为和商品属性的购买商品预估,已结束,1,推荐算法,20万+，另设百万大奖,727,2023-04-25 00:00:00,2023-09-30 23:59:59,24488,6,https://aistudio.baidu.com/aistudio/competition/detail/914,赛事正文/914.md
+917,第十七届大学生金融知识与应用大赛,已结束,1,时序预测,获奖证书+百度礼品,541,2023-04-21 00:00:00,2023-04-30 23:59:59,5488,6,https://aistudio.baidu.com/aistudio/competition/detail/917,赛事正文/917.md
+919,吉利学院人工智能挑战赛——开放创意赛道,已结束,1,人工智能创意,证书,29,2023-04-12 20:00:00,2023-08-31 23:59:59,2181,6,https://aistudio.baidu.com/aistudio/competition/detail/919,赛事正文/919.md
+922,第四届CSIG图像图形技术挑战赛-天翼云赛道：行人属性识别,已结束,1,视觉、目标检测、分类,10万元奖金,147,2023-07-21 00:00:00,2023-09-24 23:59:59,7159,6,https://aistudio.baidu.com/aistudio/competition/detail/922,赛事正文/922.md
+932,安徽工程大学大数据与人工智能应用竞赛-大数据与人工智能创意赛,已结束,1,人工智能创意,盖章证书,50,2023-04-13 00:00:00,2023-05-31 23:59:59,2785,6,https://aistudio.baidu.com/aistudio/competition/detail/932,赛事正文/932.md
+948,新能源汽车动力电池健康度预测与估计,已结束,1,时序预测,20万+，另设百万大奖,601,2023-04-25 00:00:00,2023-09-30 23:59:59,37390,6,https://aistudio.baidu.com/aistudio/competition/detail/948,赛事正文/948.md
+950,基于多目标、多源数据扰动预测的智能排序算法,已结束,1,强化学习,20万+，另设百万大奖,328,2023-04-25 00:00:00,2023-09-30 23:59:59,24172,6,https://aistudio.baidu.com/aistudio/competition/detail/950,赛事正文/950.md
+954,基于文心交通大模型的多任务联合训练,已结束,1,CV大模型,20万+，另设百万大奖,305,2023-04-25 00:00:00,2023-09-30 23:59:59,26251,6,https://aistudio.baidu.com/aistudio/competition/detail/954,赛事正文/954.md
+958,基于城市综合环境因子的多维轨道交通客流预测模型,已结束,1,时序预测,20万+，另设百万大奖,550,2023-04-25 00:00:00,2023-09-30 23:59:59,21231,6,https://aistudio.baidu.com/aistudio/competition/detail/958,赛事正文/958.md
+960,国防科技大学人工智能挑战赛-句子级情感分类,已结束,1,情感分析,学分,369,2025-02-26 00:00:00,2025-05-30 23:59:59,1829,4,https://aistudio.baidu.com/aistudio/competition/detail/960,赛事正文/960.md
+962,西南石油大学第一届“AI+”创意大赛,已结束,1,人工智能创意,奖状,44,2023-04-20 00:00:00,2023-05-14 23:59:59,3340,6,https://aistudio.baidu.com/aistudio/competition/detail/962,赛事正文/962.md
+963,北华大学人工智能挑战赛——开放创意赛道,已结束,1,人工智能创意,证书及奖品,34,2023-04-24 00:00:00,2023-05-27 23:59:59,2170,6,https://aistudio.baidu.com/aistudio/competition/detail/963,赛事正文/963.md
+970,广州软件学院 ：MarTech Challenge 点击反欺诈预测,已结束,3,数据挖掘,超级大礼包,156,2023-04-25 00:00:00,2023-05-25 10:00:00,3274,5,https://aistudio.baidu.com/aistudio/competition/detail/970,赛事正文/970.md
+978,北京理工大学珠海学院人工智能创意赛,已结束,1,人工智能创意,奖金及证书,26,2023-05-04 11:21:39,2023-07-25 23:59:59,2258,6,https://aistudio.baidu.com/aistudio/competition/detail/978,赛事正文/978.md
+982,国防科技大学人工智能挑战赛-命名实体识别,已结束,1,自然语言处理,学分,368,2025-02-26 00:00:00,2025-05-30 23:59:59,3143,6,https://aistudio.baidu.com/aistudio/competition/detail/982,赛事正文/982.md
+984,郑州铁路职业技术学院人工智能挑战赛钢铁缺陷检测挑战赛,已结束,3,图像目标识别,电子证书+百度周边,43,2023-05-08 19:01:00,2023-05-14 12:01:00,5222,6,https://aistudio.baidu.com/aistudio/competition/detail/984,赛事正文/984.md
+986,厦门大学第二届人工智能创新驱动赛-驱动赛道A题：MarTech Challenge 点击反欺诈预测,已结束,3,反欺诈预测,厦门大学品牌赛事,48,2023-05-08 15:11:00,2023-07-31 23:59:59,3414,5,https://aistudio.baidu.com/aistudio/competition/detail/986,赛事正文/986.md
+988,厦门大学第二届人工智能创新驱动赛-创新赛道,已结束,3,人工智能创新应用,厦门大学品牌赛事,71,2023-05-08 15:20:01,2023-07-31 23:59:59,2753,4,https://aistudio.baidu.com/aistudio/competition/detail/988,赛事正文/988.md
+990,厦门大学第二届人工智能创新驱动赛-驱动赛道B题：基于文心NLP大模型的阅读理解可解释评测,已结束,3,阅读理解，可解释性,厦门大学品牌赛事,39,2023-05-08 15:30:28,2023-07-31 23:59:59,9563,6,https://aistudio.baidu.com/aistudio/competition/detail/990,赛事正文/990.md
+992,厦门大学第二届人工智能创新驱动赛-驱动赛道C题：智能售货柜商品识别,已结束,3,计算机视觉,厦门大学品牌赛事,71,2023-05-08 15:31:53,2023-07-31 23:59:59,4783,5,https://aistudio.baidu.com/aistudio/competition/detail/992,赛事正文/992.md
+995,2023国际自主智能机器人大赛-企业命题赛 赛道二,已结束,1,机器人智能算法,$1000,48,2023-06-01 08:00:00,2023-08-21 12:59:59,9481,6,https://aistudio.baidu.com/aistudio/competition/detail/995,赛事正文/995.md
+1000,大连理工大学：多模态青光眼分级,已结束,3,多模态图像分类,校级证书以及科创积分,95,2023-06-15 00:00:00,2023-07-15 00:00:00,10489,6,https://aistudio.baidu.com/aistudio/competition/detail/1000,赛事正文/1000.md
+1002,天津理工大学中环信息学院“卓越杯”人工智能创新大赛-猫的十二种分类算法赛道,已结束,1,图像分类,盖章证书,109,2023-05-16 00:00:00,2023-05-26 23:59:59,4700,6,https://aistudio.baidu.com/aistudio/competition/detail/1002,赛事正文/1002.md
+1004,天津理工大学中环信息学院“卓越杯”人工智能创新大赛-城市交通元素目标检测算法赛,已结束,1,目标检测,盖章证书,45,2023-05-16 00:00:00,2023-06-02 23:59:59,6454,6,https://aistudio.baidu.com/aistudio/competition/detail/1004,赛事正文/1004.md
+1006,海南科技职业大学睿抗CAIP编程设计赛校赛,已结束,1,编程设计,校赛证书,31,2023-05-16 00:00:00,2023-05-24 23:59:59,2353,5,https://aistudio.baidu.com/aistudio/competition/detail/1006,赛事正文/1006.md
+1008,2023国际自主智能机器人大赛：线上初赛,已结束,1,机器人智能算法,"$30,000",542,2023-05-19 17:35:07,2023-08-10 23:59:59,10848,6,https://aistudio.baidu.com/aistudio/competition/detail/1008,赛事正文/1008.md
+1013,北京邮电大学主题双创周-百度工作坊,已结束,1,深度学习,人工智能书籍和文创礼品,133,2023-05-23 13:18:45,2023-05-28 23:59:59,1431,4,https://aistudio.baidu.com/aistudio/competition/detail/1013,赛事正文/1013.md
+1018,国防科技大学人工智能挑战赛-社交网络大数据谣言核查,已结束,1,自然语言处理,学分,357,2025-02-26 00:00:00,2025-05-30 23:59:59,5081,6,https://aistudio.baidu.com/aistudio/competition/detail/1018,赛事正文/1018.md
+1026,2023中国高校计算机大赛人工智能创意赛,已结束,1,人工智能创意,教育部榜单赛事,1223,2023-06-19 00:00:00,2023-12-09 23:59:59,4600,6,https://aistudio.baidu.com/aistudio/competition/detail/1026,赛事正文/1026.md
+1028,2023年全国大学生智能汽车竞赛安徽理工大学校内选拔赛-百度智慧交通组,已结束,1,敬请期待,院赛证书,8,2023-06-20 16:52:39,2023-07-10 23:59:59,6936,6,https://aistudio.baidu.com/aistudio/competition/detail/1028,赛事正文/1028.md
+1054,中南财大校内赛,已结束,3,购买预测,证书和大礼包,16,2023-08-08 16:38:30,2023-09-08 18:00:00,4784,6,https://aistudio.baidu.com/aistudio/competition/detail/1054,赛事正文/1054.md
+1060,首都师范大学-钢铁缺陷检测挑战赛,已结束,3,图像目标识别,证书,23,2023-08-14 00:00:00,2023-09-26 00:00:00,5094,6,https://aistudio.baidu.com/aistudio/competition/detail/1060,赛事正文/1060.md
+1062,首都师范大学-多模态青光眼分级,已结束,3,多模态图像分类,电子证书,11,2023-08-14 00:00:00,2023-09-26 00:00:00,10293,6,https://aistudio.baidu.com/aistudio/competition/detail/1062,赛事正文/1062.md
+1069,第二届百度搜索大赛WorkShop-西安站,已结束,1,cuda,密室逃脱免费门票,41,2023-09-08 00:00:00,2023-09-09 23:59:59,888,6,https://aistudio.baidu.com/aistudio/competition/detail/1069,赛事正文/1069.md
+1071,第二届百度搜索大赛WorkShop-上海站,已结束,1,机器问答,密室逃脱门票,32,2023-09-15 14:59:59,2023-09-17 23:59:59,689,6,https://aistudio.baidu.com/aistudio/competition/detail/1071,赛事正文/1071.md
+1077,大模型产品与教育技术应用创新大赛,已结束,1,大模型应用,￥170000元,16,2023-09-28 00:00:00,2024-01-31 23:59:59,2121,6,https://aistudio.baidu.com/aistudio/competition/detail/1077,赛事正文/1077.md
+1079,精品课视频资源分析,已结束,1,教育资源智能理解,￥170000元,15,2023-09-28 00:00:00,2024-01-31 23:59:59,3832,6,https://aistudio.baidu.com/aistudio/competition/detail/1079,赛事正文/1079.md
+1087,基于用户行为的用户属性理解,已结束,1,应用数据挖掘与分析,￥170000元,59,2023-09-28 00:00:00,2024-01-31 23:59:59,2606,6,https://aistudio.baidu.com/aistudio/competition/detail/1087,赛事正文/1087.md
+1089,应用数据可视化分析创意作品,已结束,1,应用数据挖掘与分析,￥170000元,38,2023-09-28 00:00:00,2024-01-31 23:59:59,3082,6,https://aistudio.baidu.com/aistudio/competition/detail/1089,赛事正文/1089.md
+1095,CUDA Topk 题解和优化,已结束,1,TOPK问题,密室逃脱门票,43,2023-10-18 09:21:16,2023-10-22 09:21:16,704,6,https://aistudio.baidu.com/aistudio/competition/detail/1095,赛事正文/1095.md
+1097,第二届百度搜索大赛WorkShop-武汉站,已结束,1,模型微调,密室逃脱门票,34,2023-10-25 13:30:00,2023-10-31 18:30:00,335,6,https://aistudio.baidu.com/aistudio/competition/detail/1097,赛事正文/1097.md
+1136,231,已结束,1,1,1,2,2024-01-09 15:38:10,2024-01-09 15:38:12,1,4,https://aistudio.baidu.com/aistudio/competition/detail/1136,赛事正文/1136.md
+1148,华南师范大学第五届人工智能算法挑战赛,已结束,1,文本生成,电子版获奖证书,150,2024-04-09 10:00:00,2024-07-15 23:59:59,7693,5,https://aistudio.baidu.com/aistudio/competition/detail/1148,赛事正文/1148.md
+1167,MICCAI2024 Challenge: STAGE 2,已结束,1,CV,4000 USD,80,2024-06-27 00:00:00,2024-10-10 23:59:59,38371,7,https://aistudio.baidu.com/aistudio/competition/detail/1167,赛事正文/1167.md
+1178,南京大学∙百度“星河杯”AI大模型创意大赛,已结束,3,大语言模型,万元奖金+百度游学+证书奖品,428,2024-04-24 10:00:00,2024-05-29 23:59:59,3764,5,https://aistudio.baidu.com/aistudio/competition/detail/1178,赛事正文/1178.md
+1202,国家智慧教育平台数据创新应用活动——题目五用户行为个性化预测,已结束,1,个性化推荐,￥80000（单题目）+证书,300,2024-06-15 00:00:00,2024-12-31 23:59:59,12422,6,https://aistudio.baidu.com/aistudio/competition/detail/1202,赛事正文/1202.md
+1204,国家智慧教育平台数据创新应用活动——题目四基于用户行为的用户属性理解,已结束,1,属性预测,￥80000（单题目）+证书,244,2024-06-15 00:00:00,2024-12-31 23:59:59,13223,6,https://aistudio.baidu.com/aistudio/competition/detail/1204,赛事正文/1204.md
+1206,国家智慧教育平台数据创新应用活动——题目三教学课件内容识别与分类,已结束,1,多模态识别、课件分类,￥80000（单题目）+证书,139,2024-06-15 00:00:00,2024-12-31 23:59:59,14883,6,https://aistudio.baidu.com/aistudio/competition/detail/1206,赛事正文/1206.md
+1208,国家智慧教育平台数据创新应用活动——题目二多模态试题知识点标签预测,已结束,1,多模态识别、试题分类,￥80000（单题目）+证书,182,2024-06-15 00:00:00,2024-12-31 23:59:59,13538,6,https://aistudio.baidu.com/aistudio/competition/detail/1208,赛事正文/1208.md
+1257,浙江科技大学第一届人工智能算法挑战赛,已结束,1,疾病分类,浙江科技大学证书,41,2024-10-24 14:00:00,2024-12-08 23:59:59,7090,6,https://aistudio.baidu.com/aistudio/competition/detail/1257,赛事正文/1257.md
+1267,搜索智能体-测试专用,已结束,1,智能体技术,测试用,1,2024-10-31 01:10:45,2024-11-03 23:59:59,9532,6,https://aistudio.baidu.com/aistudio/competition/detail/1267,赛事正文/1267.md
+1273,基于百度飞桨和文心大模型的智能乒乓球运动分析与可视化设计-第十六届中国大学生服务外包创新创业大赛,已结束,1,大模型与计算机视觉,教育部榜单国赛,241,2025-02-06 11:00:00,2025-08-31 23:59:59,6361,6,https://aistudio.baidu.com/aistudio/competition/detail/1273,赛事正文/1273.md
+1279,基于文心大模型的多Agent合作模拟系统设计-第十六届中国大学生服务外包创新创业大赛,已结束,1,思考大模型与智能体,教育部榜单竞赛,157,2025-02-19 15:00:00,2025-08-31 23:59:59,5464,5,https://aistudio.baidu.com/aistudio/competition/detail/1279,赛事正文/1279.md
+1313,电子科技大学人工智能学习赛-基于文心CV大模型的智慧城市视觉多任务识别,已结束,2,CV，AutoDL,奖励积分,46,2025-04-01 11:00:00,2025-05-31 23:59:59,13215,6,https://aistudio.baidu.com/aistudio/competition/detail/1313,赛事正文/1313.md
+1323,MathorCup数学应用挑战赛-赛道A问题4评测（不刷榜，只评测）,已结束,1,数学建模，算法,以大赛官网为准,73,2025-04-21 00:00:00,2025-04-22 09:00:00,5464,6,https://aistudio.baidu.com/aistudio/competition/detail/1323,赛事正文/1323.md
+1327,飞桨领航团科教融合计划·多模态心理疗愈空间产品设计竞赛,已结束,1,大模型、多模态,¥11000,26,2025-05-07 23:59:59,2025-06-04 23:59:59,5189,4,https://aistudio.baidu.com/aistudio/competition/detail/1327,赛事正文/1327.md
+1351,北京航空航天大学∙百度“星河杯”AI大模型创意赛,已结束,1,大语言模型,万元奖金+证书奖品,5,2025-06-27 19:30:52,2025-07-31 23:59:59,2067,4,https://aistudio.baidu.com/aistudio/competition/detail/1351,赛事正文/1351.md
+1353,厦门大学∙百度“星河杯”AI大模型创意赛,已结束,1,大小模型,万元奖金池+证书奖品,21,2025-06-28 00:00:00,2025-07-29 23:59:59,2042,4,https://aistudio.baidu.com/aistudio/competition/detail/1353,赛事正文/1353.md
+1355,山东大学∙百度“星河杯”AI大模型创意赛,已结束,1,大语言模型,万元奖金+证书奖品,27,2025-06-28 00:00:00,2025-07-31 23:59:59,2042,4,https://aistudio.baidu.com/aistudio/competition/detail/1355,赛事正文/1355.md
+1357,华中科技大学∙百度“星河杯”AI大模型创意赛,已结束,1,大语言模型,千元奖金池+证书奖品,0,2025-11-29 00:00:00,2025-12-31 23:59:59,2309,4,https://aistudio.baidu.com/aistudio/competition/detail/1357,赛事正文/1357.md
+1359,中国农业大学∙百度“星河杯”AI大模型创意赛,已结束,1,大语言模型,超级大礼包,0,2025-07-01 00:00:00,2025-07-31 00:00:00,2050,4,https://aistudio.baidu.com/aistudio/competition/detail/1359,赛事正文/1359.md
+1367,百度“星河杯”·北京科技大学“多语种生成式人工智能”创意创新比赛-剧本创作赛道,已结束,1,大模型、提示词工程,29800元证书+奖金,81,2025-07-26 00:00:00,2025-09-30 23:59:59,5478,5,https://aistudio.baidu.com/aistudio/competition/detail/1367,赛事正文/1367.md
+1369,百度“星河杯”·北京科技大学“多语种生成式人工智能”创意创新比赛-视频创作赛道,已结束,1,大模型、提示词工程,29800元奖金+证书,34,2025-07-26 00:00:00,2025-09-30 23:59:59,5192,5,https://aistudio.baidu.com/aistudio/competition/detail/1369,赛事正文/1369.md
+1371,中国中西医结合学会信息专委会第十六次学术年会测评分论坛暨中西医数智创新应用竞赛,已结束,1,大模型、科学计算,合作交流，无奖励,1,2025-08-18 00:00:00,2025-09-05 23:59:59,3513,5,https://aistudio.baidu.com/aistudio/competition/detail/1371,赛事正文/1371.md
+1373,2025师资培训,已结束,3,CV、目标检测,师资培训,45,2025-08-12 00:00:00,2025-08-19 00:00:00,2229,5,https://aistudio.baidu.com/aistudio/competition/detail/1373,赛事正文/1373.md
+1379,2025四川省人工智能学院天府智能班打榜竞赛,已结束,3,CV、目标检测,超级大礼包,47,2025-08-27 00:00:00,2025-08-31 23:59:59,2406,5,https://aistudio.baidu.com/aistudio/competition/detail/1379,赛事正文/1379.md
+1390,星河产业应用创新奖 智慧教育行业赛道,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,20,2025-09-30 23:59:59,2025-12-16 23:59:59,2899,4,https://aistudio.baidu.com/aistudio/competition/detail/1390,赛事正文/1390.md
+1398,百度“SEM杯”·电子科技大学人工智能+创新创业挑战赛,已结束,1,CV、目标检测,千元奖金+证书,77,2025-10-11 00:00:00,2025-11-23 23:59:59,5261,5,https://aistudio.baidu.com/aistudio/competition/detail/1398,赛事正文/1398.md
+1400,百度“飞桨杯”·东北大学秦皇岛分校人工智能挑战赛,已结束,1,CV、目标检测,千元奖品➕证书,11,2025-10-12 00:00:00,2025-11-30 23:59:59,4270,5,https://aistudio.baidu.com/aistudio/competition/detail/1400,赛事正文/1400.md
+1403,星河产业应用创新奖-海外创新赛道,已结束,1,飞桨、文心大模型,¥10000元奖金&Token+算力资源,0,2025-10-14 10:56:43,2025-12-31 10:56:43,3980,4,https://aistudio.baidu.com/aistudio/competition/detail/1403,赛事正文/1403.md
+1407,野生动物目标检测挑战赛,报名中,1,CV、目标检测,神秘礼品,400,2025-10-14 12:55:20,2026-12-31 23:59:59,3798,5,https://aistudio.baidu.com/aistudio/competition/detail/1407,赛事正文/1407.md
+1415,野生动物目标检测挑战赛-测试,已结束,1,CV、目标检测,大礼包,98,2025-10-17 00:00:00,2026-10-31 00:00:00,3798,5,https://aistudio.baidu.com/aistudio/competition/detail/1415,赛事正文/1415.md
+1417,4453456,已结束,1,456456,645645,0,2025-10-17 13:15:57,2025-10-17 13:15:57,4,4,https://aistudio.baidu.com/aistudio/competition/detail/1417,赛事正文/1417.md
+1421,2025国际自主智能机器人大赛,已结束,1,机器人,¥30000,21,2025-11-15 10:00:00,2026-01-16 23:59:59,2564,5,https://aistudio.baidu.com/aistudio/competition/detail/1421,赛事正文/1421.md
+1423,机舱振动异常趋势分析（2025年华电电科院新能源算法竞赛-赛题三）,已结束,1,时序预测,40万,27,2025-11-14 00:00:00,2025-12-05 23:59:59,1831,3,https://aistudio.baidu.com/aistudio/competition/detail/1423,赛事正文/1423.md
+1429,直驱机组主轴承损伤诊断（2025年华电电科院新能源算法竞赛-赛题一）,已结束,1,故障诊断,40万,40,2025-11-14 00:00:00,2025-12-05 23:59:59,2461,3,https://aistudio.baidu.com/aistudio/competition/detail/1429,赛事正文/1429.md
+1431,变频器功率模块异常诊断（2025年华电电科院新能源算法竞赛-赛题二）,已结束,1,故障诊断,40万,18,2025-11-14 08:00:00,2025-12-05 23:59:59,1796,3,https://aistudio.baidu.com/aistudio/competition/detail/1431,赛事正文/1431.md
+1437,华中科技大学“飞桨杯”野生动物目标检测挑战赛,已结束,1,CV、目标检测,千元奖品+证书,19,2025-11-14 23:59:59,2025-12-31 23:59:59,3800,5,https://aistudio.baidu.com/aistudio/competition/detail/1437,赛事正文/1437.md
+1439,西浦·百度“星河杯”OPC × Agent 超级个体挑战赛,已结束,5,超级个体、智能体,千元精美礼品+大模型应用开发工程师认证,156,2025-11-24 00:00:00,2025-12-15 23:59:59,5883,4,https://aistudio.baidu.com/aistudio/competition/detail/1439,赛事正文/1439.md
+1449,百度“飞桨杯”·四川师范大学人工智能挑战赛,已结束,1,CV、目标检测,星河社区算力时长,57,2026-01-13 23:59:59,2026-01-31 23:59:59,4243,5,https://aistudio.baidu.com/aistudio/competition/detail/1449,赛事正文/1449.md
+1451,湖北大学曼城联合学院·百度“星河杯”OPC × Agent 超级个体挑战赛,已结束,5,超级个体、智能体,千元精美礼品+大模型提示词工程师认证,20,2026-01-14 00:00:00,2026-01-20 23:59:59,5784,4,https://aistudio.baidu.com/aistudio/competition/detail/1451,赛事正文/1451.md
+1457,第二届西浦·百度“星河杯”OPC × Agent 超级个体挑战赛,已结束,5,超级个体、智能体,千元礼品+大模型提示词工程师考试资格卡,130,2026-03-16 23:59:59,2026-04-26 23:59:59,4721,4,https://aistudio.baidu.com/aistudio/competition/detail/1457,赛事正文/1457.md
+1461,百度商业AI技术创新大赛-生成式推荐广告排序推理性能优化,已结束,1,生成式推荐、推理,￥19W (含NV-DGX-Spark),1905,2026-05-06 11:59:59,2026-08-31 12:00:00,4868,6,https://aistudio.baidu.com/aistudio/competition/detail/1461,赛事正文/1461.md
+1463,MICCAI2026 Challenge: GAVE2,已结束,1,CV,1000 USD,247,2026-05-20 00:00:00,2026-10-01 23:59:59,64774,6,https://aistudio.baidu.com/aistudio/competition/detail/1463,赛事正文/1463.md
+1480,华南师范大学第七届人工智能算法挑战赛,已结束,1,自然语言处理,电子版获奖证书,146,2026-04-30 10:00:00,2026-07-10 23:59:59,4813,5,https://aistudio.baidu.com/aistudio/competition/detail/1480,赛事正文/1480.md
+1482,梦境复刻计划 — 星河社区 ERNIE Image 文生图创意大赛,已结束,1,AI文生图,小度台灯/网盘会员/文创礼盒,3000,2026-05-12 18:04:48,2026-05-31 18:04:48,2760,4,https://aistudio.baidu.com/aistudio/competition/detail/1482,赛事正文/1482.md
+34,PaddleHub：AI人像抠图创意赛,已结束,3,语义分割,特别礼包,179,2020-04-01 00:00:00,2020-04-09 11:59:59,1963,6,https://aistudio.baidu.com/aistudio/competition/detail/34,赛事正文/34.md
+35,PaddleHub：人脸检测主题创意赛,已结束,3,目标检测,特别礼包,161,2020-04-16 03:00:00,2020-05-01 11:59:59,2763,6,https://aistudio.baidu.com/aistudio/competition/detail/35,赛事正文/35.md
+60,人脸检测主题创意赛,已结束,100,目标检测,特别礼包,0,2020-11-26 00:00:00,2020-12-06 11:59:58,1430,6,https://aistudio.baidu.com/aistudio/competition/detail/60,赛事正文/60.md
+560,南网电网：个贷违约预测,已结束,1,二分类问题,待定,7,2022-09-22 03:14:43,2022-10-01 03:14:43,5251,5,https://aistudio.baidu.com/aistudio/competition/detail/560,赛事正文/560.md
+654,青岛黄海学院领航团智能车赛,已结束,1,图像分割,精美礼品,52,2022-10-16 00:00:00,2022-10-20 11:59:59,6971,6,https://aistudio.baidu.com/aistudio/competition/detail/654,赛事正文/654.md
+765,第四届CSIG图像图形技术挑战赛-AMD赛道：实时流体粒子的物理仿真动画及优化,已结束,1,光线追踪图像处理仿真,双赛共10万元奖金+AMD显卡,92,2023-02-07 00:00:00,2023-09-24 23:59:59,7957,6,https://aistudio.baidu.com/aistudio/competition/detail/765,赛事正文/765.md
+934,浙大宁波理工学院课程实训：别玩手机2,已结束,1,二分类,浙大宁波理工学院课程实训,86,2023-05-02 00:00:00,2023-05-11 23:00:00,1217,5,https://aistudio.baidu.com/aistudio/competition/detail/934,赛事正文/934.md
+1173,"西南石油大学第二届""AI+""创意大赛",已结束,1,人工智能创意赛,奖状,18,2024-04-17 08:00:00,2024-06-02 23:59:00,2344,6,https://aistudio.baidu.com/aistudio/competition/detail/1173,赛事正文/1173.md
+21,MarTech Challenge Track 1 用户购买预测,已结束,3,购买预测,特别礼包,364,2020-01-12 00:00:00,2020-05-18 11:59:59,3753,6,https://aistudio.baidu.com/aistudio/competition/detail/21,赛事正文/21.md
+24,练习赛：AI识虫,已结束,3,目标检测,特别礼包,932,2020-08-23 00:00:00,2020-08-30 11:59:59,2447,6,https://aistudio.baidu.com/aistudio/competition/detail/24,赛事正文/24.md
+25,中国人工智能大赛·语言与知识技术竞赛（个人赛）,已结束,1,自然语言处理,"￥122,000",998,2019-12-20 00:00:00,2020-04-29 11:59:58,8042,7,https://aistudio.baidu.com/aistudio/competition/detail/25,赛事正文/25.md
+26,中国人工智能大赛·语言与知识技术竞赛（团体选拔赛）,已结束,1,自然语言处理,千万元项目资助,498,2019-12-20 00:00:00,2020-09-01 11:59:59,8924,7,https://aistudio.baidu.com/aistudio/competition/detail/26,赛事正文/26.md
+287,飞桨学习赛：手写文字擦除（本赛事已结束，可前往同名比赛进行学习）,已结束,2,图像处理,无,145,2022-05-09 14:17:55,2023-09-03 23:59:59,8240,7,https://aistudio.baidu.com/aistudio/competition/detail/287,赛事正文/287.md
+339,航旅纵横杯-任务1：篇章级答案检索,已结束,1,自然语言处理-问答,"¥10,000",106,2022-06-14 10:27:03,2022-10-01 11:59:59,3183,7,https://aistudio.baidu.com/aistudio/competition/detail/339,赛事正文/339.md
+427,千言数据集：段落检索评测,已结束,4,信息检索,千言大礼包,1011,2022-07-22 14:47:04,2025-07-24 14:47:04,13155,6,https://aistudio.baidu.com/aistudio/competition/detail/427,赛事正文/427.md
+489,枣庄学院猫十二分类校内赛,已结束,1,深度学习,百度证书及度熊,52,2022-08-31 06:24:04,2022-10-21 11:59:59,3119,7,https://aistudio.baidu.com/aistudio/competition/detail/489,赛事正文/489.md
+856,施耐德电气AI大施杯：智能楼宇能耗预测,已结束,4,能耗数据预测,¥55000元,331,2023-03-02 00:00:28,2023-05-26 23:59:59,8382,7,https://aistudio.baidu.com/aistudio/competition/detail/856,赛事正文/856.md
+877,百度商业AI技术创新大赛赛道一：商业转化行为预测,已结束,1,推荐算法,大赛63万元  本赛道42万元,1821,2023-05-18 00:00:00,2023-08-15 23:59:59,3787,5,https://aistudio.baidu.com/aistudio/competition/detail/877,赛事正文/877.md
+913,百度商业AI 技术创新大赛赛道二：AIGC推理性能优化,已结束,1,人工智能创意,大赛63万元  本赛道21万元,802,2023-05-18 00:00:00,2023-08-15 11:59:59,8974,6,https://aistudio.baidu.com/aistudio/competition/detail/913,赛事正文/913.md
+946,五邑大学飞桨领航团猫十二分类算法学习挑战赛,已结束,3,图像分类,超级大礼包,41,2023-05-05 00:00:00,2023-06-05 00:00:00,3911,6,https://aistudio.baidu.com/aistudio/competition/detail/946,赛事正文/946.md
+966,空白赛题页,已结束,1,1,10,6,2023-04-22 00:00:00,2023-04-30 00:00:00,1,4,https://aistudio.baidu.com/aistudio/competition/detail/966,赛事正文/966.md
+1441,国产芯·大模型部署实战营 硬件实战系列第一期,已结束,1,飞桨、文心大模型,特殊大礼包,3,2025-12-01 00:00:00,2025-12-31 23:59:59,7437,4,https://aistudio.baidu.com/aistudio/competition/detail/1441,赛事正文/1441.md
+341,航旅纵横杯-任务2：段落级答案抽取,已结束,1,自然语言处理-问答,"¥18,000",82,2022-06-14 10:27:39,2022-10-01 11:59:59,3353,7,https://aistudio.baidu.com/aistudio/competition/detail/341,赛事正文/341.md
+15,AI安全对抗赛,已结束,1,安全对抗,"￥56,000",471,2019-10-29 11:23:50,2020-01-18 11:59:59,9110,6,https://aistudio.baidu.com/aistudio/competition/detail/15,赛事正文/15.md
+16,飞桨轻量级目标检测挑战赛,已结束,1,目标检测,"￥45,000",660,2019-11-26 10:00:00,2020-01-23 11:59:00,7991,7,https://aistudio.baidu.com/aistudio/competition/detail/16,赛事正文/16.md
+17,飞桨论文复现挑战赛（第一期）,已结束,1,论文复现,"总计￥39,000",361,2019-11-29 04:51:16,2020-01-21 11:59:59,5316,7,https://aistudio.baidu.com/aistudio/competition/detail/17,赛事正文/17.md
+18,Automatic Simultaneous Translation Challenge,已结束,1,AutoSimTrans,"USD 1,500",227,2019-12-31 00:00:00,2020-05-07 00:00:00,10702,6,https://aistudio.baidu.com/aistudio/competition/detail/18,赛事正文/18.md
+27,飞桨论文复现挑战赛（第二期）,已结束,1,论文复现,"￥23,000",385,2020-01-21 00:00:00,2020-04-18 11:59:59,4470,7,https://aistudio.baidu.com/aistudio/competition/detail/27,赛事正文/27.md
+33,EasyDL专业版定制模型挑战赛,已结束,3,EasyDL专业版,"￥16,766",460,2020-03-25 00:00:00,2020-04-30 11:59:59,3632,6,https://aistudio.baidu.com/aistudio/competition/detail/33,赛事正文/33.md
+343,航旅纵横杯-任务3：细粒度文本级答案抽取,已结束,1,自然语言处理-问答,"¥32,000",94,2022-06-14 10:28:00,2022-10-01 11:59:59,3505,7,https://aistudio.baidu.com/aistudio/competition/detail/343,赛事正文/343.md
+7,2019百度之星开发者大赛,已结束,1,目标检测,"￥112,000",1863,2019-07-01 00:00:00,2019-10-26 11:59:58,9604,8,https://aistudio.baidu.com/aistudio/competition/detail/7,赛事正文/7.md
+8,中文场景文字识别技术创新大赛,已结束,1,文字识别,"￥54,000",461,2019-07-05 00:00:00,2019-10-31 00:00:00,5816,7,https://aistudio.baidu.com/aistudio/competition/detail/8,赛事正文/8.md
+10,练习赛：中文新闻文本标题分类,已结束,3,文本分类,特别礼包,593,2020-03-10 00:00:00,2020-04-04 11:59:59,3244,6,https://aistudio.baidu.com/aistudio/competition/detail/10,赛事正文/10.md
+11,电梯调度算法大赛,已结束,1,强化学习,"￥59,000",412,2019-07-26 00:00:00,2019-10-20 00:00:00,5318,7,https://aistudio.baidu.com/aistudio/competition/detail/11,赛事正文/11.md
+13,城市区域功能分类,已结束,1,多模学习,"￥45,000",550,2019-09-24 00:00:00,2019-12-12 11:59:59,5842,7,https://aistudio.baidu.com/aistudio/competition/detail/13,赛事正文/13.md
+23,MarTech Challenge Track 3 创意专家banner自动化,已结束,3,创意优化,特别礼包,30,2020-10-15 00:00:00,2020-12-01 11:59:59,1054,6,https://aistudio.baidu.com/aistudio/competition/detail/23,赛事正文/23.md
+9,练习赛：图像分类比赛,已结束,3,图像分类,特别礼包,453,2019-12-21 00:00:00,2019-12-25 11:59:59,3594,6,https://aistudio.baidu.com/aistudio/competition/detail/9,赛事正文/9.md
+19,练习赛：AI中草药识别,已结束,3,图像分类,特别礼包,112,2019-12-26 12:15:18,2020-01-21 00:00:00,2179,6,https://aistudio.baidu.com/aistudio/competition/detail/19,赛事正文/19.md
+2,2018百度之星开发者大赛,已结束,1,人脸识别,"￥110,000",1369,2018-07-04 00:00:00,2018-09-18 00:00:00,5866,6,https://aistudio.baidu.com/aistudio/competition/detail/2,赛事正文/2.md
+5,无人车车道线检测挑战赛,已结束,1,无人车,￥99000,722,2018-11-16 00:00:00,2019-03-21 11:59:59,6615,6,https://aistudio.baidu.com/aistudio/competition/detail/5,赛事正文/5.md
+1,2018机器阅读理解技术竞赛,已结束,1,自然语言处理,"￥99,000",1151,2018-03-01 00:00:00,2018-05-16 05:41:35,6154,6,https://aistudio.baidu.com/aistudio/competition/detail/1,赛事正文/1.md
+12,练习赛（PaddleCamp专场）- 猫十二分类问题,已结束,3,图像分类,无,151,2019-12-27 00:00:00,2021-09-03 11:59:59,3367,6,https://aistudio.baidu.com/aistudio/competition/detail/12,赛事正文/12.md

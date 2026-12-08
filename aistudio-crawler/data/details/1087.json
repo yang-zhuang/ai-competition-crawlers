@@ -1,0 +1,118 @@
+{
+  "id": 1087,
+  "matchName": "基于用户行为的用户属性理解",
+  "matchAbs": "本赛题旨在引导参赛选手，通过建模用户行为与用户属性之间的关系，分析智慧中小学平台上用户的行为数据，从而自动推断出用户的属性信息。在平台上，由于部分用户缺少属性信息，如地区、学校、性别、年级、年龄段、职称等，为了实现更好的个性化推荐和教学优化，准确预测用户的身份及其属性十分重要。",
+  "statusCode": 1,
+  "createTime": "2023-09-24 11:43:06",
+  "updateTime": "2023-11-15 18:50:48",
+  "matchKey": "",
+  "processId": 3114,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题背景**\n\n本赛题旨在通过分析国家智慧教育平台上用户的行为数据，推断用户的基本属性。在平台上，部分用户缺少属性信息，如地区、学校、性别、年级、年龄段、职称等。为了实现更好的个性化学习和教学优化，我们希望参赛者能够准确预测用户的身份及其属性。<br>\n参赛者需要基于提供的用户行为数据，推断用户的身份及其属性，包括以下类型：\n* 学生身份：年级、地区、性别、学校。\n* 教师身份：年级、地区、职称、年龄段、学校。\n\n# **赛程赛制**\n\n\n|      重要节点 | 时间 |\n| -------- | -------- |\n| 比赛开放报名时间            | 2023.9.28    |\n| 初赛作品提交截止时间    | 2023.11.15   |\n| 复赛作品提交截止时间     | 2024.12.15   |\n| 榜单公布时间                    | 2024年1月中旬         |\n\n# **奖项设置**\n\n| 奖项 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖     | 一名    | 50000     |\n| 二等奖     | 两名    | 30000     |\n| 三等奖     | 三名    | 20000     |\n\n# **参赛对象及要求**\n## **参赛对象：**\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。\n\n## **参赛要求：**\n*  支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n*  参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n# **参赛方式及规则**\n* 所有参赛选手在AI Studio平台报名及提交作品，作品提交要求见【提交结果】页\n* 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n* 队伍名的设定不得违反中国法律法规或社会公序良俗，若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n* 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格。\n\n# **参赛须知**\n* 公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n* 组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n* 作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n\n# **反作弊说明**\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n* 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n* AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n# **其他**\n本次比赛不收取任何报名费用；<br>\n主办方在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛题背景**\n本赛题旨在引导参赛选手，通过建模用户行为与用户属性之间的关系，分析智慧中小学平台上用户的行为数据，从而自动推断出用户的属性信息。在平台上，由于部分用户缺少属性信息，如地区、学校、性别、年级、年龄段、职称等，为了实现更好的个性化推荐和教学优化，准确预测用户的身份及其属性十分重要。\n\n# **比赛任务**\n参赛者需要基于官方提供的数据集，推断用户的身份及其属性，包括以下类型：<br>\n学生身份：年级、地区、性别、学校；<br>\n教师身份：年级、科目、地区、职称、年龄段、学校。<br>\n\n# **数据简介**\n提供平台教师在连续一学年的平台使用数据，包括以下维度：用户代码、年龄、学校（地域）、性别、职称、学科领域等身份数据，浏览、收藏、评分、点赞、转发等行为数据，视频标题、视频标签等内容数据。\n* **注：** 测试集无点赞、收藏和评价字段。\n\n# **数据说明/数据描述**\n静待后续公布......\n\n# **评测指标**\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。系统将使用参赛队伍的模型在测试数据集上进行预测，预测结果将与测试数据集中正确结果进行比对，评价指标如下：\n![图片1.png](https://bj.bcebos.com/v1/ai-studio-match/file/ff08f65c4c91426ab2bf4b169b99a9be3234e643a97f4bfba974eb744fa69797?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-09-24T06%3A26%3A45Z%2F-1%2F%2F370bd49e10da4e5224ed2d807d2ab199446a909439e554785ce629bfcdf3da16)\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# **文本资料**\n静待后续公布......\n\n# **视频资料**\n静待后续公布......"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **提交内容及格式**\n静待后续公布......\n\n# **提交方式**\n静待后续公布......\n\n# **提交注意事项**\n静待后续公布......\n\n# **提交示例**\n静待后续公布......\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3114,
+      "matchId": 1087,
+      "processName": "复赛",
+      "startTime": "2023-11-15 23:59:59",
+      "endTime": "2023-12-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-12-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3113,
+      "matchId": 1087,
+      "processName": "初赛",
+      "startTime": "2023-09-28 00:00:00",
+      "endTime": "2023-11-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-11-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "应用数据挖掘与分析",
+  "reward": "￥170000元",
+  "signupCount": 59,
+  "startTime": "2023/09/28",
+  "endTime": "2024/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/fc2227f4982c43d894a57f6703078fa0557e2945509f4bd497d7a20fa763998d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A51Z%2F-1%2F%2Fd2372999fef6d98f20430afde1f63a3be3dff6e2ebf6f941cc39fbfda5b38a9c",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

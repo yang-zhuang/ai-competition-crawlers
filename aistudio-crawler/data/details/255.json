@@ -1,0 +1,113 @@
+{
+  "id": 255,
+  "matchName": "CCKS2022基于知识图谱的优质文章识别",
+  "matchAbs": "本任务要求参赛者利用文章的知识图谱进行建模，实现优质文章分类。",
+  "statusCode": 1,
+  "createTime": "2022-04-19 17:30:47",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 920,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛程安排\n| 事项 | 时间 |\n| -------- | -------- |\n| 报名时间     | 2022.5.25 - 2022.7.25 23:59:59 |\n| A榜测试数据发布     | 2022.5.25 |\n| A榜提交截止    | 2022.7.25 23:59:59 |\n| B榜测试数据发布     | 2022.7.26 |\n| B榜提交截止    | 2022.7.31 23:59:59 |\n\n# 参赛对象及要求\n参赛对象：本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。\n\n参赛要求：支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n\n# 奖项设置\n| 奖项名称 | 金额（人民币） |\n| -------- | -------- |\n| 一等奖（1个）  | 10000元    |\n| 二等奖（1个）  | 3000元    |\n| 三等奖（1个）  | 2000元    |\n| 创新奖（1个）  | 5000元    |\n\n\n# 注意事项\n- 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；\n- 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n- 队伍名的设定不得违反中国法律法规或社会公序良俗，且参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n- 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；\n\n# 任务组织者\n曹自强（苏州大学）\n\n王德瑞（百度内容策略部）\n\n徐扬（百度内容策略部）\n\n谢文睿（百度内容策略部）\n\n# 联系我们\nQQ群：471919965\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n在移动互联网、大数据的时代背景下，各类自媒体文章呈爆发式增长，在搜索和推荐等信息分发场景下，甄别出优质文章并分发给用户具有重要的研究意义和实际应用价值。除了文章本身的写作质量以外，优质文章应该具备内容的深度和新颖性等，因此单纯依赖文章本身内容无法完整识别优质文章。本任务将引入文章相关的外部知识图谱，结合文章内在的知识逻辑，在对文章更深入的语义理解基础上实现优质文章识别。\n\n# 赛题说明\n本任务要求参赛者利用文章的知识图谱进行建模，实现优质文章分类。示例如下：\n\n【输入】\n```\n{\n    \"url\": \"http://baijiahao.baidu.com/s?id=1657091325677517018\",\n    \"title\": \"新年首秀！美联储维持利率不变，中国央行或仍“淡定”\",\n    \"pub_time\": \"2020-01-30\",\n    \"content\": \"中新经纬客户端1月30日电 (张澍楠)在结束为期两天的货币政策例会后，美联储今日(30日)凌晨宣布，维持联邦基金利率在1.50%-1.75%不变，符合市场预期。<br/>“按兵不动”成共识...\",\n    \"entities\":{\n        \"联邦基金利率\": {\n            \"co-occurrence\": [\"美国\"], \n            \"entity_id\": \"7949986\", \n            \"entity_baike_url\": \"https://baike.baidu.com/item/%E8%81%94%E9%82%A6%E5%9F%BA%E9%87%91%E5%88%A9%E7%8E%87/7949986\", \n            \"entity_baike_info\": [\n                {\"name\": \"中文名\", \"value\": [\"联邦基金利率\"]}, \n                {\"name\": \"外文名\", \"value\": [\"Federal Funds Rate\"]}, \n                {\"name\": \"最主要的\", \"value\": [\"隔夜拆借利率\"]}, \n                {\"name\": \"投资\", \"value\": [\"国民经济\"]}, \n                {\"name\": \"释义\", \"value\": [\"美国同业拆借市场的利率，其最主要的是隔夜拆借利率\"]}, \n                {\"name\": \"反映\", \"value\": [\"反映银行之间资金的余缺\"]}\n            ]\n        }\n        \"国际货币基金组织\": ...\n        \"美国\": ...\n        ...\n    }\n}\n```\n\n字段说明：\n- url：文章链接\n- title：文章标题\n- pub_time：文章发布时间\n- content：文章内容，段落之间用`<br/>`分割\n-  entities：文章中的实体集合\n\t-  co-occurrence：文章中与当前实体在百科页面共现的实体集合\n\t-  entity_id：实体id\n\t-  entity_baike_url：实体百度百科链接\n\t-  entity_baike_info：实体百度百科信息\n\n\n【输出】\n```\n{\n    \"url\": \"http://baijiahao.baidu.com/s?id=1657091325677517018\",\n    \"label\": 0\n}\n```\n\n字段说明：\n- url：文章链接\n- label：文章标签，0表示非优质文章，1表示优质文章\n\n# 评价指标\nF1-Score\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "<h1 style=\"color:red\">由于平台配置问题导致A榜20名之后的队伍仍可提交至B榜且每支队伍提交次数超过3次，特作以下申明：A榜第20名（不包括第20名）以后的队伍提交至B榜的结果无效；B榜每支队伍至多提交3次，第3次（不包括第3次）以后的结果无效，仅取前3次提交结果的最高分为最终得分。</h1>\n\n- 本次任务将采取排行榜的方式，A榜测试数据发布后，允许参赛队伍每天至多向平台提交3次结果，文件命名为“result.txt”，格式与赛题说明中的输出格式相同，排名每10分钟自动更新一次；\n- 仅A榜排名前20的队伍可参与B榜测试，B榜为最终评估比赛成绩的有效榜单，B榜测试数据发布后，允许参赛队伍每天至多提交1次，总共至多提交3次评测结果；\n- 所有获奖团队需额外提交相关材料以供资格审查，要求如下：\n\t1.\t测试集结果文件，用result.txt命名\n\t2.\t相关代码及说明\n\t3.\t方法描述文档\n- 将以上3个文件在任务提交截止日期前发送至邮箱ccks2022_casd@163.com。邮件的标题为：“ccks2022-参赛队名称”，例如“ccks2022-小虎队”。代码及其文档需打包成一个文件（tar，zip，gzip，rar等均可），作为邮件附件传送，要求提交所有的程序代码及相关的配置说明，程序可以运行且所得结果与result.txt相符。如果方法使用了额外资源，要求说明并提供资源文件或地址。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 920,
+      "matchId": 255,
+      "processName": "B榜",
+      "startTime": "2022-07-26 00:00:00",
+      "endTime": "2022-07-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-07-26 00:00:00",
+      "signupDeadline": "2022-07-25 23:59:59",
+      "columns": "{\"en\":[\"score\",\"precision\",\"recall\",\"accuracy\",\"f1\"],\"zh\":[\"score\",\"precision\",\"recall\",\"accuracy\",\"f1\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 843,
+      "matchId": 255,
+      "processName": "A榜",
+      "startTime": "2022-05-25 00:00:00",
+      "endTime": "2022-07-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-25 00:00:00",
+      "signupDeadline": "2022-07-25 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "￥20,000",
+  "signupCount": 281,
+  "startTime": "2022/05/25",
+  "endTime": "2022/07/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/16f705ba6cc74e90ae445271fa7c127ed05c970d8dee4882ba0b803d4d5740fc?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A54Z%2F-1%2F%2F587b301f24c412776bc5f6f407f281e4b1d1e572a8ee35e33b140a993f7b90b6",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/17e0c5786d2c450dab37f327222c71f9e77a890087824ef792d6878cb084b231?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A04Z%2F-1%2F%2F1f4c281ea4952da32dac6a4fc5e31b683c4ce795baa90e698b7da5844011e1ac",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

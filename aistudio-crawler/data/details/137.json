@@ -1,0 +1,70 @@
+{
+  "id": 137,
+  "matchName": "2022数字中国创新大赛：卫星应用赛题——海上船舶智能检测",
+  "matchAbs": "本场大赛由国家对地观测科学数据中心、中国科学院空天信息创新研究院承办，百度飞桨、国家超级计算济南中心协办举行。",
+  "statusCode": 1,
+  "createTime": "2022-01-26 11:40:43",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 458,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 大赛背景\n数字中国创新大赛由数字中国建设峰会组委会主办，2022数字中国创新大赛围绕行业数字化与信息技术创新应用等设置十个赛道，多角度展现数字中国建设创新成果。基于数据已成为国家性战略资源，由本场大赛由国家对地观测科学数据中心、中国科学院空天信息创新研究院承办，百度飞桨、国家超级计算济南中心协办举行——卫星卫星应用赛题-海上船舶智能检测。\n\n# 百度飞桨支持说明\n1、百度飞桨AI Studio平台作为数字中国峰会-遥感赛道的指定练习场，为各位参赛选手提供GPU算力资源，助力大家在[大赛官网主赛场](https://www.dcic-china.com/competitions/10022)中取得优异成绩；    \n2、每位选手需登录[大赛官网主赛场](https://www.dcic-china.com/competitions/10022)完成注册报名，并务必在大赛官网主赛场提交初赛及复赛预测结果（各赛段预测结果，均需在大赛官网主赛场提交）；  \n3、该赛题最终排名榜单以**大赛官网主赛场**发布的结果为准，百度飞桨AI Studio平台仅为本赛道提供算力支持，提供可一键fork的飞桨版本开源基线，助力参赛选手在AI Stuido平台训练并优化模型，欢迎大家参加！  \n\n# 练习场、算力福利领取规则     \n**1、GPU算力领取通道：**       \n* 第一步：选手需在[百度飞桨AI studio平台](https://aistudio.baidu.com/aistudio/competition/detail/137/0/introduction)完成报名       \n* 第二步：在「数据集介绍」页面（报名成功后展示）获得算力申请地址并申请算力，即可免费获得100小时Tesla V100 GPU算力卡    \n   \n**2、算力环境配置：**  \nV100 32G显存、32G CPU内存，100G硬盘支持  \n     \n**3、算力领取原则：**     \n每人仅一次领取机会，算力卡有效期为3个月（如未兑换，3个月后码自动失效），算力卡使用期限为3个月（兑换后，3个月后仍未使用的部分自动失效）   \n      \n**4、练习场开源基线：**    \n各位参赛选手可以在 「数据集介绍」页面一键fork官方baseline   \n本赛题基线模型使用FastRCNN目标检测模型，模型基于飞桨官方全流程开发工具PaddleX开发并训练，更多PaddleX内容，可点击查看[https://github.com/PaddlePaddle/PaddleX](https://github.com/PaddlePaddle/PaddleX)\n\n# 飞桨企业服务号，查看比赛、算力领取最新动态\n<img src=\"https://ai.bdstatic.com/file/77802234FBAD4F8EBD0F3FF2FDE34342\" alt=\"图\" width=\"200\" height=\"200\">   \n\n\n# 赛题背景\n海上船舶目标检测对于领海安全、渔业资源管理和海上运输与救援具有重要意义，但在天气和海浪等不可控的自然因素影响下，依靠派遣海警船或基于可见光数据进行船舶目标监测等手段往往难以有效开展。卫星合成孔径雷达(SAR)是一种全天时、全天候、多维度获取信息的主动式微波成像雷达，为海洋上多尺度的船舶检测提供了强有力的数据保障和技术支持，在遥感图像船舶检测领域占有重要地位。由于SAR的成像原理与光学相机存在很大的差别，如何利用SAR数据特性设计出一套具有针对性的船舶检测方法是一大难点。本赛题鼓励选手通过数据算法寻找这个难题的新颖解法，进一步推动海上船舶智能检测的发展。\n\n# 赛题名称\n海上船舶智能检测\n\n# 出题单位\n国家对地观测科学数据中心       \n中国科学院空天信息创新研究院       \n\n# 赛题任务\n快速精准的检测出船舶的垂直边框是船舶智能检测的基本需求。本赛题以训练数据集中船舶和相应垂直边框信息为学习依据，要求参赛者对测试数据集中的船舶进行检测（图a），求解出船舶对应垂直边框（图b）。  \n    \n<img src=\"https://ai.bdstatic.com/file/25EF06CA6C6C4F1EB69B428893149E31\" alt=\"图\" width=\"600\" height=\"250\"> \n       \n参赛选手需要考虑SAR图像和船舶目标的特性，如背景强散射杂波的不均匀性，目标的不完整性、十字旁瓣模糊和临近目标干扰等，设计科学适用的算法模型进行船舶的智能检测。\n\n# 赛道组织\n<img src=\"https://ai.bdstatic.com/file/AC99238FCC9C4375B47C5DC67772C8C5\" alt=\"图\" width=\"600\" height=\"400\"> \n\n# 赛道赛程\n<img src=\"https://ai.bdstatic.com/file/629C6AAE913B4E60BF594B06D12C7973\" alt=\"图\" width=\"600\" height=\"250\">  \n\n# 参赛规则\n* 参赛人群：大赛面向社会各界开放，不限年龄国籍、高校、科研院所、企业从业人员均可登录官网报名参赛。参与大赛组织工作有关单位员工可参赛但不可获奖；\n* 报名要求：每道赛道每人仅能参加一支团队（1-5人），可同时选择多道赛道进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数×3，且一个团队至少有一名中国籍选手；\n* 作品提交：参赛者每日最多在竞赛平台提交3次作品。算法赛作品：其中客观评审A榜实时自动评测，B榜定时自动评测，主观评审由专家组定时统一评审；方案赛作品：参见各赛题具体要求提交，为保证方案完整性，提交时请将所要求的文件放置在一个文件夹内进行压缩再提交。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；\n* 赛段晋级：初赛阶段每赛道经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，组委会不负责对比赛作品进行更改和调整；\n* 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n* 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n* 竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n* 作品产权：参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛相关组织单位享有优先合作权利；\n* 特别回避：大赛相关单位中涉及题目编写、数据接触的人员禁止参赛、禁止委托他人参赛；\n* 通知沟通：组委会通过参赛团队预留的联系方式邀请参赛团队参与决赛及相关活动。若参赛团队在上述相关通知发出后7日内未答复则视为自动放弃相应机会，主办方有权顺位递补其他参赛团队。 \n### **数据使用的要求：**    \n* 本次比赛不允许使用平台所提供的数据之外的其他数据参与训练。   \n* 本次比赛旨在以产业化为导向，因此在模型训练过程中不可以使用伪标签等涉及测试集数据的技术。   \n# 奖池奖项\n<img src=\"https://ai.bdstatic.com/file/A7B0E9D257374037A7D65E6420C95D6F\" alt=\"图\" width=\"600\" height=\"150\">     \n      \n# 参赛交流\n<img src=\"https://ai.bdstatic.com/file/411A81884A9E4B90BC9B197643D47B29\" alt=\"图\" width=\"200\" height=\"200\">   \n         \n请参赛者使用微信扫码进群，便于参赛沟通、交流。     \n**提示：**   \n1.个人微信或企业微信扫码均可进群；   \n2.本群达200人后，会自动生成2号群，进入2号群后工作人员会联系您并添加至原赛题群。    \n \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# <font color=\"#dd0000\">请前往大赛官网提交结果文件：[https://www.dcic-china.com/competitions/10022](https://www.dcic-china.com/competitions/10022) </font><br />   \n# 提交要求    \ncsv结果提交：针对算法竞赛，参赛者以csv文件格式，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。\n\n# 提交示例\n参赛者需要将所有模型检测结果放入一个csv文件中，命名为submission.csv，文件内容格式如下表所示：   \n每一行为一个待检测影像的信息和结果，其中第一列存储待检测的影像名称（不包含后缀名），第二列存储检测的垂直边框信息，具体边框信息格式为[目标矩形中心点相对横坐标 目标矩形中心点相对纵坐标 目标矩形相对长度比例 目标矩形相对宽度比例]（数字间用英文空格隔开），如果有多个垂直边框，用英文的“;”将边框信息进行分离。\n<img src=\"https://ai.bdstatic.com/file/54C2421BB7BB46D8BF6712D1CF120598\" alt=\"图\" width=\"900\" height=\"350\">  \n\n# 评测标准\n本次比赛采用Average Domain Accuracy进行结果评价，对于每一幅影像，检测精度评价公式为：     \n$$ Accuracyimage=  \\frac{TP}{TP+FN+FP} $$       \n     \n其中，TP (True Positive)表示样本被分为正样本，且分类正确；FP (False Positive)表示样本被分为正样本，而分类错误；FN (False Negative)表示样本被分为负样本，而分类错误；根据IoU是否大于0.5这个阈值来判断预测结果属于TP还是FP，IoU 的全称为交并比（Intersection over Union），其计算公式为：      \n$$ IoU=  \\frac{Area of Overlap }{Area of Union} $$   \n       \n如果真值中没有任何船舶垂直边框，但预测结果中有，则该幅影像的船舶检测得分为0，如果预测结果中也没有检测出船舶，则得分为1。最后所有待检测影像的检测精度取平均即为最终得分。 \n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "目标检测",
+  "reward": "￥160,000",
+  "signupCount": 559,
+  "startTime": "2022/02/10",
+  "endTime": "2022/03/23",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/5c63c97c06994db297153c5e4e2f24bb6f99bb286e7e4defa1024c0d220d749f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A47Z%2F-1%2F%2F8eafed18554d30206395efcfc06f7a64118662f31c4a510319844e556cd220f6",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/e9601004ea9841dca433d4ea232abc14144c3d4fd6dd4a87b9e3a5eff351c20b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A58Z%2F-1%2F%2F81d2922d151c45ec1ad925f56d52d220a3009fd063e122bf53b4b839b080c843",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=288",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1496,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1496",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

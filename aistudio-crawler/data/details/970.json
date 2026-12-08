@@ -1,0 +1,92 @@
+{
+  "id": 970,
+  "matchName": "广州软件学院 ：MarTech Challenge 点击反欺诈预测",
+  "matchAbs": "提供约50万次点击数据，请预测用户的点击行为是否为正常点击，还是作弊行为。",
+  "statusCode": 1,
+  "createTime": "2023-04-21 10:36:06",
+  "updateTime": "2023-05-13 01:03:46",
+  "matchKey": "",
+  "processId": 2524,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": " \n# MarTech Challenge in Baidu AI Studio  \n\nMarTech技术已经被广泛应用于商业广告分析与挖掘中，在搜索广告，信息流广告，营销预测，反欺诈发现，商品购买预测，智能创意生成中有广泛的应用。\n\n \n# 点击反欺诈预测      \n      \n\t       \n广告欺诈是数字营销需要面临的重要挑战之一，点击会欺诈浪费广告主大量金钱，同时对点击数据会产生误导作用。本次比赛提供了约50万次点击数据。特别注意：我们对数据进行了模拟生成，对某些特征含义进行了隐藏，并进行了脱敏处理。  \n\n请预测用户的点击行为是否为正常点击，还是作弊行为。点击欺诈预测适用于各种信息流广告投放，banner广告投放，以及[百度网盟平台](http://padv.baidu.com/)，帮助商家鉴别点击欺诈，锁定精准真实用户。  \n\n# 赛程赛制  \n（1）广州软件学院AI算法赛面向全院举行，直至赛题下线；    \n（2）广州软件学院AI算法赛设初赛、决赛。初赛选拔出每位参赛选手提交的最优成绩前五名。决赛将邀请前五名进行线下答辩，以决出最后的一二三等奖。\n比赛时间为：2023/05/04--2023/05/25    \n（3）比赛期间选手每天最多可提交5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向广州软件学院全校开放，不限年龄、身份、国籍，相关领域的个人、初创团队等人员均可报名参赛。 \n      \n## 参赛要求         \n（1）仅支持个人参赛；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利；       \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“广州软件学院：MarTech Challenge点击反欺诈预测” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n\n     \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n# 其他    \n（1）广州软件学院AI算法赛不收取任何报名费用；   \n（2）百度在法律法规许可范围内对本比赛规程享有解释权。     \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "选手报名后，可在【数据集】tab获取训练集、测试集及官方基线。\n\n# 任务介绍\n测试集中提供了会话sid及该会话的各维度特征值，基于训练集得出的模型进行预测，判断该会话sid是否为作弊行为。\n\n# 数据集\n选手报名后，可在【数据集】tab获取数据集，以及基线系统。  \n\n**训练集**： train.csv （50万条）  \n**测试集**： test1.csv（15万条）  \n\n\n# 字段说明\n\ntrain.csv和test.csv字段说明  \n\n|字段|类型|说明|\n|---|---|---|\n|sid|string|样本id/请求会话sid|\n|package|string|媒体信息，包名（已加密）|\n|version|string|媒体信息，app版本|\n|android_id|string|媒体信息，对外广告位ID（已加密）|\n|media_id|string|媒体信息，对外媒体ID（已加密）|\n|apptype|int|媒体信息，app所属分类|\n|timestamp|bigint|请求到达服务时间，单位ms|\n|location|int|用户地理位置编码（精确到城市）|\n|fea_hash|int|用户特征编码（具体物理含义略去）|\n|fea1_hash|int|用户特征编码（具体物理含义略去）|\n|cus_type|int|用户特征编码（具体物理含义略去）|\n|ntt|int|网络类型 0-未知, 1-有线网, 2-WIFI, 3-蜂窝网络未知, 4-2G, 5-3G, 6–4G|\n|carrier|string|设备使用的运营商 0-未知, 46000-移动, 46001-联通, 46003-电信|\n|os|string|操作系统，默认为android|\n|osv|string|操作系统版本|\n|lan|string|设备采用的语言，默认为中文|\n|dev_height|int|设备高|\n|dev_width|int|设备宽|\n|dev_ppi|int|屏幕分辨率|"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 评估指标 Accuracy\n![图片](https://ai.bdstatic.com/file/B10801E9A3034B5792368469FAF2B725)\n\n![图片](https://ai.bdstatic.com/file/678A57C01B6448EC984CBD1DD5D41035)\n\n参赛选手结果提交时应提交submission.csv文件，格式如下：\n\n|sid|label|\n|---|---|\n|1440682|0|\n|1606824|1|\n|1774642|0|\n|1742535|0|\n|.....|0或1|\n\n\nsubmission.csv 字段说明  \n\n|字段|说明|\n|---|---|\n|sid|请求会话sid|\n|label|是否作弊，0为正常，1位作弊|\n\n# 提交注意事项  \n在线评估提交限制：每个选手**每日**最多提交**5次**系统结果进行在线评测，如果新提交结果好于之前提交结果，排行榜中的成绩将自动进行更新覆盖。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2524,
+      "matchId": 970,
+      "processName": "广州软件学院：点击发欺诈预测",
+      "startTime": "2023-05-04 00:00:00",
+      "endTime": "2023-05-25 10:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-04 00:00:00",
+      "signupDeadline": "2023-05-13 09:00:00",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "数据挖掘",
+  "reward": "超级大礼包",
+  "signupCount": 156,
+  "startTime": "2023/04/25",
+  "endTime": "2023/05/25",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/f440fac538644d0caa558e43898f5542172df3cc376b41759dc70ec776e334dc?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A45Z%2F-1%2F%2Fc5bfe9692c9bfa3b119af33fd3b07b0fb7857356bfd83d2d43f693e2bc07f4b2",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a13afc82039b422382d8d7d6871fb9ea538618ada5404de891da38dae06f38eb?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A45Z%2F-1%2F%2F529edb31a1040ea12b04587a6c6be27ec0731bd90bc07dfaf342bdaa1cb240c9",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=241",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 1,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

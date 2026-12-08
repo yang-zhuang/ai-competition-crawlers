@@ -1,0 +1,97 @@
+{
+  "id": 1461,
+  "matchName": "百度商业AI技术创新大赛-生成式推荐广告排序推理性能优化",
+  "matchAbs": "百度商业AI技术创新大赛（简称CTI），首届创办于2023年，是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。2026年大赛升级为极客夏令营形式，通过报名邀请制，最终招募100支热衷AI技术、有热情有创新的人才入营，共同与百度及英伟达技术大咖交流学习。在夏令营中，各团队将聚焦“生成式推荐广告排序推理性能优化”。",
+  "statusCode": 1,
+  "createTime": "2026-03-17 12:00:25",
+  "updateTime": "2026-07-03 12:44:57",
+  "matchKey": "",
+  "processId": 5722,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 竞赛背景\n百度商业AI技术创新大赛（简称CTI），首届创办于2023年，是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。\n\n2026年大赛升级为极客夏令营形式，通过报名邀请制，最终招募100支热衷AI技术、有热情有创新的人才入营，共同与百度及英伟达技术大咖交流学习。在夏令营中，各团队将聚焦“生成式推荐广告排序推理性能优化”这一议题，最终角逐出多个奖项。\n\n大赛分为招募及夏令营两个阶段，本次大赛的获奖团队不仅可获得丰厚奖金，也将有机会获得百度校招实习直通机会。    \n\n大赛官网：[http://cti.baidu.com](http://cti.baidu.com)  \n\n## 参赛阶段\n本届大赛分为招募及夏令营两个阶段。\n\n### 各赛段时间安排：\n\n招募阶段：5月6日官网上线起-6月26日11:59:59   \n夏令营线下赛阶段：7月，具体待定，确定后会及时更新\n\n### 各赛段评分机制\n\n**招募阶段**\n\n◆ 招募阶段，各参赛队每天（北京时间凌晨12点开始的24小时内）限提交10次结果，AI Studio将实时计算得到此次结果的评分。\n\n◆ 本次招募阶段得分仅自己可见。最终结果提交时间为北京时间6月26日11:59:59。\n\n◆ 招募阶段结束时，主办方会结合后台排行榜数据和选手报名信息综合考量，优选条件：报名&招募期间，组委会提供模型推理环境，并可提交成绩。成绩优秀选手优先邀请入营，训练成绩不作为比赛最终成绩。\n\n（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n\n**夏令营线下赛阶段**\n\n◆ 夏令营为期4天3晚，最终时间及地点将在邀请入营函中公布，组委会将统一安排入营选手的往返交通、住宿、餐饮、活动等。\n\n◆ 比赛日为2天，各参赛队可随时提交结果，AI Studio将实时计算得到此次结果的评分。\n\n◆ 评委将对打榜成绩、代码质量进行综合评估，作为最终的比赛成绩。\n\n◆ 对于 AI Studio 打榜成绩相同的选手，按提交时间早晚排序。\n\n◆ 详细规则现场会再次讲解。\n\n【由于是推理性能优化，组网不可进行策略性改动，不可对测试集进行训练】\n\n## 赛事奖金\n\n![bdacee2136e4e58965d7131ea.png](https://ai-studio-match.bj.bcebos.com/v1/file/62728fb34482457aac12b50bca222c75b5ffc9deda354dc8af090504af88d7d4?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-07-08T03%3A04%3A58Z%2F-1%2F%2Fe49e5faef6db5ebb5d053f58d9bc4b27d94194bb609ef131213097ff2c84bfe3)\n\n## 参赛方式\n\n### 参赛对象\n\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍）。\n\n注：大赛主办、合作单位（NVIDIA等）以及百度员工（包含集团及各分公司的正式员工、实习生和外包人员）报名参赛者不计入榜单排名及评奖（队伍内有一位百度员工，即属于百度内部参赛团队）；\n\n**报名规则**\n\n使用参赛者拥有合法使用权并实名认证的ai studio 帐号登入官网，完成个人信息注册、实名认证、签署参赛协议完成报名以及问卷填写流程后即可参赛。\n\n问卷地址：[https://b.runwusheng.net/f/KUQryk](https://b.runwusheng.net/f/KUQryk)\n\n问卷收集的所有信息仅用于赛事相关工作，大赛组委会将严格保密。\n\n请在报名前务必完成实名认证，否则无法继续后续比赛。\n\n注：参赛选手须保证报名信息合法、准确、有效、及时、唯一，不得重复注册账号或使用个人小号，一经查实，主办方有权取消该团队参赛资格并撤销相关奖项。\n\n**组队规则**\n\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每人只能参加一支队伍：\n\n团队规模：团队最多不超过 3 人；    \n队长职责：团队组建及管理，作品进度把控，提交比赛结果；     \n队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；    \n队伍变更截止：预选赛截止后将不能加入、变更、退出队伍，修改队名，请自行把握。    \n\nPS：学生队伍需要成员队长为学生、队员为学生（允许一名高校指导老师作为队员报名参与，占用队伍总人数），社会队伍不做限制。\n\n**其他**\n\n大赛设置有答疑群，赛事若有变动会在答疑群更新，务必加群。此外：如您在参赛过程中有任何疑问，可发送邮件至[cti@baidu.com](https://cti@baidu.com)获取帮助。\n\n本次大赛由百度商业主办，百度飞桨承办，NVIDIA为技术合作伙伴。 \n\n赛事 QQ 群务必添加，以免错过必要消息：\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/0c6f619440bf41f09bfd57e796e43c000cbf2b57e53049c497c974a66c339598?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-08T02%3A15%3A42Z%2F-1%2F%2F2399e10d20a1f2142ba95a70059dd88b8a38dac7d1e9b37ad72d82109a5ca0b5\" width=\"270\" />\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 生成式推荐广告排序推理性能优化\n\n## 赛道概要背景\n\n传统广告排序模型已难以满足个性化推荐需求，生成式广告排序模型凭借强大的序列建模与语义理解能力成为行业趋势。该类模型依托 Transformer 架构，能深度挖掘用户点击、转化等超长行为序列中的长距离依赖关系，精准捕捉用户兴趣演化规律，从而生成更具吸引力的个性化广告内容，提升广告点击率与用户体验。但在实际应用中，存在很多挑战，如模型参数规模大、注意力计算复杂、存在超长历史序列、量化影响推理精度等。\n\n因此，本次赛事聚焦于如何提升生成式广告排序的推理性能，我们期待参赛选手能够从框架优化、算法创新、高性能计算等多个角度出发，提出突破现有技术瓶颈的创新方案。\n\n## 详细说明\n\n本次任务提供百度商业真实的用户脱敏行为数据、脱敏广告信息，选手需要在保证模型推理效果的前提下，极致优化推理性能。\n\n## 数据集介绍：\n\n1. 用户行为数据：包括全局唯一的日志ID和用户ID、广告曝光时间、广告点击时间等信息；\n2. 广告内容：包括广告的文本描述、图片信息、广告主信息等；\n3. 上下文信息：包括用户的地理位置、职业、性别、设备类型等；\n4. 用户统计信息：包括用户的活跃度、兴趣标签、历史点击率等统计数据。\n\n数据示例（按行字段，时间戳格式为Unix Timestamp）：\n\n<img src=\"https://ai-studio-static-online.cdn.bcebos.com/aff32cdcb2c143d29fffdfa922014bf96dad0b2ddddb4f11bfc83c20a15664db\" width=\"750\"  height=\"85\" />\n\n## 评估指标\n\n1. 推理效率评估：参赛者提交inference脚本后，会通过统计inference脚本的运行时间，来计算在测试集上单条样本的平均推理时间。推理效率打分采用如下公示，如平均推理时间超过定义的时间限制，则本项和最终得分为0；\n\n<img src=\"https://ai-studio-static-online.cdn.bcebos.com/4e60708f1a364075892de2ebdc9d52a0370c407d5eac40049aa658ba24757763\" width=\"650\"  height=\"50\"/>\n\n2. 策略效果评估：综合考虑AUC及PCOC指标，PCOC需满足[0.85, 1.15]，AUC需满足[0.65, 1]，方可进入榜单排序，否则本项和最终得分为0，具体规则如下：得分由pcoc和auc组合而成：\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/ac0c9093b664488cbb85f92694a22ef696720c9ae7994eae9e4dba760d97c998?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-08T11%3A20%3A21Z%2F-1%2F%2Fec5f8c64ba11c8a52fb1a71ef05572ac4673c74750766218c5a9b956ad48e72d\" width=\"650\" height=\"50\" />\n\n* 指标说明：\n    * AUC：ROC曲线下的面积，越接近与1越好\n    * PCOC：预估转化率 / 真实转化率，越接近于1越好\n\n3. 计分规则：综合考虑推理性能和策略效果两个指标，计分规则如下所示；\n\n<img src=\"https://ai-studio-static-online.cdn.bcebos.com/262518fa5b3447b0b3524a3955764e502bba322aadf743b5a573637eac7e4048\" width=\"650\" />\n\n**警告⚠️**\n> * 推理效率和策略效果任何一项得分为0，整体得分为0。\n> * 评估容器有整体运行时间限制（纯推理最长5min），如果超出则无法计入成绩；（build_env.sh等要在20min内）\n> * 任何作弊行为将会取消队伍成绩。\n\n## 提交\n\n参赛选手需要提交一个命名为【xxx】.zip的压缩包，压缩包内需要包含以下内容:\n\n1. 程序入口infer.py脚本，以及环境构建脚本build_env.sh、requirements.txt。\n2. 额外的python包环境，选手可以通过将python环境打包放在当前工作目录\n3. 优化过的模型文件，如量化后的模型等\n\nPS:   \n> 打包不要包含 **xxx文件夹** 和 **dataset 文件夹**   \n> 权重若使用原版，无需修改权重参数且无需上传权重   \n> 若需要使用自定义权重，请自行完善和修改 infer.py相关逻辑，系统测评后台默认调用赛事官方权重无需上传   \n> 若需要进行编译等其他复杂操作，请在 build_env.sh 中完成   \n\n**❤️ 将上述压缩包提交至右侧提交结果页面 ❤️**\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "1. 百度提出的推荐广告生成式排序模型： GRAB-百度推荐广告生成式排序模型技术实践 [https://arxiv.org/pdf/2602.01865](https://arxiv.org/pdf/2602.01865)\n2. HSTU：Meta提出的用于长序列行为建模的高效模型 [https://arxiv.org/abs/2402.17152](https://arxiv.org/abs/2402.17152)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5722,
+      "matchId": 1461,
+      "processName": "线下coding阶段",
+      "startTime": "2026-07-08 12:00:00",
+      "endTime": "2026-07-09 18:00:00",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2026-07-08 12:00:00",
+      "signupDeadline": "2026-06-26 11:59:59",
+      "columns": "{\"en\":[\"score\",\"pcoc\",\"score_latency\",\"score_model\",\"latency\",\"auc\"],\"zh\":[\"score\",\"pcoc\",\"score_latency\",\"score_model\",\"latency\",\"auc\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "生成式推荐、推理",
+  "reward": "￥19W (含NV-DGX-Spark)",
+  "signupCount": 1905,
+  "startTime": "2026/05/06",
+  "endTime": "2026/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7d18a68ad34d481089ab3e56e85940a7487b69fefd9f485e9d2f843d4507c77a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-08T02%3A02%3A20Z%2F-1%2F%2Fa6a00bb061c27ce722745b51db8bc30907986913188872feaebc6eb8d51d9fe3",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/6a7f1ddd10a14c3cbc94885faaf327e276722fbab17a461aa73c1e3277c0b0ed?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-10T02%3A59%3A05Z%2F-1%2F%2Fa2e227f175d99a7b8d048cd94e45fba11943dc11a401330e4a2dc987b6c02379",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

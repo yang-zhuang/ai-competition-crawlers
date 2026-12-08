@@ -1,0 +1,107 @@
+{
+  "id": 27,
+  "matchName": "飞桨论文复现挑战赛（第二期）",
+  "matchAbs": "要求选手在指定时间内使用飞桨完成论文复现，考察复现模型的精度和速度。",
+  "statusCode": 1,
+  "createTime": "2020-01-21 10:54:30",
+  "updateTime": "2020-11-25 15:48:50",
+  "matchKey": "paper2",
+  "processId": 86,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 飞桨论文复现挑战赛简介\r\n\r\n2019年11月，飞桨论文复现挑战赛全新上线，通过比赛机制，鼓励选手使用国产框架复现顶会论文，助力更多科研成果落地，为中国开源生态建设贡献力量。首轮已于1.15日结束，第二轮复现比赛于1.20日正式开启。\r\n\r\n本次论文复现挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨复现模型，最先达到 **指定精度和速度** 的选手可获得奖金和京东卡，奖金翻倍快来报名。\r\n\r\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。\r\n\r\n#  赛程赛制\r\n\r\n1.比赛以循环赛制进行，每一轮持续1个月，参赛选手在指定时间内完成论文复现并提交，其中top 15-20 达到指定精度和速度的队伍进入评审环节。\r\n\r\n2.评审环节，选手需在百度大脑AI Studio创建可一键复现结果的notebook项目。经技术组委会评估，对所有达到精度、速度的作品进行评比，最终提交时间越早且精度、模型运行速度越高的团队将获得万元奖金。\r\n\r\n3.大赛日程安排 （2.9更新报名截止时间）\r\n\r\n|时间|日程|\r\n|---|---|\r\n|2020/01/21|启动报名，公布比赛规则和指定论文|\r\n|2020/02/05 10:00 GMT+8|公布赛题衡量指标|\r\n|**2020/03/10** 23:59 GMT+8|报名入口关闭|\r\n|2020/04/10 10:00 GMT+8|比赛结果截止提交，进入评审环节|\r\n|2020/04/17|公布首轮评审结果，评选出top1队伍|\r\n\r\n4.百度公司对本比赛规程拥有最终解释权。\r\n\r\n# 第二期奖项设置\r\n\r\n1.现金奖\r\n\r\n|名次|数量|金额|\r\n|---|---|---|\r\n|一等奖|1名|￥20,000 + 飞桨定制奖杯|\r\n|二等奖|3名|价值1000元京东卡|\r\n\r\n2.名誉奖\r\n\r\n（1）比赛中表现优秀的同学可获得**百度校招绿色通道**：2020年毕业的同学免笔试参加补招，2021年毕业的同学免笔试参加2020年春季百度实习生校招。\r\n\r\n（2） 经赛事组委会评选产生的论文复现优胜代码，将被添加到飞桨PaddlePaddle官方Github下面的代码目录models仓库中，参赛选手将同步成为飞桨骑士团成员，并获得骑士团定制证书。\r\n\r\n# **特别注意**\r\n\r\n## 1.以上所有提及金额均为税前金额。\r\n\r\n## 2.获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）及团队成员名单。\r\n\r\n# 参赛方式\r\n\r\n## 1.参赛对象\r\n\r\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。\r\n\r\n**特别注意**：\r\n\r\n（1）大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛\r\n\r\n（2）百度公司员工可参与比赛，但不得领取奖金\r\n\r\n## 2.参赛要求\r\n\r\n（1）支持以个人或团队（线下自由组队）的形式参赛，**每支参赛队伍的人数不超过3人**，允许跨单位自由组队，每人只能参加一支队伍。\r\n\r\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\r\n\r\n## 3.比赛报名\r\n\r\n（1）2020年1月21日至2020年3月10日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。\r\n\r\n- **组队报名方法**，队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给 **1名** 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 **1名** 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数不超过3人。\r\n\r\n- **组队报名注意**：邀请队员仅在 **比赛报名截止前** 有效，邀请链接仅用于 **单名队员** 加入。自比赛报名截止前一天起（2020年3月9日），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\r\n\r\n（2）百度大脑AI Studio是基于百度深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[AI Studio](https://aistudio.baidu.com/)查看更多内容。\r\n\r\n（3）百度大脑AI Studio为参赛选手提供了免费GPU Tesla V100算力：\r\n\r\n - **登录即送算力**，每天登录AI Studio并运行Notebook即可获得12小时GPU算力，连续登录5天额外领取48小时GPU算力（有效期7天）。\r\n\r\n（4）竞赛技术交流社区（[AI Studio人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)）\r\n\r\n（5）官方交流群\r\n\r\n- 百度飞桨挑战赛QQ交流群：680192208\r\n\r\n- 使用飞桨过程中遇到问题，加入飞桨官方QQ交流3群：703252161\r\n\r\n## 4.飞桨系列挑战赛不收取任何报名费用。\r\n\r\n\r\n# 反作弊声明\r\n\r\n- 参与者禁止注册多账户报名，一经发现将取消成绩\r\n\r\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\r\n\r\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\r\n\r\n\r\n# 其他\r\n\r\n百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\r\n\r\n当前备受关注的算法模型，大多来自顶级计算机学术会议优秀论文。与此同时，深度学习领域的研究者们，大多通过复现顶会论文用于自己的研究成果中。\r\n\r\n飞桨系列挑战赛-论文复现挑战赛全新上线，通过比赛机制，鼓励选手使用国产框架复现顶会论文，助力更多科研成果落地，为中国开源生态建设贡献力量。本次论文复现挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨复现模型，最先达到 **指定精度和速度** 的选手可获得奖金和京东卡。\r\n\r\n# 比赛任务\r\n\r\n参赛者针对指定赛题（即顶会论文）进行论文复现，全部过程需使用深度学习框架飞桨完成（包含训练、测试），达到指定精度后，根据赛事要求提供代码结果。\r\n\r\n# 比赛题目\r\nYOLACT++: Better Real-time Instance Segmentation\r\n（Daniel Bolya, Chong Zhou, Fanyi Xiao, Yong Jae Lee）\r\n\r\n论文地址：[https://arxiv.org/abs/1912.06218](https://arxiv.org/abs/1912.06218)\r\n\r\n实现链接：[https://github.com/dbolya/yolact](https://github.com/dbolya/yolact)\r\n\r\n复现指定数据集：[COCO](https://github.com/PaddlePaddle/models/blob/v1.5/PaddleCV/rcnn/dataset/coco/download.sh)\r\n\r\n# 比赛精度复现标准（2.4新增）\r\n\r\n本次比赛关注论文中 YOLACT-550++ 模型，神经网络为 Resnet50-FPN 时的对应精度\r\n\r\n原文中的精度值\r\n\r\n|Method|Backbone|FPS|Time|AP|\r\n|---|---|---|---|---|\r\n|YOLACT-550++|R-50-FPN|33.5|29.9|34.1|\r\n\r\n本次比赛期望精度值\r\n\r\n|Method|Backbone|FPS|Time|AP|\r\n|---|---|---|---|---|\r\n|YOLACT-550++|R-50-FPN|接近33.5|接近29.9|33.8|\r\n\r\n备注：FPS和Time不作硬性要求，但与原作差距越小越好。"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 比赛常见FAQ\r\n\r\n**Q1 部分代码是基于 CUDA 的 c++代码，那部分可以直接使用吗？**\r\n![图片](https://ai.bdstatic.com/file/ED2ACB14E41E48BF87FAD318D4C7D7E6)\r\n\r\nA1 paddle目前有相关的算子，具体可参考链接： [https://www.paddlepaddle.org.cn/documentation/docs/zh/develop/api_cn/layers_cn/deformable_conv_cn.html#deformable-conv](https://www.paddlepaddle.org.cn/documentation/docs/zh/develop/api_cn/layers_cn/deformable_conv_cn.html#deformable-conv)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\r\n选手需在AI Studio新建项目，放入上述代码，并生成项目链接，发送至 wusiqi03@baidu.com，选手提交结果的时间以此邮箱收件时间为准。\r\n\r\n# 提交内容\r\n参赛者需提交按时、合规提交以下内容：\r\n\r\n1.训练代码 \r\n\r\n2.预测代码 \r\n\r\n3.训练好模型，附参数说明  \r\n\r\n4.精度值，以csv格式呈现，需在预测代码中添加各项精度指标的代码。最终提交的预测代码可一键运行后，得到参赛者所提交的精度值。  \r\n\r\n# 评分标准\r\n\r\n1.报名队伍完成任务后即可提交结果，提交后不能再次修改，取精度在range值内、提交结果时间top15名入围评审。  \r\n\r\n2.Top15分数计算方式：\r\n\r\n***模型精度 x 0.8 + 时间分数 x 0.2***\r\n\r\n- **时间分数评定规则**：首位提交可获得10分，2-5名提交可获得8分，6-10名可获得6分，11-15名可获得4分，16名及以后获得2分。\r\n\r\n- **模型精度评分规则**：精度与论文精度的差值最小，可获得10分，差值排名在2-5可获得8分，6-10名可获得6分，11-15名可获得4分，16名及以后获得2分\r\n\r\n3.经赛事委员会评审，提交复现结果精度在指定标准range值以内，且用时前4名可获得奖励。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 86,
+      "matchId": 27,
+      "processName": "飞桨论文复现挑战赛（第二期）",
+      "startTime": "2020-01-21 00:00:00",
+      "endTime": "2020-04-17 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-02-05 10:00:00",
+      "signupDeadline": "2020-03-10 23:59:59",
+      "columns": "",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "论文复现",
+  "reward": "￥23,000",
+  "signupCount": 385,
+  "startTime": "2020/01/21",
+  "endTime": "2020/04/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/37a986d1-468b-44b3-bbda-3b7fe21c5caa.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum/topic/list/195",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 767,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 1,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

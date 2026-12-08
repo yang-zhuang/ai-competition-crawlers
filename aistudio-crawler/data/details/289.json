@@ -1,0 +1,102 @@
+{
+  "id": 289,
+  "matchName": "云南大学课程实训：遥感影像地块分割",
+  "matchAbs": "基于特定数据集，对遥感影像进行像素级内容解析，对遥感影像中感兴趣的类别进行提取和分类。",
+  "statusCode": 1,
+  "createTime": "2022-05-10 17:06:12",
+  "updateTime": "2022-12-08 16:09:11",
+  "matchKey": "",
+  "processId": 853,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题背景\n遥感影像地块分割, 旨在对遥感影像进行像素级内容解析，对遥感影像中感兴趣的类别进行提取和分类，在城乡规划、防汛救灾等领域具有很高的实用价值，在工业界也受到了广泛关注。现有的遥感影像地块分割数据处理方法局限于特定的场景和特定的数据来源，且精度无法满足需求。因此在实际应用中，仍然大量依赖于人工处理，需要消耗大量的人力、物力、财力。本赛题旨在衡量遥感影像地块分割模型在多个类别（如建筑、道路、林地等）上的效果，利用人工智能技术，对多来源、多场景的异构遥感影像数据进行充分挖掘，打造高效、实用的算法，提高遥感影像的分析提取能力。\n\n# 赛程赛制  \n（1）面向云南大学同学公开报名，直至赛题下线；    \n（2）比赛不设初赛、复赛，以每位参赛选手提交的最优成绩排名；    \n（3）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n（4）鼓励选手报名参加更多飞桨比赛，以赛促学，全方面提升同学们的深度学习能力。\n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等学校、科研机构、企业单位、初创团队等人员均可报名参赛。 \n      \n## 参赛要求         \n（1）仅支持个人参赛（组队功能上线后对本条规则无影响）；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利；       \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度大脑 AI Studio”—“比赛”—“飞桨常规赛”—“常规赛：遥感影像地块分割” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度大脑 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；   \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；    \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。  \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)     \n         \n（2）飞桨常规赛 QQ 交流群：237522600       \n<img src=\"https://ai.bdstatic.com/file/9F3A14F4FF5B422F8782E2C8ED0EEED5\" alt=\"图\" width=\"200\" height=\"200\">       \n        \n（3）扫描下方二维码，回复关键字“常规赛”，即可获取更多常规赛干货内容。      \n <img src=\"https://ai.bdstatic.com/file/F73F952BE74049FCB9E5A5F3F4502B84\" alt=\"图\" width=\"200\" height=\"200\">     \n            \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n# 其他    \n（1）百度飞桨常规赛不收取任何报名费用；   \n（2）百度在法律法规许可范围内对本比赛规程享有解释权。     \n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题任务  \n本赛题旨在对遥感影像进行像素级内容解析，并对遥感影像中感兴趣的类别进行提取和分类，以衡量遥感影像地块分割模型在多个类别（如建筑、道路、林地等）上的效果。\n\n# 数据说明  \n本赛题提供了多个地区已脱敏的遥感影像数据，各参赛选手可以基于这些数据构建自己的地块分割模型。  \n\n# 训练数据集\n\n样例图片及其标注如下图所示：  \n\n![图片](https://ai.bdstatic.com/file/13271817424042B98333C4AAEFCDF27A)\n![图片](https://ai.bdstatic.com/file/F2BFD7C69443468F8B64303743DFB7E2)  \n\n![图片](https://ai.bdstatic.com/file/A3366220FE9B4C768585E9599903F8B2)\n![图片](https://ai.bdstatic.com/file/4D1CE900299E4193A374EA62515C626B)  \n\n训练数据集文件名称：train_and_label.zip      \n包含2个子文件，分别为：训练数据集（原始图片）文件、训练数据集（标注图片）文件，详细介绍如下：        \n    \n* **训练数据集（原始图片）文件**名称：img_train               \n包含66,653张分辨率为2m/pixel，尺寸为256 * 256的JPG图片，每张图片的名称形如T000123.jpg。         \n    \n* **训练数据集（标注图片）文件**名称：lab_train             \n包含66,653张分辨率为2m/pixel，尺寸为256 * 256的PNG图片，每张图片的名称形如T000123.png。      \n**备注：** 全部PNG图片共包括4种分类，像素值分别为0、1、2、3。此外，像素值255为未标注区域，表示对应区域的所属类别并不确定，在评测中也不会考虑这部分区域。      \n\n# 测试数据集\n\n测试数据集文件名称：img_test.zip，详细介绍如下：    \n包含4,609张分辨率为2m/pixel，尺寸为256 * 256的JPG图片，文件名称形如123.jpg。    \n      \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 数据增强工具\n**PaTTA：** 由第三方开发者组织AgentMaker维护的Test-Time Augmentation（TTA）库，可在测试时通过数据增强方式产生额外的推理结果，在此基础上进行投票即可获得更优秀的比赛成绩表现。   \n[https://github.com/AgentMaker/PaTTA](https://github.com/AgentMaker/PaTTA)     \n    \n**RIFLE：** 由第三方开发者组织AgentMaker对ICML 2020中的《RIFLE: Backpropagation in Depth for Deep Transfer Learning through Re-Initializing the Fully-connected LayEr》论文所提供的封装版本，通过对输出层多次重新初始化来使得深层backbone得到更充分的更新，从而获得成绩提升的潜力。  \n[https://github.com/AgentMaker/RIFLE_Module](https://github.com/AgentMaker/RIFLE_Module)  \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "\n# 提交内容及格式\n\n* 以zip压缩包形式提交结果文件，文件命名为 result.zip；     \n* zip压缩包中的图片格式必须为单通道PNG；   \n* PNG文件数需要与测试数据集中的文件数相同，且zip压缩包文件名需要与测试数据集中的文件名一一对应；   \n* 单通道PNG图片中的像素值必须介于0~3之间，像素值不能为255。如果存在未标注区域，评测系统会自动忽略对应区域的提交结果。      \n\n## 提交示例\n提交文件命名为：result.zip，zip文件的组织方式如下所示：\n```\n主目录                                                                        \n├── 1.png         #每个结果文件命名为：测试数据集图片名称+.png                      \n├── 2.png                                                              \n├── 3.png                                                    \n├── ...                                                     \n    \n```\n**备注：** 主目录中必须包含与测试数据集相同数目、名称相对应的单通道PNG图片，且每张单通道PNG图片中的像素值必须介于0~3之间，像素值不能为255。    \n\n# 提交方式\n\n1.毎个参赛队伍每天最多可以提交5次在线评测，提交额度用尽后，当日无法再提交；  \n2. 参赛者历史提交结果将在本页下方展示，但排行榜页内仅显示该参赛者历史最佳成绩（如果新提交结果好于之前提交结果，该参赛者在排行榜中成绩将自动进行更新覆盖。反之，排行榜中成绩保持不变）。      \n   \n# 提交注意事项\n\n1.本次比赛要求参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果；  \n2.自动评审规则：  \n每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。  \n\n# 评测指标    \n使用国际通用指标平均交并比MIoU，记真实值为i，预测为j的像素数量为$p_{ij}$，则MIoU的具体计算公式为：    \n \n$$ MIoU= \\frac{1}{K+1}\\sum_{i=0}^k\\frac{p_{ii}}{\\sum_{j=0}^k\\ p_{ij}+\\sum_{j=0}^k p_{ji}-p_{ii}} $$  \n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 853,
+      "matchId": 289,
+      "processName": "云南大学课程实训",
+      "startTime": "2022-05-10 16:52:42",
+      "endTime": "2023-01-01 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-10 16:52:42",
+      "signupDeadline": "2023-01-01 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "图像分割",
+  "reward": "云南大学课程实训",
+  "signupCount": 17,
+  "startTime": "2022/05/10",
+  "endTime": "2023/01/01",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/3a81be5254c4404398fbd1bda2b4efed3e444465b00b4622aa198df9b357a580?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A57Z%2F-1%2F%2F04fa7be950911c442011cc7f3003461ccdfdfd7b4335171f842933a963a8a631",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/cdea7d6077b14c9599e008cc58560d1bfb9dd995d4354a5a9d73caf0e0f96a1a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A06Z%2F-1%2F%2Fe2e3b3ed9cd1105c037971a9cd894d0fad73232c400deb1b629f68e0630c7a3f",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

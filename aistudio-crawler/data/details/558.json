@@ -1,0 +1,92 @@
+{
+  "id": 558,
+  "matchName": "千言数据集：基于对话历史的回复生成评测",
+  "matchAbs": "本比赛重要关注任务型对话系统中的对话回复生成，即基于对话历史生成流畅的、有助于完成任务的系统侧回复。",
+  "statusCode": 1,
+  "createTime": "2022-09-21 15:06:35",
+  "updateTime": "2025-08-01 09:40:50",
+  "matchKey": "",
+  "processId": 1783,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍\n在任务型对话系统中，对话回复生成基于对话历史信息生成自然流畅，且有助于完成任务的系统侧回复语句。此任务要求模型具备理解对话历史信息，判断对话当前进度和缺失信息，并据此生成回复的能力。        \n本次评测使用中文多领域任务型对话数据集RiSAWOZ，其领域覆盖较广、数据规模较大，旨在为广大自然语言处理领域研究人员和从业者提供高质量数据，以进一步提升中文任务型对话的研究水平，推动自然语言理解和人工智能领域技术的应用和发展。                \n# 数据简介\nRiSAWOZ是一个具有丰富语义信息标注的大规模中文多领域任务型对话数据集，它包含1.12万个已标注的人-人多轮对话，总对话轮数超过15万轮，覆盖12个领域。其中，单领域和多领域的对话分别占数据集的65%和35%。每个对话都进行了广泛的对话信息标注，包括以自然语言描述的对话目标、所属领域、对话状态以及用户和系统双方的对话动作信息。除了以上的对话标注信息之外，RiSAWOZ还提供了关于对话语篇现象（省略和共指）的语言学标注，该标注信息对解决对话中的省略和共指问题具有重要价值。                       \n\n报名比赛后可下载数据集文件。               \n\n# 数据说明&描述\n数据格式与说明如下：       \n```\n{\n    // 对话ID\n    \"attraction_goal_4-63###6177\": {\n        // 对话目标\n        \"goal\": {\n            \"旅游景点\": {\n                \"info\": {\n                    \"景点类型\": \"水乡古镇\",\n                    \"消费\": \"中等\",\n                    \"名称\": \"山塘街\"\n                },\n                \"reqt\": [\n                    \"特点\",\n                    \"门票价格\",\n                    \"是否地铁直达\"\n                ]\n            },\n            \"通用\": {}\n        },\n        // 对话内容\n        \"log\": [\n            {\n                // 用户语句\n                \"user\": \"你好 ， 我 是 苏州人 ， 但是 不怎么 出去玩 ， 我 朋友 来 苏州 找 我 了 ， 我 准备 带 他 逛逛 水乡古镇 ， 你 能 帮 我 推荐 一下 吗 ？\",\n                // 去词汇化用户语句，即将用户语句中的槽值替换为对应的槽位placeholder\n                \"user_delex\": \"你好 ， 我 是 苏州人 ， 但是 不怎么 出去玩 ， 我 朋友 来 苏州 找 我 了 ， 我 准备 带 他 逛逛 [value_景点类型] ， 你 能 帮 我 推荐 一下 吗 ？\",\n                // 系统回复\n                \"system_utterance\": \"推荐 您 去 周庄古镇 。\",\n                // 去词汇化系统回复，即将系统回复中的槽值替换为对应的槽位placeholder\n                \"resp\": \"推荐 您 去 [value_名称] 。\",\n                // domain pointer，指示当前领域\n                // 每一位分别代表旅游景点，餐厅，酒店，火车，飞机，天气，电影，电视剧，汽车，电脑，医院，辅导班，通用。提及该领域时，对应位为1，否则为0\n                \"pointer\": \"1,0,0,0,0,0,0,0,0,0,0,0,0\",\n                // 数据库查询匹配个数\n                \"match\": \"8\",\n                // 数据库查询条件\n                \"constraint\": \"[旅游景点] 景点类型 水乡古镇\",\n                // 去词汇化的数据库查询条件，即没有槽值的数据库查询条件\n                \"cons_delex\": \"[旅游景点] 景点类型\",\n                // 系统侧对话动作\n                \"sys_act\": \"[旅游景点] [Recommend] 名称\",\n                // 轮次\n                \"turn_num\": 0,\n                // 本轮提及领域\n                \"turn_domain\": \"[旅游景点]\"\n            },\n            ...\n        ]\n    },\n    ...\n}\n```\n# 基线系统\n链接: [https://pan.baidu.com/s/1_XP7xTgZdlkf1cTxssnSNw](https://pan.baidu.com/s/1_XP7xTgZdlkf1cTxssnSNw) 提取码: 7h5v      \n# 评价指标\ninform rate：测量输出中包含用户请求的实体的百分比。            \nsuccess rate：所有请求的属性都已得到响应的比例。         \nBLEU-4        \ncombined score：(inform+success) ∗ 0.5+BLEU                     \n# 文本资料\nRiSAWOZ论文：[https://aclanthology.org/2020.emnlp-main.67.pdf](https://aclanthology.org/2020.emnlp-main.67.pdf)\n# 奖励设置\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：                  \n\n每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力（每天最多16h，每周最多112h，当天有效）。点击学习后台任务运行教程；                \n完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力（最多200h，有效期90天），每个ID仅一次机会；            \n分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。                \n\n# 参赛须知补充      \n（1）公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；       \n（2）组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；      \n（3）基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型结果；如果提交文件与基线模型结果高度相似，则将取消比赛成绩；        \n（4）作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。             \n\n# 反作弊说明          \n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；        \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；                     \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；      \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。         \n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n提交的文件格式为json，编码为UTF-8。包含：                    \n* 对所有对话所有轮次的去词汇化系统回复。                  \n* 模型在截止当前轮捕获到的按照domain划分的slot。       \n# 提交方式\n参赛者以json文件格式，提交模型结果到AI Studio，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。        \n# 提交示例\n每个对话及相应结果由dict表示，key为dialogue_id，value为所有对话轮次组成的列表。每轮结果由dict表示，分别包含模型生成的回复\"resp_gen\"和模型捕获到的按domain划分的slot \"bsdx_gen\"。            \n```\n{\n  \"train_weather_goal_2-19_v2###10823\": [\n    {\n      \"resp_gen\": \"好 的 ， 稍 等 。 这边 为 您 查询 到 深圳 到 广州 的 动车 信息 为 [value_车次信息] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型\"\n    },\n    {\n      \"resp_gen\": \"好 的 。 一等 座 票价 为 [value_票价] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席\"\n    },\n    {\n      \"resp_gen\": \"到达 时间 为 当天   09 : 16 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席\"\n    },\n    {\n      \"resp_gen\": \"出发 时间 为 当天   07 : 55 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席\"\n    },\n    {\n      \"resp_gen\": \"好 的 。 下 周二 广州 天气 为 [value_天气] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    },\n    {\n      \"resp_gen\": \"温度 [value_温度] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    },\n    {\n      \"resp_gen\": \"下 周三 上午 出发 的 动车 信息 为 [value_车次信息] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    },\n    {\n      \"resp_gen\": \"出发 时间 为 当天   07 : 55 ， 到达 时间 为 当天   09 : 16 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    },\n    {\n      \"resp_gen\": \"下 周三 广州 天气 为 [value_天气] 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    },\n    {\n      \"resp_gen\": \"不 客气 ， 很 高兴 为您服务 ， 再见 。\",\n      \"bsdx_gen\": \"[火车] 出发地 目的地 日期 车型 坐席 [天气] 城市 日期\"\n    }\n  ]\n}\n```\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1783,
+      "matchId": 558,
+      "processName": "基于对话历史的回复生成评测",
+      "startTime": "2022-09-21 15:06:10",
+      "endTime": "2025-09-24 15:06:10",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-06 15:06:10",
+      "signupDeadline": "2025-09-24 15:06:10",
+      "columns": "{\"en\":[\"score\",\"BLEU\",\"Inform\",\"Success\"],\"zh\":[\"score\",\"BLEU\",\"Inform\",\"Success\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "对话回复生成",
+  "reward": "千言定制大礼包",
+  "signupCount": 103,
+  "startTime": "2022/09/21",
+  "endTime": "2025/09/24",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e2750522f4c4402a9ef4357c3b759fb6080681fbd82a4302b58919d45471fd13?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A14Z%2F-1%2F%2F549a282ab996f5ae9aa2e2675e1a5a44a723fce6cb3eb7d85d444f1049e64782",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/1bdc85fa52f342a7b97090e4e6d974992ee1ee9f6c3b4ac8b89b2eb50e9e0076?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A20Z%2F-1%2F%2F6857d3a447b245983a49cfb5f83c897fa06fec884efb00f0d7c87dc7c8d8c75a",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

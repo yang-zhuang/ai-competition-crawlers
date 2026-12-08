@@ -1,0 +1,97 @@
+{
+  "id": 1004,
+  "matchName": "天津理工大学中环信息学院“卓越杯”人工智能创新大赛-城市交通元素目标检测算法赛",
+  "matchAbs": "要求参赛选手基于组委会提供的数据集，完成对车载影像中重点目标的快速识别",
+  "statusCode": 1,
+  "createTime": "2023-05-16 12:05:04",
+  "updateTime": "2023-05-29 16:26:11",
+  "matchKey": "",
+  "processId": 2656,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n## **竞赛背景**\n\n在本赛道中，组委会场景化地设计了基于深度学习的智能车趣味赛题，要求同学们在一套故事线中，使用飞桨完成特定场景的自动驾驶任务及系列自动化操作，赛题旨在在为创新人才的培养提供综合演练平台，拓宽高校人工智能相关专业的教学内容，提升高校科技创新能力。\n\n 参赛学生必须在规定时间内使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。AI Studio作为本次线上选拔赛的唯一指定训练平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。\n\n# **赛程赛制**  \n（1）比赛时间为2023年5月16日—2023年6月2日；    \n（2）比赛期间选手每天最多可提交3次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n\n# **参赛方式**  \n## 参赛对象   \n天津理工大学中环信息学院开放，相关课程人员均可报名参赛\n      \n## 参赛要求          \n（1）每个队伍参赛人数至多为1人；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.2 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—搜索“天津理工大学中环信息学院” ；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100/A100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) \n                           \n                     \n# **赛项负责人**\n天津理工大学中环信息学院电子信息工程系王老师\n百度飞桨李老师\n\n# **反作弊声明 ** \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "\n车辆的普及和人们对出行体验的重视，对地图导航提出了更高的要求。基于车载影像的AR导航系统能够精准快速的识别车道线、行驶区域，不仅能够辅助驾驶系统进行高效的决策，同时结合终端渲染与语音技术，也能够为用户带来更为智能精准的导航体验。\n\n作为『新一代人工智能地图』的百度地图，秉承着『用科技让出行更简单』的使命，借助于图像识别、语音识别、大数据处理等人工智能技术，大幅提升地图数据采集和处理的自动化程度，实现道路覆盖超过1000万公里，已成为业内AI化水平最高、搭载的AI技术最强最丰富的地图数据厂商。本次比赛数据由百度地图提供，要求在统一的计算资源下，能够对车载影像中实车道线、虚车道线和斑马线等区域进行快速精准的识别。\n\n本次竞赛的题目和数据由百度地图数据引擎部提供，模型和基线相关技术支持由深度学习技术平台部提供，一站式AI开发平台AI Studio由百度AI技术生态部提供。期待参赛者们能够以此为契机，共同推进智能交通领域的发展。\n\n## **比赛任务**\n\n要求参赛者利用提供的训练数据，在统一的计算资源下，实现一个能够识别道路障碍物与红路灯状态及其具体位置和类别的深度学习模型，不限制深度学习任务。 样例示范：\n\n![111.png](https://bj.bcebos.com/ai-studio-match/file/be1be33bfb6a49a0958e8d3faea248efef082f48d2ab412292cbf305b4155faa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe5abd4234570a9ffb6ef5e98939ebf57b38154a3279e9ca3061ca745cd7e91c0)\n\n\n## **Baseline**\n\n选手报名之后，可在「数据集介绍」tab中查看比赛Baseline地址及后台任务运行教程链接。\n\n\n## **数据集描述**\n\n本届赛题数据集包括16000张可以直接用于训练的车载影像数据，官方采用矩形检测框标注方法，对这些图片数据标注了机动车、非机动车、行人及各种状态的红绿灯的区域和类别，其中标注数据以json的方式存储。其中，机动车、非机动车、行人交通信号灯-红灯、交通信号灯-黄灯、交通信号灯-绿灯和交通信号灯-未亮类别编号分别为1-7。选手报名之后，可在「数据集介绍」tab中下载数据集。\n\n数据已经转化为coco格式，训练集与测试集7：1，组织结构如下：\n\n```\n| -- data_coco\n| | -- annotations\n| | |-- eval.json\n| | |-- train.json\n| | -- annotations\n| | --eval\n| | |-- 00016.png\n| | | -- 017990.png \n| | -- train\n| | |-- 00001.png\n| | |-- …\n| | | -- 018000.png \n```\n\n## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- xxx.lib\n| |…\n| -- predict.py\n| -- …\n```\n\n## **评分规则**\n\n**FPS**：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n**F1-score**：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n\n![5.png](https://bj.bcebos.com/ai-studio-match/file/34109341dbf5480c8996bec01d0059b49802a7399fc54840a8add3f345a33c66?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe477bffb25a84643b5382f5219a5d5a362c09913d9dda45302621576044b55c5)\n\n\n## **提交后平台评测说明**\n\n### 平台将于2月15日开放提交和评测\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"x\": float,\n  \"y\": float,\n  \"width\": float,\n  \"height\": float },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "## **AI Studio操作指南**\n\nAI Studio操作指南：\n[https://blog.csdn.net/weixin_41450123/category_10707833.html](https://blog.csdn.net/weixin_41450123/category_10707833.html)\n\nnotebook使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/39212](https://aistudio.baidu.com/aistudio/projectdetail/39212)\n\n后台任务使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/1173726](https://aistudio.baidu.com/aistudio/projectdetail/1173726)\n\n脚本任务使用指南：\n[https://aistudio.baidu.com/aistudio/projectdetail/98453](https://aistudio.baidu.com/aistudio/projectdetail/98453)\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- xxx.lib\n| |…\n| -- predict.py\n| -- …\n```\n\n## **评分规则**\n\n**FPS**：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n**F1-score**：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n![5.png](https://bj.bcebos.com/ai-studio-match/file/34109341dbf5480c8996bec01d0059b49802a7399fc54840a8add3f345a33c66?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe477bffb25a84643b5382f5219a5d5a362c09913d9dda45302621576044b55c5)\n\n\n## **提交后平台评测说明**\n\n### 平台将于3月3日开放提交和评测\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"x\": float,\n  \"y\": float,\n  \"width\": float,\n  \"height\": float },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2656,
+      "matchId": 1004,
+      "processName": "城市交通元素目标检测算法赛",
+      "startTime": "2023-05-16 12:02:56",
+      "endTime": "2023-06-02 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-24 00:00:00",
+      "signupDeadline": "2023-05-23 23:59:59",
+      "columns": "{\"en\":[\"F1-score\",\"score\",\"FPS\"],\"zh\":[\"F1-score\",\"score\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "目标检测",
+  "reward": "盖章证书",
+  "signupCount": 45,
+  "startTime": "2023/05/16",
+  "endTime": "2023/06/02",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b457bdb54f7a4eb5807a200ec08067b48991afbfdfe24ca7830c7c45ae4c07a3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A47Z%2F-1%2F%2F2819a62dbfbb25b379f4c6ae7595f0044e3b225b40c5bd6009650fc4d9e1cc1b",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/e231f6d396fb47cc887da91afd790b66c8f308e4fb08459598a06bc90237037e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A48Z%2F-1%2F%2F9e18c276a23ba6692a906d77fdc766a4e8dc011c20aafe7d375d62e819760040",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=286",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

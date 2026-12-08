@@ -1,0 +1,70 @@
+{
+  "id": 1111,
+  "matchName": "开发教程征集·星河社区五周年",
+  "matchAbs": "开放共享！share你的知识！让更多人可以通过你的分享获得成长！！\n星河社区将正式开启【开发教程】系列征集，帮助小白用户学会开发、帮助众多开发者获得技能提升！快来将你的经验沉淀成册发布吧！",
+  "statusCode": 1,
+  "createTime": "2023-11-09 10:10:28",
+  "updateTime": "2023-12-17 15:23:15",
+  "matchKey": "",
+  "processId": 3286,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "活动介绍",
+      "tabKey": "introduction",
+      "md": "[![4_1150_240@2x_W_1150px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/831416d84e9e483993c5f5d3eea74473f83c3426dcae4aafb1fb4fc9dd361353?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-16T07%3A54%3A08Z%2F-1%2F%2Fde63cf615be68602686f6c6946682381b0a7992d919b755020269941db47d5ab)](https://aistudio.baidu.com/topic/tutorial)\n# 活动介绍\n开放共享！share你的知识！让更多人可以通过你的分享获得成长！！</br>\n星河社区将正式开启【开发教程】系列征集，帮助小白用户学会开发、帮助众多开发者获得技能提升！快来将你的经验沉淀成册发布吧！</br>\n# 活动时间\n* 11月17日 活动开始\n* 12月17日 提交截止\n* 12月下旬 颁奖仪式\n\n# 活动奖励\n![24399736ecd95510e65f10e01_W_750px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/3c25df4c981845c9af9c10f6e6b8104cf79be3eb0451490f8876723578aa4422?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-14T18%3A45%3A02Z%2F-1%2F%2Fbd10b690054a6484d5afa2fa6778869a5db57d6d4100ea9618f6dd0af17bcc17)\n\n# 教程命题\n教程为定向命题征集，命题方向设为 项目开发教程、模型开发教程、应用开发教程、服务化部署教程、Ernie Bot SDK实战教程、AI图像生成开发教程、AI语音/音乐开发教程、大模型数据筹备教程等8个方向，可提交多方向、多个项目教程。详情请查看【教程命题】</br>\n![](https://ai-studio-static-online.cdn.bcebos.com/33d2dc27-82fc-422a-857c-5a995d8d337b.jpg)\n\n# 教程要求\n1. 教程项目可按不同形式划分为几类，可创建不同类型教程\n* 按有无代码进行划分</br>\n** 有代码教程：要求教程步骤指引详细，且项目可fork一键运行，确保观看此教程可快速fork复刻</br>\n** 无代码教程：要求教程图文讲解详细，确保观看此教程可快速上手</br>\n\n* 按有无视频进行划分</br>\n** 有视频教程：要求教程步骤指引详细，且有嵌入B站讲解视频，确保观看此教程可快速上手。</br>\n** 无视频教程：要求教程图文讲解详细，确保观看此教程可快速上手</br>\n\n2. 教程项目如有参考，请在项目内标注，并在提交时单独附参考项目的链接并说明本次项目的优化点与亮点，如未提交则判定为抄袭项目，失去获奖资格。\n\n# 评选机制\n将对所提交的教程进行统一评分，由公众认定评分（30%）、专业评委打分（70%）两部分组成，最终根据综合得分进行排名。</br>\n![](https://ai-studio-static-online.cdn.bcebos.com/f31c0034-eb9a-4ff8-9447-ac2a5ef43b89.jpg)\n\n# 活动流程\n1. 查看教程命题\n2. 选定命题方向并撰写教程、录制视频\n3. 教程撰写完成后公开项目\n4. 上传教程链接\n5. 等待公布最终获奖名单\n"
+    },
+    {
+      "tabName": "教程命题",
+      "tabKey": "task-definition",
+      "md": "# 教程为定向命题征集\n## 命题方向设为 项目开发教程、模型开发教程、应用开发教程、服务化部署教程、Ernie Bot SDK实战教程、AI图像生成开发教程、AI语音/音乐开发教程、大模型数据筹备教程等8个方向，可提交多方向、多个项目教程。\n\n![46357dca88367d80e7cc8a84d_W_750px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/64fabd1d4ed0471bb6064c3c882a73ccbd51afe97de24adca303d68b70e0ce13?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-14T18%3A37%3A10Z%2F-1%2F%2F0666e81af656d5698d4b9e526effba00159ddbbaf5c7a04630dda973090cb050)"
+    },
+    {
+      "tabName": "推荐教程作品",
+      "tabKey": "related-material",
+      "md": "# [飞桨星河社区开发教程](https://aistudio.baidu.com/topic/tutorial)\n# 所投稿优质教程将于该页面汇总展示"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 请点击链接进行提交[https://paddle.wjx.cn/vm/OtwJNpk.aspx# ](https://paddle.wjx.cn/vm/OtwJNpk.aspx# )\n\n# [点击进入活动答疑交流](https://aistudio.baidu.com/community/channel/105)\n# 扫码加入活动福利抽奖社群\n![分组 1.png](https://bj.bcebos.com/v1/ai-studio-match/file/a606929213634990b5788bdc3641bfa8eb6c6ab7578e4a37a586af53fad64caa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-09T03%3A00%3A10Z%2F-1%2F%2F1b783b735e9b41c10754d6e6d09c7efa6379047850e00521b1c974b08623a76e)"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "开发教程",
+  "reward": "Macbook Pro M3等",
+  "signupCount": 95,
+  "startTime": "2023/11/17",
+  "endTime": "2023/12/19",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c69bd80cffeb4ae381ff329d572db97951ca57f950ab4f0192577c15dc02c29c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A53Z%2F-1%2F%2F1a5e87deae3f6cad7b4b85c6a075543b22803df1d4c881f39eb20dc4ee76a9ab",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b0c59cc1e15f4ad58934280b7913fdbc0859dc14609847f790b2430de97fa3e1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A53Z%2F-1%2F%2Fad60a7bdd9278971a6e029e6355146181c62d6ccabf911e1ea61382d7ff7d89f",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

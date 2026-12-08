@@ -1,0 +1,97 @@
+{
+  "id": 574,
+  "matchName": "首都师范大学科研实训竞赛：猫十二分类",
+  "matchAbs": "要求选手使用飞桨PaddlePaddle完成图像分类之猫的12种分类问题。",
+  "statusCode": 1,
+  "createTime": "2022-09-23 14:31:51",
+  "updateTime": "2022-11-16 20:33:02",
+  "matchKey": "",
+  "processId": 1502,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍     \n本场比赛要求参赛选手对十二种猫进行分类，属于CV方向经典的图像分类任务。图像分类任务作为其他图像任务的基石，可以让大家更快上手计算机视觉。\n   \n# 赛程赛制  \n（1）比赛时间为2022年10月20日—2022年11月30日；    \n（2）比赛期间选手每天最多可提交 3 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；   \n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向首都师范大学开放，相关课程人员均可报名参赛。 \n      \n## 参赛要求          \n（1）每个队伍参赛人数不超过2人；    \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。     \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度飞桨AI Studio”—“比赛”—“飞桨学习赛”—“飞桨学习赛：XXX” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度飞桨 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)   \nCompetition technology exchange community: [AI Studio Artificial Intelligence Competition](https://ai.baidu.com/forum/topic/list/195) \n              \n               \n                           \n     \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n   \n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "\n# 基线项目，由飞桨PPDE[一心炼银](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/864464)提供\n[https://aistudio.baidu.com/aistudio/projectdetail/4243146](https://aistudio.baidu.com/aistudio/projectdetail/4243146)\n\n# baseline 视频解析\n[https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg ](https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg)    \n提取码：yinx\n\n# 赛题介绍\n本场比赛要求参赛选手对十二种猫进行分类，属于CV方向经典的图像分类任务。图像分类任务作为其他图像任务的基石，可以让大家更快上手计算机视觉。\n  \n# 数据简介\n比赛数据集包含12种猫的图片，并划分为训练集与测试集。  \n         \n**训练集：** 提供高清彩色图片以及图片所属的分类，共有2160张猫的图片，含标注文件。   \n             \n**测试集：** 仅提供彩色图片，共有240张猫的图片，不含标注文件。 \n    \n【示例1】\n\n![](https://ai-studio-static-online.cdn.bcebos.com/a7a89811e6f74c8281172783ad542c49db2370995d8b4b0393570434067a45d2)\n\n【示例2】\n\n![](https://ai-studio-static-online.cdn.bcebos.com/3f3ae7813071495fb0ffdfc19444d3022dec9d17a5f940efa7553b761575c379)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 基线项目，由飞桨PPDE[一心炼银](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/864464)提供\n[https://aistudio.baidu.com/aistudio/projectdetail/4243146](https://aistudio.baidu.com/aistudio/projectdetail/4243146)\n\n\n# baseline 视频解析\n[https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg ](https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg)    \n提取码：yinx\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 基线项目，由飞桨PPDE[一心炼银](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/864464)提供\n[https://aistudio.baidu.com/aistudio/projectdetail/4243146](https://aistudio.baidu.com/aistudio/projectdetail/4243146)\n\n# baseline 视频解析\n[https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg ](https://pan.baidu.com/s/1f3UauRYlenFeB3XJGSIZDg)    \n提取码：yinx\n\n# 提交内容及格式\n1.参赛者需要使用飞桨训练好的模型预测数据所属类别，并将预测结果写到 result.csv 文件中。     \n      \n训练集中标注文件格式为：     \n>cat_12_test/WMgOhwZzacY023lCusqnBxIdibpkT5GP.jpg\t0\n    \n其中，前半部分为【图片路径】，后半部分为【类别编号】。      \n          \n2.示例文件: [点击查看](https://ai.baidu.com/file/062765821ED24EAA87BF67B158A19F5A)     \n       \n注：提交的预测结果要与提供的**label图像名字与格式** 保持完全一致，否则上传将无法通过格式检查。\n     \n3.毎个参赛队伍每天最多可以提交3次。\n\n4.参赛者历史提交结果将在本页下方展示，但排行榜页内仅显示该参赛者历史最佳成绩（如果新提交结果好于之前提交结果，该参赛者在排行榜中成绩将自动进行更新覆盖。反之，排行榜中成绩保持不变）。  \n\n# 提交注意事项\n1.结果文件总行数应为240，否则成绩无效；  \n2.结果文件命名应为result.csv，每行内容格式为：文件名,分类结果，文件名和分类结果使用英文逗号\",\"分隔；      \n3.本次比赛要求参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果；    \n4.自动评审规则：每支队伍每天参与评测的提交次数不超过3次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。     \n  \n\n# 评价指标\n评比标准为分类正确的准确率，计算方式如下：    \n        \n准确率 = 正确的分类个数 / 测试集图片个数    \n      \n**备注：** 相同准确率的情况下，较早提交者排名更靠前。   \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1502,
+      "matchId": 574,
+      "processName": "首都师范大学科研实训竞赛：猫十二分类",
+      "startTime": "2022-10-20 00:00:00",
+      "endTime": "2022-11-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-10-20 00:00:00",
+      "signupDeadline": "2022-11-30 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "图像分类",
+  "reward": "课程训练",
+  "signupCount": 21,
+  "startTime": "2022/10/20",
+  "endTime": "2022/11/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7728b1eae9bd49709c2ed6b6ef6bc576d125fdf9b70e4da6b18fa1ab085a5965?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A15Z%2F-1%2F%2Fbb2659fb4884c7e741ead281ac90a2e486df47cacd8a6bd0153c42a1526a37fb",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/2e40154ab9574477b97bce53056d933340ea7d4346aa4263a6e8b3acc23f7a3b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A20Z%2F-1%2F%2F1390301da55edc15dee085fe20910d90aecc736edb02518ff6c4b98737fe63b4",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 2,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

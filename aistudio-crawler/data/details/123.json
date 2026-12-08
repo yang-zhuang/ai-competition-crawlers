@@ -1,0 +1,118 @@
+{
+  "id": 123,
+  "matchName": "2021“智荟杯”浦发百度高校极客挑战赛",
+  "matchAbs": "本次大赛设立“方案赛道“和”算法赛道”两个赛道；本平台不提供报名服务，报名方式详见页面“参赛方式及规则”",
+  "statusCode": 1,
+  "createTime": "2021-10-28 16:05:35",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 449,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n## 【竞赛背景】\n为加强金融科技领域沟通与协作，引导金融科技研究和应用创新，激发高校大学生的创新意识和创业精神，搭建金融科技产学研用共享平台、培育孵化平台、创新创业平台，推进高校科研成果转化应用，助力金融科技产业人才培养，并通过赛事进一步推动金融科技产学研用一体化发展，共同探索未来金融科技领域的发展方向，由浦发银行和百度智能云共同举办2021“智荟杯”浦发百度高校极客挑战赛。\n\n本次大赛采用区域赛、总决赛“两级赛制”，其中区域赛各赛区划分如下：\n* 东部赛区：上海、江苏、浙江、安徽、山东\n* 南部赛区：广东、江西、福建、海南、广西、中国香港、中国澳门、中国台湾、海外\n* 中部赛区：湖北、湖南、河南、山西\n* 西部赛区：四川、重庆、陕西、贵州、云南、宁夏、青海、甘肃、西藏、新疆\n* 北部赛区：北京、河北、天津、辽宁、吉林、黑龙江、内蒙古\n## 【赛程赛制】\n| 时间 | 赛程| \n| -------- | -------- |\n| 2021/11/1    | 启动报名、方案赛道提交参赛作品     |\n| 2021/11/15     | 算法赛道游戏规则发布     |\n| 2021/11/19 11:59     | 报名截止     |\n| 2021/11/21 23:59     | 方案赛道截止提交参赛作品     |\t\n| 2021/11/22-2021/12/5    | 区域赛     |\t\n| 2021/12/7-2021/12/8     | 算法赛道审核作品代码及作弊情况     |\n| 2021/12/9     | 双赛道公布晋级决赛名单     |\t\n| 2021/12/15    | 算法赛道发布决赛游戏规则     |\n| 2021/12/23-2022/1/3     | 算法赛道开放评测入口     |\n| 2021/12/24 11:59     | 方案赛道截止提交决赛参赛作品     |\n| 2022/1/4 11:59     | 算法赛道截止提交决赛答辩PPT及最佳对战视频     |\t\n| 2022/1/4-2022/1/5    | 算法赛道审核作品代码及作弊情况     |\t\n| 2022/1/6下午     | 算法赛道直播决赛答辩     |\n| 2022/1/7下午     | 方案赛道直播决赛路演     |\t\n| 2022/1/10    | 双赛道公布获奖名单     |\n\t\n## 【参赛对象及要求】\n1. 各赛区内高等院校全日制在校学生（包含本科生、硕士生、博士生）均可组队报名参赛，已毕业学生不具备参赛资格；\n2. 算法赛道每支参赛队伍人数最多不超过3人，方案赛道每支参赛队伍人数最多不超过2人，队伍成员需来自同一学校，允许跨年级、跨专业组队；\n3. 各队伍以学校为单位报名参加本区域赛事，一所学校可报名多支队伍，但总决赛中仅能有一支队伍代表学校参赛（即一所学校中得分最高的队伍），且队伍组建成功后不允许再更换队员；\n4. 参赛者可以代表学校同时参加两个赛道的比赛；\n5. 算法赛道与方案赛道队伍均需配备一名指导老师，指导老师须是参赛队伍所属高校的正式教师，参赛指导老师不得参与本届大赛相关赛事评审工作。\n## 【参赛方式及规则】\n1. 参赛选手组建好队伍后，须下载报名表填写个人信息（算法赛道参赛队伍须提前注册百度飞桨AI Studio平台，并将平台账号信息填至报名表），提交至大赛组委会官方报名邮箱gaiw@spdb.com.cn，邮件命名为【X部赛区+赛道名称+学校名称+队伍名称】，届时报名成功会以邮件或电话形式通知；\n2. 方案赛道参赛队伍成功报名后，须在规定期限内提交参赛项目至大赛组委会方案赛道邮箱zhoull9@spdb.com.cn，邮件命名为【X部赛区方案赛道+学校名称+队伍名称+项目名称】，可在规定期限内重复提交，并以规定时间内最后提交的版本为准；\n3. 算法赛道参赛成功报名后，于正式比赛期间须在百度飞桨AI Studio平台上提交结果，比赛管理系统会实时更新各队伍的当前最新成绩与当前最新榜单排名情况； \n4. 队伍名的设定不得违反中国法律法规或社会公序良俗，若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n5. 参赛队伍须确保报名时提交信息准确有效，所有比赛资格及奖金支付均以提交信息为准，但团队参赛的奖金和奖品将发送至团队队长，由团队内部自行决定奖金和奖品的分配；\n6. 每名参赛选手只能参加每个赛道中的一支队伍，一旦发现某选手报名参加多支队伍，将取消相关队伍的参赛资格；\n7. 除主办方提供的数据集和算法Baseline外，参赛选手不得使用任何其他渠道的标注数据，否则视为作弊行为；\n8. 2021智荟杯赛事交流QQ群：算法赛 765514840；方案赛 765470458；联系电话：盖老师（021-61614689）；周老师（021-61614691）；\n9. 参赛学生无需缴纳报名费。\n## 【奖项设置】\n1. 奖项及现金设置\n<table>\n    <tr>\n        <th style=\"background-color:#ebf1f8\">赛道</th><th style=\"background-color:#ebf1f8\">奖项</th><th style=\"background-color:#ebf1f8\">数量</th><th style=\"background-color:#ebf1f8\">奖金</th>\n    </tr>\n\t<tr>\n        <th>方案赛道</th><th>优秀方案奖</th><th>3</th><th>5万元/队伍</th>\n    </tr>\n    <tr>\n        <td rowspan=\"3\">算法赛道</td><td>一等奖</td><td>1</td><td>10万元/队伍</td>\n    </tr>\n    <tr>\n        <td>二等奖</td><td>2</td><td>5万元/队伍</td>\n    </tr>\n    <tr>\n        <td>三等奖</td><td>3</td><td>3万元/队伍</td>\n    </tr>\n</table>\n\n2. 获奖证书及奖杯颁发\n3. 浦发银行、百度智能云校园招聘和实习绿色通道\n\n## 【评审规则】\n1. **独立公正原则**。评委会专家依据大赛规程，在公平、公正、公开的基础上独立开展评审工作；\n2. **保密原则**。评委会遵守国家关于知识产权保护的法律规定，未经项目团队同意，不得擅自向第三方传播参赛创业计划书内容并将其用于商业目的。对评审工作严格保密，未经大赛组委会同意，不得擅自透漏评审工作细节；\n3. **突出创新性和实用性原则**。要求项目具有原创性，突出创意价值，强调利用人工智能等新技术在传统金融领域寻求突破和创新。\n## 【法律责任】\n参赛者如发生下列行为则视为违约，将自动丧失参赛权利，并承担相应法律责任和赔偿主办方由此遭受的一切经济损失：\n1. 违背相关法律、法规；\n2. 参赛项目涉嫌作弊行为，侵犯他人著作权、商标权、肖像权、隐私权、姓名权或其他合法权益，或在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名；\n3. 提交的作品不健康或包含虚假信息。\n## 【报名表下载】\n* 方案赛报名表, 请[点击这里](https://ai-studio-match.cdn.bcebos.com/doc/spdb/%E6%B5%A6%E5%8F%91%E6%99%BA%E8%8D%9F%E6%9D%AF2021%E6%96%B9%E6%A1%88%E8%B5%9B%E6%8A%A5%E5%90%8D%E8%A1%A8.docx)下载。\n* 算法赛报名表, 请[点击这里](https://ai-studio-match.cdn.bcebos.com/doc/spdb/2021%E2%80%9C%E6%99%BA%E8%8D%9F%E6%9D%AF%E2%80%9D%E7%AE%97%E6%B3%95%E8%B5%9B%E6%8A%A5%E5%90%8D%E8%A1%A8%2BUID%E8%8E%B7%E5%8F%96%E6%96%B9%E6%B3%95.zip)下载。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 方案赛道\n### 赛题内容\n探索运用所学技术解决或改进目前金融业发展过程中所面临的挑战，可围绕但不限于以下赛题展开产品/方案设计：\n* **金融热点领域**：聚焦服务实体、消除数字鸿沟、服务长尾客群等热点领域，创新业务服务模式，深化普惠金融服务场景应用\n* **金融科技应用**：聚焦大数据、云计算、人工智能、区块链等新技术实现金融运营智慧升级，加强数字金融生态体系安全建设\n* **金融场景设计**：聚焦金融跨界赋能，助力数字城市服务，探索产业金融应用场景，制定可落地方案\n\n题目由参赛者自拟，要求完成产品/方案设计并能进行演示，产品/方案需阐释三个方面：项目创新点、项目具体使用的技术或方法、期望通过该项目解决什么问题或达到什么目的。\n### 提交内容及格式\n提交内容具体包含演示PPT、演示视频（自行录制10分钟）、项目策划书、作品技术文档（包括不限于设计文档、说明手册、源代码等内容）、作品演示程序（如有）等。须将所有提交内容打包压缩并命名为“项目名称_上传日期”.zip，发送至大赛组委会方案赛道邮箱。\n### 提交注意事项\n可在规定期限内重复提交，并以规定时间内最后提交的版本为准。\n### 赛制规则\n* **区域赛**：2021/11/21 23:59截止提交参赛作品(完成度100%)。专家评审团集中评审，各赛区择优晋级2-3支队伍，总计12支队伍晋级总决赛；\n* **总决赛**：2021/12/24 11:59截止提交最终优化版决赛作品(完成度100%)，但无需提交演示视频。届时以连线直播形式进行方案演示、评委提问，最终评选出3支获奖队伍。\n\n# 算法赛道\n### 赛题内容\n“捕碳大作战”——基于动态环境下的策略对抗\n\n在“碳达峰”、“碳中和”提出的大背景下，应加快节能降耗脚步，进而实现CO<sub>2</sub>减排目标。在比赛中，两支相互竞争的捕碳小组通过捕碳和种树两种方式，在短时间内实现CO<sub>2</sub>减排任务。各队伍需要利用游戏状态信息来优化CO<sub>2</sub>捕集与转化策略，并与对手对抗以获得更多收益。\n\n算法赛道游戏规则和算法baseline，11月15日可点击以下链接访问：\n* 游戏代码和规则：[https://github.com/moliqingwa/carbon_challenge](https://github.com/moliqingwa/carbon_challenge)\n* 算法baseline：[https://github.com/moliqingwa/carbon_baseline](https://github.com/moliqingwa/carbon_baseline)\n\n最终解释权归浦发银行和百度智能云所有\n\n### 赛制规则\n* **区域赛**：2021/11/22 0:00开始提交结果，2021/12/5 23:59截止提交结果，大赛组委会将选取排名前15所高校中排名第一的队伍晋级总决赛，未在上述晋级名单中但排名位列所在赛区第一的队伍可自动晋级；\n* **总决赛**：2021/12/23 0:00开始提交结果，2022/1/3 23:59截止提交结果，仅允许使用深度学习相关算法。届时以连线直播形式进行技术答辩（参赛队伍需于2022/1/4 11:59前提交答辩PPT以及体现选手最佳策略的对战视频录屏），最终评选出6支获奖队伍。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 【提交内容及格式】\n1. 结果文件：命名为submission.py，Python文件格式(.py)；\n2. 源代码：命名为“队伍名称_上传日期”.zip。\n## 【提交注意事项】 \n1. 算法赛道要求参赛队伍在百度飞桨AI Studio平台提交结果；晋级总决赛的队伍须准备答辩PPT，与源代码一同上传；\n2. 所有提交内容需要放在1个submission.py文件中。为了在文件中加载模型，选手需要先将模型编码成字节串然后放到文件中，在需要加载模型的地方将字节串解码。选手可以参考 encode_model.py 查看如何编码模型，参考submission.py文件查看提交范例和加载模型；\n3. 评分系统只会调用提交文件的最后一个函数方法。因此选手需要将智能体给出动作的函数方法放在提交文件的最后，此方法接收 observation 和 configuration作为输入，给出每个角色动作，具体可参考 submission.py 文件；\n4. 区域赛阶段每天最多可提交5次；总决赛阶段每天最多可以提交10次。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 449,
+      "matchId": 123,
+      "processName": "算法赛",
+      "startTime": "2022-01-07 19:36:56",
+      "endTime": "2022-01-07 19:37:56",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-01-07 19:36:56",
+      "signupDeadline": "2021-11-19 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 448,
+      "matchId": 123,
+      "processName": "方案赛",
+      "startTime": "2022-01-07 19:35:44",
+      "endTime": "2022-01-07 19:36:44",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-01-07 19:35:44",
+      "signupDeadline": "2021-11-19 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "智慧金融、强化学习",
+  "reward": "¥440,000",
+  "signupCount": 92,
+  "startTime": "2021/11/01",
+  "endTime": "2022/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/acaa44a8c4f44438b98aae21c6c347e1817104669dfe42c9a5e5cd0e0fd3362d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A45Z%2F-1%2F%2F73eea5d9f03ee8e5827e3b29fc2a4583d5ca22fecc494c4bfa0c9345d3400fc9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/cf6d279200fd4d998ee3392ce5e8c409a63a8628ad96495388e6b4e39beda96d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A57Z%2F-1%2F%2F66ffddaac703c2aed1ed7e50c239ff365f5a92de6615ed77a9a370c6075d6511",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 2,
+  "signupLink": "https://ai-studio-match.cdn.bcebos.com/doc/spdb/%E6%96%B9%E6%A1%88%E8%B5%9B%2B%E7%AE%97%E6%B3%95%E8%B5%9B%E6%8A%A5%E5%90%8D%E8%A1%A8.zip",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

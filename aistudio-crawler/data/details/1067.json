@@ -1,0 +1,97 @@
+{
+  "id": 1067,
+  "matchName": "第2届·百度搜索创新大赛——AI应用设计",
+  "matchAbs": "第2届·百度搜索创新大赛（简称 STI）是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。",
+  "statusCode": 1,
+  "createTime": "2023-09-06 14:53:58",
+  "updateTime": "2023-11-24 17:37:49",
+  "matchKey": "",
+  "processId": 3061,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### **赛道三 基于搜索用户充分的调研，洞察用户在搜索场景的需求，并通过构建AI应用解决**\n\n\n#### **【决赛入围队伍】**\n\n| 团队名称 | 所属组织 | 作品名称 |\n| -------- | -------- | -------- |\n| 肝到凌晨     | 南京航空航天大学     | Linchance JOB     |\n| steveooooooo的团队     | 华南农业大学     | 刑法的咨询问答     |\n| 黑眼丸战队    | 电子科技大学     | 引导式对话搜索    |\n| c--     | 湖南大学     | Cpp编程知识速查     |\n| whatever     | 湖南大学     | 课业问题辅助系统     |\n| babymoner     | 长沙理工大学     | 群聊学习助手     |\n| 乐     | 长沙理工大学     | 湖南考研群聊助手     |\n| 优团     | 湖南大学     | 便捷搜索小优     |\n\n\n#### **【比赛介绍】**\n百度搜索创新大赛是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。第2届大赛以“新搜索·新奇点”为主题，围绕人工智能、检索技术，面向全国企业、高校、科研机构、项目团队及个人广发英雄帖，旨在挖掘和培育搜索AI人才，促进业内交流、产教融合，推动产品、算法和技术应用创新。\n#### **【任务描述】**\n可选问卷、访谈等多种调研方式，推理总结出来明确的痛点和需求，结合AI的能力，构建AI应用直接有效的解决用户痛点和需求。本赛题希望参赛者表现出用户需求的洞察能力、创造力、AI能力边界的充分理解以及方案落地执行的能力。\n#### **【作品提交要求】**\n1. 调研的过程及痛点需求的总结过程\n2. 方案设计的过程\n3. 完整的AI应用\n\n#### **【评分标准】**\n -洞察分：是否能够充分理解用户的需求，需求是否是搜索的核心问题\n -创新分：AI应用的落地设计方案在实现路径上是否具备行业创新，是否令评委耳目一新\n -执行分：考量应用的用户体验、问题解决，并通过一定时间段内的线上用户量评估产品对需求的满足\n\n \n #### **【作品提交规范】**\n[赛道三提交规范](https://docs.qq.com/doc/DSU9kbmlZdlZzaEtQ)\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼\n\n\n#### **【奖池】**\n* 一等奖**1名**，奖金**3万元**\n* 二等奖**1名**，奖金**1万元**\n* 三等奖**1名**，奖金**5千元**\n* 特别奖**10名**，奖金**3千元**\n* 优秀奖，奖金**1500**，若干\n\n#### **【参赛对象】**\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导）。团队最多不超过5人，支持个人参赛，每位选手只能参加一支队伍。组委会企业成员可参赛，但无领奖权。 \n#### **【注意事项】**\n1. 参赛选手须保证报名信息合法、准确、有效，如有不实，主办方有权取消资格\n2. 比赛期间，参赛团队的代码不允许在任何场景提前分享或参赛，如发现代码雷同，全部队伍成员将被取消参赛资格。初赛结束前，需要提交代码，评审组将综合考察开源使用、文档书写、代码设计。\n3. 如您在参赛过程中有任何疑问或有意向投递简历，都可发送邮件至sti01@baidu.com，亦可扫描右侧二维码添加大赛小助手咨询。\n*百度对本次比赛拥有最终解释权，具体相关比赛规则及流程设置均以您收到的通知为准。\n\n#### **【组委会嘉宾】**\n* 指导委员会：指导委员会：肖阳（百度集团副总裁）、Thomas He（何涛）（NVIDIA全球副总裁）、殷大伟（百度搜索策略高级总监）、张燕蓟（百度搜索产品部总监）<br>\n* 专家委员会：吴永巍（搜索平台（领域）首席架构师）、辜斯缪（搜索平台（领域）首席架构师）、杨文博（百度搜索平台杰出架构师）、Gems Guo（NVIDIA高性能计算专家团队首席专家）、Yong Wang（NVIDIA GPU加速计算专家）等\n\n#### **【官方交流群】**\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/31a11f21b82741eab06e7169aabc2682fe51bda66cae4d3d9505bad39be8a830?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-09-21T05%3A42%3A50Z%2F-1%2F%2F35bea4af24a8e9d490db9d21ed8ce17194b553c1efcca09973c690dbaf7e1116\" alt=\"图片描述\" width=\"330\" height=\"570\">\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "#### **【任务描述】**\n可选问卷、访谈等多种调研方式，推理总结出来明确的痛点和需求，结合AI的能力，构建AI应用直接有效的解决用户痛点和需求。本赛题希望参赛者表现出用户需求的洞察能力、创造力、AI能力边界的充分理解以及方案落地执行的能力。\n#### **【作品提交要求】**\n1. 调研的过程及痛点需求的总结过程\n2. 方案设计的过程\n3. 完整的AI应用\n\n#### **【评分标准】**\n -洞察分：是否能够充分理解用户的需求，需求是否是搜索的核心问题\n -创新分：AI应用的落地设计方案在实现路径上是否具备行业创新，是否令评委耳目一新\n -执行分：考量应用的用户体验、问题解决，并通过一定时间段内的线上用户量评估产品对需求的满足\n\n\n \n #### **【作品提交规范】**\n[赛道三提交规范](https://docs.qq.com/doc/DSU9kbmlZdlZzaEtQ)\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "### 大赛学习资料\n[点击](https://sti.baidu.com/155/information)跳转"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "静待后续公布......"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3059,
+      "matchId": 1067,
+      "processName": "初赛",
+      "startTime": "2023-09-06 14:53:41",
+      "endTime": "2023-10-13 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-09-06 14:53:54",
+      "signupDeadline": "2023-11-25 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "应用开发",
+  "reward": "8万2千5百元",
+  "signupCount": 344,
+  "startTime": "2023/09/06",
+  "endTime": "2023/12/02",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/fc68ba14b0d34bc5bd252804b769eeb747e7abb2828648489f72ac62a59d0c7e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A50Z%2F-1%2F%2F829db641c5059b2f9eb689562556ba1e9fd91c700e959fb2a0c100eb50209e06",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/d9fb4688f5f14a35be39b92d8b0c62edfaf614097f8c4992ac4886c85478b217?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A51Z%2F-1%2F%2F931921b5e31329e450f3da981a83b180b781726915fcc40e53e7e6cc478d1ff4",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

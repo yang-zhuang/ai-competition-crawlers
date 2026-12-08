@@ -1,0 +1,97 @@
+{
+  "id": 995,
+  "matchName": "2023国际自主智能机器人大赛-企业命题赛 赛道二",
+  "matchAbs": "本赛题由百度与焊接机器人公司博清科技联合举办，面向工业的应用，以解决实际问题为出发点，致力于为自主智能机器人开发更智能的焊接机器人算法，推动智能焊接机器人向国际领先技术迈进。",
+  "statusCode": 1,
+  "createTime": "2023-05-10 11:45:30",
+  "updateTime": "2023-08-20 11:35:27",
+  "matchKey": "",
+  "processId": 2676,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 大赛官网，点击[此处](http://www.running-robot.net/)查看\n\n# 大赛官网报名，点击[此处](http://icarr.hoohui.cn/SocietyClient/#/login)\n# **企业命题赛**\n### 熔化极气体保护焊（简称“气保焊”）广泛应用于大型结构件焊接，气保焊在焊接时会产生大量飞溅、烟尘，使得熔池观测难度增大。本次比赛旨在通过算法提取熔池图像中的形貌信息，辅助调节焊接工艺参数，实时反馈焊接状态，提高工作效率。\n### 企业命题赛一：熔池图像的区域信息提取包含三个信息：（1）坡口底部焊道信息（2）熔池图像的轮廓（3）焊丝位置的识别\n### 企业命题赛二：熔池图像焊道坡口识别\n### 在实际工况中，焊接烟尘和飞溅较大，熔池图像除熔池本身具有较高的亮度外，焊道信息和焊丝摆动位置受烟尘影响较大，较难清晰的捕捉，所以本比赛寻求一种快速、准确的提取上述信息的识别算法。最终的分数和比赛排名按照两个赛题综合预测结果**进行加权平均。**\n## **奖项设置：**\n\n\n| 奖项| 数量 | 奖金（税前） |\n| -------- | -------- | -------- |\n| 一等奖  | 1    | 官网为准     |\n| 二等奖  | 2    | 官网为准     |\n|三等奖  | 4    | 官网为准     |\n|博清优胜奖  |10  | 官网为准     |\n\n## **赛程赛制：**\n\n\n| 时间                                       | 日程                                | \n| ------------------------------- | -------------------------- | \n| 2023年6月1日   | 正式启动比赛注册报名，发布训练集数据测试集数据并开放评测入口   | \n| 2023年8月19日   | 比赛结束  |\n| 2023年8月28日前（暂定）   | 公示比赛结果  |\n\n## **参赛选手说明**\n### （1）参赛需要进行【资料完善】，并保证个人信息真实有效，尽量保持大赛官网注册与百度飞桨注册的信息一致，若不同请与大赛助手联系说明\n### （2）欢迎所有在校学生、在职工程师和AI爱好者参赛！\n### （3）报名后请加入交流群，一起学习提高，结识志同道合的同伴。\n## **参赛须知：**\n### （1）选手需要下载数据集进行本地训练或云端训练，然后提交测试集结果，结果文件要求txt格式以及原始图像的预测效果图片。\n### （2）选手可在百度飞桨多次提交结果，提交最终版本后，请联系大赛助手提交该版本代码和录制的检测结果的视频。\n### （3）最终成绩以排行榜为准。\n### （4）严禁作弊行为，所有参加比赛大比例相似代码一律被判定为作弊！情节严重者取消考试成绩。\n### （5）所有非正常手段的作弊行为，不发放奖金，已发放奖金有权收回\n### （6）排名选手需要提交代码，所有代码必须具有可解释性，没有提供代码者，有权取消比赛成绩。\n### （7）提交的代码时，需附带一份代码说明文件，详细介绍训练流程、模型融合等信息。\n### （8）比赛不允许将测试集标注后加入训练集，因为需要综合考察模型在未可见测试集上的表现，赛后会进行模型泛化性测试，提交结果与提交代码效果严重不符者，取消比赛成绩。\n### （9）报名参赛即视为阅读并同意以上条例。\n## **大赛助手微信**\n### 联系方式： 大赛助手微信号：18600274723 邮箱：contact@running-robot.net\n![WechatIMG54_W_200px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/0dd492c38e2a4adba6c58358ff4c231706e2ebb1fb4e44b79c0534faa4b67d5b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-07-12T03%3A01%3A47Z%2F-1%2F%2Fe9167210c10f1934bdd26b121d332c0f55368c1ee974ce8531b8c777d420d767)\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "\n# **难点**\n### 焊接过程中对相机传回的图片或者视频进行分析，提取出底部焊道信息、焊丝轮廓、熔池轮廓和顶部焊道信息，需要模型能够在飞溅、烟尘影响下提取上述信息。\n# **熔池相机传感器结构**\n![screenshot-20230515-133232.png](https://bj.bcebos.com/v1/ai-studio-match/file/5f8f382a15174e96be0b70b08bf1797e8d4d10cc383148f09dfa5c5d91c8200d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A32%3A55Z%2F-1%2F%2F880ec025b8019d3d1dd34a2193bab329b2b1d7c967fb1f1611530fc36bb4a355)\n# **熔池相机传感器原图像**\n![screenshot-20230515-133439.png](https://bj.bcebos.com/v1/ai-studio-match/file/29b1d2d89fc84352b9d50ce97f4d251281b475b53a6242af9a373539c62f6f2f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A34%3A56Z%2F-1%2F%2Fbf4f2c9cfc9cdb06c890a63729916df4041a04926d5e230936f33c55f9b8c637)\n# **赛题一评价标准**\n### 对熔池图像三个目标的识别准确程度进行打分，共有四个考量分数（坡口底部焊道提取分数、焊丝轮廓提取分数、熔池轮廓提取分数及赛题一总分）。\n### 注：标注数据形成的区域轮廓为不同数量的像素坐标点形成的区域，不同的图像像素坐标点的数量会有差异性，详细请查看标注json文件。待提取的信息介绍如下：\n### 1.底部坡口焊道提取。坡口底部焊道信息包含两类，一类为带衬垫的打底阶段，另一类是填充和盖面阶段，两种情况分别如下，：\n![screenshot-20230515-133712.png](https://bj.bcebos.com/v1/ai-studio-match/file/6f491f963681429d84be906cb9af752fa03e1a4b198c46b08a9a30135e164be5?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A37%3A24Z%2F-1%2F%2F882ddffa942ff340ba3021db159b64a5adf9a1a4b5cb5229b791f7108f3dcb3c)\n### 2.熔池轮廓提取。熔池轮廓不区分焊接阶段，为图像最亮的区域，但不同的焊接阶段形状会略有差异性，如下：\n![screenshot-20230515-133813.png](https://bj.bcebos.com/v1/ai-studio-match/file/7c4b0651d75b4d30b526ff85dac316bb52efeee28e6b4e75a228efc56a64f1da?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A38%3A24Z%2F-1%2F%2Fc144b6e04359ecc66090e7a96bf715f129811a84966942b2e3d098cfdc1519da)\n### 3.焊丝轮廓提取。焊丝轮廓同样不区分焊接阶段，主要任务能够实时提取焊丝的轮廓和摆动位置，如下：\n![screenshot-20230515-133912.png](https://bj.bcebos.com/v1/ai-studio-match/file/c505175844b04f2f9a04e35f51509105ad06d63b55fa4bc1b77e203580a65ea7?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A39%3A53Z%2F-1%2F%2Fff9f9a3704ea174f05831f0c3012a738e141cc4e2b5371cb805ffc6c16858bd1)\n## 识别结果评分标准\n### 图像识别的任务为待提取信息的区域分割，以区域提取的准确度进行评价，即Dice相似系数，计算方法如下：\n### Dice系数是一种几何相似度度量标注，通常用于计算两个样本的相似度，值的范围0-1，分割结果最佳时值为1，最差时为0：\n![screenshot-20230515-134155.png](https://bj.bcebos.com/v1/ai-studio-match/file/31afe3adde024b13a3f4058c858a616580de9775c2d64adf9ed356d7f11feb6f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A42%3A07Z%2F-1%2F%2F2297c7c7e4fcfc78f4609afdb7b199797fabbc9bc88e663900eb0a48aaaf27d9)\n### 注：（1）TP：被判定为正样本，而事实也是正样本（2）TN：被判定为负样本，而事实也是负样本（3）FP：被判定是正样本，而事实是负样本（4）FN：被判定为负样本，而事实是正样本\n### 在此项目中主要利用DSC系数（分子系数为2倍主要为了将结果控制在0~1之间）：\n![screenshot-20230515-134314.png](https://bj.bcebos.com/v1/ai-studio-match/file/e5cf9655476e4b7ab48d9a1745b04e609f3ef23a47844627ad91744f7d2f727d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A43%3A25Z%2F-1%2F%2F091cf720aa5e9e597fe22609cbefb1a03d377495f05a8463e1c9a7e14b2acda3)\n### 通过Dice相似系数，判断预测的边框与实际标注的边框的交并比数值大小进行分数评价，并乘以相应的分数系数100，满分100分，最低为0分。\n## 分数评价说明\n### （1）按照提交结果的txt文件中提取每张图片对应的底部焊道（类别0）、焊丝（类别1）和熔池（类别2）预测生成的点坐标；\n### （2）根据点坐标生成对应的区域，生成的类别区域“0”利用Dice相似系数，判断预测的边框与实际标注的边框的交并比数值大小进行分数评价，并乘以相应的分数系数100得出score_1；\n### （3）生成的类别区域“1”利用Dice相似系数，判断预测的边框与实际标注的边框的交并比数值大小进行分数评价，并乘以相应的分数系数100得出score_2；\n### （4）生成的类别区域“2”利用Dice相似系数，判断预测的边框与实际标注的边框的交并比数值大小进行分数评价，并乘以相应的分数系数100得出score_3；\n### （5）总分为坡口底部焊道提取分数、焊丝区域提取分数和熔池区域提取分数的加权平均分：score_one = 0.3 * score_1 + 0.4 * score_2 + 0.3 * score_3。\n# **赛题二评价标准**\n### 对熔池图像的顶部坡口焊道信息的识别准确程度进行打分，注：标注数据为四个像素坐标点形成的两条直线段，即左边直线段为line1，右边直线段为line2，详细像素坐标点标注信息请查看标注json文件，提取的信息介绍如下：\n![screenshot-20230515-135116.png](https://bj.bcebos.com/v1/ai-studio-match/file/3fbd1a5a8f3b4443a17ee200e39467e1c41398b0970d437b986307ff586b1439?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T05%3A51%3A29Z%2F-1%2F%2F3e09d399ceca7d585a1849f01087f80092a0b830dd7fbebcfc142e1aca62784f)\n## 分数评价说明\n### 1.按照提交结果要求格式提取line1（底部焊道左侧线）和line2（底部焊道右侧线）预测得到的点坐标。\n### 2.将得到line1上的点坐标带入底部焊道左侧直线的方程a1x + b1y + c1 = 0（1）预测值坐标点若满足此方程（即在此直线上），则不扣分；（2）预测值若不满足此方程，预测值坐标点距Label标定的直线方程进行距离计算，平均每偏移2个像素点扣1分，得出score_1，满分100分，最低0分；\n### 3.将得到line2上的点坐标带入底部焊道左侧直线的方程a2x + b2y + c2 = 0（1）预测值坐标点若满足此方程（即在此直线上），则不扣分；（2）预测值若不满足此方程，预测值坐标点距Label标定的直线方程进行距离计算，平均每偏移2个像素点扣1分，得出score_2，满分100分，最低0分；\n### 4. 总分为底部焊道左侧线和底部焊道右侧线的加权平均分：score_second = 0.5 * score_1 + 0.5 * score_2。\n\n### 参赛选手总得分：score_all = 0.7 * score_one + 0.3 * score_second\n## 最终分数排名\n### 参赛选手将自己的模型提交之后，我们将用未公布的测试集对模型测试，测试结果的评价标准和上述一致。最后排行榜成绩将结合未公布的数据综合评价结果排名，满分100分，最低0分。\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "### 在户外大型结构件气保焊焊接中，熔池相机主要用来观测焊接过程的实时信息，通过相机拍摄焊接过程中熔池的形貌信息、焊道信息及焊枪焊丝摆动位置及摆动幅度的变化，通过识别的信息与实际数据相对比，辅助调节焊接工艺参数，实时远程在线观测与智能化调节。\n### 熔池图像的提取与跟踪包含四个目标信息：（1）坡口底部焊道信息（2）熔池图像的轮廓（3）焊丝位置的识别（4）顶部坡口焊道信息，但在实际的气保焊焊接过程中会产生大量烟尘，给四个目标信息的提取造成了很大的困难，所以本比赛寻求一种快速、精确地提取焊道、熔池和焊丝轮廓位置的算法。\n## 赛题介绍\n### （1）对焊接过程中熔池相机传回的照片或者视频进行分析，分割出底部焊道、熔池和焊丝的轮廓（赛题一），如下图所示；\n![screenshot-20230515-140247.png](https://bj.bcebos.com/v1/ai-studio-match/file/7c8a68ba943647c6bd0ccb06cdee17b6b239bfc6bd9143f89ec9d2c53a345d06?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T06%3A02%3A57Z%2F-1%2F%2F8393fea063176f1d1a347212c754d7bbbf077bfd5b929fea80cb5bbc285aeff8)\n### （2）对焊接过程中顶部坡口焊道信息的左右两个焊道进行提取，如下图所示：\n![screenshot-20230515-140331.png](https://bj.bcebos.com/v1/ai-studio-match/file/05436d436ac740168b27344956f062b88fd200dc4ca3492f9df988c5761fc1a2?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T06%3A04%3A02Z%2F-1%2F%2Fc74cd7e692d1a94a5e6c36506f841f8c2aaf2d6771b87522f867c772133ac851)\n### （3）需要模型能够对抗飞溅、烟尘对目标信息提取产生的干扰\n### （4）本次比赛提供的图像均为1920×1080分辨率的jpg图像，标注文件为一个对应的json文件\n### 企业命题一标注文本中包含三部分信息:\n![screenshot-20230515-140538.png](https://bj.bcebos.com/v1/ai-studio-match/file/93e7ca2828514f978bec7ded29ede9580054e4b817444ad494a3e89ebbd0b822?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T06%3A05%3A49Z%2F-1%2F%2F31542b3558bd0f8d883b32d3d80fa091f267baaecbddb8f83519925a2c63eb3e)\n### 企业命题二标注文本如下:\n![screenshot-20230515-140637.png](https://bj.bcebos.com/v1/ai-studio-match/file/fe43312704a247098f77e7711af2723a8d0d7233a61c49ebb5bc61c174c2ea77?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-15T06%3A06%3A51Z%2F-1%2F%2F15fd87c710dcdf37a2395ef8069cc15e163c9a16ea81eb232c65fcf658fa833e)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交结果说明：\n### 1.测试集提取的结果文件内包含需要保存为.txt格式文件，赛题一提交的txt文件命名为test_1.txt，赛题二提交的txt文件命名为test_2.txt，将两个.txt文件打包为.zip文件作为最终测试集的结果提交，选手在提交结果时务必提交.zip文件，以防计算结果出现异常。\n### 2.赛题一测试集数据文件夹下包含bottom_contest_one_test和filler_contest_one_test，参赛选手对两个文件夹下包含的图片进行测试后将结果统一汇总至test_1.txt文件内，其中bottom_contest_one_test文件夹中的图片预测结果再前，filler_contest_one_test在后，首尾相接（即前一部分的最后一个和后一部分的第一个按照格式正常连接）。\n### 3.提交结果格式说明：\n### （1）图a显示的为赛题一提交结果文件的格式，其中每个红色框框选出的部分为单张图片所需提取的信息，模块中的每一行的第一列代表类别，即“0”代表底部焊道信息，“1”代表焊丝轮廓，“2”代表熔池轮廓；第二列、第三列信息分别代表第一个像素点坐标，第四列、第五列代表第二像素点坐标，以此类推，值得注意的是：类别“0”像素点总数为4，类别“1”和类别“2”像素点总数量不同图片数目不同。\n![20230525-140943.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/b9b369d13378475f87ac38ba24cd1d2438471604f08a4d099276b36681ec9147?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-25T06%3A12%3A03Z%2F-1%2F%2Fd421fc500a7c73a0596165307abf39e813e03856cb3c8dbad0d50637e1dc2247)\n### （2）像素点坐标的数据类型为浮点型，同行数据不同列之间用单空格隔开（即以“空格符”分隔）。\n### （3）图b显示的是赛题二提交结果文件格式，其中每个红色框框选的部分为单张图片所需提取的信息，模块中的每一行的第一列代表类别，即“0”代表外焊道左侧直线段，“1”代表外焊道右侧直线段；第二列、第三列代表第一个像素点坐标，第四列、第五列代表第二像素点坐标，每行坐标点数固定，均为2个像素点。\n![20230525-140947.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/eff090dc26e84adb8aa4500e9e7a6237630b95794b7f4a59b5ff6a137f63fe68?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-25T06%3A14%3A31Z%2F-1%2F%2Fd0c0aa2d5bc029fa82f767e69d6976085f8fb91c6b66fa08df5f573e8e32f620)\n### （4）特别注意：选手在提交结果时务必与测试集图片顺序和名称一一对应，防止顺序错乱、漏掉等原因引起分数计算错误。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2676,
+      "matchId": 995,
+      "processName": "1",
+      "startTime": "2023-06-01 08:00:00",
+      "endTime": "2023-08-21 12:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-06-30 08:00:00",
+      "signupDeadline": "2023-08-18 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "机器人智能算法",
+  "reward": "$1000",
+  "signupCount": 48,
+  "startTime": "2023/06/01",
+  "endTime": "2023/08/21",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/97e57be630b349149ab788c1e209bd9bcd521f953ee54a40aa20ab532b1e3a0a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A46Z%2F-1%2F%2F747887c0f2a491074733d620cbd4f79935fee41de358bce1f200622eb117fdf7",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f2efc0fb123043ec9bc28fbba1a90934e6dc3279ee2e43ea891272e91a404c28?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A47Z%2F-1%2F%2F8812598221eb1fda5a7d0167d234c6b5e85a840ee8cc83db60f4915c8cfdeb1e",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 15,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

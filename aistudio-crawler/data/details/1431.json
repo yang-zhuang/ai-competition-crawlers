@@ -1,0 +1,82 @@
+{
+  "id": 1431,
+  "matchName": "变频器功率模块异常诊断（2025年华电电科院新能源算法竞赛-赛题二）",
+  "matchAbs": "赛题二：直变频器功率模块异常诊断\n该赛道初赛算法模型结果，请点击“提交结果”页面进行提交。",
+  "statusCode": 1,
+  "createTime": "2025-11-05 10:13:14",
+  "updateTime": "2025-12-05 17:23:45",
+  "matchKey": "",
+  "processId": 5353,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "赛题二：直变频器功率模块异常诊断\n该赛道初赛算法模型结果，请点击“提交结果”页面进行提交。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "参赛选手需要提交一个.zip压缩包(<5000M)，压缩包内至少包含以下内容 ：\n```\n|-- model # 模型文件夹，请将模型权重放在该文件夹下\n|-- predict.py # 用于预测测试集的代码\n|-- requirements.txt # 存放依赖库\n```\n其中，压缩包的一级目录下必须包含predict.py，参赛选手在代码提交页面提交后，测评系统会解压选手提交的压缩包，安装完选手提供的依赖项后，会执行predict.py预测测试集，并保存到后台指定路径，评测系统会根据保存的预测结果和真实结果做比对，计算出评测结果。\n\n我们提供一个[源代码压缩包示例](https://pan.baidu.com/s/18USE8wuyITKIFYh1aLL70w)（提取码: i4en），供参赛选手参考。其中，predict.py示例如下：\n```\n\"\"\"\n预测脚本\n\"\"\"\nimport pandas as pd\n\ndef predict(input_data:str, output_file:str):\n    \"\"\"\n    :param input_data: 特征数据路径, 例如：/root/test_features/freq_transformer_features.csv\n    注意：单个特征csv数据内存在多个k_device，需要预测多个k_device的数据\n    :param output_file: 输出文件名称, 例如：freq_transformer_result.csv\n    :return: 预测结果\n    \"\"\"\n    # 1、整理数据集\n    feature_df = pd.read_csv(input_data)\n\n    # 2、加载模型\n    # model = load_model()\n\n    # 2、预测结果\n    # prediction = model.predict()\n\n    # 3. 返回预测结果\n    import random\n    k_device = feature_df['k_device'].astype(str).unique()\n    pred_df = pd.DataFrame({\n        'k_device': k_device,\n        'prediction': [random.choice([0, 1]) for _ in range(len(k_device))]\n    })\n    \n    # 保存到当前predict.py同级路径下\n    pred_df.to_csv(output_file, index=False)\n```\n注意：不要修改predict.py的入参input_data和output_file。\n\n模型预测结果的csv的示例如下：\n\n| k_device | prediction | \n| -------- | -------- |\n| 1524Y01120B10020001     | 0     |\n| ...     | ...     |\n| 1524Y01120B10020002     | 0     |\n\n注意：预测结果必须包含k_device和label列，且一定要包括测试集所有k_device的预测结果。此处k_device仅供格式参考，具体以测试集真实k_device为准。\n\n**提交注意事项**\n每支队伍每天参与评测的提交次数不超过3次。我们使用的是基础镜像，若线上提交环境缺发相关依赖项，请选手自行在提交源码压缩包内准备好requirements.txt（安装依赖的耗时不会计入模型性能得分time中）。比赛测评环境为Base，CPU核数为4，显存和内存均为8G，代码运行时间不得超过2小时。\n\n初赛结束后，主办方会根据模型效果分数score和模型性能得分time综合计分，判断进入复赛的队伍。同时，进行代码审核，会淘汰代码相似或以其它形式作弊的队伍；选手需要保证比赛过程中提交的文件及使用的数据、代码来源合法合规。\n\n\n\n我们提供一个源代码压缩包示例，供参赛选手参考：\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5353,
+      "matchId": 1431,
+      "processName": "456",
+      "startTime": "2025-11-05 10:12:55",
+      "endTime": "2025-12-05 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-11-30 00:00:00",
+      "signupDeadline": "2025-12-05 23:59:59",
+      "columns": "{\"en\":[\"score\",\"time\"],\"zh\":[\"score\",\"time\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "故障诊断",
+  "reward": "40万",
+  "signupCount": 18,
+  "startTime": "2025/11/14",
+  "endTime": "2025/12/05",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/a9d966822c7a49ccb9148bd065dd7945903f841eb17a43ba8132f10ebaf65050?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-14T06%3A43%3A16Z%2F-1%2F%2Fdfc348233506674c1efd25d6ea781c19e7e747d5c29f24cd954a52fcd68f26eb",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/40c01b804c8e4a6387df35cf870b9bd6b97528aca8b94d3dbb3a2cc3d9d3d6f8?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-14T07%3A05%3A49Z%2F-1%2F%2F797130fd10a80474dafc452e14f45aa3662fe62e43678caf6cb1a3c1066bc16f",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

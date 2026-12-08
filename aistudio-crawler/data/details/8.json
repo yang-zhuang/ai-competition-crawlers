@@ -1,0 +1,132 @@
+{
+  "id": 8,
+  "matchName": "中文场景文字识别技术创新大赛",
+  "matchAbs": "以中文场景文字识别为主题，提供大规模的中文场景文字识别数据，对图像区域中的文字行进行预测，返回文字行的内容。",
+  "statusCode": 1,
+  "createTime": "2019-06-28 00:00:00",
+  "updateTime": "2021-05-12 11:43:53",
+  "matchKey": "ocr_icdar",
+  "processId": 29,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### 竞赛简介\r\n\r\n为贯彻执行国家创新驱动发展战略，搭建人工智能领域综合性、集群化、市场化的产学研用综合协同创新平台，中国人工智能学会于2018年创办了首届中国“AI+”创新创业大赛。\r\n\r\n今年，由中国人工智能学会主办、百度深度学习平台飞桨（PaddlePaddle）承办的第二届中国“AI+”创新创业大赛-AI技术创新大赛将于7月至11月举行。本届大赛将围绕中文场景文字识别赛题展开，作为人工智能领域重要的研究方向之一，该项技术近年来得到了快速发展，新模型和新方法层出不穷。\r\n\r\n飞桨PaddlePaddle作为国内唯一的功能完备开源深度学习平台，为本次参赛选手提供了集深度学习核心框架、工具组件和服务平台一站式服务。百度大脑AI Studio作为官方指定唯一竞赛日常训练平台，提供高效的学习和开发环境，更有亿元免费Tesla V100算力赠送，助力选手取得优异成绩。\r\n\r\n### 赛程赛制\r\n\r\n1.本次大赛不分初赛、复赛，最终榜单前十的队伍有机会参加由中国人工智能学会举办的全国路演活动，全国路演的具体安排、时间另行通知。在各阶段，参赛队伍须按照要求按时、合规地提交参赛作品。\r\n\r\n2.日程表\r\n\r\n|时间|日程|\r\n|---|---|\r\n|2019/7/5|启动报名|\r\n|2019/7/10|开放训练集数据，选手可训练调试模型|\r\n|2019/8/5|截止报名|\r\n|2019/8/6|开放测试集数据，选手可提交结果|\r\n|~~2019/9/20~~ 2019/9/30 |截止提交结果（延长）|\r\n|~~2019/9/23~~ 2019/10/9|排行榜前20名队伍截止提交材料|\r\n|~~2019/9/27~~ 2019/10/14|公布最终排名前十名获奖队伍名单|\r\n|10月下旬或11月上旬|全国路演、颁奖|\r\n\r\n3.百度公司对本比赛规程拥有最终解释权。\r\n\r\n### 参赛方式\r\n\r\n1.参赛对象\r\n\r\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等人员均可报名参赛。大赛相关单位有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不领取任何奖项。 \r\n\r\n2.参赛要求\r\n\r\n（1）支持以个人或团队（线下自由组队）的形式参赛，每支参赛队伍的人数不超过5人，允许跨单位自由组队，每人只能参加一支队伍。\r\n\r\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。\r\n\r\n3.比赛报名\r\n\r\n（1）2019年7月5日至2019年8月5日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。若以团队形式参赛，须指定其中一人为队长，队长作为团队发言人与通讯联络人，注册的百度账号团队内部共享使用。参赛期间登录百度的平台均需保持与该账号一致。\r\n\r\n（2）百度大脑AI Studio作为官方指定唯一竞赛日常训练平台，集开放数据、开源算法、免费算力为一体，帮助开发者提供高效的学习和开发环境。登录[AI Studio](https://aistudio.baidu.com/)查看更多内容。\r\n\r\n（3）百度大脑AI Studio还为参赛选手提供了免费GPU Tesla V100算力：\r\n\r\n - **登录即送算力**，每天登录AI Studio并运行Notebook即可获得12小时GPU算力，连续登录5天额外领取48小时GPU算力（有效期7天）\r\n - **想要获取更多算力？** 登录百度账号，点击 [此处](https://aistudio.baidu.com/aistudio/questionnaire?activityid=458) 申请最高长达120小时GPU算力\r\n\r\n（4）竞赛官方讨论专区（[百度AI开发者社区](https://ai.baidu.com/forum/topic/list/192)）\r\n\r\n（5）官方交流QQ群：871326661\r\n\r\n4.其他\r\n\r\n本次竞赛不收取任何报名费用，受邀参加全国路演的选手期间食宿由百度竞赛组委会安排，往返交通费由百度竞赛组委会报销，其他费用自理。 \r\n\r\n### 奖项设置\r\n|名次|奖金|\r\n|---|---|\r\n|第1名|￥15,000|\r\n|第2-3名|￥10,000|\r\n|第4-6名|￥5,000|\r\n|第7-10名|1,000元京东实体卡|\r\n\r\n#### ***需特别注意**\r\n#### 1.以上所有提及金额均为税前金额。\r\n#### 2.获奖评定需选手按要求提供材料及团队成员名单。\r\n    \r\n### 反作弊声明\r\n\r\n•\t参与者禁止注册多账户报名，经发现将取消成绩并严肃处理\r\n•\t参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理\r\n•\t可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\r\n\r\n### 其他\r\n\r\n百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "### 赛题背景\r\n近年来，中文场景文字识别技术在人们的日常生活中受到广泛关注，具有丰富的应用场景，如：拍照翻译、图像检索、场景理解等。然而，中文场景中的文字面临着包括光照变化、低分辨率、字体以及排布多样性、中文字符种类多等复杂情况。如何解决上述问题成为一项极具挑战性的任务。\r\n\r\n本次AI技术创新大赛以 **中文场景文字识别** 为主题，提供大规模的中文场景文字识别数据，旨在为研究者提供学术交流平台，进一步推动中文场景文字识别算法与技术的突破。\r\n\r\n### 比赛任务\r\n文字识别的主要任务是对图像区域中的文字行进行预测，返回文字行的内容。\r\n\r\n### 数据集介绍\r\n本次竞赛数据集共包括33万张图片，其中21万张图片作为训练集，12万张作为测试集。数据集采自中国街景，并由街景图片中的文字行区域（例如店铺标牌、地标等等）截取出来而形成。所有图像都经过一些预处理，将文字区域利用仿射变化，等比映射为一张高为48像素的图片，如下图1所示：\r\n\r\n![图片](http://agroup-bos.cdn.bcebos.com/b28f8f50ba385e18f4b543cb15234d23fccd370a)\r\n\r\n##### (a) 标注：魅派集成吊顶\r\n\r\n![图片](http://agroup-bos.cdn.bcebos.com/0fbe201901c6b3c87f54991e4fc215a4cb390dc1)\r\n\r\n##### (b) 标注：母婴用品连锁\r\n图1\r\n\r\n注明：可以使用公开数据集或者公开数据合成工具生成的数据集进行训练；不允许使用私有数据用于训练，如果使用，必须提供数据集链接。\r\n\r\n - 大赛训练集（7月10日开放下载）[链接](https://aistudio.baidu.com/aistudio/datasetdetail/8429)\r\n - 大赛测试集（8月6日开放下载）[链接](https://aistudio.baidu.com/aistudio/datasetdetail/8430)\r\n\r\n### 标注文件\r\n平台提供的标注文件为.txt文件格式。样例如下：\r\n\r\n|h|w|name|value|\r\n|---|---|---|---|\r\n|128|48|img_1.jpg|文本1|\r\n|56|48|img_2.jpg|文本2|\r\n\r\n其中，文件中的四列分别是图片的宽、高、文件名和文字标注。"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "如果你不太了解本次比赛或图像识别的相关知识，快来学习以下内容：包括比赛资料汇总、一键fork图像识别项目，更多问题欢迎加入官方QQ群在线讨论（871326661）。\r\n\r\n------------\r\n\r\n\r\n## 比赛资料\r\n\r\n- **比赛数据集**，共29万张图片，其中21万张图片为训练集，8万张为测试集。所有图像经过一些预处理，将文字区域利用仿射变化，等比映射为一张高为48像素的图片。训练集点击[此处](https://aistudio.baidu.com/aistudio/datasetdetail/8429)下载，测试集点击[此处](https://aistudio.baidu.com/aistudio/datasetdetail/8430)下载。\r\n\r\n- **飞桨官方基线**，点击[此处](https://aistudio.baidu.com/aistudio/datasetdetail/8429)下载baseline_code.zip。\r\n\r\n\r\n------------\r\n\r\n\r\n## 图像识别资料\r\n\r\n- **图像分类 GoogleNet**，使用 GoogleNet 网络对公开鲜花数据集进行图片分类。点击[此处](https://aistudio.baidu.com/aistudio/projectdetail/56905)一键fork项目。\r\n\r\n- **图像分类 HINAS**，百度大数据实验室（BDL）分层神经架构搜索项目（HINAS）自动发现的模型，利用深度增强学习完成设计。系统由两部分组成，第一部分是网络结构的编码器，第二部分是网络结构的评测器。点击[此处](https://aistudio.baidu.com/aistudio/projectdetail/94034)一键fork项目。\r\n\r\n- **文字识别 CRNN**，引用英文数字切片数据集，代码基于飞桨在GitHub中的代码，点击[此处](https://aistudio.baidu.com/aistudio/projectdetail/60125)一键fork项目。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\r\n\r\n1.各赛段结果提交, 需要使用提交命令及token。在AI Studio Notebook项目代码页面最下方模块中将token写入, 并执行该模块代码即可。（了解Notebook项目如何创建并运行, 请点击 [这里](https://ai.baidu.com/ai-doc/AISTUDIO/Dk3e2vxg9#%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%BF%90%E8%A1%8Cnotebook%E9%A1%B9%E7%9B%AE) )\r\n\r\n```\r\n!rm -rf submit.sh\r\n!wget -O submit.sh http://ai-studio-static.bj.bcebos.com/script/submit.sh\r\n!sh submit.sh 结果文件路径 token\r\n```\r\n\r\n样例：\r\n\r\n```\r\n!sh submit.sh /home/aistudio/data/data01/result.csv cabaa03dd98893\r\n```\r\n\r\n2.如比赛赛程需要, 或工作人员联系您提交比赛代码。在工程代码页最下方模块中写入下方代码并执行即可。（同样会产生成绩）\r\n\r\n```\r\n!rm -rf submit2.sh\r\n!wget -O submit2.sh http://ai-studio-static.bj.bcebos.com/script/submit2.sh\r\n!sh submit2.sh 结果文件路径 token 源码文件绝对路径\r\n```\r\n\r\n样例:\r\n\r\n```\r\n!sh submit2.sh /home/aistudio/data/data01/result.csv  cabaa03dd98893 /home/aistudio/data/data01/sourcecode.zip\r\n```\r\n\r\n3.毎个参赛队伍每天最多可以提交5次，提交额度用尽后，当日内将无法申请token。\r\n\r\n4.历史提交结果将出现在本页下方，排行榜页内仅显示该参赛者最佳成绩。\r\n\r\n# 提交须知\r\n\r\n请在提交之前仔细阅读“提交须知”。\r\n\r\n1.自动评审\r\n\r\n每支队伍每天参与评测的提交次数**不超过5次**，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜上只显示每支队伍成绩最好的一次提交结果。各支队伍可在提交结果页面的个人成绩中查看历史提交记录。\r\n\r\n2.材料复审\r\n\r\n2019年9月20日24点截止提交结果，榜单排名前20的参赛队伍需要在**2019年9月23日24点前**将以下材料上传至AI Studio[项目集](https://aistudio.baidu.com/aistudio/projectoverview)中：\r\n\r\n - 可复现的算法代码\r\n - 方法原理介绍文档\r\n\r\n竞赛评审委员将对提交至AI Studio项目集的材料逐一审核，确认无作弊和材料齐全的队伍将获得成绩，否则将取消评奖资格。审核结束后，将于**2019年9月27日24点前**公布最终排名前十名队伍的名单。参赛队伍提交的所有参赛资料的知识产权归参赛队伍所有，参赛资料仅用于本次大赛评奖。\r\n\r\n3.评分标准\r\n\r\n本任务采用 **文字行级别准确率** 为评价标准，只有当预测的文字行与标注文本行完全匹配时视为正确，公式如下：\r\n\r\n**acc= (hit_count) / (gt_count)**\r\n\r\n其中，hit_count为与标注文本行完全匹配的预测文字行的数目，gt_count为所有标注文本行的数目。评价指标只在测试集上进行评价。\r\n\r\n为了避免标注上的歧义，竞赛组委会在计算指标之前对文字行进行如下预处理：\r\n\r\n - 全角统一为半角\r\n - 英文字符统一为小写\r\n - 中文字符统一为简体\r\n - 忽略所有空格和符号\r\n\r\n\r\n# 提交格式\r\n\r\n本次比赛要求必须提交**使用深度学习平台飞桨（PaddlePaddle）训练的模型**。参赛者要求以.txt 文本格式提交结果，其中每一行是图片名称和文字预测的结果，中间以 “\\t” 作为分割符，示例如下：\r\n\r\n|name|value|\r\n|---|---|\r\n|img_1.jpg|文本1|\r\n|img_2.jpg|文本2|"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 54,
+      "matchId": 8,
+      "processName": "决赛",
+      "startTime": "2019-09-30 00:00:00",
+      "endTime": "2019-10-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2019-08-06 00:00:00",
+      "signupDeadline": "2019-08-05 23:59:59",
+      "columns": "{\"zh\":[\"score\",\"norm_distance\",\"word_acc\"],\"en\":[\"score\",\"norm_distance\",\"word_acc\"]]}",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 29,
+      "matchId": 8,
+      "processName": "初赛",
+      "startTime": "2019-07-05 00:00:00",
+      "endTime": "2019-09-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2019-08-06 00:00:00",
+      "signupDeadline": "2019-08-05 23:59:59",
+      "columns": "{\"zh\":[\"score\",\"norm_distance\",\"word_acc\"],\"en\":[\"score\",\"norm_distance\",\"word_acc\"]]}",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "文字识别",
+  "reward": "￥54,000",
+  "signupCount": 461,
+  "startTime": "2019/07/05",
+  "endTime": "2019/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-default.cdn.bcebos.com/icon/match-8.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=254",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 462,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 1,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

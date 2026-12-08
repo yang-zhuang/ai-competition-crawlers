@@ -1,0 +1,101 @@
+{
+  "id": 95,
+  "matchName": "第二届湖南省研究生人工智能创新大赛",
+  "matchAbs": "开放式赛题，围绕人工智能相关技术探索和设计有明确场景驱动的应用创新方案",
+  "statusCode": 1,
+  "createTime": "2021-06-11 15:49:04",
+  "updateTime": "2022-09-05 16:19:47",
+  "matchKey": "",
+  "processId": 292,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 1. 竞赛背景\n\n为进一步提高湖南省研究生培养质量，激发研究生创新热情，提高创新能力和实践能力，着力培养创新型、复合型、应用型高端人才，为人工智能领域健康快速发展提供人才支撑。\n\n本届大赛主题为：以AI赋能推动行业应用创新。大赛秉承 “创新”原则，将大赛的特色定位在“AI赋能”和“应用创新”两个方面。分为线上资格赛和线下总决赛两个阶段，组委会将根据线上资格赛排名来进行总决赛名额的选拔，根据参赛队伍的数量拟选择不超过30%的队伍进入决赛。参赛学生用到深度学习模型必须在规定时间内使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。\n\nAI Studio作为本次比赛的唯一指定训练平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。总决赛成绩前10的队伍可以获得百度飞桨、百度地图等部门内推名额。\n\n![1623396855717.jpg](http://bj.bcebos.com/v1/ai-studio-match-beta/file/7de27b3542a74c82934540e4e7bfc55314ac104f3f5844c6b2a4aa55836bcbed?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-06-11T07%3A34%3A22Z%2F-1%2F%2F222a540eb2d3410646b61f7e74e2ea6d95d23bf2ce19288d20a6ee8e4535e6e6)\n\n具体时间可能还会有调整，请持续关注AI Studio比赛页面\n\n# 3. 参赛要求\n\n* 在校研究生（含非全日制研究生）。参赛选手所在培养单位负责审核报名参赛资格，大赛组委会秘书处有权对参赛人员进行资格抽查。\n* 参赛队伍可申报指导教师，每支队伍限设1名指导教师。\n* 允许跨校，校内跨年级、跨专业组队，跨校组队的由牵头研究生所在单位提出报名申请。\n* 每人只能参加一支队伍，每个参赛队限2至5人，队员分工明确。\n* 参赛选手报名须保证所提供的个人信息真实、准确、有效，否则取消选手参赛资格。\n* 2021年7月1日至2021年9月20日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。组队报名方法：队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给 1名 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 1名 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数不超过5人。组队报名注意：邀请队员仅在 比赛报名截止前有效，邀请链接仅用于“单名队员”加入。自比赛报名截止前一天起（9月20日），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n* 参赛队伍命名中不可出现“飞桨官方”，“paddle官方”，“官方baseline”等字样，否则成绩取消处理。\n* 比赛流程技术问题，请加入**2021年湖南省研究生人工智能创新大赛QQ交流群（915386579）** 或者联系：张帆，电子邮箱826556689@qq.com ，通讯地址：中南大学科技园 。\n\n# 4. 参赛须知补充\n\n公平竞技： 参赛者禁止在比赛中抄袭他人作品、使用多个小号，经发现将取消比赛成绩并严肃处理；\n\n组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n\n作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。\n\n# 奖项设置\n\n本届大赛设一等奖、二等奖、三等奖以及优秀组织奖、优秀指导教师奖等奖项，由大赛组委会向获奖队伍及个人颁发证书。各奖项获奖比例为：一等奖（有效参赛队伍的15%）；二等奖（有效参赛队伍的20%）；三等奖（有效参赛队伍的30%）。获一等奖团队的指导教师可参评优秀指导教师。在自愿申报的基础上，综合考虑参赛队伍组织情况、教师指导情况、获奖情况等按参赛单位的30%评选优秀组织奖。\n\n# 5. 反作弊说明\n\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。\n\n* AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛选题\n\n大赛采用开放选题，参赛作品须围绕人工智能相关技术探索和设计有明确场景驱动的应用创新方案，包括但不限于人工智能技术在教育、医疗、金融、交通、安防、农林、环保、法律和设计等行业领域的应用。鼓励参赛者充分发挥创新思维和创造能力，自由探索应用场景并自行获取相关数据，最终提交具有原创性并能展示其应用前景的参赛作品。\n\n大赛分为技术创新与应用创意两个类别，每支参赛队伍可任选一个类别参赛，同一参赛队伍只允许报名参加一个类别。技术创新类强调具体人工智能技术方法创新，以可展示技术创新的原型系统作为核心评审考察点；应用创意类强调具体应用领域场景，以技术可行性、创意新颖性和应用落地价值作为重要评审考察点。\n\n参赛学生用到深度学习模型必须在规定时间内使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。\n\n# 比赛要求\n\n* 参赛学生在比赛中使用到的深度学习模型必须使用百度开源深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。此项需在提交的文字材料中进行体现。AI Studio作为本次比赛的唯一指定训练平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助选手快速创建和部署模型。\n\n* 制作实物的参赛队伍制作的实物形式不做限制，使用到的硬件平台不做限制。建议优先使用百度EdgeBoard计算卡及搭配有百度EdgeBoard计算卡的相关硬件，百度Edge Board计算卡购买链接：[https://aim.baidu.com/product/search?word=edgeboard](https://aim.baidu.com/product/search?word=edgeboard)\n\n# 作品提交要求\n\n大赛分为初赛和决赛两个阶段，参赛队伍须按照要求按时、合规地提交参赛作品。\n\n初赛：参赛者须根据模板提交项目文档、项目视频、初期成果和参赛作品简介，内容应覆盖参赛作品创新点、应用场景、工作原理、解决的实际问题、技术方案、开发周期，团队介绍、团队分工等。初赛按规定的比例评审确定进入决赛的队伍，未进入决赛的按成绩排序确定三等奖。\n\n决赛：有效参赛队伍数的30%进入决赛。决赛参赛者须通过现场汇报和展示的形式，全方位呈现作品开发流程、技术概要和潜在应用。决赛按专家评审成绩确定一等奖和二等奖。\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "**请参赛选手不要在第一个「结果文件」窗口上传文件!!!**\n\n请大家在「压缩包」提交窗口上传含有项目文档、项目视频、初期成果和参赛作品简介的.zip文件。内容应覆盖参赛作品创新点、应用场景、工作原理、解决的实际问题、技术方案、开发周期，团队介绍、团队分工等。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 292,
+      "matchId": 95,
+      "processName": "初赛",
+      "startTime": "2021-06-11 12:00:00",
+      "endTime": "2021-09-20 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-06-14 00:00:00",
+      "signupDeadline": "2021-09-20 00:00:00",
+      "columns": "",
+      "submitText2": "请在这里上传含有项目文档、项目视频和参赛作品等的zip文件",
+      "btnSubmitText2": "压缩包",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "开放式赛题",
+  "reward": "超级大礼包",
+  "signupCount": 595,
+  "startTime": "2021/06/11",
+  "endTime": "2021/09/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/dd75703baa214ba5bc06d3b97da1a829398eb7f074ba4798ae71f6e3a8bcce1e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A43Z%2F-1%2F%2F0bee780551c8e5bd189961d5c5a62ba69aa482a5d49f62833df46fbbacb301b1",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1340,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "https://aistudio.baidu.com/aistudio/technology/95?activityId=1340",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText2": "请在这里上传含有项目文档、项目视频和参赛作品等的zip文件",
+  "btnSubmitText2": "压缩包",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

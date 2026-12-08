@@ -1,0 +1,118 @@
+{
+  "id": 1012,
+  "matchName": "The First Global AI Drug Development Competition",
+  "matchAbs": "Jointly organized by the School of Pharmaceutical Sciences, Tsinghua University, Baidu PaddlePaddle, and Lingang Laboratory.",
+  "statusCode": 1,
+  "createTime": "2023-05-23 21:10:46",
+  "updateTime": "2023-08-28 12:51:34",
+  "matchKey": "",
+  "processId": 2865,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "[Click to view the English introduction](#Introduction)\n<a name=\"大赛介绍\"></a>\n# <font color=red>**经过综合考量参赛团队的成绩复现情况以及创新贡献，组委会已完成对决赛名单的评选工作，现将名单公示如下:**</font>\n\n| 序号 | 队名 | \n| -------- | -------- |\n| 1     | ViSNet-Drug     | \n| 2    | 蓝风信的团队     | \n| 3     | AlStudio2404110的团队     | \n| 4    | 剑指     | \n| 5    | 闪电     | \n| 6    | 最爱小石头     | \n| 7    | Rhein2000的团队     | \n| 8     | 好     | \n| 9     | 呼啦呼啦呼啦呼啦!      | \n| 10     | paipai     | \n| 11     | Cys145     | \n| 12     | 插个队怎么了     | \n| 13     | 得闲饮茶     | \n| 14     | Sugar     | \n| 15     | 1k尴尬不已的团队     | \n\n# <font color=blue>**请所有具备答辩资格的队伍注意，邀请您的队员在今日20点前提交问卷https://www.wix.cn/vm/tAlGj1c.aspx# ，逾期未提交的团队将被视为自动放弃决赛资格。如出现放弃资格的情况，我们将从后续团队中进行递补选取**</font>\n# 大赛介绍\n首届全球AI药物研发算法大赛，是由清华大学药学院、百度飞桨、百度智能云和临港实验室共同主办，并得到中国药学会等单位大力支持的一项全球性技术创新大赛，旨在借助百度飞桨在生物计算方向上的算法优势，通过AI Studio平台，探索AI+药学领域前沿技术，挖掘和培育优秀人才，诚邀全球范围内生物计算、人工智能等相关专业的高校师生、企业、科研机构及开发者参赛。\n\n# 赛题简介\n**本次大赛聚焦于新冠小分子药物等热点议题，旨在鼓励参赛者利用人工智能方法，发掘治疗新冠病毒的潜在药物。** 参赛者可以利用深度学习、分子对接等方法，预测和评估小分子与主蛋白酶之间的相互作用，以及小分子在细胞中抑制病毒复制的潜力，挖掘潜在的药物候选物。通过本次大赛，我们希望能够推动药物研发领域的创新，为未来的疾病治疗和防控工作提供有力的支持。\n\n# 专家委员会\n\n清华大学  刘刚教授  \n临港实验室  李洪林教授  \n中国科学院上海有机化学研究所 丁克教授  \n上海交通大学 张健教授  \n罗氏制药 林翼博士 \n\n# 赛程安排\n## 本届比赛分为初赛、复赛和决赛三个阶段。\n\n### 初赛 \n### <font color=blue>**时间：即日起至2023年7月27日**</font>\n初赛阶段，各参赛队每天限提交5次结果，AI Studio 将实时计算得到此次结果的评分，并在 AI Studio榜单上以历史最好成绩进行排名。**初赛结束时，初赛成绩排名前60%的队伍进入复赛。**（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n\n### 复赛\n### <font color=blue>**时间：8月4日至8月16日**</font>\n复赛阶段，大赛会更换数据集，各参赛队每天限提交 3 次结果。 最终成绩排行榜将以各参赛队伍复赛阶段最好的成绩进行排名。 **复赛结束时，组委会将对代码进行检查和复现，复赛成绩排名前15名的队伍将晋级决赛。**（大赛举办方有权根据复赛情况等确定最终数量）\n\n### 决赛\n### <font color=blue>**时间：预计8月26日进行**</font>\n**进入总决赛的队伍需参与最终现场答辩环节（需准备PPT，答辩时间15min）。**\n评委将对初赛阶段成绩、复赛阶段成绩、答辩成绩和代码质量进行综合评估，作为最终的决赛成绩。 最终成绩在决赛答辩中公布，如不能参加决赛活动的队伍成绩将取消。\n\n# 大赛奖金\n最后通过答辩的15支队伍分获一、二、三等奖和优胜奖，明细如下。\n\n| 奖项 | 数量 | 奖励 |\n| -------- | -------- | -------- |\n| 一等奖     | 1     | 获奖证书+人民币50000元（含税）     |\n| 二等奖     | 2     | 获奖证书+人民币25000元（含税）     |\n| 三等奖     | 4     | 获奖证书+人民币15000元（含税）     |\n| 优胜奖     | 8     | 获奖证书+人民币5000元（含税）     |\n\n# 参赛对象及要求\n\n**参赛对象：**  \n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他人员可以参与比赛排名，但不可领取任何奖项。\n\n**参赛要求：**  \n1. 支持以个人或团队形式参赛，**每个参赛队伍人数最多不超过5人**，允许跨单位自由组队，但每人只能参加一支队伍。\n2. 参赛选手报名必须保证提供的个人信息真实、准确、有效。\n3. 本次比赛要求选手使用 飞桨 PaddlePaddle 2.2 及以上版本 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；\n4. 参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。\n\n# 官方交流群\n**请加入官方QQ交流群：831496581**\n\n\n# 反作弊声明\n* 参与者禁止注册多账户报名，一经发现将取消成绩\n* 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\n* 组委会在法律法规许可范围内对本比赛规程享有解释权。\n\n---\n<a name=\"Introduction\"></a>\n# Introduction\nThe First Global AI Drug Development Algorithm Competition is jointly organized by the School of Pharmaceutical Sciences, Tsinghua University, Baidu PaddlePaddle, and Lingang Laboratory, and is strongly supported by the Chinese Pharmaceutical Association(CPA). The competition aims at exploring cutting-edge technologies in the field of AI-aided drug design, discovering outstanding talents, with the help of algorithmic advantages from Baidu PaddlePaddle in bioinformatics. We hereby cordially invite participants from universities, enterprises, and research institutions worldwide specializing in bioinformatics, artificial intelligence, and related fields to join the competition.\n\n# Task\n**The competition task focuses on topics such as small molecule drugs for COVID-19, aiming to encourage participants to apply artificial intelligence methods to discover potential drugs for the novel coronavirus.** Participants may use deep learning, molecular docking, and other methods to predict and evaluate the interaction between small molecules and the main protease, as well as the potential of small molecules to inhibit virus replication in cells to explore potential drug candidates. Through this competition, we hope to promote innovation in drug development and provide strong support for future disease treatments and prevention efforts.\n\n# Expert Committee\n\nProfessor Gang Liu, Tsinghua University  \nProfessor Honglin Li, Lingang Laboratory     \nProfessor Ke Ding, Shanghai Institute of Organic Chemistry, Chinese Academy of Sciences  \nProfessor Jian Zhang, Shanghai Jiao Tong University  \nDr. Yi Lin, Roche Pharmaceuticals  \n\n# Schedule\n## The competition consists of three rounds: the preliminary, the semi-final, and the final.\n\n### Preliminary\n### <font color=blue>**From now until July 27, 2023**</font> \nIn the preliminary, each team(or individual) is allowed to submit up to 5 results per day. The scores for the submitted results would be calculated in real-time and ranked on the AI Studio leaderboard by AI Studio  based on the best historical performance. At the end of the preliminary, the top 60% will advance to the semi-final. (The competition organizers reserve the right to determine the final number of teams(and individuals))\n\n### Semi-final\n### <font color=blue>**August 4 to August 16**</font>\nIn the semi-final, each team(or individual) is allowed to submit up to 3 results per day, and a new dataset will be provided. The rankings will be based on the best performance achieved by each team. At the end of the semi-final, the organizing committee will inspect and reproduce the code. The top 15 teams in the semi-final will advance to the final. (The competition organizers reserve the right to determine the final number of teams )\n\n### Final\n### <font color=blue>**Estimated Time: August 26**</font>\n**In the final, each team(or individual) will participate an on-site defense session, which includes a 15-minute presentation with prepared PowerPoint slides.**  \nFinal scores will be comprehensively evaluated by the preliminary, the semi-final, the defense session, and the code quality . The final scores will be announced in the final defense session, and teams(and individuals) failed to attend the final will have their scores canceled.\n\n# Awards \nIn the final, the 15 teams that successfully pass the defense stage will receive cash prizes and award certificates. Here are the details:\n\n| Award | Quantity | Prize |\n| -------- | -------- | -------- |\n| First Prize    | 1     | ￥50,000    |\n| Second Prize    | 2     | ￥25,000     |\n| Third Prize     | 4     | ￥15,000     |\n| Honorable Mention     | 8     | ￥5,000     |\n\n# Participants and Requirements\n\n**Participants:**\nThis competition is open to the public without age, identity, or nationality restrictions. . However, individuals who have had prior access to the competition topics and data from the organizing committee are not allowed to participate. Others from the committee may participate and be ranked in the competition, but are not eligible to receive any awards.\n\n**Requirements:**  \n1. You can be registered individually or as a team, **with a maximum of 5 members per team**. You may form teams across different organizations, but you can only participate in one team.  \n2. You must ensure that the personal information provided during registration is true, accurate, and valid.\n3. You should use PaddlePaddle 2.2 or higher version to develop end-to-end deep learning models. All participants are free to use the training resources provided by the AI Studio platform.\n4. Your names should not include phrases such as \"Official PaddlePaddle,\" \"Official Paddle,\" \"Official Baseline,\" etc. Otherwise, the scores will be automatically disqualified.  \n\n\n# Official Communication Group\nYou are welcome to join the official QQ communication group: 831496581.\n\n# Anti-Cheating Statement\n* Any participant found to register multiple accounts will be disqualified. \n* Any participant to exploit loopholes beyond the specified assessment scope will be disqualified.  \n* Participants who have access to the competition data will not be ranked on the leaderboard or eligible for awards.  \n* The organizing committee reserves the right to interpret the rules of this competition within the scope permitted by laws and regulations.    \n  \n[点击查看中文介绍](#大赛介绍)\n  "
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "<a name=\"中文\"></a>\n[Click to view the English introduction](#English)\n# 赛题背景\n新冠病毒（SARS-CoV-2）自从其首次爆发以来，迅速成为全球关注的焦点。为了抵御新冠病毒的攻击，了解病毒的复制和感染机制至关重要。**主蛋白酶（main protease， 简称M pro）是新冠病毒的关键酶，负责在感染过程中剪切病毒产生的蛋白质前体，促进病毒的复制。** 主蛋白酶因其在病毒生命周期中的关键作用，成为潜在的治疗靶点。抑制该酶的活性可以有效干扰病毒的复制过程，从而提供一种潜在的治疗方法。\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/4b80a9d549964f0d809b5cd39588373c4380df46510e44348ab61f0d61c59cb8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-23T12%3A02%3A17Z%2F-1%2F%2F988eb1dfe2c6b8f07e709f4d49443cd3728e6070cdb936b5f98ddb0dd0a83acc\" width=\"100%\" alt=\"赛题图片\">\n<div style=\"text-align: right\">\n<sub><em>Drug Discovery Today, 26, 804-816(2021)</em></sub>\n</div>\n<br>\n针对主蛋白酶设计药物具有多重好处。首先，主蛋白酶在新冠病毒中高度保守，即其结构在不同病毒株中变异较小，因此针对主蛋白酶设计的药物可能对多个变异株都具有活性。其次，主蛋白酶具有与宿主细胞酶类分子不同的结构和功能，这为选择性地干扰病毒复制提供了机会。                   \n\n然而，湿实验评估小分子与主蛋白酶之间的亲和力需要大量时间、资源和经费，因此虚拟筛选方法在药物研发中扮演了重要角色。其中，**基于人工智能的筛选方法，利用机器学习和深度学习技术，分析大量的结构和活性数据，从而预测小分子与主蛋白酶之间的相互作用。**\n\n**本次比赛旨在鼓励参赛者利用人工智能方法，发掘治疗新冠病毒的潜在药物。** 通过这个比赛，我们希望能够推动药物研发领域的创新，为未来的疾病治疗和防控工作提供有力的支持。同时，这也为科学家和研究者提供了一个交流和合作的平台，共同应对全球公共卫生挑战。让我们携手努力，共同迈向一个无病毒肆虐的明天。\n\n# 任务描述\n### 初赛阶段\n大赛提供小分子对新冠病毒主蛋白酶的抑制活性数据，参赛选手可以使用深度学习、分子对接等方法进行建模，预测小分子抑制主蛋白酶活性的概率。\n\n <font color=blue>**即给定分子(SMILES)，预测抑制主蛋白酶活性的概率。**</font>\n \n### 复赛阶段\n大赛提供小分子在Caco细胞上抑制新冠病毒复制的活性数据，参赛选手需要基于PaddlePaddle进行模型的设计和训练，预测小分子在Caco细胞上抑制新冠病毒复制的概率。  \n  \n <font color=blue>**即给定分子(SMILES)，预测Caco细胞上抑制新冠病毒复制的概率。**</font>\n  \n#  赛题数据集及baseline\n\n报名后在“数据集”Tap查看\n\n# 评估指标\n本次比赛选用AUC(ROC曲线下面积)和AP（PR曲线下面积）的平均值作为评估指标。  \n<div align=\"center\">\n\n## <span style=\"font-size: larger;\">$score = \\frac{1}{2}(AUC + AP)$</span>\n\n</div>\n<br>\n\n---\n<a name=\"English\"></a>\n# Background\nSince its initial outbreak, the novel coronavirus (SARS-CoV-2) has rapidly caught people’s eyes from worldwide. To combat the attack of the novel coronavirus, it is crucial to understand the replication and infection mechanisms of the virus. **The main protease (M pro) is a key enzyme responsible for cleaving protein precursors produced by the novel coronavirus during the infection process, thus facilitating viral replication.** Due to its critical role in the virus lifecycle, the main protease has become a potential therapeutic target. Inhibiting the activity of this enzyme can effectively interfere with the viral replication process, providing a potential treatment approach.\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/4b80a9d549964f0d809b5cd39588373c4380df46510e44348ab61f0d61c59cb8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-23T12%3A02%3A17Z%2F-1%2F%2F988eb1dfe2c6b8f07e709f4d49443cd3728e6070cdb936b5f98ddb0dd0a83acc\" width=\"100%\" alt=\"赛题图片\">\n<div style=\"text-align: right\">\n<sub><em>Drug Discovery Today, 26, 804-816(2021)</em></sub>\n</div>\n<br>\nDesigning drugs targeting the main protease has multiple advantages. Firstly, the main protease is highly conserved in the novel coronavirus, meaning its structure exhibits minimal variation among different viral strains. Therefore, drugs designed against the main protease may exhibit activity against multiple variants. Secondly, the main protease possesses a distinct structure and functionality compared to host cell proteolytic enzymes, presenting an opportunity for selectively interfering with viral replication.  \n\nHowever, evaluating the affinity between small molecules and the main protease through wet laboratory experiments requires a significant amount of time, resources, and funding. Therefore, virtual screening methods play an important role in drug development. Among these methods, **AI-based screening approaches utilize machine learning and deep learning techniques to analyze vast amounts of structural and activity data, thus predicting the interaction between small molecules and the main protease.**\n\n**The objective of this competition is to encourage participants to leverage AI methods and explore potential drugs for treating the novel coronavirus.** Through this competition, we aim to drive innovation in the field of drug development and provide strong support for future disease treatments and prevention efforts. Moreover, it serves as a platform for scientists and researchers to collaborate and communicate, working together to tackle global public health challenges. Let us join forces and strive towards a future free from the ravages of viruses.\n\n# Task\n### Preliminary\nData on the inhibitory activity of small molecules against the Mpro of the SARS-CoV-2 will be provided. **You may use methods such as deep learning and docking to model and predict the probability of small molecules inhibiting the activity of the main protease.**\n \n### Semi-final\nData on the activity of small molecules in inhibiting the replication of the SARS-CoV-2 in Caco cells will be provided. **You may design and train models based on PaddlePaddle to predict the probability of small molecules inhibiting the replication of the novel coronavirus in Caco cells.**\n\n#  Dataset and Baseline\nAfter registration, you may view the dataset in the \"Dataset\" tab.\n\n# Evaluation Metrics\nThe evaluation metrics are the average of the Area Under the ROC Curve (AUC) and the Area Under the Precision-Recall Curve (AP).   \n<div align=\"center\">\n\n## <span style=\"font-size: larger;\">$score = \\frac{1}{2}(AUC + AP)$</span>\n\n</div>\n<br>\n\n[点击阅读中文](#中文)\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 视频资料·Video Materials\n**赛题讲解·Explanation of Competition Questions**    \n[https://aistudio.baidu.com/aistudio/course/introduce/28834](https://aistudio.baidu.com/aistudio/course/introduce/28834)\n  \n**通用分子结构模型Graphormer简介·General Molecular Structure Model Grapformer**  \n[https://www.bilibili.com/video/BV1eF411A76S/?spm_id_from=333.999.0.0&vd_source=10ff17c5927c4876e1337d877f443e87](https://www.bilibili.com/video/BV1eF411A76S/?spm_id_from=333.999.0.0&vd_source=10ff17c5927c4876e1337d877f443e87)\n  \n**机器学习辅助药物分子设计·Machine Learning Assisted Drug Molecular Design**  \n[https://www.bilibili.com/video/BV1Xv4y1N7mN/?spm_id_from=333.999.0.0&vd_source=10ff17c5927c4876e1337d877f443e87](https://www.bilibili.com/video/BV1Xv4y1N7mN/?spm_id_from=333.999.0.0&vd_source=10ff17c5927c4876e1337d877f443e87)\n  \n**薛定谔系列教程·Schrodinger series of tutorials**  \n[https://space.bilibili.com/1119860191/channel/seriesdetail?sid=287811](https://space.bilibili.com/1119860191/channel/seriesdetail?sid=287811)\n# AI Studio项目资料·AI Studio Project\n**AI Studio操作指南·AI Studio Operations Guide**  \n[https://blog.csdn.net/weixin_41450123/category_10707833.html](https://blog.csdn.net/weixin_41450123/category_10707833.html)\n  \n# 论文资料·Paper Materials\n**GEM的论文·GEM's paper**    \n[https://www.nature.com/articles/s42256-021-00438-4?utm_source=xmol&utm_medium=affiliate&utm_content=meta&utm_campaign=DDCN_1_GL01_metadata](https://www.nature.com/articles/s42256-021-00438-4?utm_source=xmol&utm_medium=affiliate&utm_content=meta&utm_campaign=DDCN_1_GL01_metadata)\n  \n**靶向SARS-CoV-2主蛋白酶药物设计的论文·Paper on Drug Design Targeting SARS-CoV-2 Main Protease**  \n[https://www.science.org/doi/10.1126/science.abb4489](https://www.science.org/doi/10.1126/science.abb4489)  \n[https://www.science.org/doi/10.1126/science.abg5827](https://www.science.org/doi/10.1126/science.abg5827)  "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 复赛提交内容及格式\n参赛选手需要提交一个命名为submission.zip(<5000M)的压缩包，并且压缩包内应包含：\n```\n|-- model # 存放模型权重\n| |-- xxx.pdmodel\n| |-- xxx.pdiparams\n| |-- ...\n|-- env # 存放依赖库，如PaddleHelix...\n| |-- ...\n| |-- ...\n|-- predict.py  # 用于预测测试集的代码 \n|-- ...\n```\n\n**注意：model文件夹的名称以及 predict.py 的文件命名应保持一致**\n\n参赛选手在代码提交页面提交压缩包后，测评系统会解压选手提交的压缩包，并执行如下命令：  \n```\npython predict.py test.csv result.csv\n```\n\n其中，test.csv表示测试集文件的绝对路径，result.csv表示模型输出的结果文件的绝对路径。  \n    \n模型输出的结果文件result.csv中必须包含pred列，且预测值的顺序必须与测试集中分子的顺序保持一致。参赛者需提交测试集中所有分子的预测结果，结果文件中不得包含缺失值。\n\n**样例：**\n\n|  pred |\n| -------- |\n| 0.0084    | \n| 0.0001    | \n| 0.9858    | \n\n# 复赛提交注意事项\n复赛阶段，每支队伍每天参与评测的提交次数不超过3次。**各参赛队伍需要使用PaddlePaddle框架训练模型，比赛测评环境为PaddlePaddle 2.2.2，CPU核数为4，显存和内存均为16G，代码运行时间不得超过7200秒。**  复赛提交样例详见“数据集”页面。\n  \n复赛结束后，本次大赛组织方将对排名前20的队伍进行代码审核，要求其能够复现出最优提交成绩。对于无法成功复现或者审核不通过的队伍，大赛组织方将取消其资格，并从后续排名的队伍中递补。优胜榜单将在完成代码审核与复现后公布。复赛TOP15队伍晋级决赛。\n\n# 复赛规则\n1.本次比赛允许使用外部数据，也允许使用开源模型。选手若用到外部公开数据或开源模型，需在提交的代码中署名公开数据或开源模型的出处；若用到未公开的外部数据，需要提供原始的实验数据。\n\n2.主办方将对复赛最终优胜队伍进行代码审核，淘汰没有实际创新贡献、代码相似或以其它形式作弊的队伍；\n\n3.选手需要保证比赛过程中提交的文件及使用的数据、代码来源合法合规，由此产生的一切不利后果由参赛选手承担，与大赛主办方无关。\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2865,
+      "matchId": 1012,
+      "processName": "复赛",
+      "startTime": "2023-08-04 08:00:00",
+      "endTime": "2023-08-21 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-04 08:00:00",
+      "signupDeadline": "2023-08-16 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Precision\",\"Recall\",\"MCC\"],\"zh\":[\"score\",\"Precision\",\"Recall\",\"MCC\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 2677,
+      "matchId": 1012,
+      "processName": "初赛",
+      "startTime": "2023-05-30 00:00:00",
+      "endTime": "2023-07-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-06-13 00:00:00",
+      "signupDeadline": "2023-08-16 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Precision\",\"Recall\",\"MCC\"],\"zh\":[\"score\",\"Precision\",\"Recall\",\"MCC\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "生物计算",
+  "reward": "￥200,000",
+  "signupCount": 1105,
+  "startTime": "2023/05/30",
+  "endTime": "2023/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/28e7c123c56042c4a02063ab8c7007ff73530d32d92844d19cc8db4aea52ab77?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A48Z%2F-1%2F%2Fb23d3e1a44025f08414049ae8fcdd95946a5f36a138a011ea903fa896d512d54",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a9d12612b768419b92ab69a2a604e1e8a27188a63ef647e0a9beada64cf696f2?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A48Z%2F-1%2F%2Fddfc64493ea656099e924951cfedaa52aa2188f5ef5fe5ed9c6f086d21b57c07",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

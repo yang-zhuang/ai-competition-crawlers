@@ -1,0 +1,67 @@
+{
+  "id": 1417,
+  "matchName": "4453456",
+  "matchAbs": "456456",
+  "statusCode": 1,
+  "createTime": "2025-10-17 13:16:16",
+  "updateTime": "2025-10-17 13:16:16",
+  "matchKey": "",
+  "processId": 1,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "4565"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "456456",
+  "reward": "645645",
+  "signupCount": 0,
+  "startTime": "2025/10/17",
+  "endTime": "2025/10/17",
+  "processCode": 0,
+  "processText": "",
+  "logo": "https://ai-studio-match.bj.bcebos.com/img/bg_logo.png",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "初赛",
+  "tokenObtain": 0,
+  "tokenReason": "未报名",
+  "routine": 0,
+  "userSignup": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "",
+  "btnSignupStatus": 0,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitText1": "",
+  "btnSubmitText1": "",
+  "submitText2": "",
+  "btnSubmitText2": "",
+  "enSubmitText1": "",
+  "enBtnSubmitText1": "",
+  "enSubmitText2": "",
+  "enBtnSubmitText2": "",
+  "previewCode": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": 389,
+  "matchName": "浙江大学软件学院AI夏令营：钢铁缺陷检测挑战赛",
+  "matchAbs": "本次比赛聚焦图像目标识别技术，需要选手从图像中识别出钢铁表面的缺陷位置，并给出锚点框的坐标，同时对不同的缺陷进行分类，以期产出泛化性更好、性能更稳定的钢铁表面缺陷识别模型。",
+  "statusCode": 1,
+  "createTime": "2022-06-28 18:03:40",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 1111,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 百度飞桨为本次夏令营活动提供了30个奖品，优秀选手可获得以下奖品：\n第一档：甜甜圈度熊10个   \n第二档：虎年度熊公仔10个   \n第三档：冬奥鼠标垫10个   \n\n# 赛题介绍     \n缺陷检测技术广泛应用于工业场景，比如汽车制造中的车身表面缺陷检测，零件外观缺陷检测，工件裂纹检测等。其中，金属表面缺陷识别技术的应用可以在生产及制造阶段的质量控制方面发挥重要作用。    \n     \n本次比赛为图像目标识别比赛，要求参赛选手基于给定图像建立模型，识别出钢铁表面出现缺陷的位置，并给出锚点框的坐标，同时对不同的缺陷进行分类。通过本次比赛，我们希望看到各种泛化性能更好且更稳定的钢铁表面缺陷识别模型，您的工作也将为传统钢铁产业生产效率的提升做出重要贡献。\n       \n         \n# 赛程赛制  \n（1）本赛题面向浙江大学软件学院AI夏令营同学报名，直至赛题下线；    \n（2）本赛题不设初赛、复赛，以每位参赛选手提交的最优成绩排名；    \n（3）比赛期间每位参赛选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录。\n\n# 参赛方式      \n## 参赛要求         \n（1）仅支持个人参赛；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效；       \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n                 \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)     \n         \n（2）飞桨常规赛 QQ 交流群：237522600       \n<img src=\"https://ai.bdstatic.com/file/9F3A14F4FF5B422F8782E2C8ED0EEED5\" alt=\"图\" width=\"200\" height=\"200\">     \n        \n（3）扫描下方二维码，回复关键字“常规赛”，即可获取更多常规赛干货内容。      \n <img src=\"https://ai.bdstatic.com/file/F73F952BE74049FCB9E5A5F3F4502B84\" alt=\"图\" width=\"200\" height=\"200\">     \n            \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n# 其他    \n（1）百度飞桨常规赛不收取任何报名费用；   \n（2）百度在法律法规许可范围内对本比赛规程享有解释权。     \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题介绍   \n本次比赛为图像目标识别比赛，要求参赛选手基于给定图像建立模型，识别出钢铁表面出现缺陷的位置，并给出锚点框的坐标，同时对不同的缺陷进行分类。通过本次比赛，我们希望看到各种泛化性能更好且更稳定的钢铁表面缺陷识别模型，您的工作也将为传统钢铁产业生产效率的提升做出重要贡献。         \n   \n# 数据简介\n本数据集来自NEU表面缺陷检测数据集，收集了6种典型的热轧带钢表面缺陷，即氧化铁皮压入(RS)、斑块(Pa)、开裂(Cr)、点蚀(PS)、夹杂(In)和划痕(Sc)。  \n      \n下图为六种典型表面缺陷的示例，每幅图像的分辨率为200 * 200像素。   \n           \n<img src=\"https://ai.bdstatic.com/file/7BC1DCCBE7C64CBEA1CFAD2BCAEAD34D\" alt=\"图\" width=\"500\" height=\"500\">    \n          \n从图中可以清楚地看出，不同类别的缺陷之间存在差异，比如斑块、开裂、点蚀等；相同类别的缺陷内部也存在差异，比如划痕缺陷，可以是水平划痕、垂直划痕、倾斜划痕等。此外，由于受到光照和材料变化的影响，相同缺陷类别的图像，灰度也可能不同。    \n    \n# 数据说明\n本赛题数据集提供了缺陷类别和位置标注。  \n     \n下图为缺陷检测结果示例。对于每个缺陷，黄色框代表位置的边界框，蓝色标签是类别分数。   \n     \n<img src=\"https://ai.bdstatic.com/file/3876818F05BF4C34B5334C5260A48FD7\" alt=\"图\" width=\"500\" height=\"300\">    \n      \n数据来源：[http://faculty.neu.edu.cn/yunhyan/NEU_surface_defect_database.html](http://faculty.neu.edu.cn/yunhyan/NEU_surface_defect_database.html)      \n        \n**特别感谢：东北大学宋克臣教授为本次比赛提供可开放使用的表面缺陷检测数据集**    \n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 各位参赛同学务必提交以下两个文件，若缺少其一，视为无效提交：\n## 1.结果文件；   \n## 2.代码文件。   \n\n# 提交内容及格式\n1. 结果文件命名：**submission.csv**（否则无法成功提交）     \n2. 结果文件格式：**.csv**（否则无法成功提交）  \n3. 结果文件内容：**submission.csv结果文件需包含多行记录，每行包括4个字段，内容示例如下**   \n    \n| image_id | bbox | category_id |confidence |\n| -------- | -------- | -------- |-------- |\n| 1400 | [0, 0, 0, 0] | 0 | 1 |\n\n        \n **各字段含义如下：**           \n* image_id(int): 图片id      \n* bbox(list[float]): 检测框坐标(XMin, YMin, XMax, YMax)   \n* category_id: 缺陷所属类别(int)，类别对应字典为:{‘ crazing’:0,’inclusion’:1, ’pitted_surface’:2, ,’scratches’:3,’patches’:4,’rolled-in_scale’:5}   \n* confidence(float): 置信度   \n     \n**备注：** 每一行记录**1个检测框**，并给出对应的category_id；同张图片中检测到的**多个检测框**，需分别记录在不同的行内。\n      \n# 提交方式\n1. 结果文件提交：选手需点击本页面上方的**「结果文件」按钮框**，提交**.csv格式** 的结果文件。平台在线评分，并实时排名；   \n2. 毎个参赛队伍每天最多可以提交5次在线评测，提交额度用尽后，当日无法再提交；  \n3. 参赛者历史提交结果将在本页下方展示，但排行榜页内仅显示该参赛者历史最佳成绩（如果新提交结果好于之前提交结果，该参赛者在排行榜中成绩将自动进行更新覆盖。反之，排行榜中成绩保持不变）。  \n\n# 提交注意事项\n1. 本次比赛要求参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果；  \n2. 自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。  \n\n# 评价指标\n本次图像目标识别比赛的评价指标为mAP，使用VOC2010以后提出的标准。\n     \nAP总结了插值平滑后的Precision - Recall曲线形状，并定义为一组11个等距召回级别的平均精度。      \n<img src=\"https://ai.bdstatic.com/file/7D120CF4A9A44BB798859DF260A5FC40\" alt=\"图\" width=\"240\" height=\"80\">      \n<img src=\"https://ai.bdstatic.com/file/189A616B12CB4D41A163FFE5B4AECDA9\" alt=\"图\" width=\"150\" height=\"50\">    \n\n其中$p(\\tilde{r})$是召回值为$\\tilde{r}$时的精度。    \n      \nmAP计算的是IoU_threshold= [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95] 时，各个类别AP的均值。   \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "图像目标识别",
+  "reward": "AI夏令营",
+  "signupCount": 162,
+  "startTime": "2022/07/13",
+  "endTime": "2022/07/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c6598cd3db1e40af94b867726faa89e252c3815434744555952f4a2f1c1b59c5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A02Z%2F-1%2F%2Fe21acdf35b6126912a763bd9e7c0f3f7c7e5af28e9271729b6f6aaf69e2fb296",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/aeae303927844bc7b53da1dabea304c7b6b4bc9ecb7444e4a54ff1ee07977190?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A10Z%2F-1%2F%2Fd07e272c7ee21907b4878c0b3e826ee8ce8c8655b86b2c89f38dbbbb00c973d4",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "1. 请上传结果文件（必选项）",
+  "submitText2": "2. 请上传代码文件（必选项）",
+  "btnSubmitText2": "提交代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

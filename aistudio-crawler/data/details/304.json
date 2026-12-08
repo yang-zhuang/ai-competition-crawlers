@@ -1,0 +1,113 @@
+{
+  "id": 304,
+  "matchName": "CCL2022视频看点抽取",
+  "matchAbs": "本任务会给出视频、视频标题、视频字幕，要求参赛选手基于提供的信息提取出视频的所有看点，并给出所有看点的起始时间和看点摘要。",
+  "statusCode": 1,
+  "createTime": "2022-05-23 18:31:37",
+  "updateTime": "2022-09-26 15:01:59",
+  "matchKey": "",
+  "processId": 919,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛程安排\n| 事项 | 时间 |\n| -------- | -------- |\n| 报名时间     | 2022.6.1 - 2022.9.25 23:59:59 |\n| A榜测试数据发布     | 2022.6.1 |\n| A榜提交截止    | 2022.9.25 23:59:59 |\n| B榜测试数据发布     | 2022.9.26 |\n| B榜提交截止    | 2022.9.30 23:59:59 |\n\n# 参赛对象及要求\n参赛对象：本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。\n\n参赛要求：支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n\n# 奖项设置\n| 奖项名称 | 金额（人民币） |\n| -------- | -------- |\n| 一等奖（1个）  | 10000元    |\n| 二等奖（1个）  | 3000元    |\n| 三等奖（1个）  | 2000元    |\n| 创新奖（1个）  | 5000元    |\n\n\n# 注意事项\n- 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；\n- 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n- 队伍名的设定不得违反中国法律法规或社会公序良俗，且参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n- 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；\n\n# 任务组织者\n\n谢文睿（百度内容策略部）\n\n苑霸（百度内容策略部）\n\n李远杭（百度内容策略部）\n\n# 联系我们\nQQ群：297701224\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n视频信息相比于文本信息更加直观且丰富，但是其无法像文本一样快速浏览并定位某个具体内容，因此为了帮助用户快速理解视频内容，提升用户体验，视频看点提取任务应运而生。视频看点是指对视频片段内容的概括，通过短句总结概括视频中各个片段的主题。所有看点构成视频内容大纲，让用户可以直观、快速地理解视频的主要内容，其业务展示形态如下：\n<div align=\"center\">\n\n![图片 1.png](https://bj.bcebos.com/ai-studio-match/file/1976a555cb9f43728f7cf788e95cdcc126b178e121444306bf8cb6e0a281d144?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F426dadf9faa6aa4987b3808dfa0d6b79d7823676440a95d1603b361769561d3d)\n\n</div>\n\n# 赛题说明\n本任务会给出视频、视频标题、视频字幕，要求参赛选手基于提供的信息提取出视频的所有看点，并给出所有看点的起始时间和看点摘要，下面给出输入输出示例。\n\n【输入】\n- 视频（时长>60秒，以URL形式给出，可根据URL下载到视频）\n- 视频标题\n- 视频字幕（基于OCR提取得到，每条字幕均含有其所处的时间）\n\n【输出】\n视频中的所有看点，其中每个看点需要包含其起始时间，及其对应的看点摘要\n\n\n【输入】\n- 视频：https://vd3.bdstatic.com/mda-ka7e06qrbndc3h4f/v1-cae/mda-ka7e06qrbndc3h4f.mp4\n- 视频标题：12星座中，三个月份的星座你是哪个，视频看完你就知道了\n- 视频字幕：\n```\n[21]嗨,大家好,欢迎大家收看本期星座[26]我是主持人顾[29]今天我们来说一下12星座中[34]三个星座月份是怎么样的[45]白羊座,五月,赚到大钱[50]白羊座的人特别古灵精怪[54]他们总是在想尽一切办法怎么才能挣到钱[62]他们的运气很好,总是能抓住好时机[70]金牛座,八月,被喜欢的人表白[76]金牛座的人在感情上是被动的[82]不过在八月份他们会很幸运的被别人给表白[90]这是金牛座之前不敢做的事,他们都是在暗恋别人[99]摩羯座12月让你做最幸福的人[106]摩羯座的人在工作中变现的很融洽[112]虽然他们也想做出一些改变[117]却没有找出很好的办法[121]但是他们会得到同事们的帮助[127]找到了和同事之间更好的相处模式[133]恋人之间也会被另一方宠爱着[140]你是不是也是其中的一个星座呢[146]本期的顾星座就到这里了[152]谢谢大家的收看[153]我们下期再见\n```\n其中[]中的数字表示字幕所在的帧数，由于字幕是按照1秒2帧的方式抽取，所以该数字除以2即为字幕所处的秒数\n\n【输出】\n```\n[\n    {\n        \"outline\": \"三个星座月份是怎么样的\",\n        \"begin\": 34\n    },\n    {\n        \"outline\": \"白羊座\",\n        \"begin\": 45\n    }, \n    {\n        \"outline\": \"金牛座\",\n        \"begin\": 70\n    },\n    {\n        \"outline\": \"摩羯座\",\n        \"begin\": 99\n    }\n] # 其中\"begin\"指的是看点起始位置，\"outline\"指的是看点摘要\n```\n\n# 评价指标\n本次评测任务分别从看点起始位置和看点摘要两个维度进行评测：\n- 看点起始位置评价指标：Precision、Recall、F1\n- 看点摘要评价指标：ROUGE-L-F0.5\n\n最终得分=ROUGE-L-F0.5 * F1\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "<h1 style=\"color:red\">注意：由于平台配置问题，可能会导致B榜每支队伍每天可提交多次甚至总共提交超过3次，但是最终我们只取每支队伍前3次提交结果的最高分为最终得分。</h1>\n- 本次任务将采取排行榜的方式，A榜测试数据发布后，允许参赛队伍每天至多向平台提交3次结果，结果文件命名为“result.jsonl”，然后压缩为”result.zip“，排名每10分钟自动更新一次，result.jsonl文件的格式如下：\n```\n{\"url\": \"url1\", \"key_points\": [{\"begin\": 看点1的起始位置, \"outline\": \"看点1\"}, {\"begin\": 看点2的起始位置, \"outline\": \"看点2\"}]}\n{\"url\": \"url2\", \"key_points\": [{\"begin\": 看点1的起始位置, \"outline\": \"看点1\"}, {\"begin\": 看点2的起始位置, \"outline\": \"看点2\"}]}\n```\n其中一行一条json，json中必须包含url和key_points字段，url的顺序请与测试数据中url的顺序保持一致，key_points中看点之间的顺序按照其在视频中出现的先后顺序排序\n- 仅A榜排名前20的队伍可参与B榜测试，B榜为最终评估比赛成绩的有效榜单，B榜测试数据发布后，允许参赛队伍每天至多提交1次，总共至多提交3次评测结果；\n- 所有获奖团队需额外提交相关材料以供资格审查，要求如下：\n\t1.\t测试集结果文件，命名为”result.jsonl“\n\t2.\t相关代码及说明\n\t3.\t方法描述文档\n- 将以上3个文件在任务提交截止日期前发送至邮箱ccl2022_casd@163.com。邮件的标题为：“ccl2022-参赛队名称”，例如“ccl2022-小虎队”。代码及其文档需打包成zip包，作为邮件附件传送，要求提交所有的程序代码及相关的配置说明，程序可以运行且所得结果与”result.jsonl“相符。如果方法使用了额外资源，要求说明并提供资源文件或下载地址。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 919,
+      "matchId": 304,
+      "processName": "B榜",
+      "startTime": "2022-09-26 00:00:00",
+      "endTime": "2022-09-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-26 00:00:00",
+      "signupDeadline": "2022-09-25 23:59:59",
+      "columns": "{\"en\":[\"score\",\"ROUGE-L-F0.5\",\"Precision\",\"Recall\",\"F1\"],\"zh\":[\"score\",\"ROUGE-L-F0.5\",\"Precision\",\"Recall\",\"F1\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 918,
+      "matchId": 304,
+      "processName": "A榜",
+      "startTime": "2022-06-01 00:00:00",
+      "endTime": "2022-09-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-06-01 00:00:00",
+      "signupDeadline": "2022-09-25 23:59:59",
+      "columns": "{\"en\":[\"score\",\"ROUGE-L-F0.5\",\"Precision\",\"Recall\",\"F1\"],\"zh\":[\"score\",\"ROUGE-L-F0.5\",\"Precision\",\"Recall\",\"F1\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "￥20,000",
+  "signupCount": 272,
+  "startTime": "2022/06/01",
+  "endTime": "2022/09/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/1f063d3a380044548e13e1aa6c1d801e5ca72c6dfc1d4daf999e68cfe099ab3d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A58Z%2F-1%2F%2F74d6c661c7b9184aa8bb52f7d9722c7e9b794f16a90f6e6265f68fd4cfa0ea7f",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/945ef86a2da84d1ca2fa4071a91974f04b0528a92e03407eb7dea81c574cb636?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A07Z%2F-1%2F%2F58b97080a2b9e7ff8acd20c5ab51c8502073543d4d85935145587b49a0b619d9",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

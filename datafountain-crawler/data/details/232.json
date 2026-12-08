@@ -1,0 +1,180 @@
+{
+  "id": 232,
+  "title": "京东商品图片分类算法",
+  "titleEn": "",
+  "totalBonus": "总奖金:1.6万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/82e99ebf-6208-46d3-91bf-2f4ea24f640b.png",
+  "rewardType": 1,
+  "reward": "760000",
+  "cmptDescription": "#### 赛题名称\n\n京东商品图片分类算法\n\n#### 赛题背景\n\n1. 通过提取京东商品图像特征，可以提供给推荐、广告等系统，提高推荐/广告的效果。\n2. 对于“拍照购”“找同款”等应用，商品图片分类是其中必要环节。\n\n#### 大赛赛程\n开始：2015-09-29\n结束：2015-12-19\n\n#### 奖池奖项\n\n| 奖项 | 奖金（含税） | 数量 |\n| -------- | :----: | :---: |\n|一等奖|8千 |1名|\n|二等奖|4千|2名|\n\n\n#### 交流QQ群\n\nQQ群：490698267\n\n#### 组织单位\n\n主办方：北京京东世纪贸易有限公司\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 2次\n\n#### 附加规则\n\n线上环节：\n 排行榜排名前20名的参赛队，进入线下答辩筛选，其中至多有5支队伍可进入线下答辩。 本赛题采用A/B排行榜方式，具体请参见“大赛指南”->”参赛指南“。 \n\n\n答辩筛选采用总分100分制评分，从如下维度进行评分：\n\n| 评审维度 | 维度说明 | 维度分值 |\n| -------- | :----: | :---: |\n|测试集表现 |线上B榜结果表现，考察方案的实际评估效果 |75分 \n|方法和思路的创新性|方案整体方法与思路的创新性表现，考察各个环节的思路创新 |10分 \n|实现完成情况 |工作完成度以及完成好坏、完整性、实验与分析等 |10分 \n|文档撰写质量 |相关文档的撰写质量 |5分 \n\n提交文档要求\n\n1.《创意说明文档》：对整体问题解决创意与思路进行说明。如对赛题的复杂性、困难点的理解与描述，解决问题思路、参考文献等说明。\n\n2.《技术方案说明文档》：对采用的技术方案进行说明。如技术选型、架构设计、关键算法等。\n\n3.《代码包》：方案中涉及的所有相关源代码。如构建脚本、算法源代码等。\n\n线下答辩：\n 线下答辩需要参赛队伍准备团队信息、算法详细说明文档等资料，并进行现场的PPT讲解，各评委打分得到参赛队伍的线下答辩得分。线上和线下的得分按照一定比例累加，汇总为参赛队伍的最终得分，并在当天举行颁奖仪式。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "#### 数据描述\n\n训练集图片：train.tar，包含京东的商品图片数据，共509245张图片。\n 训练集标签：train_label.csv，字段说明： \n![](https://competition-oss.datafountain.cn/wid/img/c7496b00-f046-4270-90e0-535ae1cbb3b3.png)\n\n#### 任务描述\n\n对测试集中的每一个图片，预测图中商品所属的京东三级分类ID，共有40种分类，id为[0-39]。\n#### 评分方式\n\ntop1准确率\n 定义：测试集总数=S，分类预测正确的个数为P，top1准确率=P/S 。\n top1是指在预测时，在40个分类中，只保留可能性最大的一个分类。 \n\n\n#### 作品要求\n\n![](https://competition-oss.datafountain.cn/wid/img/d773aef1-dd8e-48bb-bdb4-02c47eb57529.png)\n\n以”,”分割，结果csv文件不包含列名，采用不带BOM的UTF-8编码。 \n <注> 目前平台只接收大小在20M以下的结果文件，若csv文件过大，也可以将其压缩成zip文件上传",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员\n",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2015-09-28T16:00:00.000Z",
+  "endTime": "2015-12-19T10:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 50,
+  "teams": 162,
+  "users": 300,
+  "submits": 765,
+  "race": {
+    "id": 50,
+    "title": "2015 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2015-12-19T18:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1271,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1271,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 2,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/82e99ebf-6208-46d3-91bf-2f4ea24f640b.png",
+    "organizers": [
+      {
+        "id": 15,
+        "name": "北京京东世纪贸易有限公司",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2015-09-29T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 19,
+      "code": "a0301",
+      "nameCn": "图像分类",
+      "nameEn": "image classification"
+    }
+  ],
+  "industries": [
+    {
+      "id": 115,
+      "code": "b11",
+      "nameCn": "零售",
+      "nameEn": "Retail"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 15,
+      "from": "race",
+      "name": "北京京东世纪贸易有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1143,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": null,
+      "subRank": null,
+      "startTime": null,
+      "scheduleId": 1143,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 2,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 31642,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatar/yibanicon/7081831.png",
+      "cmptId": 232,
+      "userId": 7081831
+    },
+    {
+      "id": 31643,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatar/yibanicon/7179343.png",
+      "cmptId": 232,
+      "userId": 7179343
+    },
+    {
+      "id": 31644,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatar/yibanicon/7226681.png",
+      "cmptId": 232,
+      "userId": 7226681
+    },
+    {
+      "id": 31645,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatar/yibanicon/5389500.png",
+      "cmptId": 232,
+      "userId": 5389500
+    },
+    {
+      "id": 31646,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 232,
+      "userId": 7583821
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": 45,
+  "matchName": "千言数据集：文本相似度",
+  "matchAbs": "识别两段文本在语义上是否相似",
+  "statusCode": 1,
+  "createTime": "2022-06-01 17:50:25",
+  "updateTime": "2026-01-29 23:28:52",
+  "matchKey": "similarity",
+  "processId": 141,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "数据介绍",
+      "tabKey": "task-definition",
+      "md": "# 整体介绍\n千言是全面的面向自然语言理解和生成任务的中文开源数据集合，目前，千言项目已经针对8个任务，汇集了来自11所高校和企业的23个开源数据集，更多详情查看[首页](https://www.luge.ai/)，旨在为研究人员带来一站式的数据集浏览、整理、下载和评测的科研体验，共同推动中文信息处理技术的进步。  \n# 赛题介绍\n文本相似度旨在识别两段文本在语义上是否相似。文本相似度在自然语言处理领域是一个重要研究方向，同时在信息检索、新闻推荐、智能客服等领域都发挥重要作用，具有很高的商业价值。\n\n目前学术界的一些公开中文文本相似度数据集，在相关论文的支撑下对现有的公开文本相似度模型进行了较全面的评估，具有较高权威性。因此，本开源项目收集了这些权威的数据集，期望对模型效果进行综合的评价，旨在为研究人员和开发者提供学术和技术交流的平台，进一步提升文本相似度的研究水平，推动文本相似度在自然语言处理领域的应用和发展。\n\n# 数据集\n\n本次评测的文本相似度数据集包括公开的三个文本相似度数据集，分别为哈尔滨工业大学（深圳）的 LCQMC **[1]** 和 BQ Coupus **[2]**，以及谷歌的 PAWS-X（中文） **[3]**。各数据集的简介如下：\n\n### a) LCQMC\nLCQMC（A Large-scale Chinese Question Matching Corpus）, 百度知道领域的中文问题匹配数据集，目的是为了解决在中文领域大规模问题匹配数据集的缺失。该数据集从百度知道不同领域的用户问题中抽取构建数据。\n\n### b) BQ Corpus\nBQ Corpus（Bank Question Corpus）, 银行金融领域的问题匹配数据，包括了从一年的线上银行系统日志里抽取的问题pair对，是目前最大的银行领域问题匹配数据。\n\n### c) PAWS-X (中文)\nPAWS (Paraphrase Adversaries from Word Scrambling)，谷歌发布的包含 7 种语言释义对的数据集，包括PAWS（英语） 与 PAWS-X（多语）。数据集里包含了释义对和非释义对，即识别一对句子是否具有相同的释义（含义），特点是具有高度重叠词汇，对于进一步提升模型对于强负例的判断很有帮助。\n\n各个数据集的任务均一致，即判断两段文本在语义上是否相似的二分类任务。以LCQMC为例：\n\n|类型|句子1|句子2|标签（label）|\n|---|---|---|---|\n|相似文本|看图猜一电影名|看图猜电影|1|\n|不相似文本|无线路由器怎么无线上网|无线上网卡和无线路由器怎么用|0|\n\n此外，各个数据集都划分为了训练集、验证集和测试集，具体统计数据如下表所示：\n\n|数据集名称|训练集大小|开发集大小|测试集大小|\n|---|---|---|---|\n|LCQMC|238,766|8,802|12,500|\n|BQ Corpus|100,000|10,000|10,000|\n|PAWS-X(中文)|49,401|2,000|2,000|  \n# 奖励设置  \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：  \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。点击学习后台任务运行教程；  \n（2）完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；  \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n# 反作弊声明\n\n- 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理，\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。  \n\n\n# 交流沟通  \n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。  \n\t      \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  \n\n\n# 文献引用  \n**[1]** Xin Liu, Qingcai Chen, Chong Deng et al. 2018, Aug. LCQMC:A Large-scale Chinese Question Matching Corpus. In Proceedings of the 27th International Conference on Computational Linguistics.  \n**[2]** Jing Chen, Qingcai Chen, Xin Liu et al. 2018, Oct. The BQ Corpus: A Large-scale Domain-specific Chinese Corpus For Sentence Semantic Equivalence Identification. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing.  \n**[3]** Yinfei Yang, Yuan Zhang, Chris Tar and Jason Baldridge, 2019, Aug. PAWS-X: A Cross-lingual Adversarial Dataset for Paraphrase Identification. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing."
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 评价方法\r\n\r\n文本相似度的评价指标为Accuracy，在评测阶段，组委会分别给出提交结果在3个数据集上的得分，并采用3个数据集的Accuracy的平均值作为最终综合得分。\r\n\r\n# 提交结果格式\r\n\r\n请将各子数据集的结果以zip文件的形式打包提交，其中zip文件的格式如下所示：\r\n```\r\n主目录                                                                        \r\n├── lcqmc.tsv              #每个结果文件以数据集名称+.tsv命名                                                                \r\n├── bq_corpus.tsv                                                                  \r\n├── paws-x.tsv            \r\n```\r\n请以TSV文件格式提交每个测试集的结果（数据中的test.tsv），其中包含每条样本的index，以及对应的答案prediction，具体数据样例格式如下：\r\n```\r\n# 文本相似度任务                                                                 \r\nindex   prediction                                                              \r\n0   1                                                                           \r\n1   0                                                                           \r\n2   1                            \r\n```"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 141,
+      "matchId": 45,
+      "processName": "千言数据集：文本相似度",
+      "startTime": "2020-08-25 00:00:00",
+      "endTime": "2026-01-31 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-08-25 00:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"en\":[\"lcqmc\",\"bq_corpus\",\"score\",\"paws-x\"],\"zh\":[\"lcqmc\",\"bq_corpus\",\"score\",\"paws-x\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "文本相似度",
+  "reward": "特殊大礼包",
+  "signupCount": 3097,
+  "startTime": "2020/08/25",
+  "endTime": "2026/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/d71ef9e9-4b5a-4ca8-8609-5feff9e3ee88.jpg",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/6215372db72049a3975749a001cb2f150cdab88869204c239ad89f0038832cd2?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A52Z%2F-1%2F%2Fb328497e69fdae5feb2a4b36982aee2888bd66f944bb18b96358ae8944894a05",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 978,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

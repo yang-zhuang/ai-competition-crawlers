@@ -1,0 +1,65 @@
+{
+  "id": 1241,
+  "matchName": "文化传媒场景-新华网研究院：未来之梦、未来之车智能体",
+  "matchAbs": "本次新华网研究院发布两大任务方向，旨在激发开发者与AI的共创潜力，征集飞桨及文心大模型在媒体融合领域的创新应用。",
+  "statusCode": 1,
+  "createTime": "2024-08-28 13:22:09",
+  "updateTime": "2024-10-12 16:00:13",
+  "matchKey": "",
+  "processId": 4079,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "活动介绍",
+      "tabKey": "introduction",
+      "md": "\n# 一、活动介绍\n\n  <font color=black>“星河产业应用创新奖”由深度学习技术及应用国家工程研究中心、中国人工智能产业发展联盟等联合指导评选。2024年，“星河产业应用创新奖”基于飞桨和文心大模型技术，面向企事业单位、创业团队、高校、专家，联合上海市浦东新区科技和经济委员会、上海市张江科学城建设管理办公室、广州市海珠区政务服务和数据管理局、厦门市思明区科技和工信局、武汉市汉阳区经济信息化和科技创新局、成都市经济和信息化局市新经济委、青岛市市南区工业和信息化局、西安高新区科技创新局等单位，国家能源风电运营技术研发（实验）中心、龙源（北京）新能源工程技术公司、新华网、联合利华、电力行业人工智能联盟、张江大中小企业融通发展联盟等头部企业和组织，BV百度风投、盛景嘉成、梅花创投等百家投资机构共同参与评选，综合创新力、技术力、价值度遴选100个年度优质产业应用及创新技术方案，入选《星河产业应用创新奖》2024 Top100 权威榜单。</font> <br />\n  \n### **官网直通车**：[「星河产业应用创新奖活动官网」](aistudio.baidu.com/intro/awards  \"「星河产业应用创新奖」\")</font>\n\n\n\n# 二、任务介绍\n媒体与AI跨界，会产生怎样的神奇反应？新华网研究院作为权威中央级媒体，一直积极探索人工智能在媒体融合领域的应用。本次新华网研究院共发布 <font color=blue>两大任务方向</font> 旨在激发开发者与AI的共创潜力，征集飞桨及文心大模型在媒体融合领域的创新应用。\n\n\n## <font color=blue>任务1：【未来之梦】科幻影视创作智能体</font> \n \n当下，人机协同创作成为历史潮流，文化如何继承，未来如何描绘，成为AIGC的重要内容。\n\n<font color=blue>任务描述：</font> 选手可基于 百度飞桨或文心大模型 开发科幻影视创作类智能体应用，如生成影视脚本、分镜、原画、视频等，进一步扩展与描绘梦想空间。\n\n<font color=blue>示例：</font> 以哈密火星之梦为例，选手可基于哈密雅丹地貌、恐龙基地、翼龙伊甸园等，辅以自选创意，基于百度AI技术生成“哈密火星之梦”创作类智能体应用，如动态画册、互动游戏、文创生成等。\n\n<font color=blue>数据参考：</font> 包含哈密雅丹地貌照片、视频、航拍3类哈密雅丹火星地貌数据。\n\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e278d6b0256f485f834555fb5036608dd4e28a94e44749a8a9e0fba6a4d87649?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-12T14%3A30%3A07Z%2F-1%2F%2F91630e994cbc3fd2a45be5b36c1631d3569f7dda179de655bea4234109823793\" alt=\"二维码\" width=\"1200\" height=\"250\">\n\n \n ## <font color=blue>任务2：【未来之车】车内空间“情绪流”智能体</font> \n\n\n随着机动车的普及，车内空间已经成为一个重要的信息交流渠道和媒体传播空间。\n\n\n<font color=blue>任务描述：</font> 参评团队可模拟选用不同的感知技术进行数据采集（如视频动捕、生理传感器等），根据对司乘人员的情绪变化（如疲劳、愤怒等）以及驾驶行为、外部环境的监测，基于 百度飞桨或文心大模型 进行开发，将其转化为具有产业价值的智能体应用。\n\n<font color=blue>示例：</font> 如对司乘人员的主动生理情绪感知与车机交互、基于生理数据反馈的内容个性化服务或软硬件结合的车载交互机器人等。\n\n<font color=blue>数据参考：</font> 新华网研究院皮电感知数据\n\n<font color=red>注：相关数据可私信小助手获取～</font>\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/0d432fdd86004a9895b5f8ab5708db1f5193a5b709864fa1bebf0a4c9ff67f8f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-08-30T03%3A51%3A16Z%2F-1%2F%2Fb402e2d3ff9b9b8de0685c3da5aa551a9705bda1e3bea4635f00f7b65b113f38\" alt=\"二维码\" width=\"300\" height=\"300\">\n\n\n# 三、参评对象\n1.具备感知智能、人机交互等技术开发的科研机构、企业、高校组织和个人\n\n2.热爱人工智能创意与技术开发的企业及个人\n\n# 四、时间安排\n\n| 时间 |安排 | 说明 | \n| -------- | -------- |-------- |\n|08.30-10.31 | 报名提交     | 按各方向要求提交参评项目、10月31日截止提交 | \n|08.30-10.31 | 材料初审|线上/线下宣讲会、参评材料初审 | \n|11.01-11.15 | 专家评审     | 专家评委、投资导师、产业导师联合评选 | \n|11.16-12.16 | 线下路演     | 联合100+投资机构/单位 | \n|12月底 | 成果发布     | WAVE SUMMIT+ 深度学习开发者大会2024 秋季颁奖 | \n|1月后 | 优秀案例推广    |不限软文、视频、白皮书等方式 |\n\n\n\n\n# 五、评选标准\nA.\t创新性——需求洞察、产品定义能力（20%）\n\nB.\t价值观——技术伦理及社会治理的批判性思考（20%）\n\nC.\t实用性与可行性——产品落地的可行性思考（20%）\n\nD.\t商业价值——规模化及商业前景（20%）\n\nE.\t技术实践——对文心大模型能力运用及技术思路（20%）\n\n\n\n# 六、 <font color=black>提交内容</font>\n<font color=black>1. **方案**：提交方案内容参考PPT模版，包括但不限于企业及团队介绍、申报项目概述、技术方案介绍、产品Demo展示等内容</font>\n    \nPPT模版下载链接：[「提交方案模版下载」](https://pan.baidu.com/s/1wPwD80fZGbQ50pyplwljgQ?pwd=2wcg \"「星河产业应用创新奖」\")；提取码: <font color=green>2wcg</font>\n    \n<font color=black>2. **应用Demo**： 产品体验Demo包括但不限于产品链接、视频Demo、星河社区Demo等，星河社区应用Demo开发方式见附件。</font>\n\n\n# <font color=black>七、提交方式</font>\n<font color=black>申报方案命名格式为【文化传媒方向+方案名称+企业名称】，<font color=green>示例：【文化传媒方向】基于文心大模型实现未来之梦/未来之车-百度</font>\n* <font color=black>提交方式一：报名时在问卷中上传参评方案，问卷链接： [「星河产业应用创新奖报名」](https://www.wjx.top/vm/wtqXRO0.aspx?udsid=370311  \"「星河产业应用创新奖」\")\n* 提交方式二：如暂时无法提交参评方案，请于 <font color=red>10月31日</font> 前将方案发送至邮箱 <font color=blue>PP-awards@baidu.com</font>\n\n<font color=red>温馨提示：为了尽快完成材料审核，确保您的方案通过材料初审环节，请尽快提交参评方案，我们将在2个工作日内反馈审核结果和建议。</font>\n<br />\n\n\n\n# <font color=black>八、参评权益</font>\n### 组织单位：\n1.参评团队优先获得新华网项目合作机会\n\n2.参评团队优选获得哈密实地野外科考等研学机会\n\n3.优秀团队可获得国际电影节展及创意设计大赛交流机会\n\n4.优秀作品可获蓝星球科幻电影周展映机会\n\n### 百度AI技术生态：\n\n <font color=blue>  **TOP100权威榜单权益**</font>：荣登《星河产业应用创新奖》2024 Top100 权威榜单，可享受区域产业政策扶持、AI技能进阶培训、个人影响力打造、深度创业辅导等全方位的陪伴式生态服务。\n### 1. 赋：多元的产业赋能\n\n*   <font color=blue>产业区域双招双引</font>：依托百度飞桨人工智能产业赋能中心、飞桨AI Studio星河社区精选资源，为入选团队提供互动交流与产品成果展示空间、AI 产品培育环境、AI 人才培养支持服务、区域政府双招双引通道、政府技术资金补贴通道等线上、线下一站式技术服务。\n*  <font color=blue>    链主企业年度项目、金融赋能专项对接</font>：\n    \n    i. 4大行业龙头企业提供“揭榜挂帅”项目赛题，为入选团队提供项目机会，AI供需精准匹配；\n    \n    ii. 入选团队将获得指定银行贷款金融服务绿色通道，以“融资、融智、融技”一体化服务陪伴入选团队不断成长。\n    \n*  <font color=blue>    权威示范案例申报</font>：提供国家及地方权威示范案例推荐机会，帮助入选团队提升知名度。\n    \n<font color=gray>注释：百度飞桨人工智能产业赋能中心，由百度飞桨和生态合作伙伴共同建设，中心基于飞桨深度学习平台＋文心大模型，整合百度AI技术服务、解决方案及生态资源，全面支持区域产学研用低门槛、高效率应用AI技术和资源，携手推动复合型AI人才培养及重点产业智能化升级，助力中心辐射区域开创高质量跨越式发展新局面。</font>\n\n## 2. 培：专业的生态扶持\n### \n*    <font color=blue> 100+ AI 课程免费提供</font>：提供技能提升、应用落地、创业辅导、商业培训等 100+课程内容；\n*  <font color=blue> 长期1V1技术支持</font>：为入选团队提供 1 对 1 的资深技术专家指导；\n    \n* <font color=blue> 高端人才培养绿色通道</font>：入选团队技术负责人可优先录取AICA首席架构师培养计划（第9期），并有机会获得上海交通大学中银科技金融学院、复旦大学商学院奖学金；\n* <font color=blue> 技术生态伙伴绿色通道</font>：入选团队可以免申请入选百度AI技术生态伙伴体系，与生态上下游产业链 400+伙伴定期面对面交流；\n\n<font color=gray>注释：百度AI技术生态将为伙伴提供应用咨询、技术赋能、算力扶持、品牌曝光、价值联创、成果转化等扶持，帮助伙伴实现应用落地、PMF 验证及商业转化。</font>\n### \n\n## 3.选：深度的创业孵化\n*    <font color=blue> 创始人成长实训：</font>\n    \n        i. 5个盛景嘉成基金“极简增长实战营”（价值万元）名额；\n    \n       ii. 10个盛景赋能加速营名额，现场聆听行业大咖分享市场洞察和实战经验；\n*  <font color=blue> 创业咨询</font>：BV百度风投、梅花创投、云晖资本、天鹰资本等 100+投资机构和投资导师，为创业团队提供项目评估和孵化服务。\n*  <font color=blue> 接洽合作</font>：入选团队免费参加创投闭门会，向100+投资机构展示融资项目，与投资机构深入对接。\n    \n    \n\n <font color=blue> **TOP1 特色权益**</font>：面向每个方向评分最高的项目团队，提供价值百万的“项目及基金扶持+特色权益+云端资源”，其中特色权益包括不限于Token产品优惠、1V1领域知名专家/投资人咨询、行业联盟绿色通道、百万项目商机、千亿流量扶持等。\n    \n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/bea8c1346a824494afbb03b45362e391a10bdcd4cf2b4ca7b9c790d039a813df?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-08-30T11%3A30%3A52Z%2F-1%2F%2Fb1ffe896122a1f05e18468b146fb8c9833ae6a69cd2b16ca2b7221ea63c593e8\"  style=\"width: 800px;\" />\n\n# 九、组织单位\n新华网融媒体未来研究院\n"
+    },
+    {
+      "tabName": "任务介绍",
+      "tabKey": "task-definition",
+      "md": "# 任务介绍\n媒体与AI跨界，会产生怎样的神奇反应？新华网研究院作为权威中央级媒体，一直积极探索人工智能在媒体融合领域的应用。本次新华网研究院共发布 <font color=blue>两大任务方向</font> 旨在激发开发者与AI的共创潜力，征集飞桨及文心大模型在媒体融合领域的创新应用。\n\n\n## <font color=blue>任务1：【未来之梦】科幻影视创作智能体</font> \n \n当下，人机协同创作成为历史潮流，文化如何继承，未来如何描绘，成为AIGC的重要内容。\n\n<font color=blue>任务描述：</font> 选手可基于 百度飞桨或文心大模型 开发科幻影视创作类智能体应用，如生成影视脚本、分镜、原画、视频等，进一步扩展与描绘梦想空间。\n\n<font color=blue>示例：</font> 以哈密火星之梦为例，选手可基于哈密雅丹地貌、恐龙基地、翼龙伊甸园等，辅以自选创意，基于百度AI技术生成“哈密火星之梦”创作类智能体应用，如动态画册、互动游戏、文创生成等。\n\n<font color=blue>数据参考：</font> 包含哈密雅丹地貌照片、视频、航拍3类哈密雅丹火星地貌数据。\n\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e278d6b0256f485f834555fb5036608dd4e28a94e44749a8a9e0fba6a4d87649?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-12T14%3A30%3A07Z%2F-1%2F%2F91630e994cbc3fd2a45be5b36c1631d3569f7dda179de655bea4234109823793\" alt=\"二维码\" width=\"1200\" height=\"250\">\n\n \n ## <font color=blue>任务2：【未来之车】车内空间“情绪流”智能体</font> \n\n\n随着机动车的普及，车内空间已经成为一个重要的信息交流渠道和媒体传播空间。\n\n\n<font color=blue>任务描述：</font> 参评团队可模拟选用不同的感知技术进行数据采集（如视频动捕、生理传感器等），根据对司乘人员的情绪变化（如疲劳、愤怒等）以及驾驶行为、外部环境的监测，基于 百度飞桨或文心大模型 进行开发，将其转化为具有产业价值的智能体应用。\n\n<font color=blue>示例：</font> 如对司乘人员的主动生理情绪感知与车机交互、基于生理数据反馈的内容个性化服务或软硬件结合的车载交互机器人等。\n\n<font color=blue>数据参考：</font> 新华网研究院皮电感知数据\n\n<font color=red>注：相关数据可私信小助手获取～</font>\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/0d432fdd86004a9895b5f8ab5708db1f5193a5b709864fa1bebf0a4c9ff67f8f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-08-30T03%3A51%3A16Z%2F-1%2F%2Fb402e2d3ff9b9b8de0685c3da5aa551a9705bda1e3bea4635f00f7b65b113f38\" alt=\"二维码\" width=\"300\" height=\"300\">\n\n\n\n\n# 参评对象\n1.具备感知智能、人机交互等技术开发的科研机构、企业、高校组织和个人\n\n2.热爱人工智能创意与技术开发的企业及个人\n\n\n <font color=blue>关于本赛事安排，如有任何疑问，也欢迎添加上方小助手企微咨询～</font>\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "文心相关资料：\n1. 文心API列表：https://cloud.baidu.com/doc/WENXINWORKSHOP/s/Nlks5zkzu\n2. 调用控制台：https://console.bce.baidu.com/qianfan/overview\n3. 星河应用Demo开发教程：https://ai.baidu.com/ai-doc/AISTUDIO/1lwhgao7l\n4. 千帆大模型平台介绍：https://qianfan.cloud.baidu.com/?track=dingbu\n5. App Builder：https://appbuilder.cloud.baidu.com/\n\n飞桨相关资料：\n1. 产业落地方案范例文档：https://aistudio.baidu.com/blog/detail/22\n2. 低代码开发工具PaddleX星河零代码产线学习文档：https://aistudio.baidu.com/practical/introduce/546656605663301\n3. 低代码开发工具PaddleX本地开源版文档：https://github.com/PaddlePaddle/Paddlex\n4.飞桨多模态大模型开发套件PaddleMIX文档:https://github.com/PaddlePaddle/Paddlemix\n5.飞桨产业级大语言模型套件PaddleNLP文档:https://github.com/PaddlePaddle/Paddlenlp\n6. 飞桨框架3.0使用文档：https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/index_cn.html"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "<font color=red>此入口无效</font>，参评项目请按各赛道要求提交至问卷或邮箱\n\n### 提交要求\n方式一：请于   <font color=red>10月31日前 </font>完成报名，并提交方案至问卷 https://www.wjx.top/vm/wtqXRO0.aspx?udsid=370311\n\n方式二：如报名时无法提交/或方案有更新，请于  <font color=red>10月31日前 </font>提交最终参评方案至官方邮箱（PP-awards@baidu.com）进入专家评审环节"
+    }
+  ],
+  "processList": [],
+  "tags": "飞桨、文心大模型",
+  "reward": "定制权益",
+  "signupCount": 4,
+  "startTime": "2024/08/29",
+  "endTime": "2024/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/4609546b8f59484f9cdc2aad2584a16e30372ff863634b48b071627df34a5237?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A01Z%2F-1%2F%2F9a4989864a1dc163537795590c952f1dabbaef916fb1c3099cf732ff313d5a21",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/640070b03b814fd59df58f645b7e4b65add1a4c8e59745a4920e1eb3f1461fbf?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A02Z%2F-1%2F%2F4625950310e41012e1b88a00a5ca41588d5756f597d29b504ef19568a3182ccd",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

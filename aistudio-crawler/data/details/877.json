@@ -1,0 +1,113 @@
+{
+  "id": 877,
+  "matchName": "百度商业AI技术创新大赛赛道一：商业转化行为预测",
+  "matchAbs": "本赛道任务是广告转化率预估，在广告领域中，转化率预估被广泛应用于优化广告投放，提高广告效果和ROI。\n转化率预估是指通过对用户行为数据的分析，预测用户是否会执行某种特定的转化行为，比如下载APP、购买商品或服务等。\n本次比赛提供了百度真实的广告数据集，包含了海量的用户行为数据和广告特征。希望参赛者使用深度学习模型，建模转化率预估模型。",
+  "statusCode": 1,
+  "createTime": "2023-03-21 10:39:23",
+  "updateTime": "2023-07-18 12:51:44",
+  "matchKey": "",
+  "processId": 2507,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛背景\n百度商业AI技术创新大赛（简称CTI），是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。本次大赛聚焦“商业转化行为预测”与“AIGC推理性能优化”两大热点议题，为参赛团队提供海量百度商业脱敏业务数据进行训练及测试，促进业内交流、产教融合，推动算法和技术应用创新。</br>\n本次大赛的获奖团队不仅可获得丰厚奖金，也将有机会获得百度校招直通机会。</br>\n本次大赛由中国人工智能学会与百度商业联合主办，百度飞桨承办，[NVIDIA](https://www.nvidia.cn/)提供战略支持。</br>\n\n**大赛官网**：[http://cti.baidu.com](http://cti.baidu.com)\n# 参赛阶段\n本届大赛分为区域赛、复赛、决赛三个阶段，区域赛将由四大赛区独立排名及颁奖，复赛及决赛将依据总排名进行选拔和评比。\n### 各赛段时间安排：\n区域赛：5月18日官网上线起-7月13日11:59:59</br>\n复赛：7月18日12:00:00-8月3日11:59:59</br>\n总决赛：8月14日、8月15日\n### 各赛段评分机制\n#### 区域赛\n区域赛阶段，各参赛队每天（北京时间中午 12 点开始的 24 小时内）限提交 3 次结果，AI Studio 将实时计算得到此次结果的评分。\n最终成绩排行榜将以各参赛队伍的历史最好成绩进行排名。最终结果提交时间为北京时间 7 月 13 日 11:59:59。\n区域赛结束时，区域赛成绩排名前12强的队伍进入复赛。（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n#### 复赛\n复赛阶段，大赛会更换测试数据集。各参赛队每天 （北京时间中午 12 点开始的 24 小时内）限提交 3 次结果。\n最终成绩排行榜将以各参赛队伍的复赛阶段最好成绩进行排名。最终结果提交时间为北京时间 8 月 3 日11:59:59。\n复赛结束时，按照 AI Studio 成绩排名顺序向参赛队伍发起代码提交请求，对代码进行检查和复现后，确认进入决赛的队伍。复现要求使用paddle框架【提交代码总大小限制15G以内，不可对测试集进行训练，赛道一复现环境采用paddlepaddle2.3.2 +python3.7,测评环境不支持联网】\n\n#### 总决赛\n赛道一与赛道二成绩排名在各自赛道复赛前6强的队伍，（大赛举办方有权根据复赛情况等确定最终数量）进入总决赛，参与最终现场答辩环节（需准备PPT，答辩时间15min）。\n评委将对复赛阶段成绩、答辩成绩和代码质量进行综合评估，作为最终的比赛成绩。\n最终成绩在决赛活动中公布，如不能参加决赛活动的队伍成绩将取消。\n# 参赛方式\n### 参赛对象\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍，每位选手仅可选择一条赛道）。</br>\n为鼓励在校生参加，社会人员获奖占比不超过20%（决赛每赛道不超过1支社会队伍获奖，区域赛每赛道不超过2支社会队伍获奖）。</br>\n### 报名规则\n使用参赛者拥有合法使用权并实名认证的ai studio 帐号登入官网，完成个人信息注册、签署参赛协议、实名认证流程后即可参赛。</br>\n注：参赛选手须保证报名信息合法、准确、有效、及时、唯一，不得重复注册账号或使用个人小号，一经查实，主办方有权取消该团队参赛资格并撤销相关奖项。\n### 组队规则\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每人只能参加一支队伍：\n*  团队规模：团队最多不超过 5 人；\n*  队长职责：团队组建及管理，作品进度把控，提交比赛结果；\n*  队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；\n*  队伍变更截止：北京时间 7月 13 日 11:59 前，之后将不能加入、变更、退出队伍，修改队名。\n\n# 其他\n如您在参赛过程中有任何疑问，可发送邮件至 cti@baidu.com获取帮助。<br/>\n或扫码进入大赛交流群咨询。<br/>\n <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/c72484d95763448cad7d29c4c32cdfec17c4ba64c6264cb2bf52f89e971a5af0?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-05T03%3A37%3A53Z%2F-1%2F%2Fdc44afbd9626e8c5c826f716bfae0315973e8df7beaabdcfbf241f7084b93994\" width = \"250\" height = \"250\" alt=\"二维码\" align=left />\n <br/>\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 任务描述\n本次比赛提供了百度真实的广告数据集，包含了海量的用户行为数据和广告特征。\n希望参赛者使用深度学习模型，建模转化率预估模型。<br/>\n给定用户及广告信息，预估转化概率，即 pcvr = p(cv=1 | user, ad)\n\n注：\n* 为了方便使用AI Studio，建议使用飞桨PaddlePaddle深度学习框架\n* 参赛队员请使用飞桨AI Studio配置的[NVIDIA](https://www.nvidia.cn/) GPU完成参赛作品\n\n# 数据集介绍\n### 简介\n本次比赛提供N天广告日志抽样数据：\n* 训练集：前N-1天数据，供参赛者训练/调试模型\n* 测试集：第N天数据<br/>\n**注：首次发布内容包含初赛测试数据集，复赛测试数据集将在复赛阶段发布。**\n### 数据集目录结构\n└── 2023-cvr-contest-data # 数据集根目录<br/>\n&emsp;&emsp;├── train_data # 训练数据集<br/>\n&emsp;&emsp;├── test_data # 此为初赛测试数据集，测试数据集不包含label信息<br/>\n&emsp;&emsp;├── README # 数据集说明<br/>\n \n### 数据样例\n每一行数据为一次广告点击，共计5个域，各域间 \\t 分隔:\n\n| 字段 | 说明 |\n| :-----: | :----: |\n| log_id | 样本id |\n| t1 | 转化类型1 |\n| t2 | 转化类型2 |\n| t3 | 转化类型3 |\n| 特征 | 包含用户及广告信息 |\n\n其中第5个域包含26个字段，各字段的信息类别如下：\n\n| 字段号 | 说明 |\n| :-----: | :----: |\n| 标号1~13 | 用户基础信息 |\n| 标号14~16 | 场景信息 |\n| 标号17~24 | 广告信息 |\n| 标号25~26 | 用户session信息 |\n\n每次广告点击只可能发生t1~t3其中一种类型的转化，举例说明\n\n* 若某次点击属于t1类型，且发生了转化行为，则t1=\"1\", t2=\"-\", t3=\"-\"，此条样本视为正样本\n* 若某次点击属于t1类型，且未发生转化行为，则t1=\"0\", t2=\"-\", t3=\"-\"，此条样本视为负样本\n* 若某次点击属于t3类型，且未发生转化行为，则t1=\"-\", t2=\"-\", t3=\"0\"，此条样本视为负样本\n<br/>\n所有样本已按时间先后排序，用户及广告信息已转为id进行脱敏。<br/>\n使用组合特征及多目标建模有助于提高模型效果。<br/>\n比赛最终根据所有转化类型样本整体auc排名。<br/>\n\n# 评估指标：\n最终排名综合考虑auc及pcoc指标，具体规则如下：\n1. 0.90 =< pcoc <= 1.10方可进入榜单排序。\n2. 主排序指标为auc，auc相同情况下按照 abs(pcoc - 1)升序。\n指标说明：\n\t* auc(Area under curve)：ROC曲线下的面积，越接近与1越好\n\t* pcoc(predict cv over cv) ：预估转化率 / 真实转化率，越接近于1越好\n\n# 数据集及相关demo\n[项目链接](https://aistudio.baidu.com/aistudio/projectdetail/6120125)\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "参赛选手需要提交一个命名为xxx.zip（eg : tests.zip）的压缩包，且压缩包包含一个txt文件：\n```\ntest-1.txt\n```\n其中 test-1.txt中包含样本的key及预估值，用逗号分割，每条样本占用一行。eg:\n```\nlog_id1,0.02\nlog_id2,0.03\n```\n**注：参赛者需提交所有测试集中的预估结果，缺少样本将无法获得最终评分。**\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2507,
+      "matchId": 877,
+      "processName": "复赛",
+      "startTime": "2023-07-18 12:00:00",
+      "endTime": "2023-08-03 11:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-07-18 12:00:00",
+      "signupDeadline": "2023-07-13 11:59:59",
+      "columns": "{\"en\":[\"score\",\"pcoc\"],\"zh\":[\"score\",\"pcoc\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 2363,
+      "matchId": 877,
+      "processName": "初赛",
+      "startTime": "2023-05-18 00:00:00",
+      "endTime": "2023-07-13 11:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-18 00:00:00",
+      "signupDeadline": "2023-07-13 11:59:59",
+      "columns": "{\"en\":[\"score\",\"pcoc\"],\"zh\":[\"score\",\"pcoc\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "推荐算法",
+  "reward": "大赛63万元  本赛道42万元",
+  "signupCount": 1821,
+  "startTime": "2023/05/18",
+  "endTime": "2023/08/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/5f3dccd77e23468abe555a299cf1b166a995f9c5978c46c98f15cac8f121de3a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A38Z%2F-1%2F%2Fa767856b28f92a8749e475981363a53b6a17e98cfddc10e4ff28bce688f8ab03",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/8d0ff893d56e4c51bb778d8ca8b67faf7cb5e10cedcd4ea1a43ec00894c93451?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A39Z%2F-1%2F%2F633518ead6aab610c8cd86fcd9ed783066d3fdd6a2d762cadf19f012ef339cf0",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1630,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

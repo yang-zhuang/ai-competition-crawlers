@@ -1,0 +1,196 @@
+{
+  "id": 241,
+  "title": "客户用电异常行为分析",
+  "titleEn": "",
+  "totalBonus": "总奖金：5万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/133aea14-0f03-4a12-81dc-119b4083c6ab.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n为进一步提高社会用电的安全，保障发电企业、电网企业和用电客户的正常利益，尽可能的杜绝偷窃电行为的发生。国家电网公司希望通过大数据分析技术，科学的开展防窃电监测分析，以提高反窃电工作效率，降低窃电行为分析的时间及成本。\n\n#### 赛题名称\n\n客户用电异常行为分析\n\n#### 赛题背景\n\n社会经济的发展使得社会用电量逐年增加，受利益驱使,窃电现象也日益严重。窃电行为不仅给供电企业造成了重大经济损失，也严重影响了正常的供用电秩序。根据国家电网公司统计，近年因窃电导致的损失达上千万元。近年来，窃电方式也由野蛮窃电发展到设备智能化、手段专业化、行为隐蔽化、实施规模化的高科技窃电，给反窃电工作进一步增加了很大的难度。随着电力系统升级，智能电力设备的普及，国家电网公司可以实时收集海量的用户用电行为数据、电力设备监测数据。\n\n#### 赛题任务\n\n本赛题基于国家电网公司提供的关于用户用电量、电能表停走、电流失流、计量们打开灯计量异常情况、窃电行为等相关数据，以及经过现场电工人员现场确认的窃电用户清单，希望参赛者利用大数据分析算法与技术，发现窃电用户的行为特征，形成窃电用户行为画像，准确识别窃电用户，以帮助系统更快速、准确地识别窃电用户，提高窃电监测效率，降低窃电损失。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项\n\n奖金：总奖金5万元，具体奖项待定\n\n#### 交流QQ群\n\nQQ群：535272334\n\n#### 组织单位\n\n主办方：国家电网\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。\n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "#### 数据描述\n\n1、数据集：\n\n| 数据文件 | 备注 | \n| -------- | :----: | \n|Train.zip|\t训练集|\n|Test.zip|\t测试集|\n\n其中，Train.zip包含用户日用电量信息，以及经现场工作人员确认明确窃电的用户清单，未被标注为窃电的用户，不确定其是否窃电；\n\nTest.zip包含另一部分用户的日用电量信息，需要参赛者对其中所有用户的窃电可能性进行预测并排序。\n一个用户用一个用户编号（CONS_NO）表示。\n\n2、数据介绍：\n\n用户清单信息\n保存用户信息，目前仅提供用户编号及是否窃电用户\n\n| 字段代码 | 字段名称 |  数据类型  | 是否非空 | 字段说明 |\n| -------- | :----: | :----:  | :---: | :---: |\n|CONS_NO|\t用户编号|\tNUMBER(16)|\t是|\t用户编号|\n|CHK_STATE|\t窃电标识|\tNUMBER(10)\t|否\t|1：表示窃电0：表示未知|\n\n用户日用电量(ALL_USER_YONGDIAN_DATA.csv)\n记录所有用户每日用电量以及当天及前一天的电能表示值\n\n| 字段代码 | 字段名称 |  数据类型  | 是否非空 | 字段说明 |\n| -------- | :----: | :----:  | :---: | :---: |\n|CONS_NO|\t用户编号|\tNUMBER(16)|\t是|\t用户编号|\n|DATA_DATE|\t日期|\tDATE|-|-|\t\t\n|KWH_READING|\t当天电能表示值|\tNUMBER(11,4)|\t-\t|-|\n|KWH_READING1|\t前一天电能表示值|\tNUMBER(11,4)|-\t|-|\t\n|KWH|\t用电量|\tNUMBER(11,4)|-|\t\t用电量=当前示值-前一天示值|\n\n#### 任务描述\n\n根据训练集中的用户用电量数据与窃电用户清单，建立用户用电异常行为分析模型，对测试集中的所有用户进行窃电可能性判断，给出测试集用户窃电可能性排序。\n\n#### 评分方式\n\n本赛题采用MAP（Mean average precision）进行评价。\n参赛选手需要对所有的用电用户（CONS_NO）按照窃电的可能性进行排序，排序靠前的表示更可能是窃电用户。\n在预测排序的前k个用电用户中，实际发生窃电行为的用户的数量Y<sub>k</sub>为。则P@k的定义为：\n$$P@K=\\frac{Yk}{K}$$\n假设预测排序中的真实窃电用户的排序位置分别为，其中r为整个列表中所有窃电用户的数量。那么指标MAP的定义如下：\n$$MAP=\\frac{\\sum_{i=1}^{r}P@k_i}{r}$$\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明\n\n1）提交的数据为csv格式，每行是一个用户编号，按照窃电的可能性排序。\n\n2）结果共N行，（N表示预测用户总数）\n\n如：\n5500119116\n5130169530\n1450410540",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 59,
+  "teams": 1305,
+  "users": 1663,
+  "submits": 8271,
+  "race": {
+    "id": 59,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1280,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1280,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1239,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2016-12-23T14:00:00+08:00",
+        "startTime": "2016-11-15T00:00:00+08:00",
+        "scheduleId": 1239,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2016-12-09T23:59:59+08:00",
+        "listBEndTime": "2016-12-23T14:00:00+08:00",
+        "maxSubmitCount": 20,
+        "listAStartTime": "2016-11-15T00:00:00+08:00",
+        "listBStartTime": "2016-12-10T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/133aea14-0f03-4a12-81dc-119b4083c6ab.png",
+    "organizers": [
+      {
+        "id": 26,
+        "name": "国家电网",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 26,
+      "from": "race",
+      "name": "国家电网",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1152,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1152,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1208,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1208,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": "2016-12-23T14:00:00+08:00",
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2016-12-10T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 39768,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 241,
+      "userId": 7584172
+    },
+    {
+      "id": 39769,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 241,
+      "userId": 7586768
+    },
+    {
+      "id": 39770,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 241,
+      "userId": 7587338
+    },
+    {
+      "id": 39771,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 241,
+      "userId": 7587542
+    },
+    {
+      "id": 245779,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/8bcdfd0f-03c5-4e03-8832-29886f955131.jpg",
+      "cmptId": 241,
+      "userId": 7676734
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

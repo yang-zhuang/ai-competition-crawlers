@@ -1,0 +1,145 @@
+{
+  "id": 341,
+  "title": "SSVEP干电极有训练数据集",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-04-18/BCI-180982.png",
+  "rewardType": 1,
+  "reward": "10000",
+  "cmptDescription": "#### 大赛介绍\n为推进脑-机接口技术的创新突破，推动该技术与各领域产业交流合作，满足人们对医疗、养老等多样化的民生需求，实现该领域与各行业的跨越融合发展，中国电子学会与清华大学医学院联合相关单位于2019年组织举办“2019世界机器人大赛—BCI脑控机器人大赛 暨 第三届中国脑机接口大赛”赛事。本次赛事旨在打造集科技性、创新性、实用性于一体的世界级脑-机接口赛事，使之惠及人类社会生活发挥积极作用。\n\n#### 赛题名称\n脑机接口大赛 — SSVEP干电极有训练数据集\n\n#### 赛题背景\n采集脑电数据通常采用湿电极，虽然信号信噪比高但使用过程繁琐耗时，而干电极具有方便使用的特点，同时具有可接受的信噪比，被认为是面向实际应用的手段。本赛题基于稳态视觉诱发电位脑机接口数据，测试不同算法在拥有预训练数据条件下的识别性能。并根据多名受试者测试数据中的信息传输速率(Information transfer rate, ITR)确定比赛成绩。\n\n\n####  赛题任务\n本赛题中，参赛者需要编写稳态视觉诱发电位脑-机接口识别算法，在有训练数据条件下对包含有稳态视觉诱发响应的EEG信号进行识别分类，最终判定目标EEG信号中包含有哪一类刺激所诱发的稳态视觉诱发响应。\n比赛系统提供一套标准程序接口，由参赛者编写参赛算法并给出具体实现。在参赛算法通过数据读取方法获取数据，并通过反馈方法报告识别结果。使用有效数据越短，识别准确率越高，则最终成绩越高。\n系统主要包括三个接口方法：\n1)算法执行方法：AlgorithmInterface.run()\n2)数据读取方法：ProblemInterface. getData()\n3)反馈方法：ProblemInterface. report()\n\n#### 赛题规则\n**本次比赛中，“SSVEP干电极有训练数据集”赛题为算法建模赛。**\n\n**算法建模赛**：线上赛开始后参赛者可随时提交算法。算法经平台检测可正常运行即视为提交打榜，若算法有误会返回错误消息。线上赛于5月底与6月底各排一次榜，最终根据打榜成绩由专家组选拔出10个队伍。\n组委会将构建参赛团队和企业的沟通渠道，参赛者对于题目有任何疑惑，或对数据有任何建议，可与组委会、企业进行实时交流。在题目磋商期，题目描述将越来越清晰，DF平台也将会定期更新常见问题解答（FAQ）以提高赛题质量与可参与度。 \n\n#### 入围资格\n\nA榜与B榜的赛程结束后，排行榜内前排队伍将由赛委会在线下进行算法验证，验证后将形成最终的A、B榜榜单。\n\n**决赛资格评选需满足如下条件：\n要求至少完成一个范式下的所有赛题。如完成SSVEP无训练数据集，SSVEP有训练数据集和SSVEP干电极有训练数据集三道赛题方有资格参与决赛入围评选。\n为保护参赛者代码，本赛要求提交加密/编译后的代码。但只有同意公开源码并附简要算法说明者方有资格参与决赛入围评选。**\n\n#### 交流社区\n[点击进入社区](https://discussion.datafountain.cn/topics/1073)  不定时分享赛事相关文件、baseline、答疑等\n\n#### 交流QQ群\nSSVEP赛题群：883655751\n\n#### 大赛赛程\n第三届中国脑机接口比赛共7道赛题，由相关高校组织出题，参赛者可以选择多个题目研究，以下为本赛题赛程：\n2019年5月10日,12:00:00 — 2019年7月12日,23:59:59\nA榜时间：2019年5月10日,12:00:00 — 2019年6月21日,23:59:59\nB榜时间：2019年6月22日,00:00:00 — 2019年7月12日,23:59:59\n\n#### 赛程更新公告\n第三届中国脑机接口比赛开赛以来关注持续升温，各参赛队不断刷新榜单新高，脑机接口的概念也随之更广泛的推广。但同时我们也不断的接到反馈：对赛题不理解，对示例看不懂。为了脑机接口知识更加普及，为了增强参赛者对比赛的了解，因此计划召开一次培训会帮助参赛者快速、全面的提升对赛制赛题的认知。培训会拟于6月9日举行，除亲身参加外也可通过网络平台收看参与，相关内容会拍摄成视频并放到网上供观看使用。为保证参赛者有足够的时间编写算法，故决定顺延A榜与B榜结束时间，A榜结束时间调整为6月21日，B榜结束时间调整为7月12日。对此造成的不便，敬请谅解。\n\n#### 大赛奖项\nSSVEP获奖团队将获得总计100,000元的奖金。\n一等奖:50,000元，一支团队。\n二等奖:30,000元，一支团队。\n三等奖:10,000元，两支团队。\n\n#### 组织单位\n大赛指导单位：国家自然科学基金委员会\n大赛主办单位：国家自然科学基金委员会信息科学部、中国电子学会、清华大学医学院\n大赛联合主办单位：西安交通大学机械工程学院、上海大学机电工程与自动化学院、天津大学医学工程与转化医学研究院、国防科技大学机电工程与自动化学院、中科院半导体所\n官方竞赛平台：DataFountain\n大赛协办单位：博睿康科技（常州）股份有限公司、蓝色传感（北京）科技有限公司\n\n\n#### 参赛规则\n秉承开放、共享的精神，本次大赛面向社会各界开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及有志于脑机接口技术与研究者，均可以个人身份组队报名参加，海外参赛者亦可报名参与。 \n\n#### 报名规则\n1.比赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性，组委会承诺会对其中涉及个人隐私的内容予以保密； \n2.参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导； \n3.参赛人员的年龄、国籍不限，但每位参赛者仅能参与一支团队，团队内至少有一名高校学生； \n4.参赛团队可根据兴趣爱好选择一道或多道赛题进行研究并提交方案； \n5.大赛组委会成员和其他直接参与大赛策划、组织、技术服务提供、评审的工作人员、专家及其直系亲属不得参加大赛，组织单位相关人员可以参与大赛但无获奖资格； \n6.参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但入围复赛之后，不允许再变更成员； \n7.所有团队成员成功报名并组建队伍后，创新方案赛可以提交作品方案，大赛期间可以不限次数提交但最新提交的方案将作为最终评审作品。\n\n#### 报名办法\n统一使用大赛合作竞赛平台（www.datafountain.cn）进行网上报名，报名前需注册平台，填写基础信息并通过实名认证，报名并组建队伍（单人参赛也需要建立单人队伍）后即可下载数据用于比赛。",
+  "cmptDataDescription": "#### 培训会资料更新\n培训视频网址培训会视频及PPT资料已经上传到网盘。\n视频链接：https://pan.baidu.com/s/1ozC_hrK0C-yS9OYszo2MFA    提取码：qH5t  \nPPT链接：https://pan.baidu.com/s/1xZ3jky7wf9CZDSWBtkiGdg     提取码：im27  \n\n#### 数据范式简介\n![image.png-31.2kB][1]\n刺激范式包含10个目标（数字0-9，对应结果编号1-10），刺激频率分别9.25~13.75Hz，间隔0.5Hz，每个目标相位相差0.5。实验数据以block为单位，每个block中均为连续采集EEG数据，其中包含数量不定、次序随机的刺激试次。单一block中，每种刺激试次的出现次数也不固定。整个实验过程中，10个目标均同时闪烁。单个试次持续5s，开始屏幕中会出现一个绿块提示框在目标位置周围。从提示框出现时刻开始的5s为刺激阶段，刺激过程中，10个目标同时闪烁，每个目标的亮度按照其预定频率呈正弦变化，受试被要求严格注视提示的目标，从而在其EEG信号中产生稳态视觉诱发响应。每一个试次中，trigger被记录在提示框出现的时刻。\n\n#### 实验数据简介\n实验数据为采样率300Hz的EEG数据，但并未经过其他滤波处理。在检测过程中，参赛者可根据自身算法选择合适的预处理滤波。\n数据流采用模拟在线方式提供。每调用一次数据读取方法，可获得一个新数据包，数据包中包含一定长度的实验EEG数据，以及在该数据包记录过程中收到的trigger信息。\n在同一block中，数据包按照时间顺序依次发送。当一个block中数据发送完毕后，最后一个数据包中将block终止标记blockEndFlag将被置为1。\n若测试数据中包含多组block数据，则一组block数据发送完毕后，数据读取方法被再次调用时，将会开始下一组block数据的EEG，同时数据包内blockID也会随之更新。参赛算法可以根据blockID的变化确定数据包是否在同一个block之中。\n而当所有实验数据发送完毕后，程序终止标记finishedFlag将被置为1。参赛算法检测到finishedFlag为1后，需要自行结束run()方法执行。\n需要指出，由于实验数据来自真实EEG信号，每个block中最后一个数据包的长度可能不是一个定值，在算法开发过程中请特别注意。\n数据包具体格式参见下文程序接口中的系统结构图。\n\n#### 数据导联编号表\n![image.png-29.2kB][2]\n![image.png-49.8kB][3]\nX1,X2,X3无有效信号，CMF(Common Mode Follower)记录common-mode artifacts。\n\n#### 反馈结果、目标频率、初始相位对照表\n![image.png-14.7kB][4]\n\n#### 算法规范\n\n参赛算法调用数据读取方法获取脑电数据。数据读取方法被调用一次，比赛系统会返回一个新数据包，参赛算法可以对新数据包进行缓存并处理。当算法认为接收到的数据足以满足判决条件时，需要调用反馈方法向比赛系统报告识别结果。比赛系统根据数据读取方法的调用次数计算出算法使用有效数据长度，并结合反馈正确率，综合计算出模拟信息传输速率。\n    \n参赛算法需要同时满足以下几个约束条件：\n\n - 试次起止约束：\n在对单一试次数据的检测识别过程中，参赛算法需要在接收到该试次trigger之后开始检测，并且最迟在接收到下一trigger时进行反馈报告。否则，报告结果将被错判为后续试次的识别结果。\n\n - 单试次最大数据长度约束\n本项目对于单一试次最长检测时间设置为5秒。从试次的trigger信号起，参赛算法最多采集5秒的EEG数据，就必须立刻给出反馈结果，否则该试次识别结果将被视为无效。不同被试，不同试次的检测时间可以不同。\n\n - 算法终止约束\n当接收到数据包中Endflag = 1时，意味着所有实验数据均已发送完毕，参赛算法需要停止处理并自行退出。\n\n### 程序接口\n\n#### 参赛者用例\n![image.png-21kB][5]\n\n#### 系统结构\n![image.png-34.5kB][6]\n\n#### 接口函数\n- ProblemInterface\n\n比赛题目接口。包括数据获取方法及结果反馈方法。算法执行过程中，可以调用该接口获取数据，并通过结果反馈方法报告识别结果。比赛系统根据数据获取方法的被调用次数，及结果反馈的正确性进行综合评分。\n\n1. function dataModel = getData(obj)\n输入参数：无\n输出参数：DataModel类型对象\n实现功能：获取下一分段实验数据。\n\n2. function report(obj,reportModel)\n输入参数：ReportModel类型对象\n输出参数：无\n实现功能：反馈识别结果。\n\n - AlgorithmInterface\n\n参赛算法接口。参赛者需要实现该接口，并将程序运行过程填入run()函数中。在算法执行过程中，通过ProblemInterface接口getData()方法获取DataModel类型数据，并通过report()方法返回ReportModel类型结果。当通过getData()获取的DataModel数据中finishedFlag为true时，意味着数据处理完毕，该函数需要自行退出运行。\n\n1. function run(obj)\n输入参数：无\n输出参数：无\n实现功能：算法分析过程。\n\n#### 数据模型\n - DataModel参赛者数据模型\n1. **data:** double类型矩阵，分段数据，例如包含有9导EEG数据在250Hz采样率下，以40ms对数据分段，则单次获取的data为9*10个点。\n2. **eventsPosition:** double类型数组，当前分段数据中事件位置。该数值为相对于该block数据起始时刻的索引位置。\n3. **eventsType:** double类型标量，当前分段数据中事件类型。\n4. **srate:** double类型标量，数据采样率。\n5. **startPosition:** double类型标量，当前分段数据起始时刻相对于该block数据起始时刻的索引位置。\n6. **blockEndFlag:** boolean类型标量，当前block数据是否结束标志。\n7. **personID:** double类型标量，当前数据来源受试者序号(有训练预留，在无训练条件下该值始终不变。)\n8. **blockID:** double类型标量，当前数据来源block序号(有训练预留，在无训练条件下该值始终不变。)\n9. **finishedFlag:** boolean类型标量，测试结束标志。\n\n - ReportModel结果反馈模型\n1. **resultType:** double类型标量，参赛者返回的识别结果编号\n\n#### 开发建议\n**本地调试建议流程：**\n\n - 下载比赛网站上公开的本地调试框架以及调试用数据。 \n   \n - 将调试用数据依照原有文件结构放置于\\TestData目录下。标准结构为\\TestData\\受试者\\数据内容。  \n   \n - 编写算法代码，实现AlgorithmInterface接口，并以run()函数作为入口函数。将所有参赛代码放置于\\AlgorithmImplement目录下。\n   \n - 在算法实现过程中，根据参赛手册要求，通过problemInterface.getData()获取数据，通过problemInterface.report()报告结果。\n   \n - 当检测到finishedFlag后结束run()函数运行。\n   \n - 根据本地框架的报错信息进行调试。并将调试通过的代码(\\AlgorithmImplement目录下所有内容)打包上传到线上比赛系统中。\n   \n - 上传的代码包括AlgorithmInterface的实现类，及其他与算法相关的辅助类。\n\n#### 提交格式\n本赛题支持matlab语言和python语言，参赛者可选择任一编程语言编写算法。\n为保证参赛者代码隐私，提交算法需采用加密/编译后格式。\n如参赛者使用matlab语言，需提交扩展名为.p的文件。\n如参赛者使用python语言，需提交基于python 3.6.8版本的扩展名为.pyc的文件\n\n#### 提交样例\n - 开发示例\n \n参见AlgorithmImplement文件夹中的演示代码（AlgorithmImplement.m，TrainingProcess.m，MTIClass.m）\n\n - 模型训练\n\n执行TrainingProcess.m得到个性化的SSVEP检测模型。加载\\TrainData\\中的数据，对所有被试逐个进行模型训练。示例代码采用基于CCA的空间滤波器设计方法，结合脑电模板匹配的个性化识别算法，对10种SSVEP数据进行识别。个性化的空间滤波器targetFilters，脑电模板targetTemplates保存在TrainingModel中，用于下一步的结果测试。\n\n - 结果测试\n\n执行Main.m，加载\\TestData\\中的测试数据，对所有被试的数据逐个进行测试，由AlgorithmImplement.m完成。针对每个被试，首先加载训练得到的个性化TrainingModel，通过MTIClass.m包含的执行个性化空间滤波和模板匹配的recognize()函数完成测试数据中包含的所有目标的检测。\n\n\n#### Matlab与Python打包方法介绍\n提交算法应为压缩文件包的形式，如“ssvep-algorithm-matlab.tar.gz”。下面介绍打包方法。\n**1.Matlab计算单元封装\n1.1.打包目录结构**\n打包的目录结构必须与例程结构一致，只打包 AlgorithmImplement目录和配置文件forca-node.json，如在包的顶级目录结构如下：\n![image.png-24.8kB][121]\n\n**其中注意：**\n\n - 算法执行文件位置固定为 AlgorithmImplement/AlgorithmImplement.m 或者\n   AlgorithmImplement/AlgorithmImplement.p（加密用户）\n\n - 打包文件中不允许放入测试数据，由于运行保护机制，赛题运行时候使用的是官方数据，因此自带的测试数据不会被加载，放入数据只会让打包文件增大\n\n - 其中 forca-node.json 为赛题配置，内容请见下面1.内容请见下面1.3\n\n**1.2.打包格式要求及工具、指令**\n - 格式要求使用 tartar.gz，首先用 tar 进行全部文件打包，然后使用 gzip 进行压缩\n\n - Windows界面用户可使用7-zip，操作分成两步：\n首先打包成 tar：\n ![image.png-41.7kB][21]\n ![image.png-68.6kB][31]\n然后再打包 gzip\n![image.png-61.9kB][41]\n![image.png-65.9kB][51]\n\n - Linux或者Windows下的bash用户，可使用下面指令打包：\n在源码目录中（打包到上级目录）：\n\ttar czvf ../mywork.tar.gz AlgorithmImplement forca-node.json\n在上级目录中（假设源码目录为mywork）：\n  tar czvf mywork.tar.gz -C mywork AlgorithmImplement forca-node.json\n\n**2.Python计算单元封装\n2.1.打包目录结构**\n打包的目录结构必须与例程结构一致，只打包 AlgorithmImplement目录、配置文件forca-node.json 和依赖文件 requirements.txt，如在包的顶级目录结构如下：\n![image.png-50.3kB][61]\n\n其中注意：\n - 算法执行文件位置固定为 AlgorithmImplement/AlgorithmImplement.py 或者 AlgorithmImplement/AlgorithmImplement.pyc（加密用户，使用python3.6.8编译版本）\n\n - 打包文件中不允许放入测试数据，由于运行保护机制，赛题运行时候使用的是官方数据，因此自带的测试数据不会被加载，放入数据只会让打包文件增大\n\n - 如有外部依赖，请编写 requirements.txt 文件，计算单元会自动拉取依赖\n\n - 其中 forca-node.json 为赛题配置，内容请见下面2.3\n\n**2.2.打包格式要求及工具、指令**\n - 格式要求使用 tar.gz，首先用 tar 进行全部文件打包，然后使用 gzip 进行压缩\n\n - 打包只需要包含算法、forca-node.json以及 requirements.txt\n\n - Windows界面用户可使用7-zip，操作分成两步：\n\n首先打包成 tar：\n ![image.png-36.8kB][71]\n![image.png-68.6kB][81]\n然后再打包 gzip\n![image.png-61.9kB][91]\n![image.png-65.9kB][101]\n \n\n - Linux或者Windows下的bash用户，可使用下面指令打包：\n在源码目录中（打包到上级目录）：\n\ttar czvf ../mywork.tar.gz AlgorithmImplement forca-node.json requirements.txt\n在上级目录中（假设源码目录为mywork）：\n  tar czvf mywork.tar.gz -C mywork AlgorithmImplement forca-node.json requirements.txt\n\n**3.题目配置**\n在源码目录中使用 forca-node.json 进行配置，其中有framework字段确定引用的题目，作品运行的时候，保护机制会根据此配置对框架进行保护（其中包括运行的Problem及评分机制），并且匹配对应的数据集。注意提交时候的匹配关系，否则可能会导致运行错误或者评分程序偏差。\n![image.png-5.6kB][111]\n配置与题目的关系如下：\n| framework字段 | 备注 | \n| :--------: | :----:  | \n| ssvep-may-mat\t| 题目为SSVEP无训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-t-may-mat\t| 题目为SSVEP有训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-de-may-mat\t|题目为SSVEP干电极，MATLAB版本五月打榜数据（已下线）\n| p300-may-mat\t| 题目为P300无训练，MATLAB版本五月打榜数据（已下线）\n| p300-t-may-mat\t| 题目为P300有训练，MATLAB版本五月打榜数据（已下线）\n| mi-may-mat\t| 题目为运动想象无训练，MATLAB版本五月打榜数据（已下线）\n| mi-t-may-mat\t| 题目为运动想象有训练，MATLAB版本五月打榜数据（已下线）\n| ssvep-may-py| \t题目为SSVEP无训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-t-may-py\t| 题目为SSVEP有训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-de-may-py\t| 题目为SSVEP干电极，PYTHON版本五月打榜数据（已下线）\n| p300-may-py\t| 题目为P300无训练，PYTHON版本五月打榜数据（已下线）\n| p300-t-may-py\t| 题目为P300有训练，PYTHON版本五月打榜数据（已下线）\n| mi-may-py\t| 题目为运动想象无训练，PYTHON版本五月打榜数据（已下线）\n| mi-t-may-py| \t题目为运动想象有训练，PYTHON版本五月打榜数据（已下线）\n| ssvep-jun-mat\t| 题目为SSVEP无训练，MATLAB版本六月打榜数据\n| ssvep-t-jun-mat\t| 题目为SSVEP有训练，MATLAB版本六月打榜数据\n| ssvep-de-jun-mat| \t题目为SSVEP干电极，MATLAB版本六月打榜数据\n| p300-jun-mat\t| 题目为P300无训练，MATLAB版本六月打榜数据\n| p300-t-jun-mat\t| 题目为P300有训练，MATLAB版本六月打榜数据\n| mi-jun-mat\t| 题目为运动想象无训练，MATLAB版本六月打榜数据\n| mi-t-jun-mat| \t题目为运动想象有训练，MATLAB版本六月打榜数据\n| ssvep-jun-py| \t题目为SSVEP无训练，PYTHON版本六月打榜数据\n| ssvep-t-jun-py| \t题目为SSVEP有训练，PYTHON版本六月打榜数据\n| ssvep-de-jun-py\t| 题目为SSVEP干电极，PYTHON版本六月打榜数据\n| p300-jun-py| 题目为P300无训练，PYTHON版本六月打榜数据\n| p300-t-jun-py| \t题目为P300有训练，PYTHON版本六月打榜数据\n| mi-jun-py| \t题目为运动想象无训练，PYTHON版本六月打榜数据\n| mi-t-jun-py\t| 题目为运动想象有训练，PYTHON版本六月打榜数据\n\n\t\n请注意不同的赛季会匹配不同的榜单数据，上述配置会持续更新。请关注官方公告，会更新每个赛季的题目配置，请核对提交作品的题目和数据匹配关系，以免出现评分上的偏差以免出现评分上的偏差。\n\n\n  [121]: http://static.zybuluo.com/nxzyq123/p97w6ojt3vxfrn1einxkce6o/image.png\n  [21]: http://static.zybuluo.com/nxzyq123/sddrevg4ez0nucftebpjc6vw/image.png\n  [31]: http://static.zybuluo.com/nxzyq123/9g8zpnrz83wh3u6m0j0ani0j/image.png\n  [41]: http://static.zybuluo.com/nxzyq123/4lxxvd1sozy1udpzl2dar16y/image.png\n  [51]: http://static.zybuluo.com/nxzyq123/d5pyxpta9pbgim0gu5jmodja/image.png\n  [61]: http://static.zybuluo.com/nxzyq123/pysl2rhquvkyrz01ebfdecne/image.png\n  [71]: http://static.zybuluo.com/nxzyq123/73m7vdg1xg0itjw55sfqk0eu/image.png\n  [81]: http://static.zybuluo.com/nxzyq123/s07wea7megels1ayblwclnhu/image.png\n  [91]: http://static.zybuluo.com/nxzyq123/knl8gvtbt9wzrycykp05434w/image.png\n  [101]: http://static.zybuluo.com/nxzyq123/4a4ixnuop87fhn1elflstfdh/image.png\n  [111]: http://static.zybuluo.com/nxzyq123/s0hx8rpczg610014mskn2paq/image.png\n\n#### 评分方式\n本系统以模拟信息传输速率作为评分标准:\n$$ITR=\\frac{60}{T}[log_2Q+Plog_2P+(1-P)log_2\\frac{1-P}{Q-1}]$$\n其中，表示Q目标个数，P表示识别正确率，T表示平均试次时长。ITR的单位是 $\\frac{bits}{min}$ 。 \n特别需要指出，本系统中ITR是按照理想ITR进行计算，即平均试次时间不包含模拟休息时长。\n\n#### 评分细则\n - 性能评估方法\n参赛算法通过数据读取方法获取新数据包。当所得数据包内含有trigger信号时，评分系统将自动开始记录算法识别过程中所使用EEG信号的长度，直至反馈方法被调用。从trigger开始到反馈方法被调用时所获取的EEG数据长度将作为该试次的模拟试次时长。而平均准确率将根据算法反馈结果与真实刺激的一致性进行计算。\n\n**需要特别指出，在本比赛项目中每一个包含trigger的数据包，其依然被视为是前一试次的数据。**而新试次数据是从包含trigger数据包的下一个数据包开始计算。因此参赛算法不可在获取到包含trigger信号的数据包时立刻反馈，而最早需获取到下一数据包后才可反馈。\n\n#### 结果反馈异常处理\n \n    1)重复多次报告\n在一个试次时间内，参赛算法多次反馈结果，则仅按照第一次反馈的时间及结果进行记录。\n\n    2)结果未反馈\n若在一个试次时间内，参赛算法未反馈结果，则该试次时长将被记录为3秒，同时判决结果将被记录为误判。\n\n    3)结果反馈超时\n结果反馈时，从当试次trigger开始计算参赛算法已经获取了超过3秒的EEG数据，则判决结果将被记录为误判，同时该试次时长将按照从trigger开始时刻到结果反馈时刻的数据长度进行计算。\n\n    4)算法执行超时\n为满足脑-机接口系统实时处理需求，本项目同时对参赛算法的计算复杂度有一定要求。本比赛项目将会根据比赛数据量大小确定一个计算时间。若算法复杂度过高导致系统运行超时，则该算法比赛成绩将被视为无效。\n\n#### 模型训练时间\n为减少脑电非平稳问题的影响，本项目脑-机接口的训练数据和测试数据为同一次实验采集，训练和测试的间隔时间有限。因此，为满足在线系统使用的需求，模型训练时间不能太长。初赛不限制算法中的模型训练时间。如算法入围总决赛，需要根据比赛要求优化算法复杂度，使得模型训练能在比赛现场迅速完成。若训练算法复杂度过高导致模型训练超时，则总决赛的成绩将被视为无效。\n\n\n  [1]: http://static.zybuluo.com/nxzyq123/kfne6i659ppnwn292a28hqbx/image.png\n  [2]: http://static.zybuluo.com/nxzyq123/khmyajbrlxc6rrrwq2t6z58f/image.png\n  [3]: http://static.zybuluo.com/nxzyq123/xnhf17njnnmwqizcusb72k9a/image.png\n  [4]: http://static.zybuluo.com/nxzyq123/vjxpgvsowbc3959o34anij33/image.png\n  [5]: http://static.zybuluo.com/nxzyq123/hkc2mc7v0dpsc166gf6ndvch/image.png\n  [6]: http://static.zybuluo.com/nxzyq123/14udddd7ktnclr32cq26pchg/image.png",
+  "cmptFaq": "\n#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ：什么是AB榜？\n\n> A:A/B榜是指在对结果进行评分排名时，将测试数据分割为A/B两份，分别评分并生成对应排行榜。A榜和B榜的存在是为了防止参赛队伍对测试数据过拟合，分割方式可能会采用随机分割方式、时序分割方式或者其他专业分割方式。A榜在“提交开放阶段”为每支参赛队伍的提交结果自动评分并排名,生成A榜；B榜在“提交截止阶段”为参赛队伍选定的候选文件进行自动评分并排名,生成B榜；\n\nQ：AB榜会更换数据吗？\n\n> A：不会。\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。组队截止至初赛A榜结束。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员；\n",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2019-05-08T16:00:00.000Z",
+  "endTime": "2019-07-19T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 6,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 118,
+  "teams": 89,
+  "users": 124,
+  "submits": 317,
+  "race": {
+    "id": 118,
+    "title": "第三届中国脑机接口大赛",
+    "reward": " ",
+    "endTime": "2019-07-19T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1427,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2019-07-19T23:59:59+08:00",
+        "startTime": "2019-05-09T00:00:00+08:00",
+        "scheduleId": 1427,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2019-06-21T23:59:59+08:00",
+        "listBEndTime": "2019-07-19T23:59:59+08:00",
+        "maxSubmitCount": 3,
+        "listAStartTime": "2019-05-09T00:00:00+08:00",
+        "listBStartTime": "2019-06-22T00:00:00+08:00",
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2019-04-03/BCI-487737.png",
+    "organizers": [
+      {
+        "id": 101,
+        "name": "清华大学",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2019-05-09T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 408,
+      "code": "a04",
+      "nameCn": "AI其他",
+      "nameEn": "Others"
+    },
+    {
+      "id": 411,
+      "code": "a0403",
+      "nameCn": "脑机接口",
+      "nameEn": "Brain-computer interface"
+    }
+  ],
+  "industries": [
+    {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 101,
+      "from": "race",
+      "name": "清华大学",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": null,
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 86444,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/b2b5f984-e35a-45e2-8ce5-266c9fca419d.jpg",
+      "cmptId": 341,
+      "userId": 7626824
+    },
+    {
+      "id": 86506,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/e7572509-97b3-4c15-974a-2f251e1eed78.jpg",
+      "cmptId": 341,
+      "userId": 7590876
+    },
+    {
+      "id": 86510,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/8d099f04-c0fa-4504-9a88-1ae6a0fdf7cd.jpg",
+      "cmptId": 341,
+      "userId": 7635015
+    },
+    {
+      "id": 86714,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/GTXeF7GNybjNZUG6R5NNna2q6tS31umTVDiTDFtt.jpeg",
+      "cmptId": 341,
+      "userId": 7615006
+    },
+    {
+      "id": 86762,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 341,
+      "userId": 7587537
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

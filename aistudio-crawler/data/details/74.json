@@ -1,0 +1,110 @@
+{
+  "id": 74,
+  "matchName": "「软件杯」大学生软件设计大赛-高职组：电路板故障检测",
+  "matchAbs": "第十届“中国软件杯”大学生软件设计大赛-高职组赛道，工信部主办重量级大学生国赛！",
+  "statusCode": 1,
+  "createTime": "2021-03-09 14:05:36",
+  "updateTime": "2022-09-06 19:04:32",
+  "matchKey": "",
+  "processId": 211,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛背景\n\n官方网站本赛题页面：[http://www.cnsoftbei.com/plus/view.php?aid=585](https://www.cnsoftbei.com/plus/view.php?aid=585)\n\n随着AI技术的发展，AI融入到了生产、生活的方方面面。而在工业质检领域，AI也变得越来越重要，为提高效率，提升产品品质，降低成本，有限边缘算力下的质检方向也愈加被重视。\n\n在移动电子和IoT领域，PCB（印刷电路板）需求量有了显著提升。而在PCB生产过程中，往往会因为设备问题、流程问题出现一定概率的故障，轻则接触不良，功能缺陷，影响使用体验；重则引发火情，严重影响人民生命、财产安全。目前PCB线路常规线宽为10mil（约0.254mm），PCB质检通常由产线工人使用显微放大镜在强光下目检，效率较低，且长期在强光显微镜下观察PCB板容易对眼睛产生伤害，同时也容易疲劳出错。故提出使用较为低廉的边端算力摄像头系统实现这一任务。\n\n  此次赛题由百度飞桨设置，免费提供Tesla V100 GPU算力，要求选手使用百度AI Studio平台进行报名及训练，基于百度飞桨PaddlePaddle框架进行开发，设计一个可以实现电路板故障检测的模型并部署到有限边缘算力的EdgeBoard中实现验证。其中使用提供的数据集（参赛选手可自行切分训练集及测试集训练优化模型）训练电路板故障检测的模型，并能将模型部署在EdgeBoard上运行为基本功能要求。如学生有能力搭建延展的真实电路板故障检测硬件系统等可作为附加任务加分。\n\n  选手最终需上传优化后的可在EdgeBoard上运行的模型及参数文件包、相关文档到AI Studio赛事界面。如制作延展真实电路板故障检测硬件系统，可补充上传视频、设计图及说明等文件内容。\n\n# 参赛对象及规则\n\n(一) 参赛对象：\n\n全日制普通高等院校(含海外院校)在籍学生(含高职、本科生、研究生及以上学历)，报名将分两组进行，其中A组为本科、研究生及其它，B组为高职类，(本科生、研究生、高职生可报A组赛题，B组赛题只能高职生报名)，此赛题为B组赛题。\n\n(二) 参赛形式：\n\n以组队报名形式参赛，每队可有3名以下(含3名，其中队长1名)队员和1名指导教师组成，指导教师应为学生所在学校的专职教师担任，每个学校或学院报名队伍数量不限。\n\n(三)报名说明：\n\n赛队名称不得含有不文明字眼。\n鼓励跨学科、跨专业、跨年级组队。\n鼓励与海外留学生混合组队参赛。\n参赛选手报名须保证所提供的个人信息真实、准确、有效，否则取消选手参赛资格。\n\n(四)线上赛报名说明:\n\n  2021年3月09日至2021年7月10日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即\n  可报名参赛。 组队报名方法：队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】\n  内容发送给 1名 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 1名 队员加入战队。重复上\n  述方法邀请更多队员加入战队，上限人数不超过3人。 组队报名注意：邀请队员仅在 比赛报名截止前 有效，邀请链接仅用于 单名队员\n  加入自比赛报名截止前一天起（7月10日），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n  \n  比赛流程技术问题，请加入2021年软件杯-百度高职组QQ交流群（**708962623**）\n  \n# 参赛须知补充\n\n公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n\n组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n\n基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；\n\n作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。\n\n# 反作弊说明\n\n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。\n\n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。\n\n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n# 硬件购买链接\n\nEdgeBoard（享官方赛事补贴，请在下单时备注“参加赛项+队伍名称+队长姓名+队长联系方式”，如“软件杯+AAA队+xxx+1xxxxxxxxxx”，联系客服确认信息后改价后付款，请务必使用上述链接购买，货品上的序列号需要在“提交结果”页面填写，且后续服务均基于购买此链接的货品提供）：\n\n[https://aim.baidu.com/product/35beabc0-70fb-435b-9e01-07abe40f70cb](https://aim.baidu.com/product/35beabc0-70fb-435b-9e01-07abe40f70cb)\n\n其他设备参考链接\t\n摄像头（可选，如选手挑战搭建延展的真实电路板故障检测硬件系统等）：\n已验证适配摄像头购买链接：\n\n[https://aim.baidu.com/product/c9d048ff-3bdf-4567-867d-1e81729df3b6?type=preview](https://aim.baidu.com/product/c9d048ff-3bdf-4567-867d-1e81729df3b6?type=preview)\n\n【奖励】\n\n除软件杯官方荣誉及奖励外，决赛总成绩前三名的团队将会共同获得由百度提供的总价值一万元的奖品，相应奖品将根据具体名次予以发放。更有优先机会加入百度领航团，同技术牛人共话AI，享受百度丰富的学习社群资源。百度领航团信息详见：\n\n[https://www.paddlepaddle.org.cn/ppdenavigategroup](https://www.paddlepaddle.org.cn/ppdenavigategroup)\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 竞赛任务\n要求参赛者利用使用百度AI Studio平台进行报名及训练，基于百度飞桨PaddlePaddle框架进行开发，设计一个可以实现电路板故障检测的模型并部署到有限边缘算力的EdgeBoard中实现验证。其中使用提供的数据集（参赛选手可自行切分训练集及测试集训练优化模型）训练电路板故障检测的模型，并能将模型部署在EdgeBoard上运行为基本功能要求。如学生有能力搭建延展的真实电路板故障检测硬件系统等可作为附加任务加分。\n\n选手最终需上传优化后的可在EdgeBoard上运行的模型及参数文件包（格式参考详见“提交结果”页面）、相关文档到AI Studio赛事界面。如制作延展真实电路板故障检测硬件系统，可补充上传视频、设计图及说明等文件内容。\n\n# 评审规则\n评分项：\n\n1.基本需求（70%）\n\n2.功能性技术需求（15%）\n\n3.技术文档（15%）\n\n其中提交参赛作品的基本需求完成度及效果排名为主要的评审要点，占主要评分占比，其次评审作品的创新度和独立性，以及技术文档的撰写。\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 赛题demo\n\n[https://aistudio.baidu.com/aistudio/projectdetail/1612563](https://aistudio.baidu.com/aistudio/projectdetail/1612563)\n\n# 百度的开源数据集\n\n[https://aistudio.baidu.com/aistudio/datasetdetail/73416](https://aistudio.baidu.com/aistudio/datasetdetail/73416)\n\n# 视频演示demo\n\n[https://www.bilibili.com/video/BV1464y1D72G/](https://www.bilibili.com/video/BV1464y1D72G/)\n \n\n# AI Studio操作指南\n\nAI Studio操作指南： [https://blog.csdn.net/weixin_41450123/category_10707833.html](https://blog.csdn.net/weixin_41450123/category_10707833.html)\n\nnotebook使用指南： [https://aistudio.baidu.com/aistudio/projectdetail/39212](https://aistudio.baidu.com/aistudio/projectdetail/39212)\n\n后台任务使用指南： [https://aistudio.baidu.com/aistudio/projectdetail/1173726](https://aistudio.baidu.com/aistudio/projectdetail/1173726)\n\n脚本任务使用指南： [https://aistudio.baidu.com/aistudio/projectdetail/98453](https://aistudio.baidu.com/aistudio/projectdetail/98453)\n\n# 学习资料\n\nPaddleDetection：[https://github.com/PaddlePaddle/PaddleDetection](https://github.com/PaddlePaddle/PaddleDetection)\n请帮助点个star!\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交资料\n\nAI Studio中执行脚本export_model生成的__model__和__param__([https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.0-rc/docs/advanced_tutorials/deploy/EXPORT_MODEL.md](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.0-rc/docs/advanced_tutorials/deploy/EXPORT_MODEL.md))\n\n赛事要求的相关文档或视频\n\nEdgeBoard序列号\n\n# 提交格式\n本次比赛要求必须提交使用深度学习平台飞桨（PaddlePaddle）训练的模型。压缩为.zip格式的压缩包上传，最多上传1个压缩包，且压缩包总大小不超过1G，文件名称需以“EdgeBoard序列号_团队名_作品”命名。如使用序列号为xxxx的EdgeBoard板子，队名为ABC，作品名为123，则上传压缩包名为“xxxx_ABC_123.zip”，命名中只能使用英文、数字和下划线，utf-8标准，中文请使用拼音字母表示。\n\n. xxxx_ABC_123\n\n|____bin\n\n| |______model__\n\n| |______param__\n\n|____doc\n\n| |____1.运行条件说明.docx\n\n| |____3.详细设计文档.docx\n\n| |____5.演示视频.mp4\n\n| |____2.项目概要文档.docx\n\n| |____4.运行结果及示例文件.docx\n\n![图片 11.png](http://bj.bcebos.com/v1/ai-studio-match-sanbox/file/542e77f42a9c4a6ebc882234c39bedcefaf8dc076a494c56a3793cd197744014?authorization=bce-auth-v1%2F6ad0c151ec9b419bb5caedb4f1227254%2F2021-03-09T03%3A20%3A20Z%2F-1%2F%2F69a4db4a2120c6b6506f20bc93cf0239550712f00521f8b3bd47a318fb89ebd3)\n\n![图片 22.png](http://bj.bcebos.com/v1/ai-studio-match-sanbox/file/42038cfd91d345ce8fdbfb9876408b3f9ee8293b1ac64ed7a2ee8d3b2653b0d7?authorization=bce-auth-v1%2F6ad0c151ec9b419bb5caedb4f1227254%2F2021-03-09T03%3A20%3A27Z%2F-1%2F%2Fac5a874aa918ad3553fb54134ed39fff8c2581c59b3066727225fdf9d5698284)\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 211,
+      "matchId": 74,
+      "processName": "线上资格赛",
+      "startTime": "2021-03-09 00:00:00",
+      "endTime": "2021-08-11 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-03-10 00:00:00",
+      "signupDeadline": "2021-08-03 23:59:59",
+      "columns": "",
+      "submitText1": "挑战赛在此提交，若在原作品基础上无优化，请勿提及",
+      "btnSubmitText1": "未晋级通道",
+      "submitText2": "优化后的作品在此提交 ",
+      "btnSubmitText2": "已晋级通道",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "电路板故障检测",
+  "reward": "全国大学生竞赛",
+  "signupCount": 89,
+  "startTime": "2021/03/09",
+  "endTime": "2021/08/11",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/52c6f08e8a7348dd84beb4aafe02f9dbbaebc119d92a4340ac6a111b89fc9a27?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A41Z%2F-1%2F%2Fc9d76f1cb3d9a102120d1a50c19d859a0d11a0c68c2a0acb1b677253528a783b",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=248",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1250,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "https://aistudio.baidu.com/aistudio/technology/74?activityId=1250",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "挑战赛在此提交，若在原作品基础上无优化，请勿提及",
+  "btnSubmitText1": "未晋级通道",
+  "submitText2": "优化后的作品在此提交 ",
+  "btnSubmitText2": "已晋级通道",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

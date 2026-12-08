@@ -1,0 +1,92 @@
+{
+  "id": 556,
+  "matchName": "千言数据集：生成式对话省略与共指消解联合建模评测",
+  "matchAbs": "本比赛重要关注任务型对话系统中的生成式省略与共指消解联合建模，即直接基于对话上下文信息生成补齐省略和将代词替换为原相应槽值的句子。",
+  "statusCode": 1,
+  "createTime": "2022-09-21 15:06:00",
+  "updateTime": "2025-08-06 10:20:13",
+  "matchKey": "",
+  "processId": 1782,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍\n在任务型对话系统中，除了指代现象之外，省略现象也十分常见，这使得准确理解对话变得较为困难。本次评测聚焦于对话中省略和共指消解的联合建模，要求模型能够根据对话已有上下文信息正确判断并还原当前对话语句中省略和被指代的槽值。如果句子中没有省略或指代现象，则输出原句子。               \n本次评测使用中文多领域任务型对话数据集RiSAWOZ，其领域覆盖较广、数据规模较大，旨在为广大自然语言处理领域研究人员和从业者提供高质量数据，以进一步提升中文任务型对话的研究水平，推动自然语言理解和人工智能领域技术的应用和发展。                \n# 数据简介\nRiSAWOZ是一个具有丰富语义信息标注的大规模中文多领域任务型对话数据集，它包含1.12万个已标注的人-人多轮对话，总对话轮数超过15万轮，覆盖12个领域。其中，单领域和多领域的对话分别占数据集的65%和35%。每个对话都进行了广泛的对话信息标注，包括以自然语言描述的对话目标、所属领域、对话状态以及用户和系统双方的对话动作信息。除了以上的对话标注信息之外，RiSAWOZ还提供了关于对话语篇现象（省略和共指）的语言学标注，该标注信息对解决对话中的省略和共指问题具有重要价值。                         \n\n报名比赛后可下载数据集文件。                 \n\n# 数据说明\n数据格式为json，具体说明如下：            \n```\n[\n    {\n        // 对话ID\n        \"dialogue_id\": 30,\n        \"goal_id\": \"flight_weather_goal_2-3###987\",\n        // 对话内容\n        \"dial\": [\n            {\n                // 轮次\n                \"turn\": 0,\n                // 用户侧语句\n                \"usr\": {\n                    // 原始语句（可能包含省略和共指现象）\n                    \"transcript\": \"你好 ， 可以 帮 我 查下 最近 北京 的 天气情况 吗 ？\",\n                    // 还原省略和共指后的完整语句，如果没有省略和共指现象，该字段的值与transcript相同\n                    \"transcript_complete\": \"你好 ， 可以 帮 我 查下 最近 北京 的 天气情况 吗 ？\",\n                    // 语言现象标注：无/指代/省略\n                    \"phenomena\": \"无\"\n                },\n                // 系统侧回复\n                \"sys\": {\n                    \"sent\": \"好 的 ， 您 要查 哪天 的 天气 ？\"\n                }\n            },\n            {\n                \"turn\": 1,\n                \"usr\": {\n                    \"transcript\": \"先帮 我 看看 下 周五 的 ， 下 周五 可能 要 出差 。\",\n                    \"transcript_complete\": \"先帮 我 看看 下 周五 的 北京 的 天气 ， 下 周五 可能 要 出差 。\",\n                    \"phenomena\": \"省略\"\n                },\n                \"sys\": {\n                    \"sent\": \"下 周五 北京 天气 多云转晴 ， 还是 比较 适合 出行 的 。\"\n                }\n            },\n            ...\n        ]\n    },\n    ...\n]\n```\n# 基线系统\n链接: [https://pan.baidu.com/s/1SgnYxvHxxkKSwpdjBCkmuw](https://pan.baidu.com/s/1SgnYxvHxxkKSwpdjBCkmuw) 提取码: tvwt                 \n# 评价指标\nEM：衡量生成的话语是否与ground-truth完全匹配。           \nBLEU-4          \nResolution F1：通过比较生成的单词和仅来自用户话语的省略/部分的ground-truth单词来计算F1。               \n# 文本资料      \n[https://aclanthology.org/2020.emnlp-main.67.pdf ](https://aclanthology.org/2020.emnlp-main.67.pdf)         \n\n# 奖励设置\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：                  \n\n每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力（每天最多16h，每周最多112h，当天有效）。点击学习后台任务运行教程；                \n完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力（最多200h，有效期90天），每个ID仅一次机会；            \n分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。                \n\n# 参赛须知补充      \n（1）公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；       \n（2）组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；      \n（3）基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型结果；如果提交文件与基线模型结果高度相似，则将取消比赛成绩；        \n（4）作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。             \n\n# 反作弊说明          \n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；        \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；                     \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；      \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。       "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n提交的文件格式为json，编码为UTF-8。包含模型对每个turn重新生成的用户话语，若原话语中存在省略或者共指现象，则模型生成完整的话语，若不存在，模型输出原来的话语。              \n# 提交方式\n参赛者以json文件格式，提交模型结果到AI Studio，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。               \n# 提交示例\n每个对话及相应结果由dict表示，key为dialogue_id，value为所有对话轮次组成的列表。每轮结果由dict表示，每个dic包含模型对当前轮生成的用户话语\"generated_user\"。             \n```\n{\n  \"30\": [\n    {\n      \"generated_user\": \"你好 ， 可以 帮 我 查下 最近 北京 的 天气情况 吗 ？\"\n    },\n    {\n      \"generated_user\": \"先帮 我 看看 下 周五 的 北京 的 天气 ， 下 周五 可能 要 出差 。\"\n    },\n    {\n      \"generated_user\": \"下 周五 的 北京 风沙 大不大 ？\"\n    },\n    {\n      \"generated_user\": \"嗯 ， 是 啊 ， 没 办法 。 对 了 ， 能 再 帮 我 看看 下 周五 的 北京 紫外线 强度 怎样 ？\"\n    },\n    {\n      \"generated_user\": \"嗯 。 能 再 帮 我 看看 航班 吗 ？\"\n    },\n    {\n      \"generated_user\": \"下 周五 的 航班 。\"\n    },\n    {\n      \"generated_user\": \"是 的 ， 从 成都 到 北京 的 ， 要 直飞 的 ， 不要 中转 那种 的 ， 太 麻烦 。\"\n    },\n    {\n      \"generated_user\": \"几点 的 四川 航空 3u8885 ？\"\n    },\n    {\n      \"generated_user\": \"那 四川 航空 3u8885 到 北京 的 时间 呢 ？\"\n    },\n    {\n      \"generated_user\": \"哦 ， 四川 航空 3u8885 准点 率 怎样 ？\"\n    },\n    {\n      \"generated_user\": \"哦 ， 四川 航空 3u8885 公务舱 还有 票 吧 ？ 我要 订 公务舱 。\"\n    },\n    {\n      \"generated_user\": \"好 的 ， 谢谢 你 。 一会 就定 。 拜拜 ！\"\n    }\n  ]\n}\n```\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1782,
+      "matchId": 556,
+      "processName": "生成式对话省略与共指消解联合建模评测",
+      "startTime": "2022-09-21 15:04:32",
+      "endTime": "2025-09-24 15:04:32",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-06 15:04:32",
+      "signupDeadline": "2025-09-24 15:04:32",
+      "columns": "{\"en\":[\"score\",\"BLEU\",\"Resolution F1\",\"EM\"],\"zh\":[\"score\",\"BLEU\",\"Resolution F1\",\"EM\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "对话省略与共指消解",
+  "reward": "千言定制大礼包",
+  "signupCount": 120,
+  "startTime": "2022/09/21",
+  "endTime": "2025/09/24",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/220bb49baf8b48f6b8d156c8d48a174f4c8ac484a31441ccbaf29e734d93107c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A14Z%2F-1%2F%2F9515ccadac1dcbf5788b81ccfd3750c8464cbcb090e9c71db3a82928ada480e5",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/972662a9233b4288a22afab3ba9bbe1fd730b9663a1742bcb9eed2e2ed8f2824?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A20Z%2F-1%2F%2F2e8c2a56ed196f4eab28f3e4596900d550d8d31c22df24f38e84f52b68272b19",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

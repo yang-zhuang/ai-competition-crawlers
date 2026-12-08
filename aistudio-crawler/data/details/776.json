@@ -1,0 +1,97 @@
+{
+  "id": 776,
+  "matchName": "PaddlePaddle Hackathon 飞桨黑客马拉松第四期",
+  "matchAbs": "2023 PaddlePaddle Hackathon 飞桨黑客马拉松第四期正式上线，本次活动是面向全球开发者的深度学习领域编程活动，鼓励开发者了解与参与深度学习开源项目。",
+  "statusCode": 1,
+  "createTime": "2023-02-16 16:01:56",
+  "updateTime": "2023-05-22 04:14:20",
+  "matchKey": "",
+  "processId": 2187,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "<font color=red>【重要通知】</font>\n因为3月6日「GitHub没有任何通知」将发布任务认领和赛题信息的账号「冻结并删帖」，导致大家的任务进展受到影响，我们已经第一时间向GitHub申诉，目前正在等申诉结果。<br />\n同时我们经过抢修，修复了大部分内容，并发布了【[新的issue链接](https://github.com/PaddlePaddle/Paddle/issues/51281)】，但是仍然有部分赛题的描述信息与之前版本有出入，我们会持续修改更新～\n<br />\n1、现在大家可以在新的issue这里进行任务认领啦！<br />\n2、之前已经报名的选手，请核对 issue页的进度信息，如果发现自己的信息缺失，请在issue下重新留言，我们会尽快更新上去!<br />\n对各位选手和导师带来的不便，我们再次表达歉意～\n\n\n**2023 PaddlePaddle Hackathon 飞桨黑客马拉松第四期**正式上线，本次活动是面向全球开发者的深度学习领域编程活动，鼓励开发者了解与参与深度学习开源项目。\n\n本次飞桨黑客马拉松由深度学习技术及应用国家工程研究中心主办，飞桨承办，英特尔作为顶级赞助方，OpenVINO、Arm、Hugging Face、Jina AI、TVM、瑞芯微、算能、地平线等共同出品，以线上认领任务的形式进行。\n\n你可以**个人或组队报名**（我们强烈推荐大家组队完成，组队完成提交后，将额外获得飞桨黑客松定制周边）并认领相应任务，根据任务要求完成相应开发，参与项目共建，本次共有四大赛道：<font color=blue>**核心框架开源贡献（PaddlePaddle）、模型套件开源贡献（Paddle Family）、生态伙伴开源贡献（Paddle Friends）、产业合作开源贡献（Paddle Industry）**</font>，并设有**两个难度梯队**，任你选择。\n\n对深度学习与开源贡献感兴趣的你，快来参加活动吧，更有机会获得现金奖励以及来自百度和开源社区技术大咖们的指导与经验分享，更多奖励等你来拿！\n\n## 1、活动流程\n\n### 本次活动整体流程如图，具体说明如下：\n\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/15e5990d7381493cb3299577d08c2b25a611d2a2b8dd4efabe48f1a137273c88?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-04-18T03%3A09%3A57Z%2F-1%2F%2F446483db1165505747cbd26cfced4ee2c4e9d30005cfc4354105686275a3e4c1\" width=\"100%\">\n</p>\n\n\t\n整体会划分为四个阶段：\n\n（一）报名阶段\n\n* 1、**黑客松报名**：进入 AI Studio 点击<font color=blue>【立即报名】</font>（强烈推荐大家组队完成，组队完成任务提交后，将额外获得飞桨黑客松定制周边）。报名成功后，你可以进入<font color=blue>飞桨黑客松微信群</font>，所有活动相关信息都会在群中及时同步，有任何关于任务相关的疑问也可以在群内交流；\n\n   【飞桨黑客松交流群】\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/f065a13deb9344fbb136aa8dbd8f2369dba6519cdb984c918ce9efb9e4edec3a?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-17T07%3A59%3A47Z%2F-1%2F%2Fe688585e53eb6a213139c27da88f17117beab24c1f2422786fbb27baa1a96b36\" width=\"25%\">\n</p>\n\n\n         扫一扫二维码，加入群聊\n\n* 2、**任务认领** ： 选择你想要认领的任务，在 <font color=red>GitHub ISSUE [【PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629) 按格式回复【认领】，完成任务认领</font>。\n\n（二）任务调研阶段\n\n* 1、**提交提案**：本次活动绝大多数任务都需要先提交提案，以功能设计文档（RFC，Request for Comments）的形式与任务导师和社区开发者确定开发方案后，再进行任务的开发：<br />\n1⃣️请按照任务要求，在 [PaddlePaddle/community/rfc](https://github.com/PaddlePaddle/community) 对应的目录下<font color=red>新建 RFC</font>，参考 [RFC 设计文档模板](https://github.com/PaddlePaddle/community/blob/master/rfcs/APIs/api_design_template.md)，对任务进行技术方案设计；<br />\n2⃣️将 <font color=red>RFC 以 Pull Request(PR) 形式提交</font>，并按[邮件参考模板](https:///aistudio.baidu.com/aistudio/competition/detail/777/0/task-definition?previewCode=8aa43848-d2c3-4dd0-9cdb-5b9b17d1d759)发送邮件至<paddle-hack@baidu.com>，以及在 GitHub ISSUE 【[PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629) 下按格式回复【提交提案】；<br />\n3⃣️选择模型复现任务的同学需先发送简历和想复现的文章（可多选）到 <paddle-lwfx@baidu.com> 报名，通过筛选后锁定题目，在飞桨导师1V1的指导下完成复现。<br />\n\n* 2、**签署开源协议**：对于你贡献的源代码，你将拥有合法的知识产权，为了保护你的权益，你需要签署一份[贡献者许可协议](https://cla-assistant.io/PaddlePaddle/Paddle)；\n\n* 3、**提案评审&公示**：设计文档将接受来自于任务导师和社区开发者的评审，并在 PR 中讨论开发方案的细节；\n\n* 4、**产生任务 leader**：第一个通过设计文档评审的开发者将成为该任务的 leader，后续任务开发需按照设计文档进行；若其他开发者先于任务 leader 提交了作品，则他/她的作品需经过任务 leader 的确认（自@任务leader review 后，7个自然日内无回复默认通过），未按照设计文档开发的作品将不会进入评审阶段。\n\n（三）任务开发阶段\n\n* 1、**任务开发**：任务描述中要求 RFC 的任务，需在 RFC 通过评审后按照文档进行开发；未要求 RFC 的任务，可根据任务描述直接进行开发。\n* 2、**提交作品**：确保提交内容完整后，如需合入 代码仓库，则<font color=red>以 Pull Request(PR) 形式提交至指定的代码仓库，待 CI 大部分通过后，依据[邮件参考模板](https://aistudio.baidu.com/aistudio/competition/detail/777/0/task-definition?previewCode=8aa43848-d2c3-4dd0-9cdb-5b9b17d1d759)发送邮件至 paddle-hack@baidu.com，在 GitHub ISSUE [【PaddlePaddle Hackathon 第四期】](https://github.com/PaddlePaddle/Paddle/issues/50629)任务总览 下按格式回复【提交作品】，启动技术评审</font>。\n\n（四）评审与验收阶段\n\n* 1、**作品技术评审**：技术评审启动后，你的作品会由任务导师进行技术层面的评审与交流，你需要时刻关注反馈并与任务导师沟通作品细节，在通过技术评审后，你会获得技术 approve；\n* 2、**锁定冠军**：拿到技术 approve 的开发者会被锁定冠军，即该任务不再评审新的作品提交，结果将公示在 GitHub ISSUE [【PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629)中；\n* 3、**作品验收**：锁定冠军的作品会依据任务要求，完成后续多个环节的验收，包括但不限于：测试验收、产品验收、负责人验收等，每一次验收通过相关人员均会给出 approve，但请注意只有<font color=red>最终被 merge 才算正式通过作品验收</font>，拿到最终的奖励。\n\n## 2、活动日程安排\n\n| **时间**   | **日程**                                                     |\n| ------------ | ------------------------------------------------------------ |\n| **2023/02/20 20:00 GMT+8** | 活动开启（报名开启，任务认领、作品提交通道同步开启） |\n| **2023/04/06 19:00 GMT+8** | 中期大会（所有开发者和飞桨产研共同交流）                                 |\n| **2023/04/22 23:59 GMT+8** | 提案截止（任务提案提交截止） |\n| **2023/05/22 23:59 GMT+8** | 报名&作品提交截止（活动报名通道关闭，后续提交作品无效）                             |\n| **2023/05/28 23:59 GMT+8** | 结果公示（作品以及获奖团队/个人公布） |\n| **2023/05（具体时间待定）** | 优秀作品展示（WAVE SUMMIT深度学习开发者峰会） |\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 任务介绍\nPaddlePaddle Hackathon 是面向全球开发者的深度学习领域编程活动，鼓励开发者了解与参与 PaddlePaddle 开源社区。本次共有四大赛道：\n* 核心框架开源贡献（PaddlePaddle）\n* 模型套件开源贡献（Paddle Family）\n* 生态伙伴开源贡献（Paddle Friends）\n* 产业合作开源贡献（Paddle Industry）\n\n共计近 200+个任务供大家认领，详细任务可以查看 [【PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629)。\n\n# 参与方式\n1、活动参与对象\n\n本次活动面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n 特别注意：\n* 活动主办、合作项目单位，以及有机会接触任务背景的员工不得参与本次活动；\n* 百度公司其他员工可参与活动，并可获得百度额外奖励。\n\n2、活动须知\n\n支持以个人或团队的形式报名并认领任务，允许跨单位自由组队（强烈推荐大家组队完成，组队完成提交后，将额外获得飞桨黑客松定制周边）。\n\n3、活动报名\n\n\n（1）2023年2月20日至2023年5月15日，首先在活动官网完成报名。若组队报名，则由队长统一填写报名信息，完成报名即可；\n\n（2）在 GitHub ISSUE [【PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629) 中，可以查看到本次活动的所有任务，选取感兴趣的任务，按格式回复队名、任务序号、任务对应 fork 链接，即为完成任务认领。\n\n【 补充信息】：\n\n （1）组队报名方法：队长确认报名后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给1名即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请1名队员加入战队。重复上述方法邀请更多队员加入战队，上限人数3人；\n\n （2）组队报名注意：邀请队员仅在比赛报名截止前有效，邀请链接仅用于单名队员加入。自比赛报名截止前一天起，队长不得转让队长身份、解散团队、移除队员，队员不得离开团队；\n \n （3）奖金：每支队伍最多仅能获取3万任务奖金，建议你选择自己最感兴趣的任务进行开发；\n\n （4）官方交流群 【飞桨黑客松微信群】：\n <p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/c53115f083294dafaf48319b76ec087f400309bd61214b25a2b6c89cd1045207?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-17T08%3A00%3A49Z%2F-1%2F%2Fddc3ad6b3bf507da929645ddd0746de524ae5d335dae8ba560bae2216eff87e8\" width=\"25%\"> \n</p>\n \n\n4、任务开发\n\n当你完成相应开发后，如需合入代码仓库，相应的代码需要以 Pull Request 的形式上传到任务 ISSUE 所在仓库，并在 GitHub ISSUE [【PaddlePaddle Hackathon 第四期】任务总览 ](https://github.com/PaddlePaddle/Paddle/issues/50629)中，按格式回复相关的提交信息。黑客松评审组一般会在3个工作日内给出作品反馈，如果符合任务要求，则实时通报该任务已经被完成。\n\n 注意：\n\n （1）活动评审会将按日更新所有任务的状态信息到 GitHub ISSUE [【PaddlePaddle Hackathon 第四期】任务总览](https://github.com/PaddlePaddle/Paddle/issues/50629) 中；\n\n （2）如果发现有恶意提交或抄袭等不正当行为，将会取消参与活动资格。\n\n 5、飞桨黑客松不收取任何报名费用\n\n 6、活动过程中的任务问题可以发送邮件至 paddle-hack@baidu.com 与我们联系\n\n# 邮件模版\n提交提案\n\n标题： [Hackathon No.任务编号] 提交提案\n\n内容：\n\n飞桨团队你好，\n\n【队名】：XXX\n\n【序号】：任务编号\n\n【状态】：提交提案\n\n【PR链接】：你的 PR 链接\n\n如：\n\n标题： [Hackathon No.100] 提交提案\n\n内容：\n\n飞桨团队你好，\n\n【队名】：百度飞桨\n\n【序号】：100\n\n【状态】：提交提案\n\n【PR链接】：https://github.com/PaddlePaddle/community/pull/1\n\n提交作品\n标题： [Hackathon No.任务编号] 提交作品\n\n内容：\n\n飞桨团队你好，\n\n【队名】：XXX\n\n【序号】：任务编号\n\n【状态】：提交作品\n\n【PR链接】：你的 PR 链接\n\n如：\n\n标题： [Hackathon No.100] 提交作品\n\n内容：\n\n飞桨团队你好，\n\n【队名】：百度飞桨\n\n【序号】：100\n\n【状态】：提交作品\n\n【PR链接】：https://github.com/PaddlePaddle/Paddle/pull/1\n"
+    },
+    {
+      "tabName": "奖项设置",
+      "tabKey": "related-material",
+      "md": "# 奖项设置\n### 1、常规奖项\n根据任务难度划分，完成所选任务并通过黑客松评审组验收，将可获得对应金额现金奖励。\n\n| 难度 | 标志 | 金额|\n| -------- | -------- | -------- |\n| 进阶     |⭐ ⭐    | ￥8,000/任务   |\n| 基础     | ⭐     | ￥3,000/任务    |\n\n<br />\n部分合作项目任务单设奖励：\n\n* OpenVINO项目：\n\n| 奖项    | 标志    | 金额     | 数量    | 奖金总额    |\n| -------- | -------- | -------- | -------- | -------- |\n| 任务205（Notebook）专项奖金池    | 为了鼓励任务205的开发者更多地提交有创意、可落地的、具有潜在商业价值的PR，提交<br />任务205（Notebook）PR的开发者除了任务奖金外，还将有额外机会参与瓜分10,000元。<br />1.提交PR即有机会获得500-3000的奖励；<br />1.1若代码被Merge，则可以获得3000元奖励；<br />1.2如代码未被Merge，但代码可以跑通，开发者在提交的PR中附上代码跑通的截图，<br />则可获得500元奖励，优秀的代码则可以获得500元以上，3000元以下的奖励。<br />2.要求：代码不可照搬其他已经提交的开发者PR；参赛者共同监督抄袭行为。 | ¥10,000     |   1  |   ¥10,000  |\n| 早鸟提交奖（进阶任务）    | 4.5前提交RFC/Proposal    | 京东价值799的NCS2一支     | 15    |  /   |\n|早鸟提交奖（基础任务）     |  3.5前提交PR   | 京东价值799的NCS2一支     | 15    |     /     |\n\n <br />\n\n\n* Hugging Face项目：\n创意奖：一等奖奖金￥3,000（1名），二等奖奖金￥1,000（5名）；三等奖 面值 200 元京东卡（10名）  \n参与奖：一二三等奖获奖队伍也将获得 50 美元 HuggingFace store 代金券一张\n参与奖：证书荣誉、飞桨黑客松周边礼品\n\n\n特别说明：\n\n* 除部分任务有多个获奖者，若一个任务出现两个及以上作品提交，将根据提交 Pull Request 的最后一个 commit 的时间顺序进行验收，第一个通过验收的作品可获得奖金；\n* 若该任务仅有一个作品提交，未100%完成但完成部分足够优质，经评审组评审后，可根据<font color=blue>完成进度</font>按照对应比例进行现金奖励发放；\n* 若一个任务的提案与作品非同一人提交，则提交的作品需基于提案设计完成开发，并拿到任务 leader（即通过提案的开发者）的确认（自@任务leader review 后，7个自然日内无回复默认通过），奖金最终会发给作品通过验收的开发者。\n\n\n### 2、特别奖项\n黑客松评审组将根据全部有效提交作品的质量，从创意度、贡献度、实现度三个角度评定，颁发若干特别奖项，感谢开发者们对开源社区的贡献：\n\n* 开源创意奖 ¥5,000\n* 开源贡献奖 ¥5,000\n* 最佳实现奖 ¥5,000\n\n### 3、其他奖励\n\n* 活动中完成任务的开发者，可获得百度招聘绿色通道；\n* 活动中完成任务的开发者，均可获得百度开源证书奖励。\n\n特别注意：\n* 以上所有提及金额均为税前金额；\n* 任务奖项评定需开发者提供完整作品（包括任务对应提交内容以及活动总结等）及团队成员名单。\n\n# 重磅福利\n为了帮助大家更快更好的完成任务内容开发，本次活动预计会有10+系列直播同步推出，针对通用开发流程、PaddlePaddle框架、基础API开发、算子性能优化、模型套件开发、全场景高性能AI部署、飞桨科学计算等相关项目技术讲解、开源社区贡献等内容，都有来自百度等深耕该方向的工程师深入讲解，系列直播时间安排，敬请期待。\n# 反作弊声明\n* 参与者禁止注册多账户报名，一经发现取消获奖资格；\n* 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径参与活动，一经发现取消获奖资格；\n* 可以接触到任务的相关人员，其提交作品不计入奖励范围。\n\n# 其他\n* 百度在法律法规许可范围内对本活动规则享有解释权。\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2187,
+      "matchId": 776,
+      "processName": "1",
+      "startTime": "2023-02-16 16:01:15",
+      "endTime": "2023-05-22 16:01:15",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-02-16 16:01:15",
+      "signupDeadline": "2023-05-22 18:00:00",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "框架开发、模型开发",
+  "reward": "￥1000,000",
+  "signupCount": 1708,
+  "startTime": "2023/02/20",
+  "endTime": "2023/05/22",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/9c64964ca1ab4248b7842e0ac823f5a7e0f643ac28514bcebf975e661979472e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A31Z%2F-1%2F%2F6a75716d325e5bcc2ba48fe81839775c1d564ace691604cfb778a98c79f960b4",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/8ca94a3d4a8d46778340b4272a2c57504c85b0d7a75742c0a9f18ed9be81029e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A32Z%2F-1%2F%2Fde8c7e08a78a804ebc920a6a1a06b50daf7c7090d906530eb12ba3bf5f7fcf38",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

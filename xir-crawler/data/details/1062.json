@@ -1,0 +1,199 @@
+{
+  "id": 1062,
+  "title": "电磁信号调制方式识别",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/7ffc3c0ecb41c5093df13c4c67e9b67aa6c3826a.jpg",
+  "icon2": null,
+  "rewardType": 2,
+  "reward": "CCF权威证书",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n\n## 赛题介绍\n\n**• 赛题背景**\n\n随着电子和通信技术的快速发展以及无线电设备数量的不断增加，人们面临的电磁环境日趋复杂，对电磁频谱和电磁辐射源的监管需求也随之增大。调制方式识别是无线通信领域中的一项关键技术，在认知无线电、智能通信、无线电监管和电子对抗等多个领域都有广泛的应用。调制方式识别通过提取信号特征区分不同信号调制类型，提高了电磁空间的管控能力，对电磁空间安全发展有着至关重要的作用。\n\n**• 赛题简介**\n\n本次竞赛构建电磁信号调制方式识别数据集，并基于该数据集进行训练推理，识别出未知信号的调制方式，通过此次竞赛提高真实环境中调制方式识别的准确率，促进该技术的应用和发展。\n\n**• 赛题任务**\n\n本赛题的任务为电磁信号调制方式识别，依据采集真实有效的信号IQ数据，利用机器学习和深度学习等相关技术，建立稳健、精准和高效的调制方式识别模型，判断未知信号的调制方式。\n\n\n\n## 赛程规划\n\n该赛题为训练赛，具体赛程安排如下：\n\n> ▪ 2024/10/18，发布大赛赛题，选手可登录大赛官网报名；\n> ▪ 2024/10/18，开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜。排行榜上将记录选手的最高成绩，相关团队必须自行保存最高成绩作品的源代码以备审核；\n> ▪ 2024/12/09（12:00），截止报名组队；\n> ▪ 2024/12/09（24:00），截止作品提交；\n> ▪ 2024/12/20，获奖名单公示。\n\n\n\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|证书/奖杯|\n|:----:|:----:|:----:|\n|一等奖|最终排行榜前5%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|二等奖|最终排行榜前5%（不含）-10%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|三等奖|最终排行榜前10%（不含）-20%（含）队伍|由CCF颁发的训练赛获奖证书 |\n\n\n## 获奖名单\n|奖项|获奖团队|\n|:----:|:----:|\n|训练赛一等奖|qq79845658（ID:347137）|\n|训练赛一等奖|ivsn（ID:353765）|\n|训练赛一等奖|前沿领航队（ID:354333）|\n\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n\n",
+  "cmptDataDescription": "## 赛题任务\n\n本赛题的任务为电磁信号调制方式识别，依据采集真实有效的信号IQ数据，利用机器学习和深度学习等相关技术，建立稳健、精准和高效的调制方式识别模型，判断未知信号的调制方式。\n\n\n## 数据简介\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           \n本次数据包含了16种信号调制方式类型，共计约12617个信号IQ数据。数据来源全部为真实环境中采集的信号IQ数据，信号接收采样率为10MHz，每一个IQ文件采集时长为1ms。由于信号IQ数据为复数，在存储过程中将数据的实部和虚部分开存储，在读取数据后，需要将实部和虚部合并还原为复数形式的IQ数据。\n\n## 数据说明\n\n数据文件夹包含3个文件，依次为：\n|文件类别|文件名|文件内容|\n|:----:|:----:|:----:|\n|训练集|train.json|训练数据集，标签label|\n|测试集|test.json|测试数据集，无标签|\n|字段说明|字段说明.xlsx|训练集和测试集字段说明|\t\n\n## 提交要求\n\n参赛者将结果文件以json格式提交，同时需要将结果文件命名为submission.json，结果文件提交格式应符合UTF-8编码格式要求，提交模型结果到赛题页面，平台进行在线评分，实时排名。\n\n## 提交示例\n\n结果文件submission.json中需要包含results、id和predicted_label三个字段，result字段用于存放所有测试集数据的处理结果，id字段表示所处理数据的唯一标识，需严格对照测试集中给定的数据id，predicted_label字段表示模型处理后的结果。\n\n```\n{\n\t\"results\": [\n\t\t{\n\t\t\t\"id\": 1721874168010000018,\n\t\t\t\"predicted_label\": 5\n\t\t},\n\n```\n\n## 评测标准\n\n本赛题采用marco-F1值进行评价，详细评分算法如下：\n\n$\\left\\{\\begin{array}{l}\\mathrm{P}=\\frac{T P}{T P+F P}, \\text { 精确率 } \\\\ \\mathrm{R}=\\frac{T P}{T P+F N}, \\text { 召回率 } \\\\ F 1=\\frac{2 * P * R}{P+R}, F 1 \\text { 得分 }\\end{array}\\right.$\n\n其中，TP是真样例，FP是假阳例，FN是假阴例，通过以上公式得到该类F1值，最后对16个调制方式类别F1值计算平均数。\n",
+  "cmptFaq": "## 平台使用\n\n> **非大陆用户如何实名认证？**\n> 非大陆用户可以通过“海外实名认证”渠道人工完成实名认证\n\n> **如何组队？组队需要注意什么？**\n> 所有报名参加同一赛题的参赛者，可进行组队操作；每队1-5人，不可重复组队；报名之后，默认自己为一队。\n在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请：\n ▪ 我的队伍：可查看及编辑队伍名，查看队友信息；\n ▪ 参赛队伍：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n ▪ 组队申请：可以查看并处理其它队伍发送给本队伍的组队申请。\n ▪ 每队1-5人，不可重复组队，一旦组队不可撤销，加入别的队伍则成为别的队伍成员，本队消失。\n\n",
+  "typeId": 11,
+  "cmptAgreement": "",
+  "startTime": "2024-10-17T16:00:00.000Z",
+  "subTitle": "本次竞赛构建电磁信号调制方式识别数据集，并基于该数据集进行训练推理，识别出未知信号的调制方式，通过此次竞赛提高真实环境中调制方式识别的准确率，促进该技术的应用和发展。",
+  "endTime": "2024-12-09T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 0,
+  "raceId": 235,
+  "teams": 297,
+  "users": 314,
+  "submits": 102,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": null,
+  "industries": [
+    {
+      "id": 113,
+      "code": "b09",
+      "nameCn": "通信",
+      "nameEn": "Communication"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2482,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-12-09T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-10-18T00:00:00+08:00",
+      "scheduleId": 2482,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2024-12-09T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-10-18T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 10
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

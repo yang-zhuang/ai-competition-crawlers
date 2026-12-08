@@ -1,0 +1,70 @@
+{
+  "id": 409,
+  "matchName": "2022信创“大比武”——新型电力系统人工智能应用大赛",
+  "matchAbs": "“新型电力系统人工智能应用大赛”是2022信创“大比武”活动的赛道之一，以“信智当下·创见未来”为主题，由中国电力企业联合会主办，中国电力企业联合会科技开发服务中心承办,国家电网有限公司国家电力调度控制中心、中国电力科学研究院有限公司、国网信息通信产业集团有限公司、百度在线网络技术（北京）有限公司提供技术支持。旨在广泛吸纳社会各界力量，探索人工智能在电力系统应用新场景、新范式。",
+  "statusCode": 1,
+  "createTime": "2022-07-21 12:54:38",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 1224,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "<img src=\"https://ai.bdstatic.com/file/CAAA1965060E49639A195DE5937DE6E7\" width = \"1200\"  alt=\"未标题-2.png\" align=center /><br>\n# 一、活动背景\n为加快推动能源电力数字化转型，有效整合电力行业技术研究和应用研发资源，努力构建电力信息技术创新生态，稳步助推电力信创产业高质量发展，在北京航空航天大学、北京理工大学、中国电子工业标准化技术协会信息技术应用创新工作委员会的指导下，由中国电力企业联合会牵头，会同国家电网、南方电网及五大发电集团等，依托信创平台，开辟首个以“电力系统与人工智能相结合”为主题的活动方向，即“新型电力系统人工智能应用”。活动以电力行业人工智能技术突破和应用创新为重点课题，面向企业和开发者，通过举办高质量的技术与应用交流活动，助推能源电力数字生态快速演进。\n\n# 二、组织形式\n**（一） 主办单位：**  \n中国电力企业联合会  \n\n**（二）承办单位：**  \n中国电力企业联合会科技开发服务中心  \n\n**（三）技术支撑单位：**  \n国家电网有限公司国家电力调度控制中心  \n中国电力科学研究院有限公司  \n国网信息通信产业集团有限公司  \n南瑞集团有限公司  \n百度在线网络技术（北京）有限公司  \n奇虎360科技有限公司  \n# 三、奖项设置\n### （一）  应用单元奖项设置\n* 一等奖(1个）：奖金6万元（人民币）\n*  二等奖(3个）：奖金4万元（人民币）\n*  三等奖(6个）：奖金2万元（人民币）\n*  优秀奖(15个）：奖金5千元（人民币）\n\n### （二）   技术单元奖项设置\n* 一等奖(1个）：奖金6万元（人民币）\n* 二等奖(3个）：奖金4万元（人民币）\n* 三等奖(6个）：奖金2万元（人民币）\n* 优秀奖(10个）：奖金5千元（人民币）\n\n\n# 四、报名方式\n**报名时间： 详见各单元报名页面**    \n**报名方式：**     \n应用单元： [点击进入报名页面](https://aistudio.baidu.com/aistudio/competition/detail/421/0/introduction )   \n技术单元：     \n赛题1-基于强化学习技术的源网荷储实时协同调度：[点击进入报名页面](https://aistudio.baidu.com/aistudio/competition/detail/423/0/introduction)    \n赛题2-电力生产知识图谱自动构建：[点击进入报名页面]( https://aistudio.baidu.com/aistudio/competition/detail/425/0/introduction)   \n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 请前往下方各单元子页面报名参赛  \n## 应用单元： \n[https://aistudio.baidu.com/aistudio/competition/detail/421/0/introduction ](https://aistudio.baidu.com/aistudio/competition/detail/421/0/introduction )   \n## 技术单元：     \n### 赛题1-基于强化学习技术的源网荷储实时协同调度：\n[https://aistudio.baidu.com/aistudio/competition/detail/423/0/introduction](https://aistudio.baidu.com/aistudio/competition/detail/423/0/introduction)    \n### 赛题2-电力生产知识图谱自动构建：\n[ https://aistudio.baidu.com/aistudio/competition/detail/425/0/introduction](https://aistudio.baidu.com/aistudio/competition/detail/425/0/introduction)   \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "AI，新型电力系统",
+  "reward": "¥725,000",
+  "signupCount": 1121,
+  "startTime": "2022/07/27",
+  "endTime": "2022/09/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/10fb231d505848ed83d91a83f4d066dcdbf45ad2b36a4cc984dd786a5f6363c9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A04Z%2F-1%2F%2F3bd73c7a485ad82beac151b738270b0778387ed559bfd4920fa26154a727a93a",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/22f49468af974afdac3320549acc7ad2d21907c6bdbe48f1acb3857c61851334?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A11Z%2F-1%2F%2F0ad3f7286227eb38fec8f5448458241b614dc6c60c20b8109d03039115ea27a1",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/add?boardId=300",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

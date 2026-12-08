@@ -1,0 +1,92 @@
+{
+  "id": 345,
+  "matchName": "2022年广东省职工职业技能大赛-电力人工智能竞赛",
+  "matchAbs": "本次竞赛分为预赛和决赛两个阶段，预赛阶段分为理论考试和创意实操两部分、决赛阶段分为理论考试和技能实操两部分，重点考察电力人工智能整体知识水平和实际分析和解决问题的创新能力。",
+  "statusCode": 1,
+  "createTime": "2022-06-14 14:23:06",
+  "updateTime": "2022-12-07 10:00:01",
+  "matchKey": "",
+  "processId": 1914,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "根据《关于做好2022年度广东省职工职业技能大赛工作的通知》（粤工总〔2022〕21号）要求，为深入促进广东省电力人工智能专业技术交流，努力打造一支理论水平高、业务能力强、心里素质过硬、数字化素养高的电力人工智能专业队伍，不断加强广东电网有限责任公司技能人才队伍建设，进一步在广大员工中树立“以赛促培、以赛促学、全员提升”的竞赛理念，为公司加快创建全国最好世界一流省级电网企业提供坚强人才保障，特举办此次竞赛。\n\n* 主办单位：广东省总工会、广东省人力资源和社会保障厅、广东省工业和信息化厅、广东省科学技术厅\n* 承办单位：广东省总工会全职工技术协作中心、广东电网有限责任公司\n* 协办单位：惠州供电局、广东电网公司培评中心\n* 技术支持单位：百度集团\n\n# 赛程安排\n\n| 时间 | 赛程 | \n| -------- | -------- | \n|2022年12月5日    | 团体实操赛启动报名     | \n|2022年12月6日    | 数据下载开放    | \n|2022年12月6日    | 团体实操赛截止报名     | \n\n# 奖项设置\n\n| 类别 | 数量 | \n| -------- | -------- | \n|团体奖杯    | 一等奖1个，二等奖2个，三等奖3个，优秀组织奖6个     | \n|个人奖杯    | 一等奖1个，二等奖3个，三等奖5名    | \n\n# 参赛对象及要求\n**参赛对象**：本次竞赛面向初赛通过的单位开放（其它参赛报名不纳入本次评奖），参赛选手要求热爱本职工作，遵纪守法，有良好的职业道德；各选手为各参赛单位劳动合同制在职员工。\n\n**参赛要求**：\n1. 比赛仅限广东地区（除深圳）供电企业参加，各局限1支代表队；\n2. 选手需本科及以上学历，具有1年及以上从事人工智能相关专业工作经验；\n3. 参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n# 参赛方式及规则\n1. 所有参赛选手都必须在百度大脑AI Studio平台注册报名；\n2. 参赛者在规定时间内须使用深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛；\n3. 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人（注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队）；\n5. 除主办方提供的数据集外，参赛选手不得使用任何其他渠道的标注数据，否则视为作弊行为；\n6. 参赛队伍可在参赛期间随时上传测试集的预测结果，每天最多评测5次，比赛管理系统会实时更新各队伍的当前最高成绩与当前最新榜单排名情况。\n\n# 参赛须知补充\n1. **公平竞技**： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n2. **组织声明**： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n3. **基线模型**： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；\n4. **作品产权**： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n\n\n# 反作弊说明\n1. 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n2. 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n3. 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n4. AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n# 其他\n1. 本次比赛不收取任何报名费用；\n2. 百度及百度网盘在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n电网安全巡检运维场景中，电网变电站内存在大量仪器设备，需要定期巡视，通过仪表盘的读数判断设备的运行状态、健康状况等。现有的巡视模式为工作人员对仪表盘拍照存档，再根据照片手工读取相关数据并记录。首先，人工读取仪器仪表图像数据存在个体误差与偶然误差，数据难以同一标准下被量化，其精确性也很难得到保障。其次，由于机器人巡检及无人机巡检在巡视过程中采集的图像数据数量大，使人工录入的工作量增大。实际生产环境中存在大量同类型外观类似而量程不同的的仪表盘，易导致人工读取录入时因混淆图像而录入错误数据。综上，希望通过人工智能技术解决在电网巡检场景中海量图片处理的业务痛点，降低人力成本，提升电网安全维护的效率，助力数字电网持续提升。\n\n# 比赛任务\n本题目聚焦电力设备仪表盘读数智能识别问题。要求参赛选手开发出可靠的计算机视觉算法，针对变电站电力设备的仪表盘进行智能识别，识别其读数。参赛选手需要通过组委会提供的样本数据(详见数据集描述，不可使用扩展数据集）， 基于样本数据的检测框/分割线等信息，完成图像中表计的指针占全量程的百分比识别。\n\n# 数据简介\n1. **数据产生的渠道**：变电站日常生产过程中的定期巡视\n2. **数据产生的方式**：工作人员或巡检机器人对仪表盘拍照存档\n3. **应用领域**：电力生产-变电站巡视\n4. **使用场景**：变电站内存在大量仪器设备，需要定期巡视，通过仪表盘的读数判断设备的运行状态、健康状况等。需要工作人员对仪表盘拍照存档，再根据照片人工读取相关数据并记录\n5. **数据集概况**：我们不仅提供彩色的实拍场景图像，同时我们也提供对应的仪表盘标注信息，每张图象对应一个标注文件\n\n# 数据说明/数据描述\n本次大赛提供含有表计标注结果的图像近万张，数据集为人工现场拍摄照片，照片格式为JPG，每张照片对应有一个同名标注文件，标注文件格式为json。标注文件包含：仪表盘量程、读数，仪表盘定位坐标、刻度值、刻度、指针、螺丝。初赛期间公布训练集（有标注）、验证集（有标注）、测试集（无标注作为测试集）。\n为方便参赛者使用，本次竞赛的标注数据为json文件，其基本结构如下：\n\n```javascript\n{ “data”:  {...},\n “result”:  {...}，\n “view”:  {“image-label”}\n}\n```\n\n其中data字段的数据结构如下：\n```javascript\n{\n“image_url”: int,\n“name”: str\n}\n```\n\nresult 字段的主要数据结构如下：\n```javascript\n{\n“data”:\n [{“type”: rect,   # rect or line\n  “label”: [str],\n     “coordinate”:\n[ {“x”: xmin, “y”: ymin},\n{“x”: xmax, “y”: ymin}, \n{“x”: xmax, “y”: ymax} ,\n{“x”: xmin, “y”: ymax}]\n      },\n{“type”: line,  # rect or line\n   “label”: [str],\n“coordinate”:\n         [{“x”:  x1, “y”: y1}, \n{“x”: x2, “y”: y2}]\n}, \n... \n]\n    }\n```\n\n    \ninfo 字段的主要数据结构如下：\n```javascript\n    {\n“info”:\n[{“value”: str,\n  “header”: str},\n ...\n]\n} \n```\n# 评测指标\n1. 参赛者需上传zip格式的检测结果文件到比赛官网。其中zip格式的文件应当只包含一个json文件。并将提交文件限制在200M之内。\n2.提交的文件格式与COCO竞赛数据集一致，数据结构如下所示：\n\n```javascript\n  [{\n“image_id”: str,\n “results”:\n [{\n  “percentage”: float,\n   “name”: str,\n   “score”:  float,\n   “location”: {“xmin”: xmin, \n“ymin”: ymin, \n“xmax”: xmax, \n“ymax”: ymax}\n    }, ...]\n}, ...\n]\n```\n\n3.评分标准：\n* 根据每张图像中预测的percentage， 自动根据测试集标注中的量程信息，计算表计读数。\n* 预测读数与真实读数不大于最小刻度*2范围。每张图的计算公式： |percentage(pred) * 量程 - 读数（gt)| < = 2 * 最小刻度\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "提交的结果文件应为一个 zip 格式压缩文件，内含一个 json 格式的文件，其数据结构如下：\n```javascript\n[\n    {\n        \"image_id\": str, # 图像文件名\n        \"results\": [\n            {\n                \"percentage\": float, # 读数百分比 [0.0 - 1.0]\n            }\n        ]\n    },\n    ...\n]\n```\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1914,
+      "matchId": 345,
+      "processName": "团体实操",
+      "startTime": "2022-12-06 00:00:00",
+      "endTime": "2022-12-09 18:30:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-12-07 10:00:00",
+      "signupDeadline": "2022-12-07 11:00:00",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "目标检测、语义分割",
+  "reward": "颁发相关荣誉称号",
+  "signupCount": 60,
+  "startTime": "2022/12/06",
+  "endTime": "2022/12/09",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/cc793a53526e4e9c908ab336a1ed4a645fcf0b50fb6b4ffa9a71277f566ad4f1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A00Z%2F-1%2F%2F8a2e208b1f997bf8f660b6962a6a32fd2f95a1f644ae73b80d2c7068002327f9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/7fb5e471aab747f1ab506bc28e75f938f8c710dc25574e5f9183ea9845d06130?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A09Z%2F-1%2F%2F0363ce3983ec8ba3baa3b0204c438c74f6ed5ebe14509d304314570b0bbc1b5a",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

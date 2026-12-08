@@ -1,0 +1,22 @@
+{
+  "flag": "business-solution",
+  "intro": "# 一、赛事背景\n\n随着全球环保意识的提高和政府对碳排放的限制，双碳行业的发展迅速壮大，涵盖了能源、交通、建筑等多个领域。然而，双碳行业的发展也面临着一些挑战。首先，由于行业领域广泛，业务解决方案的生成过程复杂繁琐，需要耗费大量人力物力。其次，随着行业发展的不断推进，新技术、新产品不断涌现，传统的业务解决方案生成方式已经无法满足市场需求。\n\n为了解决这些问题，我们提出了基于双碳行业下的业务解决方案生成系统。该系统支持图像输入和文字输入，通过对行业相关图片和文字信息的分析和处理，自动生成符合双碳行业需求的业务解决方案。\n\n# 二、赛事任务\n\n基于双碳行业下的业务解决方案生成系统要求支持图像和文本输入，输出业务解决方案，业务解决方案须有大纲及各章节内容。业务解决方案生成系统的模型选择、信息处理及计算资源皆为赛题选手自行选择和处理。\n\n# 三、评审规则\n\n## 1、数据说明\n\n本次比赛的数据集属双碳行业数据，数据的获取由选手从网络上搜索或爬虫获取，此次比赛只有一个阶段，即终赛。\n\n## 2、评估指标\n\n本次比赛由赛题方人工评测，选手可参考以下指标进行自测。\n\n![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/4dd2bb87-2153-4763-83d1-f6d4921f8bf4/214.png)\n\n![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/fb434abf-41b0-4fef-afca-5147d0b32555/215.png)为系统总得分，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/fcc2d6fc-c6cb-411c-8965-8e7e67e7c590/216.png)为文本输入系统后得分，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/f41b4ec1-2bea-4768-9a46-962220a381a6/217.png)为图像输入系统后得分，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/d969daaf-756c-41e3-9ade-edb12aa8dc39/218.png)为文本输入项对应的系数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/21aa7a0f-e340-4c27-bc3c-6d058988403b/219.png)为图像输入项对应的系数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/e98633e3-3324-491f-9074-79a293d4041c/220.png)，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/3368e238-e046-4c9b-befb-7f9c441618d8/221.png)。\n\n![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/ec31c4f1-0387-4065-b485-97fae2ba223b/222.png)\n\n![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/1794f4c5-7c05-4888-9d8e-a13fb394533d/223.png)为文本或图像输入后大纲内容正确输出词汇数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/df4d4899-15d0-4df1-995e-c7ddd3cc52f6/224.png)为文本内容中大纲的总词汇数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/248afd95-0363-4be2-80cc-019e66f05d84/225.png)为文本或图像输入后正文内容正确输出词汇数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/839d2efa-3074-4233-ad89-b8c9c8acc32d/226.png)为文本总词汇数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/c7b776f6-f5c9-4dac-bde7-0a0c65f3eb40/227.png)为大纲内容重要性系数，![](https://ai-contest-static.xfyun.cn/dashboard/2023-08-22/b94748f1-0d82-42f2-a6b2-c183e8a2aa50/228.png)。\n\n## 3、评测及排行\n\n本赛题不提供下载数据，选手需从网络上获取双碳行业相关数据，选手在本地进行算法调试，在比赛页面提交结果。排行由赛题方通过人工评审方式按照Score得分从高到低排序。\n\n# 四、作品提交要求\n\n1、文件格式：提交模型、代码和说明文档的zip文件\n\n2、文件大小：无要求\n\n3、文件详细说明：输出文件包含大纲和正文\n\n4、作品最终提交需包含代码用于验证\n\n（p.s：若zip文件大小超过500M，请将作品发送至邮箱AICompetition@iflytek.com进行提交。邮件名称格式：赛题名称-团队/选手名称-作品名称）\n\n# 五、赛程规则\n\n本赛题实行一轮赛制\n\n赛程周期\n\n## 8月22日-9月20日\n\n1、8月22日10：00发布赛题\n\n2、比赛作品提交截止日期为9月20日17：00\n\n## 现场答辩\n\n1、最终前三名团队将受邀参加科大讯飞全球1024开发者节并于现场进行答辩\n\n2、答辩以（10mins陈述+5mins问答）的形式进行\n\n3、根据作品成绩和答辩成绩综合评分（作品成绩占比70％，现场答辩分数占比30％）\n\n# 六、奖项设置\n\n- 入围决赛\n\n  - 科大讯飞1024开发者节全场通票\n\n  - 决赛入围证书\n\n  - 科大讯飞创孵基地绿色入驻通道\n\n  - A.I.服务市场入驻特权\n\n- 决赛胜出\n\n  - 决赛奖金，赛道TOP3选手将阶梯获得赛道奖金，第一名5000元、第二名3000元、第三名2000元\n\n  - 参与1024全球开发者节颁奖盛典，现场授予奖金、证书与定制奖杯\n\n  - A.I.全链创业扶持\n\n  - 绿色就业通道&实习就业Offer",
+  "faq": "1、数据使用有哪些要求？\n\n本次大赛提供的全部数据、信息等，视为科大讯飞的保密信息。未经允许，任何人不可以任何形式使用、传播、披露、授权他人使用。\n\n2、限制原则是什么？\n\n作品必须健康、合法、无任何不良信息及商业宣传行为，不违反任何中华人民共和国有关法律。须保证原创性，不侵犯任何第三方知识产权或其他权利；一经发现或经权利人指出，主办方将直接取消其参赛资格，科大讯飞保留赛事解释权。\n\n3、作弊行为界定及处罚。\n\n一旦发现任何利用平台或规则漏洞进行作弊的行为，以及其他一切使用不良手段影响竞赛公平、公正的行为，赛事组委会有权取消该选手成绩。尤其是同一团队组建多支队伍提交多次结果的刷榜行为，一经发现则取消所有雷同队伍的成绩。赛事组委会保留最终解释权。\n\n4、比赛过程中可以使用除提供的数据外的其它数据吗？\n\n可以。\n\n5、可以使用预训练模型吗？\n\n可以。\n\n6、是否允许选手将数据集用于科研或论文发表？\n\n不可以。",
+  "meta": {
+    "semiFinalEnd_basic_problem": "1999-09-09",
+    "prelimEnd_basic_problem": "2023-09-20",
+    "semiFinalBegin_basic_problem": "1999-09-09",
+    "bonus_basic_problem": "1",
+    "registerBegin_basic_problem": "2023-08-22",
+    "cover_basic_problem": "https://fdfs.xfyun.cn/group1/M00/0A/7C/rBWhC2TkG-WAc_iLAACgAFqwVps522.png",
+    "registerEnd_basic_problem": "2023-09-20",
+    "finalBegin_basic_problem": "2023-10-24",
+    "type_basic_problem": "algorithem",
+    "prelimBegin_basic_problem": "2023-08-22",
+    "desc_basic_problem": "随着全球环保意识的提高和政府对碳排放的限制，双碳行业的发展迅速壮大，涵盖了能源、交通、建筑等多个领域。然而，双碳行业的发展也面临着一些挑战。首先，由于行业领域广泛，业务解决方案的生成过程复杂繁琐，需要耗费大量人力物力。其次，随着行业发展的不断推进，新技术、新产品不断涌现，传统的业务解决方案生成方式已经无法满足市场需求。\n为了解决这些问题，我们提出了基于双碳行业下的业务解决方案生成系统。该系统支持图像输入和文字输入，通过对行业相关图片和文字信息的分析和处理，自动生成符合双碳行业需求的业务解决方案。",
+    "name_basic_problem": "基于双碳行业下的业务解决方案生成系统",
+    "finalEnd_basic_problem": "2023-10-24",
+    "sponsorName_basic_problem": "阳光电源股份有限公司"
+  },
+  "page_style": "1"
+}

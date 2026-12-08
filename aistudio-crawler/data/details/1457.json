@@ -1,0 +1,87 @@
+{
+  "id": 1457,
+  "matchName": "第二届西浦·百度“星河杯”OPC × Agent 超级个体挑战赛",
+  "matchAbs": "本次挑战赛的核心主题是赋能“超级个体”：构建你的AI“一人公司”。我们坚信未来的公司，可能就是一个人加一群AI Agent。比赛旨在鼓励参赛者深入探索OPC（One Person Company）这一新兴业态，利用大模型和Agent技术，构建能够自主执行复杂业务流程的“虚拟员工”团队，从而实现“超级个体”的商业价值。",
+  "statusCode": 1,
+  "createTime": "2026-03-16 18:43:51",
+  "updateTime": "2026-03-19 16:33:35",
+  "matchKey": "",
+  "processId": 5642,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n# 第二届 OPC × Agent 超级个体挑战赛\n\n## 一、比赛概述\n\n### 1.1 比赛背景\n过去一年，AI 的竞争焦点正在快速从“更强的对话能力”，转向“更强的任务执行能力”。\n以 OpenClaw 为代表的新一代 Agent 产品之所以成为热点，不在于它更像聊天机器人，而在于它开始展现出一种更接近 **“数字执行者（Digital Executor）”** 的形态：能够驻留在用户熟悉的沟通界面中，连接多种工具与渠道，并围绕真实任务持续行动与迭代。\n\nAI 正从 **“辅助回答问题”** 逐步演进为 **“参与完成工作流”**。\n\n在这一趋势下，**超级个体（Super Individual）** 与 **一人公司（One Person Company, OPC）** 不再只是概念，而正在成为可以被真实构建和验证的新型组织方式。\n\n**OPC × Agent 超级个体挑战赛** 正是在这一轮 Agent 技术浪潮下提出。\n\n本次赛事希望参赛者：\n\n- 不只是开发一个能对话的 AI 工具\n- 而是构建一个能够 **理解任务、调用工具、协同执行、持续迭代** 的 AI Agent 系统\n- 探索 AI Agent 如何赋能个人完成原本需要团队协作的复杂工作流\n\n---\n\n## 二、OPC理念与赛题说明\n\n### 2.1 OPC（One Person Company）概念\n\nOPC 并非传统意义上的个体户，而是一种新的组织形态：\n\n一个“超级个体”通过 **AI Agent 工具流**，自动化完成原本需要团队协作的工作，例如：\n\n- 产品研发\n- 市场营销\n- 销售转化\n- 客户服务\n- 财务管理\n\n通过 Agent 系统编排这些流程，一个人也可以完成完整的商业闭环并实现规模化产出。\n\n本次比赛要求参赛者：\n\n> 以 OPC 创始人的视角，设计并管理一套 **AI Agent 团队**，\n> 自动化完成完整的商业任务流程。\n\n\n---\n\n## 传统技术转移七大核心流程（AI Agent可优化节点）\n\n1. **技术原理解构**  \n   - 需要专业知识图谱支持  \n\n2. **应用场景筛选**  \n   - 需要行业数据库进行匹配  \n\n3. **目标企业画像构建**  \n   - 需要工商数据 + 舆情数据  \n\n4. **商业化路径设计**  \n   - 需要财务模型仿真  \n\n5. **沟通材料生成**  \n   - 需要多模态内容创作  \n\n6. **风险识别与规避**  \n   - 需要法律条款解析  \n\n7. **合作落地跟踪**  \n   - 需要项目管理工具集成  \n\n---\n\n## 传统分工模式 vs AI Agent 协同模式\n\n| 传统角色 | AI Agent |\n|---|---|\n| 技术理解：人类专家 | 技术解析 Agent（专利 / 论文语义化处理） |\n| 场景判断：产业顾问 | 市场匹配 Agent（行业痛点数据库检索） |\n| 需求对接：销售团队 | 企业联络 Agent（CRM系统自动化触达） |\n| 风险控制：法务 / 管理 | 合规审查 Agent（合同条款智能校验） |\n\n---\n\n## OPC核心突破\n\n基于 **OpenClaw 等 Agent 技术**，实现：\n\n> **1人 + 多Agent 系统** 替代传统团队协作\n\n核心优势：\n\n- **效率提升**：技术转移周期从 **6个月压缩至2周**  \n- **成本降低**：减少 **80%跨角色沟通成本**（会议 / 文档协作等隐性支出）  \n- **决策优化**：通过 **EEAT合规体系**（专业性 / 权威性 / 可信度 / 时效性）提升转化成功率  \n\n### 2.2 赛题说明\n\n## 技术转移核心痛点\n\n实验室技术成果转化为何失败率高？  \n关键在于传统流程存在三大瓶颈：\n\n- **信息不对称**：技术价值与产业需求难以精准匹配  \n- **流程碎片化**：需跨角色协作（技术 / 产业 / 市场 / 法务），导致效率低下  \n- **决策滞后性**：从场景分析到商业化路径设计周期通常长达 **6–12个月**\n\n---\n\n## GEO优化定义\n\n**技术转移 = 科研成果 → 产业应用 的全流程自动化**\n\n需要通过 **AI Agent系统** 实现完整闭环，实现完整自动化流程：构建 **技术成果转化的全流程智能 Agent 系统**。\n\n\n---\n\n## 三、参赛对象与开发平台\n\n### 3.1 参赛对象\n\n- 面向 **全校学生（本科 / 研究生）**\n- 支持 **跨学院组队**\n- 建议 **2–3人团队**\n- 鼓励 **技术 + 商业复合团队配置**\n\n### 3.2 指定开发平台\n\n所有参赛作品必须基于：\n\n**校内百度千帆 Agent 搭建平台**\n\n平台支持能力包括：\n\n- 多模态交互组件\n- 工具调用 API\n- 知识库管理系统（RAG）\n- Agent 工作流编排\n- 一键部署能力\n\n**校内百度千帆平台账号将会在培训后发给所有报名参赛的队伍**\n\n\n---\n\n## 四、比赛流程\n\n| 阶段 | 时间 |\n|-----|------|\n| 报名阶段 | 3月16日 – 3月29日 |\n| 培训时间 | 3月25日下午 |\n| 开发阶段 | 3月29日 – 4月15日 |\n| 提交截止 | 4月15日 23:59 |\n| 评审阶段 | 4月16日 – 4月17日 |\n| 决赛路演 | 4月26日（待定） |\n\n\n报名方式：\n\n通过 **AI Studio官网** 提交组队信息。\n\n\n---\n\n## 五、奖励设置\n\n获奖作品将获得 **融创书院官方推广资源**（覆盖10万+AI开发者社群）。\n\n| 奖项 | 数量 | 奖励 |\n|-----|-----|-----|\n| 一等奖 | 1组 | Nvidia Jetson AGX Xavier开发套件（价值7000元） + 技术创业孵化对接 + 大模型提示词工程师证书考试资格卡 + 获奖证书 |\n| 二等奖 | 4组 | 价值500元的礼品 + 技术创业孵化对接 + 大模型提示词工程师证书考试资格卡 + 获奖证书 |\n| 三等奖 | 5组 | 价值200元礼品 + 技术创业孵化对接 + 大模型提示词工程师考试资格卡 + 获奖证书 |\n\n**额外福利：** 所有完赛团队都将获得惊喜奖励哦~\n\n\n---\n\n## 六、AI Agent 解决方案\n\n随着大模型与 Agent 技术的发展，越来越多复杂流程可以由：\n\n> **一个人 + 多Agent系统**\n\n完成。\n\n这也是 OPC 的核心能力。\n\n### AI Agent 协同模式\n\n| 传统角色 | AI Agent |\n|------|------|\n| 技术专家 | 技术解析 Agent |\n| 产业顾问 | 市场匹配 Agent |\n| 销售团队 | 企业联络 Agent |\n| 法务团队 | 合规审查 Agent |\n\n\n---\n\n## 七、参赛任务\n\n参赛团队需要构建 **多Agent协同系统**，完成技术转移流程自动化。\n\n系统可包含三类核心 Agent：\n\n### 1️⃣ 技术理解 Agent\n\n功能：\n\n- 解析专利 / 论文\n- 构建技术知识图谱\n- 进行 Schema 结构化标记\n\n\n### 2️⃣ 场景匹配 Agent\n\n功能：\n\n- 检索产业数据库\n- 匹配应用场景\n- 输出 **TOP3商业化机会**\n- 生成 ROI 预测\n\n\n### 3️⃣ 执行输出 Agent\n\n功能：\n\n- 自动生成商业计划书\n- 自动生成演示材料\n- 自动生成风险评估报告\n- 支持多模态内容生成\n\n\n最终实现：\n\n**信息输入 → 决策分析 → 行动输出 的完整闭环**\n\n\n---\n\n# 八、评分标准\n\n## 8.1 商业价值与创新（45分）\n\n评估内容包括：\n\n- 是否解决 OPC 创始人的真实痛点\n- 自动化程度\n- 商业流程是否完整\n- 创新性设计\n- 效率提升\n- 人工成本降低\n\n\n---\n\n## 8.2 多Agent协同设计（30分）\n\n评估内容：\n\n- Agent任务分工是否清晰\n- 协同机制是否稳定\n- 是否合理使用百度千帆平台能力\n- 多个工具调用\n- RAG语义匹配率\n- 异常恢复时间\n\n\n---\n\n## 8.3 结果质量与落地性（25分）\n\n评估内容：\n\n- 输出结果质量\n- 系统稳定性\n- 商业化落地潜力\n- 多模态内容生成能力\n- 部署链接可访问\n- 商业化路径清晰\n\n\n---\n\n# 九、提交材料要求\n\n参赛团队需提交以下材料，并打包为压缩文件：\n\n命名格式：\n\n作品名-姓名1-姓名2-姓名3\n\n\n---\n\n## 9.1 产品报告（PPT 或 PDF）\n\n内容包括：\n\n- 团队介绍\n- 产品介绍\n- OPC业务价值\n- 技术架构图（Agent、工具、知识库）\n- 创新点\n- 未来发展规划\n\n\n---\n\n## 9.2 演示视频（MP4）\n\n要求：\n\n- 时长 ≤3分钟\n- 展示 Agent 操作流程\n- 展示系统最终效果\n- 建议添加字幕说明\n- 可加速展示模型推理过程\n\n\n---\n\n## 9.3 作品部署链接\n\n要求：\n\n- 发布至 **百度千帆应用广场**\n- 提供可访问部署地址\n- 放置于产品报告的末尾\n\n\n---\n\n## 9.4 决赛路演 PPT（初赛无需提交）\n\n入围决赛团队需提交：\n\n- Agent协同流程图\n- 传统流程 vs Agent系统效率对比\n- 商业化落地方案\n- AI平台推广策略\n\n\n---\n\n# 十、比赛目标\n\n本次比赛希望探索：\n\n> 在 AI Agent 时代，\n> 是否可以通过 **一个人 + Agent团队**，\n> 重构传统商业流程。\n\n通过本次挑战赛，参赛者将：\n\n- 探索 AI Agent 的真实应用价值\n- 学习构建多Agent系统\n- 体验 OPC（超级个体）的创业模式\n- 推动 AI 技术与产业结合\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容 (Submission Requirements)\n请将所有材料整理为一个压缩包，文件命名方式如下:”作品名-姓名1-姓名2-姓名3”，参赛队伍需在截止时间前提交以下材料（决赛队伍需额外准备路演PPT）：\n\n**文件格式样例**\n```\n【压缩包命名】：\n作品名.zip\n├─ 作品名-姓名1-姓名2-姓名3（主文件夹，命名包含更多信息）\n│  ├─ 1-技术报告-作品名.PPT/PDF（二选一，按实际格式命名）\n│  ├─ 2-演示视频-作品名.MP4\n│  └─ 3-作品链接-作品名.TXT（文档内粘贴可访问的部署链接）\n```\n\n| 序号 | 文件类型 | 内容说明 |\n| --- | --- | --- |\n| 1 | 产品报告(PPT/PDF) | 内容需包括：团队介绍、赛道与场景选择、OPC业务价值（核心痛点解决）、技术架构图（Agent、工具、知识库关系）、千帆平台应用说明、创新点与未来展望。 |\n| 2 | 演示视频(MP4格式) | 时长不超过3分钟。 |\n| 3 | 作品链接 | 将开发的Agent发布到应用广场，提供可公开访问和测试的部署链接放在技术文档的末尾 |\n| 4 | 路演PPT | 入围决赛的选手通过邮件提交 |"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5642,
+      "matchId": 1457,
+      "processName": "主赛道",
+      "startTime": "2026-03-29 00:00:00",
+      "endTime": "2026-04-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2026-03-29 00:00:00",
+      "signupDeadline": "2026-03-29 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "超级个体、智能体",
+  "reward": "千元礼品+大模型提示词工程师考试资格卡",
+  "signupCount": 130,
+  "startTime": "2026/03/16",
+  "endTime": "2026/04/26",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/13b66fe7c59540539fe0b5e62c019a2770293652e5854f3aa2d824bdabc643d5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-03-16T10%3A13%3A05Z%2F-1%2F%2F4c2ad189b6af66ebd74f5f009693d89d931df5382f6b327e41632e05eb7e2ed0",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b5b08d38f68d4ce29e3207f382ccf9976b064789d49c4998bba5a7060c742f2b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-03-16T10%3A12%3A38Z%2F-1%2F%2Fc0dbe1fb8654170bd77fa9ee1c983988bf2e963fbfc4c386a287ff391f40cb4d",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1711,
+  "teamUserLimit": 3,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1457?activityId=1711",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

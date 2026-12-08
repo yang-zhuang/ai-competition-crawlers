@@ -1,0 +1,102 @@
+{
+  "id": 16,
+  "matchName": "飞桨轻量级目标检测挑战赛",
+  "matchAbs": "由2019百度之星开发者大赛降低难度而来，要求选手使用飞桨找出图像中所有感兴趣的目标，确定它们的位置和大小，同时考虑模型的精度和算法效率。",
+  "statusCode": 1,
+  "createTime": "2019-11-25 21:36:43",
+  "updateTime": "2021-05-10 22:16:55",
+  "matchKey": "detection",
+  "processId": 62,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 第二期飞桨挑战赛简介\n\n9月起，飞桨新增挑战赛系列，选手基于官方提供的baseline，使用飞桨设计并优化一个新模型，成绩必须高于官方baseline在测试集/评测模型中的成绩，最终排名靠前的选手将获得现金、京东卡奖励，以及飞桨定制奖杯、证书。\n\n第一期飞桨挑战赛《城市区域功能分类》火热进行中，选手基于2019国际大数据比赛提供的遥感影像和互联网用户行为数据，使用飞桨设计一个城市区域功能的分类模型。截止11月24日，挑战赛吸引了550支队伍、563名选手报名。其中，近70支参赛队伍提交了有效结果，8成高于官方baseline（0.672分），第一名成绩逼近0.89。\n\n第二期飞桨轻量级目标检测挑战赛温暖来袭！本次挑战赛由2019百度之星开发者大赛冠军、Litchll队长张鹏松发起，聚焦计算机视觉领域的目标检测任务，要求选手找出图像中所有感兴趣的目标，确定它们的位置和大小。相比只考虑精度的传统目标检测比赛，本次比赛同时需要关注模型算法的效率。Round 1官方baseline score：1.8\n\n特别注意：选手必须使用深度学习平台飞桨进行模型的设计、训练和预测，不允许使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。\n\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。\n\n#  赛程赛制\n\n1.本期挑战赛分为 Round 1 和 Round 2两个阶段。在各阶段，参赛团队须按时、合规地提交参赛作品。\n\n2.Round 1：使用COCO 2017 val集对选手提交的模型进行评估。选手需在规定时间内提交基于飞桨训练的模型，需高于官方baseline score（1.8），本轮top 20进入Round 2。\n\n3.Round 2： 对top 20参赛团队进行最终评估，其中mAP以在COCO 2017 test-dev上评测的结果为准，最终评选出top 10获奖团队。\n\n4.大赛日程安排\n\n|时间|日程|\n|---|---|\n|2019/11/25|启动报名，公布比赛规则|\n|2019/12/23|Round 1评测入口开启|\n|2020/1/12|报名截止|\n|2020/1/15|Round 1评测入口关闭，截止提交结果|\n|2020/1/17|公布Round 2 名单，启动Round 2测评|\n|2020/1/22|公布第二期飞桨挑战赛获奖名单|\n\n5.百度公司对本比赛规程拥有最终解释权。\n\n# 奖项设置\n\n|名次|数量|金额|\n|---|---|---|\n|一等奖|1名|￥10,000 + 飞桨定制奖杯|\n|二等奖|2名|￥8,000 + 飞桨定制奖杯|\n|三等奖|3名|￥5,000 + 飞桨定制奖杯|\n|优胜奖|4名|价值1000元京东卡|\n\n1.比赛中表现优秀的同学可获得**百度校招绿色通道**：2020年毕业的同学免笔试参加补招，2021年毕业的同学免笔试参加2020年春季百度实习生校招。\n\n2.Round 1 报名成功并提交有效成绩高于官方baseline score（1.8）的前50名团队成员均可获得飞桨棒球帽1顶！\n\n#### ***特别注意**\n\n##### 1.以上所有提及金额均为税前金额。\n\n##### 2.获奖评定需选手按要求提供项目代码及材料。\n\n# 参赛方式\n\n#### 1.参赛对象\n\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n**特别注意**：\n\n（1）2019百度之星开发者大赛 top 11团队/成员不计入本次评奖，上述团队/选手报名并提交有效结果可获得飞桨大礼包1份\n\n（2）大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛\n\n（3）百度公司员工可参与排名，但不得领取奖金\n\n#### 2.参赛要求\n\n（1）支持以个人或团队（线下自由组队）的形式参赛，**每支参赛队伍的人数不超过3人**，允许跨单位自由组队，每人只能参加一支队伍。\n\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\n\n#### 3.比赛报名\n\n（1）2019年11月25日至2020年1月12日，登陆AI Studio报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛。\n\n- **团队形式参赛**，万众期待的AI Studio比赛组队功能已于9月底正式上线，一个人搞定不如一群人相助，快给你们的团队想个酷炫的名字吧！\n\n- **组队报名方法**，队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给 **1名** 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 **1名** 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数不超过3人。\n\n- **组队报名注意**：邀请队员仅在 **比赛报名截止前** 有效，邀请链接仅用于 **单名队员** 加入。自比赛报名截止前一天起（2020年1月11日），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n\n（2）百度大脑AI Studio是基于百度深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[AI Studio](https://aistudio.baidu.com/)查看更多内容。\n\n（3）百度大脑AI Studio为参赛选手提供了免费GPU Tesla V100算力：\n\n - **登录即送算力**，每天登录AI Studio并运行Notebook即可获得12小时GPU算力，连续登录5天额外领取48小时GPU算力（有效期7天）。\n\n - **想要获取更多算力**加入百度飞桨挑战赛交流群获取专属算力码。\n\n（4）竞赛技术交流社区（[AI Studio人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)）\n\n（5）官方交流群\n- 百度飞桨挑战赛交流QQ群：680192208\n- 使用飞桨过程中遇到问题，加入飞桨官方QQ交流2群（796771754）\n\n#### 4.飞桨系列挑战赛不收取任何报名费用。\n\n\n# 反作弊声明\n\n•\t参与者禁止注册多账户报名，一经发现将取消成绩\n\n•\t参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩\n\n•\t可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖\n\n\n# 其他\n\n百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\r\n\r\n近年来，深度学习技术在很多方向都取得了巨大的成功，尤其是计算机视觉领域，已经实现了广泛的落地和应用，但由于深度神经网络计算复杂度高，模型参数量大，限制了其在一些场景和设备上进行部署，特别是在移动嵌入式设备的部署。因此，模型小型化技术成为最近几年学术界和工业界研究的热点，模型小型化技术也从最开始的网络剪枝、知识蒸馏、参数量化等发展为最新的神经网络架构搜索(NAS)和自动模型压缩等技术。\r\n\r\n目标检测任务要找出图像中所有感兴趣的目标，确定它们的位置和大小，是计算机视觉领域的几个核心问题之一。由于各类物体有不同的外观、形状、尺度和姿态，加上成像时的光照、遮挡等因素干扰，目标检测一直是计算机视觉领域最具有挑战性的问题之一。基于此，第二期飞桨挑战赛将采用目标检测作为考察选手的题目。\r\n\r\n目标检测算法从最早的 Two-Stage 算法：RCNN、faster-RCNN等，到 Single-Stage 算法：YOLO、SSD等，不仅在检测精度上有着巨大的提升，模型的复杂度和计算量也大大减少。即便如此，在移动嵌入式设备上进行实时处理目前仍然是一个巨大的挑战。\r\n\r\n相比只考虑精度的传统目标检测比赛，本次轻量级目标检测比赛不仅关注模型的精度、同时还要考虑模型的效率。\r\n\r\n# 比赛任务\r\n\r\n本次竞赛任务为轻量级目标检测，参赛者需要找出所给图像中所有感兴趣的目标，确定它们的位置和大小。参赛者需提供1个飞桨（PaddlePaddle）模型，模型输出所给图片中每个目标的信息，包括boundingbox([x0,y0,x1,y1])、类别信息和分数。\r\n\r\n# 数据集介绍\r\n\r\n为降低参赛者接入轻量级目标检测任务的成本，本次比赛的训练和测试全部使用 [COCO2017](https://aistudio.baidu.com/aistudio/datasetdetail/7122 ) 目标检测竞赛相同的数据，该数据集包含超过80个类别、20万张图片的训练、验证和测试数据。\r\n\r\n组委会将对Round1 top20 团队进行最终评估，其中Round2 中 mAP 是以在 COCO2017 test-dev上评测的结果为准，与Round1以COCO2017 val评测不同。\r\n\r\n# PaddleSlim Demo\r\n点击 [此处](https://aistudio.baidu.com/aistudio/projectdetail/86232) 掌握更多PaddleSlim使用方法，对模型进行剪枝、蒸馏和压缩，快速取得比赛好成绩。\r\n\r\n# 官方baseline（1.13更新版本4）\r\n\r\n第二期飞桨轻量级目标检测挑战赛官方baseline正式发布，点击 [此处](https://aistudio.baidu.com/aistudio/projectDetail/245582 ) 了解更多详情。Round 1 官方baseline score 1.8，更多baseline详情陆续发布中，敬请期待！"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "2019百度之星开发者大赛学习资料更新后供参赛选手参考。\r\n\r\n------------\r\n\r\n\r\n## 比赛资料\r\n\r\n- **COCO2017数据集**，本次比赛训练、测试全部使用COCO2017目标检测数据，包括80个类别、20万张图片的训练、验证和测试数据。点击 [此处](https://aistudio.baidu.com/aistudio/datasetdetail/7122)下载。\r\n\r\n- **2019百度之星开发者大赛官方基线**，点击 [此处](https://aistudio.baidu.com/aistudio/datasetdetail/7122)下载PaddlePaddle_baseline_model.zip。\r\n\r\n- **2019百度之星开发者大赛轻量化检测评测工具**，点击 [此处](https://github.com/PaddlePaddle/models/tree/develop/PaddleCV/Research/astar2019)下载score.py。\r\n\r\n- **第二期飞桨轻量级目标检测挑战赛官方基线**，点击 [此处](https://aistudio.baidu.com/aistudio/projectDetail/245582) fork官方基线。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\r\n\r\n1.各赛段结果提交, 需要使用提交命令及token。在AI Studio Notebook项目代码页面最下方模块中将token写入, 并执行该模块代码即可。（了解Notebook项目如何创建并运行, 请点击 [这里](https://ai.baidu.com/ai-doc/AISTUDIO/Dk3e2vxg9#%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%BF%90%E8%A1%8Cnotebook%E9%A1%B9%E7%9B%AE) )\r\n\r\n```\r\n!rm -rf submit.sh\r\n!wget -O submit.sh http://ai-studio-static.bj.bcebos.com/script/submit.sh\r\n!sh submit.sh 结果文件路径 token\r\n```\r\n\r\n样例：\r\n\r\n```\r\n!sh submit.sh /home/aistudio/data/data01/result.csv cabaa03dd98893\r\n```\r\n\r\n2.如比赛赛程需要, 或工作人员联系您提交比赛代码。在工程代码页最下方模块中写入下方代码并执行即可。（同样会产生成绩）\r\n\r\n```\r\n!rm -rf submit2.sh\r\n!wget -O submit2.sh http://ai-studio-static.bj.bcebos.com/script/submit2.sh\r\n!sh submit2.sh 结果文件路径 token 源码文件绝对路径\r\n```\r\n\r\n样例:\r\n\r\n```\r\n!sh submit2.sh /home/aistudio/data/data01/result.csv  cabaa03dd98893 /home/aistudio/data/data01/sourcecode.zip\r\n```\r\n\r\n3.毎个参赛队伍每天最多可以提交5次，提交额度用尽后，当日内将无法申请token。\r\n\r\n4.历史提交结果将出现在本页下方，排行榜页内仅显示该参赛者最佳成绩。\r\n\r\n# 评分标准\r\n\r\n本次挑战赛同时考虑模型的计算复杂度和精度，其中计算复杂度使用乘法累加次数(MAdds)计算，精度使用COCO评测 集上的mAP。\r\n\r\n为了平衡模型的计算复杂度和精度，我们根据以往多个模型MAdds和对应的mAP拟合了评估曲线，最终的分数按如下公式计算:\r\n\r\nk=5.1249，a=14.499\r\n\r\n其中mAP为*100后的值(例如20这种)，MAdd单位是MOPs，score为最终得分，值越大越好。选手提交模型的计算量需要在[160, 3000] MOPs范围之内，超过3000不算成绩，低于160的按160计算。\r\n\r\n此外，考虑到模型参数量化对最终预测速度的实际收益，对于经过int8量化的模型，模型的MAdds按原有的0.5倍计算。\r\n\r\n# 提交格式\r\n\r\n本次比赛要求必须提交使用深度学习平台飞桨(PaddlePaddle)训练的模型。使用飞桨训练的多文件模型需打包上传，文件大小不超过30 MB，格式为.zip或tar.gz。\r\n\r\n模型的输出包含bbox、score和background_label，具体如下: 模型名字:height_width_xxx.zip或tar.gz 例如:512_1024_SSD.zip\r\nbboxes (Variable): Two types of bboxes are supported.\r\n\r\n1.(Tensor) A 3-D Tensor with shape [N, M, 4 or 8 16 24 32] represents the predicted locations of M bounding bboxes. N is the batch size. Each bounding box has four coordinate values and the layout is [xmin, ymin, xmax, ymax], when box size equals to 4.\r\n2.(LoDTensor) A 3-D Tensor with shape [M, C, 4]. M is the number of bounding boxes, C is the class number. scores (Variable): Two types of scores are supported.\r\n\r\n1.(Tensor) A 3-D Tensor with shape [N, C, M] represents the predicted confidence predictions. N is the batch size, C is the class number, M is number of bounding boxes. For each category there are total M scores which corresponding M bounding boxes. Please note, M is equal to the 2nd dimension of BBoxes.\r\n2.(LoDTensor) A 2-D LoDTensor with shape [M, C]. M is the number of bbox, C is the class number. In this case, input BBoxes should be the second case with shape [M, C, 4].\r\n\r\n以上各个输出会作为fluid.layers.multiclass_nms的输入，若对上述输出有疑问，可参考飞桨PaddlePaddle中该op的具体使用文档。评估时，fluid.layers.multiclass_nms中nms的参数固定，以官方给出的工具中的设置为准，**不允许参赛者修改**。\r\n\r\n本次比赛推荐使用SSD框架，详细内容可以参考飞桨PaddlePaddle中关于 SSD目标检测方法的介绍。\r\n\r\n\r\n# 组队提交结果\r\n\r\n- 团队所有成员共享每日token限额（不超过5次），异常提交会被记为1次提交记录，但不占用当日token限额。比赛榜单默认抓取团队所有成员中的最好成绩作为榜单排名依据。\r\n\r\n- **组队提交注意** ：团队任何成员存在提交记录后，队长不得解散团队。任何队员存在提交记录后，不得离开团队或被队长移除。\r\n\r\n# Round2 名次公布\r\n\r\n|名次|参赛团队|score|mAP|MAdds|\r\n|---|---|---|---|---|\r\n|1|追风者1008的团队|3.102242|\t0.14613|160|\r\n|2|ChicLee5417的团队|2.362071|\t0.14113|167.6766|\r\n|3|zhuanglog的团队|2.283071|0.14034|167.6766|\r\n|4|bnmvv5的团队|2.278071|0.14029|167.6766|\r\n|5|wiwei176的团队|2.180071|0.13931|167.6766|\r\n|6|wangbin|2.177071|0.13928|167.6766|\r\n|7|xjy的团队|2.076071|0.13827|167.6766|\r\n|8|Cchan|1.870071|0.13621|167.6766|\r\n|9|憨憨龟|1.8448|0.13612|168.2098|\r\n|10|简约862的团队|1.773071|0.13524|167.6766|"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 62,
+      "matchId": 16,
+      "processName": "第二期飞桨挑战赛Round1",
+      "startTime": "2019-11-25 22:00:00",
+      "endTime": "2020-01-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2019-12-23 00:00:01",
+      "signupDeadline": "2020-01-12 23:59:59",
+      "columns": "{\"zh\":[\"score\",\"mAP\",\"MAdds\"],\"en\":[\"score\",\"mAP\",\"MAdds\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "目标检测",
+  "reward": "￥45,000",
+  "signupCount": 660,
+  "startTime": "2019/11/25",
+  "endTime": "2020/01/22",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/3ff4fd49-bcea-48fa-b2fc-cc13d59e8017.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=254",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 714,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=714",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 1,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

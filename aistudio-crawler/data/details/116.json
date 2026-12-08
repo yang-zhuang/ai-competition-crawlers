@@ -1,0 +1,102 @@
+{
+  "id": 116,
+  "matchName": "2021 CCF BDCI 千言-问题匹配鲁棒性评测",
+  "matchAbs": "本次比赛重点关注问题匹配模型在真实应用场景中的鲁棒性，从词汇理解、句法结构、错别字、口语化、对话理解五个维度检测模型的鲁棒性，以期推动语义匹配技术的发展。",
+  "statusCode": 1,
+  "createTime": "2021-08-26 16:02:37",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 359,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛简介\n[CCF大数据与计算智能大赛（以下简称CCF BDCI）](https://www.datafountain.cn/special/BDCI2021)由中国计算机学会2013年创办。大赛由教育部教学指导委员会、国家自然科学基金委员会指导，是大数据与人工智能领域的算法、应用、系统、行业大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。      \n       \nCCF BDCI 迄今已成功举办八届，参赛规模、影响力逐年增强，累计吸引到了全球1500余所高校、1800家企事业单位及80余所科研机构的13万余人参与。其中，仅2020年第八届大赛，吸引全球25个国家的44858人组成39022支队伍参赛，这些参赛队伍来自谷歌、腾讯等1682家企业、麻省理工、清华大学等1215所高校，提交作品8万余件。大赛已经成为中国大数据与人工智能领域最具影响力的活动之一，是大数据综合赛事第一品牌。   \n      \n2021年，[第九届CCF BDCI大赛](https://www.datafountain.cn/special/BDCI2021)将继续**与百度公司达成独家战略合作**，进一步扩大参与规模及影响力，关注技术发展与人才培养，助力推动我国大数据技术及产业生态发展。 \n       \n[飞桨PaddlePaddle](http://www.paddlepaddle.org.cn)作为中国首个自主研发、功能丰富、开源开放的产业级深度学习平台，为本次比赛的参赛选手提供了集深度学习核心训练和推理框架、基础模型库、端到端开发套件和丰富的工具组件于一体的一站式服务。百度飞桨AI Studio作为官方指定且唯一的竞赛日常训练平台，为参赛选手提供高效的学习和开发环境，更有亿元GPU Tesla V100 算力免费赠送，助力选手取得优异成绩。\n\n\n\n# 有关2021 CCF BDCI 千言-问题匹配鲁棒性评测比赛的说明 \n百度飞桨AI Studio平台作为2021 CCF BDCI 千言-问题匹配鲁棒性评测比赛的**练习场**，在初赛A榜阶段为参赛选手提供**每天额外1次**的成绩测试提交机会，助力大家在大赛官网主赛场中取得优异成绩。      \n    \n若参与主赛场比赛，选手需登录[大赛官网主赛场](https://www.datafountain.cn/competitions/516)完成注册报名，并务必在[大赛官网主赛场](https://www.datafountain.cn/competitions/516)提交初赛及复赛预测结果。      \n      \n初赛A榜阶段，百度飞桨AI Studio平台和[大赛官网主赛场](https://www.datafountain.cn/competitions/516)均可提交预测结果；初赛B榜阶段，请参赛选手前往[大赛官网主赛场](https://www.datafountain.cn/competitions/516)提交预测结果。   \n          \n该赛题最终排名榜单以[大赛官网主赛场](https://www.datafountain.cn/competitions/516)发布的结果为准，百度飞桨AI Studio平台仅作为2021 CCF BDCI 千言-问题匹配鲁棒性评测比赛的练习场，欢迎大家参加！ \n\n# 练习场专属福利\n1.额外提交机会：百度飞桨AI Studio练习场为参赛选手提供**每天1次**的成绩测试提交机会，助力大家在大赛官网主赛场中取得优异成绩；    \n2.免费GPU算力：百度飞桨AI Studio练习场为参赛选手免费发放100小时 Tesla V100 GPU算力卡，报名后即可在「数据集介绍」页面获得算力申请地址；       \n3.官方基线系统：报名后即可在「数据集介绍」页面获取基线地址，一键fork官方基线项目。 \n\n\n# 奖品与奖项\n## 1.主赛场奖项\n|名称|数量|奖金|\n|---|---|---|\n|一等奖|1|2万元人民币+荣誉证书|\n|二等奖|2|1万元人民币+荣誉证书|\n|三等奖|2|5千元人民币+荣誉证书|\n     \n**备注：**     \n1.一、二、三等奖队伍获奖后，奖金将会全部支付给本队队长，经队内自行协商，由队长分配给本队伍其他队员；   \n2.各位参赛选手只有报名[大赛官网主赛场](https://www.datafountain.cn/competitions/516)，才有机会赢取5万元现金大奖，主赛场奖项最终解释权归大赛组委会所有。     \n\n\n## 2.练习场奖项\n在练习场中**排名前50、使用飞桨框架、成绩超过官方基线并开源参赛技术方案于AI Studio平台与GitHub平台**队伍的每位成员均可获得飞桨纪念品一份，其中使用了**飞桨PaddleNLP版官方基线**的队伍可以额外获得100小时 GPU Tesla V100 算力卡（有获奖资格的队伍请推选一位代表领取100小时GPU算力卡）。练习场奖项最终解释权归百度飞桨AI Studio所有。\n  \n  \n# 赛程赛制   \n|时间|进程|\n|---|---|\n|2021/9/16 15:00:00 |正式启动注册报名|\n|2021/9/22 12:00:00|发布比赛训练集数据和A榜测试集数据，开放初赛A榜评测入口|\n|2021/11/20 23:59:59|截止比赛报名，关闭初赛A榜评测入口|\n|2021/11/22 00:00:00 - 23:59:59 |初赛B榜阶段。**请参赛选手前往大赛官网提交B榜评测结果，最终进入决赛名单以大赛官网发布的最终排行榜为准！**|\n|2021/11/23 10:00:00 - 2020/12/3 23:59:59 |审核作品代码及作弊情况，复现成绩|\n|2021/12/4 10:00:00 - 2021/12/5 20:00:00|决赛答辩评审|\n|2021/12 中旬|举办大赛总决赛评审、颁奖典礼等系列活动|\n\n# 参赛对象及要求   \n## 参赛对象     \n1. 本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛；\n2. 大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。   \n      \n## 参赛要求   \n1. 支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍；       \n2. 参赛选手报名须保证所提供的个人信息真实、准确、有效。     \n  \n# 参赛方式及规则\n1. 所有练习赛参赛选手须在**百度飞桨AI Studio平台**注册报名。百度飞桨AI Studio作为官方指定的竞赛日常训练平台，集开放数据、开源算法、免费算力为一体，为开发者提供高效的学习和开发环境。登录[AI Studio](https://aistudio.baidu.com/)查看更多内容；      \n2. 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准，但团队参赛的奖金和奖品将发送至团队队长，由团队内部自行决定奖金和奖品的分配；      \n3. 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数**最多不超过5人**；**注意：报名截止日期之后不允许更改队伍成员名单与队伍名称**，请谨慎选择队员组队，并确认好队伍名称（排行榜与获奖证书将使用该队伍名称）；          \n4. 队伍名的设定不得违反中国法律法规或社会公序良俗，且**参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍** ；     \n5. 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；  \n6. 除主办方提供的数据集外，参赛选手可以使用从其他渠道获得的标注数据，但需要在系统中明确描述注明。若使用了其他数据，在评审期参赛选手需要提交所使用的其他数据；  \n7. 参赛队伍成员可在参赛期间随时上传测试集的预测结果，每天最多评测1次，比赛管理系统会实时更新各队伍的当前最高成绩与当前最新榜单排名情况；     \n8. 赛事微信交流群：      \n <img height=\"200\" width=\"200\" alt=\"图\" src=\"https://ai.bdstatic.com/file/07AA813A681344288AA58A8E9A552A77\">      \n    \n# 更多算力免费领\n百度飞桨 AI Studio 为平台用户提供了免费的GPU Tesla V100 算力：     \n1. 每日运行项目获算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(可使用高级版算力运行16h/天，112h/周，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；\n2. 完成新手引导领算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(可使用高级版算力运行200h，有效期90天)，每个ID仅一次机会；\n3. 分享飞桨新用户赢算力。[点击](https://aistudio.baidu.com/aistudio/usercenter) “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请飞桨新用户获得10点GPU算力(可使用高级版算力运行20h)。\n \n 更多AI Studio免费算力介绍，[点击](https://ai.baidu.com/ai-doc/AISTUDIO/nk39v9kec)查看！\n\n  \n\n# 参赛须知补充    \n1. **公平竞技：** 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；   \n2.  **组织声明：** 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；   \n3. **基线模型：** 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；  \n4. **作品产权：** 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。  \n\n   \n# 反作弊说明  \n1. 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；     \n2. 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；     \n3. 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；     \n4. AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。  \n \n# 其他\n1. 本次比赛不收取任何报名费用；   \n2. 百度在法律法规许可范围内对本比赛规程享有解释权。   \n\n\n\n\n\n\n         \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n问题匹配（Question Matching）任务旨在判断两个自然问句之间的语义是否等价，是自然语言处理领域的一个重要研究方向。问题匹配同时也具有很高的商业价值，在信息检索、智能客服等领域发挥着重要作用。\n\n近年来，虽然基于深度神经网络的模型已经在一些问题匹配评测集上取得了与人类相仿甚至超越人类的效果，但在处理真实应用场景中的问题时仍面临鲁棒性不足等问题。当存在微小的字面变化时，模型将无法做出正确判断（如下图），在影响产品体验的同时也会造成相应的经济损失。\n\n|       问题1        |        问题2         | 标签(Label) | Model |\n| :----------------: | :------------------: | :---------: | :-----: |\n|  婴儿吃什么蔬菜好  | 婴儿吃什么<font color=#0000FF>绿色</font>蔬菜好 |      0      |    1    |\n|  关于<font color=#0000FF>牢房</font>的电视剧  |   关于<font color=#0000FF>监狱</font>的电视剧   |      1      |    0    |\n| 心率过<font color=#0000FF>快</font>有什么问题 |  心率过<font color=#0000FF>慢</font>有什么问题  |      0      |    1    |\n| 黑色<font color=#0000FF>裤子</font>配什么<font color=#0000FF>上衣</font> |  黑色<font color=#0000FF>上衣</font>配什么<font color=#0000FF>裤子</font>  |      0      |    1    |\n  \n当前，大多数工作采用单一指标，在与训练集同分布的测试集上评测模型的好坏。这种评测方式可能过高地估计了模型能力，并且缺乏对模型鲁棒性的细粒度评估。本次评测重点关注问题匹配模型在真实应用场景中的鲁棒性，从词汇理解、句法结构、错别字、口语化、对话理解五个维度检测模型的鲁棒性，以期推动语义匹配技术的发展。   \n     \n本次比赛采用的数据集来自千言数据集，包括哈尔滨工业大学（深圳）的LCQMC和BQ数据集、OPPO的小布对话短文本数据集以及百度的DuQM数据集，以期从多领域、多维度角度出发，全面评价模型的鲁棒性，进一步提升问题匹配技术的研究水平。  \n     \n本次比赛将在第九届“CCF大数据与计算智能大赛”上举办技术交流论坛和颁奖仪式，诚邀学术界和工业界的研究者和开发者们参加本次比赛。\n\n\n\n\n   \n# 赛题任务\n给定一组问题对，判断问题对在语义上是否匹配(等价)，例如： \n\n|  类型  |      问题1       |      问题2       | 标签(Label) |\n| :----: | :--------------: | :--------------: | :---------: |\n|  匹配  | <font color=#0000FF>胎儿</font>什么时候入盆 | <font color=#0000FF>胚胎</font>什么时候入盆 |      1      |\n| 不匹配 | <font color=#0000FF>人民币</font>怎么换<font color=#0000FF>港币</font> | <font color=#0000FF>港币</font>怎么换 <font color=#0000FF>人民币</font> |      0      |\n\n\n\n\n# 评价指标\n\n本次评测采用的评价指标为宏平均准确率（Macro-Accuracy），即先求得每个维度（词汇理解、句法结构、错别字、口语化、对话理解）的准确率（Accuracy），然后对所有维度的准确率求平均(Macro-Averaging)，详细评分如下:\n<a href=\"http://private.codecogs.com/eqnedit.php?latex=Acc_{macro} = \\frac{\\sum_{i=1}^N Acc_i}{N}\" target=\"_blank\"><img  src=\"http://latex.codecogs.com/gif.latex?Acc_{macro} = \\frac{\\sum_{i=1}^N Acc_i}{N}\" title=\"Acc_{macro} = \\frac{\\sum_{i=1}^N Acc_i}{N}\" style=\"padding:0% 40%;\" /></a>\n\n其中，  \n<a href=\"http://private.codecogs.com/eqnedit.php?latex=Acc_i= \\frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}\" target=\"_blank\"><img src=\"http://latex.codecogs.com/gif.latex?Acc_i= \\frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}\" title=\"Acc_i= \\frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}\" /></a>\n \nTP=True positive, TN=True negative, FP=False positive, FN=False negative。 \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 赛题讲解视频\n飞桨官方基线讲解，[点击观看](https://www.bilibili.com/video/BV1n34y1S7cs?spm_id_from=333.999.0.0)\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n## 1.结果提交\n1. 结果文件命名：  \nA榜命名：ccf_qianyan_qm_result_A.csv；  \nB榜命名：ccf_qianyan_qm_result_B.csv；  \n编码格式：输出文件编码为无BOM的UTF8。  \n2. 结果文件格式：csv文件格式，所有提交内容需要放在**1个csv文件**中；  \n3. 结果文件提交示例（结果文件中每行对应原始测试数据的预测标签）：\n     \n|  0   |\n| :--: |\n|  1   |\n|  1   |\n|  0   |\n\n\n## 2.方案压缩包提交\n评审期，参赛选手将所需要的各类文档(系统报告、论文等)、源代码、数据、模型等压缩打包，通过比赛平台提交，主办方进行下载及评审，或者通过平台分发给各位专家进行评审。\n\n\n# 提交注意事项\n1.参赛选手可额外数据、资源，也可使用多模型融合系统，但需要在系统描述中明确注明； \n2.A榜测试集数据供参赛队伍自助验证模型效果，提交结果后将在「排行榜」页面“在线评估结果排行榜”中显示成绩和排名，该成绩和排名不作为最终结果。  \n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 359,
+      "matchId": 116,
+      "processName": "2021 CCF BDCI千言-问题匹配鲁棒性评测-练习赛A榜",
+      "startTime": "2021-09-17 00:00:00",
+      "endTime": "2021-11-20 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-09-22 12:00:00",
+      "signupDeadline": "2021-11-20 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "问题匹配鲁棒性",
+  "reward": "¥50,000",
+  "signupCount": 1062,
+  "startTime": "2021/09/16",
+  "endTime": "2021/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e152387c72ef4d85880b6bc2c5cf6c228aa32dd4bcd447f6908d4fbf6b182e86?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A45Z%2F-1%2F%2Fb6d39395baefdee290a4fda413902ce1b25d8e512f950bfde3abb62368b6e847",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a1b1bf3517564fe897242f8ae7b344034d392401f5f842fdbb4b63f862d930dc?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A57Z%2F-1%2F%2F3d6385e138bdeee750c0467a5d8fd1c6f634a3f00a5ecef7b707bc14c6f86f79",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=272",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1414,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1414",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

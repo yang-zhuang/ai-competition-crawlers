@@ -1,0 +1,140 @@
+{
+  "id": 53,
+  "matchName": "2020中国华录杯·数据湖算法大赛 — 飞桨赛道",
+  "matchAbs": "源于百度地图真实场景数据的车道线检测问题",
+  "statusCode": 1,
+  "createTime": "2020-09-22 12:13:35",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "machine learning",
+  "processId": 159,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### 赛事背景\n作为国内领先的智慧城市服务公司、光磁⼀体存储专家，及央企控股的上市公司，易华录以城市数据湖为核心，建设新⼀代信息基础设施、综合性大数据服务平台，构建数字孪生城市，助力政府科学决策，民生有效改善，社会精准治理。\n\n本届华录杯大赛以“数据湖+智慧城市”为理念，着力于智慧城市业务中的真实应用场景，结合运用交通、市政等行业领域数据，设置定向算法赛、不定向算法赛，总奖金达64万元。旨在挑选出更为优秀的人工智能算法，以及遴选出杰出的算法达⼈。同时，大赛中涌现的优秀团队将有机会入驻易华录科技企业孵化器，享受专业孵化服务，加速产品、项目落地。\n\n大赛官方报名网站：[https://dev.ehualu.com/dev/home/competition/index](https://dev.ehualu.com/dev/home/competition/index)\n\n不定向算法赛报名通道：[https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=2](https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=2)\n\n吸烟打电话赛道报名通道：[https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=3](https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=3)\n\n车道线识别赛道报名通道：[https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=1](https://dev.ehualu.com/dev/home/competition/competitionDetail?competitionId=1)\n\n### 大赛相关方\n主办单位：中国华录集团、津南区人民政府、天津市委网信办、天津市工业和信息化局\n承办单位：北京易华录信息技术股份有限公司\n协办单位：新一代人工智能产业技术创新战略联盟、数据湖生态联盟、百度飞桨、百度地图等\n\n### 赛程安排\n2020年6月23日第四届世界智能大会，举办赛事在线发布会，比赛正式启动，开始初赛报名、赛事赛前预热练习。\n注意：比赛初赛阶段在AI Studio和华录杯官网上线，复赛及决赛阶段仅在华录杯官网上线。\n\n1）赛事预热：\n2020年6月23日起至2020年8月26日止\n\n2）初赛阶段：\n2020年8月27日起至2020年11月2日止\n初赛A榜打榜阶段：2020年8月27日起至2020年10月28日止\n初赛B榜打榜阶段：2020年10月29日起至2020年11月2日止\n11月2日公布复赛晋级名单，取本赛道初赛成绩排名前50进入复赛。\n\n#### 初赛B榜最终晋级的成绩将以[大赛官网](https://dev.ehualu.com/dev/home/competition/index)的B榜成绩结算，只在AI Studio报名的团队需要在[大赛官网](https://dev.ehualu.com/dev/home/competition/index)再次报名并提交B榜评测，否则无法进入下一阶段的晋级。 ####\n#### 初赛B榜最终晋级的成绩将以[大赛官网](https://dev.ehualu.com/dev/home/competition/index)的B榜成绩结算，只在AI Studio报名的团队需要在[大赛官网](https://dev.ehualu.com/dev/home/competition/index)再次报名并提交B榜评测，否则无法进入下一阶段的晋级。 ####\n#### 初赛B榜最终晋级的成绩将以[大赛官网](https://dev.ehualu.com/dev/home/competition/index)的B榜成绩结算，只在AI Studio报名的团队需要在[大赛官网](https://dev.ehualu.com/dev/home/competition/index)再次报名并提交B榜评测，否则无法进入下一阶段的晋级。 ####\n\n3）复赛阶段：\n复赛A榜打榜阶段：2020年11月3日起至2020年11月18日止\n复赛B榜打榜阶段：2020年11月19日起至2020年11月20日止\n晋级团队数量：25，前25名提交数据和源代码（含注释文档notebook），用以决赛审核\n\n4）决赛阶段：\n决赛时间：2020年12月中旬（具体时间安排以官方通知为准）\n复赛前15名晋级决赛，提交系统报告并答辩决出最后的名次。\n\n### 晋级规则\n2020年6月23日第四届世界智能大会，举办赛事在线发布会，比赛正式启动，开始初赛报名、赛事赛前预热练习。\n\n1）初赛阶段：\n初赛阶段采取系统自动评测的方式，最终初赛成绩排名前50名的参赛队伍将进入复赛。\n\n2）复赛阶段：\n复赛系统评测阶段结束后，取B榜成绩 TOP25参赛队伍提交复赛评分阶段最优提交成绩的数据和源代码（含注释文档notebook）进行复现审核，取评审排名前15名的参赛队伍晋级决赛。\n\n3）决赛阶段：\n决赛阶段取复赛成绩的 TOP15队伍进入决赛，统一采用现场答辩的方式决出优胜作品和团队。\n\n### 奖项设置\n定向算法赛—车道线识别赛道设立10支晋级队伍，分别是一等奖一支队伍奖金5万元，二等奖两支队伍，奖金3万元，三等奖三支队伍，奖金2万元，优胜奖四支队伍，奖金1万元，总计奖金21万。按奖项给获奖团队颁发获奖证书及奖杯。\n\n|名称|数量|奖项|\n|---|---|---|\n|一等奖|1名|50000元 + 荣誉证书 + 奖杯|\n|二等奖|2名|30000元 + 荣誉证书 + 奖杯|\n|三等奖|3名|20000元 + 荣誉证书 + 奖杯|\n|优胜奖|4名|10000元 + 荣誉证书 + 奖杯|\n\n### 特殊奖励\n华录杯比赛将从三个赛道总的优胜奖中选出用户最喜爱的团队，用户在平台投票率最高的团队获得该奖项，并顺位补充一支优秀队伍作为优胜奖获奖队伍，用户最喜爱的团队，奖金为一万元。\n\n### 其他奖励\n大赛中涌现的优秀团队将有机会入驻易华录科技企业孵化器，享受专业孵化服务，加速产品、项目落地。优秀的个人将获得华录集团旗下企业“人才录用直通车”资格。\n\n### 参赛选手\n大赛中涌现的优秀团队将有机会入驻易华录科技企业孵化器，享受专业孵化服务，加速产品、项目落地。优秀的个人将获得华录集团旗下企业“人才录用直通车”资格。\n秉承开放共享的大数据精神，本次大赛面向全社会开放，所有对大数据分析及挖掘、大数据应用、大数据创新等方面感兴趣的高等院校、科研院所、IT企业、大数据从业人员及爱好者，均可以个人或团体名义报名参加，参赛选手年龄不限、国籍不限、专业范围和所属院校（单位）不限，主要包括：\n- 企业、个人及创业团队：企业及企业中对大数据应用创新开发有兴趣的员工团队或有志向的个人及创业团队；\n- 境内高校：全国高等学校（本科类和高职高专类院校）具有正式学籍的全日制在校学生（含2020年应届毕业生，本专科、研究生不限），以及教师团队；\n- 科研院所：科研院所中从事信息技术类相关的科研工作者。\n\n### 组队规则\n参赛团队应至少由1人组成，最多人数不能超过6人；参赛团队可以自由组合（允许跨单位）；大赛鼓励高校学生和企事业单位在职人员联合组队；参赛团队必须确认“团队名称”；禁止不同参赛团队共用队员；高校团队可邀请指导老师；参赛团队需指派1名队长，负责竞赛沟通事宜。\n\n### 参赛要求\n参赛者或参赛队伍选择赛题的数量不限；\n所有参赛人员必须保证报名信息准确、真实、有效，否则将被取消参赛资格及奖励。\n大赛组织方承诺个人信息仅用于赛事数据授权与颁奖，对其中所涉及个人隐私的内容予以保密；\n参赛过程中不得做出任何攻击平台的行为，否则将被取消参赛资格及奖励，主办方保有追究相应责任的权利；\n大赛组织方雇员和其他直接参与大赛组织、评审的工作人员及其直系亲属不得参加大赛；\n其他相关要求请参见具体赛题要求。\n\n### 比赛作品与知识产权\n1）参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，大赛组织方将取消其参赛资格\n\n2）有以下情况的，大赛组委会可以取消参赛者参赛资格：\n- 提交的应用内容不完整，或提交任何虚假信息；\n- 违背相关法律、法规；\n- 涉嫌作弊行为，侵犯他人知识产权；\n- 提交的作品包含不健康、淫秽、色情或诽谤任何第三方的内容；\n- 提交的作品包含其他赛事组委会认为不适当的内容；\n\n3）参赛作品的知识产权归参赛作者所有。大赛组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n4）大赛组委会拥有对参赛作品组织投资对接和产品孵化服务的优先权利。\n\n### 注册报名\nAI Studio网站将于2020年9月22日正式开放注册报名，于2020年9月25日开放评测入口，请及时关注。\n\n注册报名即代表您同意参赛者协议、相关隐私政策以及比赛规则，AI Studio将收集报名表单、比赛成绩等相关信息并提供给大赛主办方作为成绩评定及比赛通知等相关事项\n\n### 反作弊声明\n1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。\n\n2）参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。\n\n3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n### 补充说明\n1）赛段结束后AI Studio平台上的队伍成绩将并入数据湖开发者社区平台，并在数据湖开发者社区平台上完成复赛和决赛。\n\n2）对于AI Studio平台和数据湖开发者社区平台同时报名的团队，将以数据湖开发者社区平台的最终成绩为准。\n\n3）对于AI Studio平台和数据湖开发者社区平台有成员重合的团队，将以数据湖开发者社区平台的团队人员构成信息为准。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "### 1、竞赛任务\r\n要求参赛者利用提供的训练数据，设计一个车道线检测和分类模型，来检测测试数据中车道线的具体位置和类别。\r\n样例示范：\r\n![图片](https://ai.bdstatic.com/file/AA5AEBF1ED2C4867B5BFA3A699E96012)\r\n\r\n### 2、数据集描述\r\n本次赛题数据集包括x张手机拍摄的道路图片数据，并对这些图片数据标注了车道线的区域和类别，其中标注数据以灰度图的方式存储。\r\n\r\n标注数据是与原图尺寸相同的单通道灰度图，其中背景像素的灰度值为0，不同类别的车道线像素分别为不同的灰度值，具体如下表所示：\r\n\r\n|车道线类型|灰度值|图例|\r\n|---|---|---|\r\n|单线-虚线-白|1|![图片](https://ai.bdstatic.com/file/2099B76167DD4BF682910AE120AEA306)|\r\n|单线-虚线-黄|2|![图片](https://ai.bdstatic.com/file/11DF96E948AC49FA96A13420B6BFAEA1)|\r\n|单线-实线-白|3|![图片](https://ai.bdstatic.com/file/16DE9999F6D84A69965857380DEA6929)|\r\n|单线-实线-黄|4|![图片](https://ai.bdstatic.com/file/23E58CE589B14453A13BC81B502B81F5)|\r\n|双线-虚线-白|5|![图片](https://ai.bdstatic.com/file/AEBE536F2D2743C0A7ABB47772A59413)|\r\n|双线-虚线-黄|6|![图片](https://ai.bdstatic.com/file/6F4B2F85C62A4D59AD9E23C563C5612C)|\r\n|双线-实线-白|7|![图片](https://ai.bdstatic.com/file/781F7BB4513A44AE84ECF244D544FC45)|\r\n|双线-实线-黄|8|![图片](https://ai.bdstatic.com/file/FFCD3EB683DD4978869AC4B3FAA8A39D)|\r\n|双线-左虚右实|9|![图片](https://ai.bdstatic.com/file/EE969EC2F2554DD8B42C900DB27E25CE)|\r\n|双线-左实右虚|10|![图片](https://ai.bdstatic.com/file/80EEDD411EFC4C1EB60D8F6E1566AEF6)|\r\n|四线-虚线（无栅栏）|11|![图片](https://ai.bdstatic.com/file/789353407C4947AA8D329EFBAE79BC3B)|\r\n|四线-实线（无栅栏）|12|![图片](https://ai.bdstatic.com/file/BF874F18F2B9403FA81353152EB45485)|\r\n|有栅栏-全压线/无线|13|![图片](https://ai.bdstatic.com/file/7CD67BEB437F4F378BA9868A39A17FA3)|\r\n|有栅栏-伸出来实线|14|![图片](https://ai.bdstatic.com/file/5908489B164B4640BC5D4CBB08505D6C)|\r\n|有栅栏-伸出来虚线|15|![图片](https://ai.bdstatic.com/file/A2DE31B005A84447986934FC072FDBAE)|\r\n|有栅栏-伸出来左虚右实|16|![图片](https://ai.bdstatic.com/file/1CA74F77764742598FCD564EC59413A8)|\r\n|有栅栏-伸出来左实右虚|17|![图片](https://ai.bdstatic.com/file/A5D15524C109437C84C80FB1D98EB7BC)|\r\n|有栅栏-空白|18|![图片](https://ai.bdstatic.com/file/83FCBD9F66CE435983C1655713173B74)|\r\n|减速线|19|![图片](https://ai.bdstatic.com/file/4EEF9F5613AE44EFA4B3A8F479FB6C4A)|\r\n\r\n标注样例数据如下：\r\n\r\n|原始数据|标注数据（灰度值放大20倍）|\r\n|---|---|\r\n|![图片](https://ai.bdstatic.com/file/0F7B78D94E0B41C2B8D5FDE410379089)|![图片](https://ai.bdstatic.com/file/32E8DD8DF26440429C42ECD80FEBF57D)|\r\n\r\n### 3、评审规则\r\n与通常的图像分割任务一样，我们采用 mIoU 来评估结果。对于每一类，利用预测图像和真值图像，mIoU 可以计算如下：\r\n![图片](https://ai.bdstatic.com/file/6415A540317D42E19A5E3AE44A2F9F2E)\r\n\r\n其中，C是分类数，在本任务中就是车道线的类别数，TP, FP 和TN 表示true positive, false positive and false negative。详细的计算信息请参考 Cityscapes 数据集的评估方法。"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 官方比赛交流群\r\n比赛的选手可加入官方交流群：599987753，将有主办方工作人员答疑，也可与其他队伍选手交流比赛经验。\r\n\r\n# 官方基线系统\r\n\r\n华录杯比赛基线系统正式发布，该系统在比赛数据集上使用PaddleX完成开发。\r\n\r\n地址：[https://bj.bcebos.com/ai-studio-online/af94a08356d44f269eb6e026f7382bc9b6f350c99d9741cba1f38cc202caa64b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Ff6ccd492b763259df9cd9fdfcd06640453c1571b4c3bb0c3cf794ce7911861e5&responseContentDisposition=attachment%3B%20filename%3Dbaseline.ipynb ](https://bj.bcebos.com/ai-studio-online/af94a08356d44f269eb6e026f7382bc9b6f350c99d9741cba1f38cc202caa64b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Ff6ccd492b763259df9cd9fdfcd06640453c1571b4c3bb0c3cf794ce7911861e5&responseContentDisposition=attachment%3B%20filename%3Dbaseline.ipynb)\r\n\r\n# 相关学习资料\r\n\r\nPaddleX使用文档： [https://paddlex.readthedocs.io/zh_CN/develop/index.html ](https://paddlex.readthedocs.io/zh_CN/develop/index.html)\r\n\r\nPaddleX教学视频链接：[https://www.bilibili.com/video/BV17i4y1b7TZ ](https://www.bilibili.com/video/BV17i4y1b7TZ)\r\n\r\nPaddlePaddle学习课程链接：[https://aistudio.baidu.com/aistudio/course ](https://aistudio.baidu.com/aistudio/course)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "### 提交格式\r\n本次比赛要求必须提交使用深度学习平台飞桨（PaddlePaddle）训练的模型。参赛者要求以图片的形式提交结果数据，图像名字和格式要求与样本数据保持一致。\r\n\r\n### 初赛评分阶段提交说明\r\n1、初赛阶段，分AB榜进行，在AB榜打榜阶段，选手需提交一个名为 result.zip压缩包，压缩包里有一个 predict 文件夹，文件夹里放所有预测文件，只能上传1个，文件大小不能超过50M），每天每位选手有2次评测机会\r\n预测文件命名规范：必须与原图文件名相同，只是后缀由 'jpg' 变为 'png'，例如：a.jpg 对应的预测文件为 a.png\r\n预测文件格式：必须是 shape 为 [H, W] 的单通道灰度图，不包含通道维度，HW与原图相同；如果用 opencv 加载图像，那么 len(image.shape) == 2, dtype == np.uint8，灰度值范围在[0, 255]\r\n2、选手在系统评测之前多次提交，将以最新一次提交作品为准进行评审；最终取初赛B榜系统评测排名前50名参赛队伍将进入复赛\r\n\r\n### 复赛评分阶段提交说明\r\n1、复赛阶段，分AB榜进行，在AB榜打榜阶段，选手需提交一个名为 result.zip压缩包，压缩包里有一个 predict 文件夹，文件夹里放所有预测文件，只能上传1个，文件大小不能超过50M），每天每位选手有2次评测机会\r\n预测文件命名规范：必须与原图文件名相同，只是后缀由 'jpg' 变为 'png'，例如：a.jpg 对应的预测文件为 a.png\r\n预测文件格式：必须是 shape 为 [H, W] 的单通道灰度图，不包含通道维度，HW与原图相同；如果用 opencv 加载图像，那么 len(image.shape) == 2, dtype == np.uint8，灰度值范围在[0, 255]\r\n2、选手在系统评测之前多次提交，将以最新一次提交作品为准进行评审\r\n\r\n### 复赛评审阶段提交说明\r\n1、复赛系统评测阶段结束后，取B榜成绩 TOP25参赛队伍提交复赛评分阶段最优提交成绩的数据和源代码（含注释文档notebook）进行复现审核，取评审排名前15名的参赛队伍晋级决赛，此外，直接使用开源的baseline产出成绩，没有算法贡献的参赛团队无法进入决赛\r\n2、对于未提交、复现未成功、复现精度不满足条件，或审核不通过的队伍，将取消决赛资格和比赛奖励，同时取消复赛排行榜成绩，晋级空缺名额递补\r\n3、此外，本次比赛要求必须提交使用深度学习平台飞桨（PaddlePaddle）训练的模型，对于未使用深度学习平台飞桨（PaddlePaddle）训练的模型的队伍，将取消决赛资格和比赛奖励，同时取消复赛排行榜成绩，晋级空缺名额递补\r\n\r\n### 赛事评分阶段标签文件规范\r\n本次比赛要求必须提交使用深度学习平台飞桨（PaddlePaddle）训练的模型。\r\n参赛者要求以.png形式提交结果数据，图像名称、图片数量和尺寸必须与样本数据保持一致。\r\n另外，数据和源代码（含注释文档notebook）压缩为.zip格式的压缩包上传，最多上传2个压缩包，且每个压缩包总大小不超过1G，文件名称需以“团队名+复赛作品”命名。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 159,
+      "matchId": 53,
+      "processName": "2020中国华录杯·数据湖算法大赛—定向算法赛（车道线识别）初赛B榜",
+      "startTime": "2020-10-29 09:00:00",
+      "endTime": "2020-11-02 20:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-10-29 20:00:00",
+      "signupDeadline": "2020-11-02 23:59:58",
+      "columns": "",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 152,
+      "matchId": 53,
+      "processName": "2020中国华录杯·数据湖算法大赛—定向算法赛（车道线识别）初赛A榜",
+      "startTime": "2020-09-22 16:00:26",
+      "endTime": "2020-10-28 23:55:50",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-09-24 15:00:00",
+      "signupDeadline": "2020-11-02 23:59:58",
+      "columns": "",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "车道线识别",
+  "reward": "￥210,000",
+  "signupCount": 331,
+  "startTime": "2020/09/22",
+  "endTime": "2020/12/22",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/81b53c22-ca64-4e25-a555-1d48867e932c.jpg",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/42b0a151a8dd4245941b4f7e1b3f328e02cc4b6687244ffaac24420c79c8a5da?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A52Z%2F-1%2F%2F0042c621f9d91f2f000264827c19dc2430e2f2f4a2e4233cc4db08929b6306b5",
+  "forumUrl": "https://ai.baidu.com/forum/topic/list/195",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1078,
+  "teamUserLimit": 6,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

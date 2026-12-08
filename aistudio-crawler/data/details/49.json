@@ -1,0 +1,113 @@
+{
+  "id": 49,
+  "matchName": "千言数据集：阅读理解",
+  "matchAbs": "让机器阅读文本然后回答和阅读内容相关的问题， 阅读理解旨在使机器具备理解自然语言的能力",
+  "statusCode": 1,
+  "createTime": "2022-07-05 14:40:18",
+  "updateTime": "2026-01-26 00:23:17",
+  "matchKey": "machine reading",
+  "processId": 297,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "数据介绍",
+      "tabKey": "task-definition",
+      "md": "# 整体介绍\n千言是全面的面向自然语言理解和生成任务的中文开源数据集合，目前，千言项目已经针对8个任务，汇集了来自11所高校和企业的23个开源数据集，更多详情查看[首页](https://www.luge.ai/)，旨在为研究人员带来一站式的数据集浏览、整理、下载和评测的科研体验，共同推动中文信息处理技术的进步。\n# 赛题介绍\n机器阅读理解 (Machine Reading Comprehension) 是指让机器阅读文本，然后回答和阅读内容相关的问题。机器阅读理解是自然语言处理和人工智能领域的重要前沿课题，对于提升机器的智能水平、使机器具有持续知识获取的能力等具有重要价值，近年来受到学术界和工业界的广泛关注。  \n\n近几年，机器阅读理解相关技术取得了很大的进展。然而，尽管一些模型在某些单一数据集上取得了很好的效果，但我们仍然缺乏对这些模型在多个领域、多个角度数据集上的评价。为了能够综合、全面地评价机器阅读理解模型的性能，我们需要有一套领域覆盖广、考察点丰富的公开评测数据集合。因此，本开源项目收集了一系列开放的中文机器阅读理解据集，期望能够从多种任务类型、多种领域，以及多种考察点上对模型效果进行综合评价。此外，本项目对这些数据集进行了统一的整理，并提供了统一的评测脚本，方便研究人员和开发者方便的获取数据集以及进行模型评测。该开源数据集合旨在为研究人员和开发者提供学术和技术交流的平台，进一步提升中文机器阅读理解的研究水平，推动自然语言理解和人工智能领域技术的应用和发展。\n\n# 数据集\n\n本次评测的机器阅读理解数据集包含了DuReader<sub>robust</sub>、DuReader<sub>yesno</sub>、DuReader<sub>checklist</sub>，这些数据集的主要的特点有：\n\n- 面向真实应用，语料均为来自于搜索场景中的真实数据   \n- 问题类型丰富，包含实体、数字、观点类问题，同时也包含了不可回答的问题   \n- 任务形式多样，包含了抽取式以及分类式任务  \n- 考察点丰富多样，包括模型鲁棒性评估，词汇理解、短语理解、语义角色理解、逻辑推理等基本能力测试，从多个角度考察模型对自然语言的理解    \n\n# DuReader<sub>robust</sub>：抽取式阅读理解数据集，考察模型鲁棒性\n\n阅读理解模型的鲁棒性是衡量该技术能否在实际应用中大规模落地的重要指标之一。随着当前技术的进步，模型虽然能够在一些阅读理解测试集上取得较好的性能，但在实际应用中，这些模型所表现出的鲁棒性仍然难以令人满意。DuReader<sub>robust</sub>数据集作为首个关注阅读理解模型鲁棒性的中文数据集，旨在考察模型在真实应用场景中的过敏感性、过稳定性以及泛化能力等问题。\n\nDuReader<sub>robust</sub>数据集是单篇章、抽取式阅读理解数据集，具体的任务定义为：  \n对于一个给定的问题q和一个篇章p，参赛系统需要根据篇章内容，给出该问题的答案a。数据集中的每个样本，是一个三元组`q, p, a`，例如：  \n**问题 q**: 乔丹打了多少个赛季  \n**篇章 p**: 迈克尔.乔丹在NBA打了15个赛季。他在84年进入nba，期间在1993年10月6日第一次退役改打棒球，95年3月18日重新回归，在99年1月13日第二次退役，后于2001年10月31日复出，在03年最终退役…  \n**参考答案 (a)**: [‘15个’,‘15个赛季’]\n\n关于该数据集的详细内容，可参考数据集[论文](https://arxiv.org/abs/2004.11142)\n\n# DuReader<sub>yesno</sub>：观点型阅读理解数据集 ，考察模型对观点极性的判断\n\n机器阅读理解评测中常用的F1、EM等指标虽然能够很好的衡量抽取式模型所预测的答案和真实答案的匹配程度，但在处理观点类问题时，该类指标难以衡量模型是否真正理解答案所代表的含义，例如答案中包含的观点极性。DuReader<sub>yesno</sub>是一个以观点极性判断为目标任务的数据集，通过引入该数据集，可以弥补抽取类数据集的不足，从而更好地评价模型的自然语言理解能力。\n\n该数据集的任务定义如下：  \n对于一个给定的问题q、一系列相关文档D=d1, d2, …, dn，以及人工抽取答案段落摘要a，要求参评系统自动对问题q、候选文档D以及答案段落摘要a进行分析，输出每个答案段落摘要所表述的是非观点极性。其中，极性分为三类 {Yes, No, Depends}。其中：\n\n- Yes：肯定观点，肯定观点指的是答案给出了较为明确的肯定态度。有客观事实的从客观事实的角度出发，主观态度类的从答案的整体态度来判断。  \n- No：否定观点，否定观点通常指的是答案较为明确的给出了与问题相反的态度。  \n- Depends：无法确定/分情况，主要指的是事情本身存在多种情况，不同情况下对应的观点不一致；或者答案本身对问题表示不确定，要具体具体情况才能判断。  \n\n例如：  \n```\n{\n    \"documents\":[\n        {\n            \"title\":\"香蕉能放冰箱吗 香蕉剥皮冷冻保存_健康贴士_保健_99健康网\",\n            \"paragraphs\":[\n                \"本文导读:.............\"\n            ]\n        }\n    ],\n    \"yesno_answer\":\"No\",\n    \"question\":\"香蕉能放冰箱吗\",\n    \"answer\":\"香蕉不能放冰箱，香蕉如果放冰箱里，会更容易变坏，会发黑腐烂。\",\n    \"id\":293  \n}\n```\n参考极性：No  \n\n# DuReader<sub>checklist</sub>：抽取式阅读理解数据集，从细粒度、多维度挑战机器理解语言的能力  \n目前绝大多数的机器阅读理解数据集都只采用单一的指标来评测模型的好坏，缺乏对模型语言理解能力的细粒度、多维度评测，导致模型的具体缺陷很难被发现和改进。DuReader<sub>checklist</sub>数据集建立了细粒度的、多维度的评测手段，从词汇理解、短语理解、语义角色理解、逻辑推理等多个维度检测模型的不足之处，从而推动阅读理解评测进入“精细化“时代。  \n\nDuReader<sub>checklist</sub>数据集是单篇章、抽取式阅读理解数据集，具体任务定义为：  \n给定一个问题q，一段篇章p及其标题t，参赛系统需要根据篇章内容，判断该篇章p中是否包含给定问题的答案，如果是，则给出该问题的答案a；否则输出“无答案”。数据集中的每个样本，是一个四元组，例如：  \n\n**问题 ( q )**: 番石榴汁热量  \n**篇章 ( p )**: 番石榴性温,味甜、酸、涩…，最重要的是番石榴所含的脂肪热量较低,一个番石榴所含的脂肪约0.9克重或84卡路里。比起苹果,番石榴所含有的脂肪少38%,卡路里少42%。  \n**标题 ( t )**: 番石榴汁的热量 - 妈妈网百科  \n**参考答案 ( a )**: [‘一个番石榴所含的脂肪约0.9克重或84卡路里’]  \n  \n**问题 ( q )**: 云南文山市多少人口?  \n**篇章 ( p )**: 云南省下辖8个市、8个少数民族自治州,面积39万平方千米,总人口4596万人,云南汉族人口为3062.9万人,占云南省总人口的66.63%…  \n**标题 ( t )**: 云南总人口数多少人,2019年云南人口数量统计(最新)  \n**参考答案 ( a )**: [‘无答案’]  \n\n关于该数据集的详细介绍，可参考该网站   \n[https://github.com/PaddlePaddle/Research/tree/master/NLP/DuReader-Checklist-BASELINE](https://github.com/PaddlePaddle/Research/tree/master/NLP/DuReader-Checklist-BASELINE)\n\n以上数据集的整体情况见下表  \n\n|数据集名称|任务形式|训练集大小|开发集大小|测试集大小|\n|---|---|---|---|---|\n|DuReader<sub>robust</sub>|抽取|15k|1.4k|4.8k|\n|DuReader<sub>yesno</sub>|分类|75k|5.5k|11k|\n|DuReader<sub>checklist</sub>|抽取|3k|1.1k|4.5k|  \n\n# 奖励设置  \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：  \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。点击学习后台任务运行教程；  \n（2）完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；  \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。  \n\n# 反作弊声明\n\n- 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理，\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n# 交流沟通  \n\n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。  \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交文件格式\n\n请以JSON文件格式提交结果，其中每个问题的ID以及答案作为JSON的一组Key-Value对。对于DuReader<sub>checklist</sub>数据集中预测为无答案的样本，需要给出’no answer’，数据样例格式如下：\n```\n{\n    \"0\": \"Depends\", \n    \"1\": \"No\", \n    \"2\": \"No\", \n    \"3\": \"No\", \n    \"4\": \"Yes\", \n    \"5\": \"Yes\", \n    \"bd664cb57a602ae784ae24364a602674\": \"热带气候\", \n    \"a7eec8cf0c55077e667e0d85b45a6b34\": \"大韩民国\", \n    \"199652127f9c593a365dc232cf2db5dd\": \"6000万公顷\",\n    \"2ac64f7ff83158c12c541d1946173d55\": \"no answer\", \n    \"81f02440131728f65a746b7cc74ba6b1\": \"2月14日\"\n    \"59834b7643907b62ca0f88ea9960fd53\": \"重大错报风险与检查风险\", \n    \"e2fcb39be3e73177212f2992b9c53608\": \"乌斯怀亚\",\n    \"628e704b7c74cd04896b0fae4e0f80df\": \"no answer\", \n    \"c4478b7cef3b2def7d08b24cb1ff5a81\": \"no answer\"\n```\n# 评测方法\n本次评测中，抽取式阅读理解模型所采用的评价指标为F1-score，分类式阅读理解模型采用的评价指标为正确率。最终的指标为多个数据集得分的宏平均 (macro-average)。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 297,
+      "matchId": 49,
+      "processName": "千言数据集：机器阅读理解（2021.6.30及以后）",
+      "startTime": "2021-06-30 00:00:00",
+      "endTime": "2026-01-31 02:12:47",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-06-30 00:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"en\":[\"score\",\"DuReader_robust(F1)\",\"DuReader_checklist(F1): All(In-domain, vocab, phrase, semantic-role, fault-tolerant, reasoning)\",\"DuReader_yesno(ACC)\"],\"zh\":[\"score\",\"DuReader_robust(F1)\",\"DuReader_checklist(F1): All(In-domain, vocab, phrase, semantic-role, fault-tolerant, reasoning)\",\"DuReader_yesno(ACC)\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 145,
+      "matchId": 49,
+      "processName": "千言数据集：机器阅读理解（2021.6.30以前）",
+      "startTime": "2020-08-25 00:00:00",
+      "endTime": "2021-06-30 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-08-25 00:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"zh\":[\"score\",\"DuReader_robust(F1)\",\"DuReader_yesno(Acc)\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "阅读理解",
+  "reward": "特殊大礼包",
+  "signupCount": 946,
+  "startTime": "2020/08/25",
+  "endTime": "2026/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/2e41d2b3-aecd-433e-9dbf-cdf0887f008c.jpg",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f9dca3fa1fe64102b37ace18053c7ecdbd9cc07483c64a85a3ea8890c8d78c88?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A52Z%2F-1%2F%2Fe7fa1b71ba3b50e1ccdbba61f201f823c79bb4c2f4c5cde60445f3710e2c7426",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 982,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

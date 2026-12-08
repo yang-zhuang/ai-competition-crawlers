@@ -1,0 +1,92 @@
+{
+  "id": 295,
+  "matchName": "浙大宁波理工学院课程实训：别玩手机",
+  "matchAbs": "本比赛属于经典的二分类问题，要求选手根据拍摄到的画面判断人物是否正在使用手机。",
+  "statusCode": 1,
+  "createTime": "2022-05-13 14:24:50",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 864,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题背景\n如今，手机已成为大众离不开的生活工具，而且它的迅速发展使得它的功能不再以通讯为主，手机逐渐发展为可移动的大众传播媒体终端设备，甚至可以比作为第五媒体。当今的大学生群体是智能手机使用者中的一支巨大的的队伍，零零后大学生在进入大学以来，学习生活中过度的依赖手机，甚至上课时忘记携带手机便会手足无措，神情恍惚。本比赛要求通过监控摄像头等拍摄到的画面判断画面中的人物是否正在使用手机。\n# 比赛要求\n本比赛属于经典的二分类问题，要求选手根据拍摄到的画面判断人物是否正在使用手机，旨在加深大家对深度学习竞赛的了解和认识，并掌握相关知识技能。\n1. 选手禁止互相抄袭，发现结果雷同者将取消成绩；\n2. 请在基线模型基础上修改代码，不允许使用第三方封装库、套件或者其他工具，否则做0分处理； \n3. 每位同学请独立完成比赛，不允许就比赛技术问题进行相互交流，更不允许索要代码，请自觉遵守规则，保持良好的品格； \n4. 晚上12：00以后不允许递交，否则做0分处理； \n5. 结果文件必须是程序生成，不允许手动修改或者后期处理。 "
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": " 点击查看基线：[https://aistudio.baidu.com/aistudio/projectdetail/4003674](https://aistudio.baidu.com/aistudio/projectdetail/4003674)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交要求\n提交测试结果csv文件,csv文件提交格式如下\npredict_result.csv\n```\nimage_id,label\nyRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg,1 \nQPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg,0\n```\n\n1.第1列对应测试数据的样本图片名称，第2该图片对应的分类id，其中phone（0），no_phone(1)\n2.文件名格式和内容格式不符合格式、测试样本条数不全的测试结果视作无效结果。\n\n# 评测标准：\n精度说明:\nTP：正例预测正确的个数\nFP：负例预测错误的个数\nTN：负例预测正确的个数\nFN：正例预测错误的个数\n精确率：Precision=TP/(TP+FP)\n召回率：Recall=TP/(TP+FN)\nF1 score：F1=2 * Precision * Recall/(Precision+Recall)\n按照分数进行排序。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 864,
+      "matchId": 295,
+      "processName": "比赛",
+      "startTime": "2022-05-16 00:00:00",
+      "endTime": "2022-05-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-16 00:00:00",
+      "signupDeadline": "2022-05-31 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "二分类",
+  "reward": "浙大宁波理工学院课程实训",
+  "signupCount": 95,
+  "startTime": "2022/05/13",
+  "endTime": "2022/05/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/751bf4a6c024411b8d88d15b507fceb10fede69631474289812721ea00641d57?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A58Z%2F-1%2F%2Fe8d4dc0a263d4ac04e0e8633a387fc55ef205e37fe755a0af7d1a56451854e90",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f5e04c75a5654d9da86801fdfbb311bb47ea0f56f36e4232834dcad61291d4e2?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A06Z%2F-1%2F%2F89413987abe3c5e48a89191e1767d911d7619ced5e2358167c4840a28e05da14",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,113 @@
+{
+  "id": 1148,
+  "matchName": "华南师范大学第五届人工智能算法挑战赛",
+  "matchAbs": "问题生成（QG）是自然语言处理（NLP）领域中一项至关重要的任务。多跳问题生成 (MHQG) 任务是QG的子任务，其在教育等多个领域有着广泛的应用，其中生成需要多个推理步骤才能解答的多跳问题对于激发学生的批判性思维十分有效。\n此外，MHQG能够加强AI的推理能力，对实现人工智能的最终目标之一——赋予机器”思考“能力具有极其重要的积极意义。",
+  "statusCode": 1,
+  "createTime": "2024-03-19 17:42:47",
+  "updateTime": "2024-06-26 21:15:35",
+  "matchKey": "",
+  "processId": 3671,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **报名链接**\n### [https://f.kdocs.cn/g/zWxRA9C4/](https://f.kdocs.cn/g/zWxRA9C4/)\n\n\t\t\n# **赛题背景**\n###    问题生成（QG）是自然语言处理（NLP）领域中一项至关重要的任务。多跳问题生成 (MHQG) 任务是QG的子任务，其在教育等多个领域有着广泛的应用，其中生成需要多个推理步骤才能解答的多跳问题对于激发学生的批判性思维十分有效。此外，MHQG能够加强AI的推理能力，对实现人工智能的最终目标之一——赋予机器”思考“能力具有极其重要的积极意义。\n\n# **参赛对象**\n###    华南师范大学全体全日制在校本科生\n  \n# **活动组织**\n###    主办单位：华南师范大学学生会\n###    承办单位：华南师范大学计算机学院学生会\n###    技术支持：百度飞桨\n  \n# **报名方式**\n* ### 可自行组队报名参赛，队伍人数不多于3人，每人只能报名1支队伍。（具体步骤请参见推送通知：[https://mp.weixin.qq.com/s/2jyDHOmLg7PRmrV32vysIQ](https://mp.weixin.qq.com/s/2jyDHOmLg7PRmrV32vysIQ) ）\n* ### 平台报名截止时间：2024年5月5日23:59\n  \n# **初赛时间**\n###    2024年4月9日10:00至2024年5月9日23:59\n  \n# **提交次数**\n###    比赛期间选手每天最多可提交 3 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；\n  \n# **参赛要求**\n### ① 为了方便参赛团队能够利用百度的算力快速训练，推荐选手使用飞桨平台，生成端到端深度学习模型。\n### ②  队伍名称格式为：SCNU_队伍名，如SCNU_0000，SCNU_1111。参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。\n### ③  队伍必须要有成功提交结果的记录才有参赛证明。\n### ④  建议参赛队伍自行安装好竞赛所用的相关软件和工具，并自主运用软件工具去测试数据得出成果。本次大赛秉持着“公平、公正、公开”的原则，参赛学生要遵守比赛规则，对违反参赛规则和评奖工作规定的评价结果，组织方不予承认。\n\n# **官方QQ群**\n\n ![微信图片_20240325143735.png](https://bj.bcebos.com/v1/ai-studio-match/file/c4a09138176e4d5a93260cedf41be56911deb006643846ff87adb38aa40dcae9?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-03-25T07%3A51%3A23Z%2F-1%2F%2Fa256b8dabe3404c0cfe9b74cc806da521b29a82d7e4a22c518025ad53a1938c8)"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛题背景**\n\n### 问题生成（QG）是自然语言处理（NLP）领域中一项至关重要的任务。多跳问题生成 (MHQG) 任务是QG的子任务，其在教育等多个领域有着广泛的应用，其中生成需要多个推理步骤才能解答的多跳问题对于激发学生的批判性思维十分有效。\n### 此外，MHQG能够加强AI的推理能力，对实现人工智能的最终目标之一——赋予机器”思考“能力具有极其重要的积极意义。\n\n# **任务**\n\n### 给定一组paragraphs以及一个特定答案，这个答案与paragraphs中的多个信息片段有关联。目标是生成一个多跳问题，这个问题的回答依赖于至少两个不同paragraphs中的若干信息片段，并且其答案是给定的特定答案。\n\n### 输入：一组paragraphs、一个特定答案\n\n### 输出：一个多跳问题\n\n# **数据集**\n\n### 本次多跳问题生成任务使用HotpotQA数据集，包含112,779个样例，样例的json格式在样例格式部分展示。本次比赛从该数据集中抽取97852个样例作为本次比赛的数据集。\n### 比赛数据集划分为训练集、验证集和测试集，训练集共88947条数据，验证集共1500条数据，测试集共7405条数据。\n### 下载链接：[https://aistudio.baidu.com/datasetdetail/263637](https://aistudio.baidu.com/datasetdetail/263637)\n\n# **样例格式**\n\n### 每个样例包含key：supporting_facts，context，level，question，answer，_id和type。\n\n* ###  样例中无双引号的是Int类型（比如 Sent_0），有双引号的是字符串（比如 \"Title of para 1\",\"Sent_3\"）\n*  ###  “para”表示paragraph，“Sent”表示sentence\n* ###   各个key解释：\n  * ### \t \"supporting_facts\"：一个列表，包含用于正确回答问题所必需的关键事实。每个支持事实（列表项）都由一个包含paragraph标题和事实在paragraph中的句子编号的列表组成。（测试集中不含该key）\n  * ### \t\"context\"：一个列表，包含10个paragraph，其中8个作为干扰项。每个paragraph项是一个包含paragraph标题和paragraph内容（由若干个句子组成）的列表。\n  * ### \t\"_id\"：一个字符串，表示该样例的id。\n  * ### \t\"level\"：一个字符串，表示该问题的复杂程度，有三种难度：\"easy\"、\"medium\"和\"hard\"。（测试集中不含该key）\n  * ### \t \"question\"：一个字符串。（测试集中不含该key）\n  * ### \t \"answer\"：一个字符串。\n  * ### \t \"type\"：一个字符串，表示问题类型：\"comparison\"和\"bridge\"。其中\"comparison\"是比较类型问题，比如：“A和B哪个更好？”，\"bridge\"是桥接类型问题，比如：“A>B，B>C，那么A和C的大小关系是什么？”。（测试集中不含该key）\n  \n* ###   样例格式如下：\n\n```\n{\n    \"supporting_facts\": [\n        [\n        \t[\"Title of para 1\", Sent_0], [\"Title of para 1\", Sent_1], [\"Title of para 2\", Sent_3]\n        ]\n    ],\n    \"context\": [\n        [\n        \t\"Title of para 0\",\n        \t[\"Sent_0\", \"Sent_1\"]\n        ],\n        [\n        \t\"Title of para 1\",\n        \t[\"Sent_0\", \"Sent_1\"]\n        ],\n        [\n        \t\"Title of para 2\",\n        \t[\"Sent_0\", \"Sent_1\", \"Sent_2\", \"Sent_3\"]\n        ]\n    ],\n    \"_id\": \"5ac3eedd55429919431738c9\",\n    \"level\": \"medium\",\n    \"question\": \"What is the answer?\",\n    \"answer\": \"This is the answer\",\n    \"type\": \"comparison\"\n}\n```\n\n# **评价方式**\n\n### 我们将同时评估参赛系统生成的问题的流畅性和相关性。\n\n* ### 流畅性评估：基于参考问题和生成问题，计算其BLEU-4得分作为流畅性分数。\n* ### 相关性评估：基于参考问题和生成问题，计算其BERTScore得分作为相关性分数。若要在aistudio平台上使用BERTScore，请在该链接下载支持paddlepaddle的BERTScore包：\n  ### \t   [https://aistudio.baidu.com/datasetdetail/263620]( https://aistudio.baidu.com/datasetdetail/263620)\n* ### 最终分数 = ( 0.5\\*流畅性分数+ 0.5\\*相关性分数 )\\*100\n\n# **Baseline**\n\n### 本次比赛提供t5-small基线模型。\n\n### baseline链接：[https://aistudio.baidu.com/projectdetail/7619445](https://aistudio.baidu.com/projectdetail/7619445)\n\n### baseline score: 25.26\n\n```\nScore-Function: \nBERTScore  0.3535\nBleu4      0.1519\nBleu3      0.1880\nBleu2      0.2403\nBleu1      0.3257\nRouge-L    0.3296\n```\n\n# **一个真实样例**\n\n```\n[\n    {\n        \"supporting_facts\": \n        [\n            [\n                \"Zephaniah Kidder House\",\n                0\n            ],\n            [\n                \"Zephaniah Kidder House\",\n                1\n            ],\n            [\n                \"Maine\",\n                2\n            ]\n        ],\n        \"context\": \n        [\n        \t[\n                \"Maine\",\n                [\n                    \"Maine ( ) is the northernmost state in the New England region of the northeastern United States.\",\n                    \" Maine is the 39th most extensive and the 41st most populous of the U.S. states and territories.\",\n                    \" It is bordered by New Hampshire to the west, the Atlantic Ocean to the southeast, and the Canadian provinces of New Brunswick and Quebec to the northeast and northwest respectively.\",\n                    \" Maine is the easternmost state in the contiguous United States, and the northernmost east of the Great Lakes.\",\n                    \" It is known for its jagged, rocky coastline; low, rolling mountains; heavily forested interior, and picturesque waterways; and also its seafood cuisine, especially clams and lobster.\",\n                    \" There is a humid continental climate throughout the state, even in coastal areas such as its most populous city of Portland.\",\n                    \" The capital is Augusta.\"\n                ]\n            ],\n            [\n                \"Native Sons of the Golden West\",\n                [\n                    \"The Native Sons of the Golden West is a fraternal service organization founded in 1875, limited to native born Californians and dedicated to historic preservation, documentation of historic structures and places in the state, the placement of historic plaques and other charitable functions within California.\",\n                    \" In 1890 they placed the first historical marker in the state to honor the discovery of gold which gave rise to the state nickname \\\"Golden State\\\" and \\\"Golden West.\\\"\",\n                    \" Former U.S. President Richard M. Nixon and former Chief Justice of the United States Earl Warren were both past presidents of the NSGW.\"\n                ]\n            ],\n            [\n                \"Zephaniah Kidder House\",\n                [\n                    \"The Zephaniah Kidder House is a historic building located in Epworth, Iowa, United States.\",\n                    \" A Maine native, Kidder settled in Iowa in 1853 after spending some time in California.\",\n                    \" He was one of three men who laid out the town of Epworth on their land holdings in\"\n                ]\n            ],\n            [\n                \"Mandi State\",\n                [\n                    \"Mandi State was a a native state of British India, within the Punjab; with Mandi, Himachal Pradesh as its capital.\",\n                    \" The state of Mandi (the name means \\\"market\\\" in Hindi), which included two towns and 3,625 villages, was part of the States of the Punjab Hills.\",\n                    \" It was located in the Himalayan range, bordering to the west, north, and east on the British Punjabi district of Kangra; to the south, on Suket; and to the southwest, on Bilaspur.\",\n                    \" As of 1941, population of Mandi State was 232,598 and area of the state was 1139 sqkm .\"\n                ]\n            ],\n            ...\n            共10个context\n        ],\n        \"level\": \"medium\",\n        \"question\": \"What state is to the west of the state Zephaniah Kidder was native to?\",\n        \"answer\": \"New Hampshire\",\n        \"_id\": \"5ac3eedd55429919431738c9\",\n        \"type\": \"bridge\"\n    },\n\t...\n]\n```"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3671,
+      "matchId": 1148,
+      "processName": "人工智能挑战赛赛段2",
+      "startTime": "2024-05-10 00:00:00",
+      "endTime": "2024-07-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-05-10 00:00:01",
+      "signupDeadline": "2024-07-15 22:59:59",
+      "columns": "{\"en\":[\"score\",\"BERTScore\",\"BLEU4\"],\"zh\":[\"score\",\"BERTScore\",\"BLEU4\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3670,
+      "matchId": 1148,
+      "processName": "人工智能挑战赛赛段1",
+      "startTime": "2024-04-09 10:00:00",
+      "endTime": "2024-05-09 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-04-09 15:30:00",
+      "signupDeadline": "2024-07-15 22:59:59",
+      "columns": "{\"en\":[\"score\",\"BERTScore\",\"BLEU4\"],\"zh\":[\"score\",\"BERTScore\",\"BLEU4\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "文本生成",
+  "reward": "电子版获奖证书",
+  "signupCount": 150,
+  "startTime": "2024/04/09",
+  "endTime": "2024/07/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/34a26317527a44a09afc47469d1ddaafb75787da63ea46589f6ab745f5ec3b55?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A55Z%2F-1%2F%2Fac77f10cabf0f171a6592b612e1a60dad4882753f122217a43558998a8d1d341",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/daa37ee3e2f94487ac216f2d24292897ae958ff0bd5646eda33da8e83916b142?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A56Z%2F-1%2F%2F0497f60bb893087b59f1ce2d906f7ca84528e8b992545d7fbc71c3ce4fb7a003",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1654,
+  "teamUserLimit": 3,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1148?activityId=1654",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

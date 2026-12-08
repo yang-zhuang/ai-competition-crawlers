@@ -1,0 +1,97 @@
+{
+  "id": 1050,
+  "matchName": "第2届·百度搜索创新大赛——可控图片生成算法挑战",
+  "matchAbs": "第2届·百度搜索创新大赛（简称 STI）是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。",
+  "statusCode": 1,
+  "createTime": "2023-08-02 11:47:39",
+  "updateTime": "2023-10-31 17:13:44",
+  "matchKey": "",
+  "processId": 2946,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### **赛道五 可控图片生成算法挑战**\n#### **【比赛介绍】**\n百度搜索创新大赛是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。第2届大赛以“新搜索·新奇点”为主题，围绕人工智能、检索技术，面向全国企业、高校、科研机构、项目团队及个人广发英雄帖，旨在挖掘和培育搜索AI人才，促进业内交流、产教融合，推动产品、算法和技术应用创新。\n#### **【背景】**\n随着AI技术的飞速发展，我们看到越来越多的创新应用成为可能。在这场专注于可控图像生成的比赛中，我们希望借助AI技术，降低图像设计门槛，满足用户对图像的需求。比赛的目的是提高文生图领域的生成能力，充分理解用户需求，生成相关性高、美观度高、清晰度高和创新性高的图像。我们欢迎所有对可控图像生成感兴趣的选手参加比赛，展现AI的力量和潜力！\n\n#### **【任务描述】**\n本赛道以文生图任务为核心，基于扩散技术框架，主办方将提供该框架下的预训练模型以及百万级训练数据。参赛者需在此基础上，通过训练方式和prompt工程等手段优化自己的生成模型。我们鼓励您在比赛期间与导师或专业人士进行深入交流和咨询，以确保满足比赛要求。\n\n#### **【作品提交要求】**\n详见QQ群内（群号：712832948）参赛手册\n\n\n#### **【评分标准】**\n为保证比赛公平性，我们将使用黑箱测试集进行评估。测试集包含1000条prompt，其类型分布与训练集相同。主办方将在统一的benchmark框架下对参赛者提交的模型进行评估，每条prompt生成1张图片，分别由机器和人工进行打分，并综合为最终得分。评估维度包括相关性、美观度、清晰度和畸形率等，各维度得分将进行加权求和，以产出最终成绩和排名。\n\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼\n\n#### **【奖池】**\n* 截至11月25日综合评审分数最高的同学获得奖金**8万元**<br>\n* **前5名**超过base分数的同学瓜分奖金**5000元**<br>\n\n#### **【参赛对象】**\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导）。团队最多不超过5人，支持个人参赛，每位选手只能参加一支队伍。组委会企业成员可参赛，但无领奖权。\n#### **【报名规则】**\n参赛者注册/登录账号，进行个人信息填写及报名，跳转至算力平台认证及申请免费算力。<br>\n#### **【注意事项】**\n1. 参赛选手须保证报名信息合法、准确、有效，如有不实，主办方有权取消资格\n2. 比赛期间，参赛团队的代码不允许在任何场景提前分享或参赛，如发现代码雷同，全部队伍成员将被取消参赛资格。初赛结束前，需要提交代码，评审组将综合考察开源使用、文档书写、代码设计。\n3. 如您在参赛过程中有任何疑问或有意向投递简历，都可发送邮件至sti01@baidu.com，亦可加入官方报名QQ群：712832948咨询。\n![屏幕截图 2023-10-20 081454.png](https://bj.bcebos.com/v1/ai-studio-match/file/a03824c3de594fe3b585bcf241330e05a723efe4077d4f1d937f92e69f9174bd?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-10-20T00%3A16%3A07Z%2F-1%2F%2Fa648470663aecea1ba7023416c83fcbcdacee9bdc9ff0c6adca36ace98f1dcc4)\n*百度对本次比赛拥有最终解释权，具体相关比赛规则及流程设置均以您收到的通知为准。\n\n\n#### **【组委会嘉宾】**\n* 指导委员会：指导委员会：肖阳（百度集团副总裁）、Thomas He（何涛）（NVIDIA全球副总裁）、殷大伟（百度搜索策略高级总监）、张燕蓟（百度搜索产品部总监）<br>\n* 专家委员会：吴永巍（搜索平台（领域）首席架构师）、辜斯缪（搜索平台（领域）首席架构师）、杨文博（百度搜索平台杰出架构师）、Gems Guo（NVIDIA高性能计算专家团队首席专家）、Yong Wang（NVIDIA GPU加速计算专家）等\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "#### **【背景】**\n随着AI技术的飞速发展，我们看到越来越多的创新应用成为可能。在这场专注于可控图像生成的比赛中，我们希望借助AI技术，降低图像设计门槛，满足用户对图像的需求。比赛的目的是提高文生图领域的生成能力，充分理解用户需求，生成相关性高、美观度高、清晰度高和创新性高的图像。我们欢迎所有对可控图像生成感兴趣的选手参加比赛，展现AI的力量和潜力！\n\n#### **【任务描述】**\n本赛道以文生图任务为核心，基于扩散技术框架，主办方将提供该框架下的预训练模型以及百万级训练数据。参赛者需在此基础上，通过训练方式和prompt工程等手段优化自己的生成模型。我们鼓励您在比赛期间与导师或专业人士进行深入交流和咨询，以确保满足比赛要求。\n\n#### **【作品提交要求】**\n详见QQ群内（群号：712832948）参赛手册\n\n\n#### **【评分标准】**\n为保证比赛公平性，我们将使用黑箱测试集进行评估。测试集包含1000条prompt，其类型分布与训练集相同。主办方将在统一的benchmark框架下对参赛者提交的模型进行评估，每条prompt生成1张图片，分别由机器和人工进行打分，并综合为最终得分。评估维度包括相关性、美观度、清晰度和畸形率等，各维度得分将进行加权求和，以产出最终成绩和排名。\n\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "### 大赛学习资料\n[点击](https://sti.baidu.com/155/information)跳转"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "静待后续公布......"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2946,
+      "matchId": 1050,
+      "processName": "赛段",
+      "startTime": "2023-08-02 11:47:05",
+      "endTime": "2023-11-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-02 11:47:05",
+      "signupDeadline": "2023-11-25 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 14400,
+      "evalType": 4
+    }
+  ],
+  "tags": "图像生成",
+  "reward": "8万5千元",
+  "signupCount": 423,
+  "startTime": "2023/08/02",
+  "endTime": "2023/12/02",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/4bbce806a51145959bbe7b062efd7bec2c5897a6eccc4a85b958809ff627ab5a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A49Z%2F-1%2F%2F8995a7b9092295d35656b75e21e814ff1246003ef290a5a761e3160a0aae6d11",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f62fe9715c83483e810e87feec83f0da6f38e4351f7742ad9a9c8bedccda329e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A51Z%2F-1%2F%2F5de27deb6d7e43254df83382bb9419e15749c5fa12cad584546ee2a360b0bccb",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

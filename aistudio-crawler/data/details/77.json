@@ -1,0 +1,102 @@
+{
+  "id": 77,
+  "matchName": "『先导杯』计算应用大奖赛",
+  "matchAbs": "先导杯计算应用大奖赛由曙光信息产业股份有限公司和北京百度网讯科技有限公司合办。本次大赛为选手提供深度学习计算环境，使用部署在异构加速集群的PaddlePaddle框架，结合一站式AI开发平台进行赛题模型的开发、设计和测试，期待参赛者能够以此为契机，共同推进基于异构加速平台的智能交通领域的发展。",
+  "statusCode": 1,
+  "createTime": "2021-04-06 18:40:28",
+  "updateTime": "2022-09-14 11:10:11",
+  "matchKey": "sg-offline",
+  "processId": 221,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 背景简介\n首届“先导杯”计算应用大奖赛于2020年3月底举办，成果远超预期，成为同类计算机应用大赛中的领先者。全国共有200多所重点高校、科研机构、知名企业的601名选手、近500支战队积极参与到比赛进程中，有47支队伍获得最终奖项，共产出近百份创新应用的移植、优化成果，涉及生命科学、材料模拟、计算化学、物理、天文、气象、海洋、石油、地质等二十几个领域的交叉应用，这其中不乏有优秀参赛作品入选国际学术期刊、获得国内软件著作权，为我国计算软件应用生态建设起到了添砖加瓦的作用。\n\n2021年4月15日，凝聚中国百余家高校、科研院所、知名科技企业等各方力量的科技领域行业盛事——第二届“先导杯”计算应用大奖赛正式启幕。在继承上届大赛高规格、高水准的基础上，第二届“先导杯”以“纵横驰骋 ‘码’上争锋”为主题，面向全社会的科技从业者和爱好者进行选手招募，围绕量子计算、人工智能等当下热点技术领域开展竞赛和交流。2021先导杯·开发者大赛选用『智能交通电子提示装置检测』任务作为本次大赛的赛题。\n\n## 参赛方式\n**参赛选手需点击下方链接移驾大赛官网进行报名，链接包含竞赛任务、赛事流程、数据集描述、评测说明、评分标准、参赛方式、参考资料等，“报名按钮”在页面右上角哦！**\n\n* **赛题详情及报名链接：[https://cas-pra.sugon.com/detail.html?tournament_id=9](https://cas-pra.sugon.com/detail.html?tournament_id=9)**\n* **赛制、流程及评审详见：[https://cas-pra.sugon.com/competition.html](https://cas-pra.sugon.com/competition.html)**\n*  **大赛官网：[https://cas-pra.sugon.com](https://cas-pra.sugon.com)**\n*  **报名时需将个人的百度AI Studio用户ID输入UID栏，方可使用集群计算资源**\n*  **Baseline使用说明 [点击这里](https://aistudio.baidu.com/aistudio/projectdetail/1805834) 及脚本任务版Baseline入口 [点击这里](https://aistudio.baidu.com/aistudio/clusterprojectdetail/1805283)**\n\n## 奖金设置\n“先导杯”大奖赛总奖金池近300万，百度地图智能交通电子提示装置检测赛题奖金54万元，具体如下：\n\n### 决赛奖金\n|名称 | 数量 | 奖项 |\n| -------- | -------- | -------- |\n| 一等奖     | 1队    | 160,000元 + 荣誉证书    |\n| 二等奖     | 2队    | 100,000元 + 荣誉证书    |\n| 三等奖     | 3队     | 30,000元 + 荣誉证书     |\n| 创新奖     | 4队     | 10,000元 + 荣誉证书     |\n| 优秀奖     | 若干     | 3,000元 + 荣誉证书     |\n\n### 每月之星\n|名称 | 奖项 |\n| -------- | -------- |\n| 一等奖     | 1000元购物卡    |\n| 二等奖     | 500元购物卡    |\n| 三等奖     | 300元购物卡     |\n| 纪念奖     | 小度耳机     |\n\n## 赛事咨询\n想了解更多比赛命题思路或咨询竞赛相关问题，欢迎扫描下方二维码或搜索QQ群号874329295，加入先导杯大赛官方QQ群。\n\n![image (1).png](https://bj.bcebos.com/ai-studio-match/file/44cd2891311042b3bd64696fd17ded462cfbe20f30f8483895c1ef36247d21aa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F7706089014eaa5bd6c6de5f301ed474161cc5c25fdb08b7327d1d49e94413155)\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 赛题简介\n作为『新一代人工智能地图』的百度地图，秉承着『用科技让出行更简单』的使命，借助于图像识别、语音识别、大数据处理等人工智能技术，大幅提升地图数据采集和处理的自动化程度，实现道路覆盖超过1000万公里，已成为业内AI化水平最高、搭载的AI技术最强最丰富的地图数据厂商。在实时地图导航场景下，对于不同种类的交通电子提示装置的实时提醒，在规范车主驾驶行为、保障用户出行等方面至关重要。而各类电子提示装置分布于道路大街小巷，这类物体普通目标小，不易发现，通过常规的数据采集和人力手段很难识别，为实现导航规划增加了额外成本。\n\n本次竞赛为选手提供深度学习计算环境，使用部署在异构加速集群的PaddlePaddle框架，结合一站式AI开发平台进行赛题模型的开发、设计和测试，期待参赛者能够以此为契机，共同推进基于异构加速平台的智能交通领域的发展。\n\n本次竞赛的数据集由百度地图提供，模型、框架工具、基线、AIStudio开发平台等相关方案由曙光和百度联合提供支持。预祝各位参赛者取得理想成绩。\n\n## 竞赛任务\n参赛选手需要基于组委会提供的样本数据集（详见数据集描述，可使用扩展数据集）完成对街景图像中的交通电子提示装置的检测。\n* **赛题详情及数据集获取请移步至：[https://cas-pra.sugon.com/detail.html?tournament_id=9](https://cas-pra.sugon.com/detail.html?tournament_id=9)**\n* **赛制、流程及评审详见：[https://cas-pra.sugon.com/competition.html](https://cas-pra.sugon.com/competition.html)**\n* **Baseline使用说明 [点击这里](https://aistudio.baidu.com/aistudio/projectdetail/1805834) 及脚本任务版Baseline入口 [点击这里](https://aistudio.baidu.com/aistudio/clusterprojectdetail/1805283)** 请务必认真阅读.\n\n## 结果提交\n结果请在大赛官网上注册提交：[https://cas-pra.sugon.com/detail.html?tournament_id=9](https://cas-pra.sugon.com/detail.html?tournament_id=9)\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "## 大赛官网任务入口\n[https://cas-pra.sugon.com/detail.html?tournament_id=9](https://cas-pra.sugon.com/detail.html?tournament_id=9)\n\n## 大赛官网学习资料\n[https://cas-pra.sugon.com/material-forum.html ](https://cas-pra.sugon.com/material-forum.html )\n\n## 『先导杯』大奖赛培训课程\n[https://aistudio.baidu.com/aistudio/course/introduce/16617](https://aistudio.baidu.com/aistudio/course/introduce/16617)\n\n## Baseline说明\n[https://aistudio.baidu.com/aistudio/projectdetail/1805834](https://aistudio.baidu.com/aistudio/projectdetail/1805834)\n\n## 脚本任务Baseline网址\n\n[https://aistudio.baidu.com/aistudio/clusterprojectdetail/1805283](https://aistudio.baidu.com/aistudio/clusterprojectdetail/1805283)\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 评测说明\n参赛者需上传json或者zip格式的检测结果文件到比赛官网。其中zip格式的文件应当只包含一个json文件。建议使用zip格式文件进行提交，并将提交文件限制在200M之内。\n\n提交的文件格式与COCO竞赛数据集一致，数据结构如下所示：\n[{\n\"image_id\": int, \n\"category_id\": int, \n\"bbox\": [x,y,width,height], \n\"score\": float,\n}] \n\n## 提交规则\n初赛期间，每只队伍比赛期间共有20次有效提交机会，决赛期间，每只队伍共有10次有效提交机会。\n\n初赛期间，排行榜每周及每月各更新一次，决赛期间，排行榜每周更新一次。\n\n决赛选手还需提交算法描述及相关的reference。比赛允许使用额外数据（如COCO、VOC等），但必须在算法描述中明确声明，否则将取消比赛成绩。\n\n## 评分标准\n本次比赛采用COCO的评测标准，使用AP(IoU=0.50:0.05:0.95)作为评价指标COCO的评估指标请参考：https://cocodataset.org/#detection-eval。 大赛要求使用国家超级计算郑州中心的异构加速卡，参赛选手需提供源代码和相关描述（主要是指源代码在超算集群的路径、算法实现和优化文档、数据集扩展或工具安装等相关说明），赛题组委会将进行复核。\n\n**初赛评分方法**\n初赛使用测试集的AP作为评分标准，基于AP进行排序，初赛截止时，取前10名的队伍进入决赛。\n\n**决赛评分方法**\n决赛将从模型精度、算法创新性以及文档完整性等维度进行评分。其中AP占比80%, 文档以及算法创新性占比20%。具体说明如下：\n（1）\tAP得分满分80，以决赛最高AP进行归一化，其公式如下：\nAP得分 = (当前选手的AP / 决赛最高的AP) * 80\n（2）\t算法创新性以及文档完整性：赛题专家将根据文档完整性、算法创新性以及实用性等维度对模型进行综合评价。参赛者需要提供完整的算法实现描述与优化文档，使用额外数据（如VOC、COCO等）的必须在算法描述中明确声明，否则将取消比赛成绩。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 221,
+      "matchId": 77,
+      "processName": "初赛",
+      "startTime": "2021-04-30 17:37:47",
+      "endTime": "2021-06-14 17:37:47",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-04-30 17:37:47",
+      "signupDeadline": "2021-07-14 17:37:47",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "目标检测",
+  "reward": "￥540,000",
+  "signupCount": 0,
+  "startTime": "2021/04/15",
+  "endTime": "2021/07/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/95edd904fcb94248b43835376e7306184fa7dea8c1d946529d6bd0d4c578a340?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A41Z%2F-1%2F%2Fa7e132e74f1c667392a003ffb0891f17fcd16094befbb0349783f088d95f58e5",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/0fa62d912fb3434994ccb3e376818c929b56e196824a4975b4372efc1255df49?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A54Z%2F-1%2F%2Fcf8c6ffc0f8f9436e51c64cc58a2a2e5470e1817f46d908b5010560a9ac031a3",
+  "forumUrl": "https://cas-pra.sugon.com/forum.html",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1283,
+  "teamUserLimit": 5,
+  "signupType": 2,
+  "signupLink": "https://cas-pra.sugon.com/detail.html?tournament_id=9",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

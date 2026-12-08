@@ -1,0 +1,144 @@
+{
+  "id": 1095,
+  "title": "大数据技术竞赛",
+  "titleEn": "/",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2025-01-07/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E8%B5%9B%E9%A2%98%E5%9B%BE-404160.jpg",
+  "rewardType": 1,
+  "reward": "10000",
+  "cmptDescription": "#### 赛题名称\n\n\n2024年秋季学期清华大学电机系《大数据技术与应用》课程设计\n\n#### 赛题背景\n2024年10月15日，我国省间电力现货市场转入正式运行，标志着全国统一电力市场建设取得重大进展。现货市场是电力市场的重要组成部分，现货市场的价格往往波动很大，甚至会在某些时段出现负电价的现象。对于电力现货市场的参与主体，各种市场决策都依赖于对未来现货市场价格的预测。下图是某地区现货市场的实际电价数据。下图1表示日均现货价格在一年内的波动；下图2表示实时的现货价格在一天之内的波动（每5min一个电价数据，所以一天共288个数据点）。可以看到无论是在年的时间尺度，还是日的时间尺度，电价的波动都较大。对电价的错误估计会导致市场主体的盈利能力下降。因此本学期的课程大作业为对某地区现货市场电价的预测。\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-937796.png)\n一年内的日均现货价格\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-154843.png)\n一天内的现货价格\n《大数据技术与应用》课程中初步介绍了各类大数据技术，此次课程设计将通过电力市场电价预测竞赛的形式开展。鼓励同学们充分应用课堂所学知识，博采众长，结合实际物理场景，体会数据技术与电气学科交叉的魅力。\n\n#### 赛题任务\n请各位同学充分应用大数据方法，包括但不限于在《大数据技术与应用》课程中学到的内容，实现对某电力市场现货价格的预测。具体而言，同学们需要根据机组装机、新能源发电、负荷等信息预测现货市场价格。在模型训练的过程中，同学还可以参考各机组的报价信息。\n竞争性实验共开展三周，每周都会发布新的预测数据集。参赛同学需要连续三周进行电价预测，每天可以提交至多三次预测结果，校历第13、14、15周的每周周日前需要至少提交一次预测结果。每周日晚24点对当周的预测结果封榜，并产生当周的预测排名。次周周一将发布上一周预测数据集对应的真实电价数据，供同学们继续训练模型。参赛同学可以持续对自己的模型进行修正。最后的排名将通过三周得分的加权求和获得。\n\n",
+  "cmptDataDescription": "#### 数据简介\n数据来源为某区域电力市场的公开数据，包括系统预测负荷、各机组装机容量、投标曲线、各新能源机组预测出力、现货电价等。\n\n#### 数据说明\n训练数据以db文件的形式给出。数据库文件中共有三张表，分别是机组表Gen，负荷表Demand，价格表Price，这三张表所包含的数据如下所示\n机组表 Gen\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-399484.png)\n\n负荷表 Demand\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-139267.png)\n\n价格表 Price\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-943567.png)\n\n还有几点其他的说明\n1.\t市场每5min进行一次出清，价格/投标/负荷数据每5min就有一组数据\n2.\t在这里，分段投标可以理解为，机组愿意以 price_band_{i} 的价格出售 volume_band_{i}的电量，在该电力市场中机组可以报分10段进行投标\n3.\t数据集中共包含5个运行区域\n4.\t市场中的机组数量可能随着时间的变化而变化\n5.\t某些时段的数据可能会存在缺失\n\n#### 提交要求\n参赛同学以csv文件格式，在平台上提交当周的电价预测结果。通过预先设定的评分程序，平台将进行在线评分，实时按当前提交结果显示排名。以csv文件格式提交各区域的预测价格，允许重复提交，每日设定提交次数上限为3次。\n\n#### 提交示例\n具体格式参考test_output_demo.csv，共6列3456行（不含表头）。请严格参照“提交样例”中的格式提交。\n\n#### 评测标准\n共三周，每周分别记录一次最终排行。按照以下公式计算当周预测精度。评分范围为(0,1]，其中1为最高，由高至低排行。\n\n$$\nS=\\frac{1}{1+\\sqrt{\\sum_{r}w_{r}\\frac{\\sum_{t}^{r}\\left(\\lambda_{r,t}-\\hat{\\lambda}_{r,t}\\right)^{2}}{\\sum_{t}^{r}\\left(\\lambda_{r,t}\\right)^{2}}}}\n$$\n最终将三周的表现结果按照20%、30%、50%的比例加权平均进行总排名。\n$$\nS_{total}=\\sum_{k=1}^{3}\\alpha_{k}S_{k}\n$$\n由于5个运行区域的负荷并不相同，5个区域内的电价预测精度具有不同的重要性，本次作业简单地认为负荷较高区域的预测精度具有更重要的权重，5个运行区域的预测权重分别是\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-12-02/image-489730.png)\n\n\n\n",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。",
+  "typeId": 1,
+  "cmptAgreement": null,
+  "startTime": "2024-12-31T16:00:00.000Z",
+  "endTime": "2025-01-18T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 1,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isSyncData": 0,
+  "raceId": 247,
+  "teams": 9,
+  "users": 9,
+  "submits": 3,
+  "race": {
+    "id": 247,
+    "title": "演示演示",
+    "reward": "/",
+    "endTime": "2025-01-18T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2532,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2025-01-10T23:59:59+08:00",
+        "startTime": "2025-01-01T00:00:00+08:00",
+        "scheduleId": 2532,
+        "isShowRank": 1,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2025-01-08T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2025-01-01T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2025-01-07/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E8%B5%9B%E9%A2%98%E5%9B%BE-159300.jpg",
+    "organizers": [
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2025-01-01T00:00:00+08:00",
+    "description": "/",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 7,
+      "code": "a0104",
+      "nameCn": "回归预测",
+      "nameEn": "Regression prediction"
+    }
+  ],
+  "industries": [
+    {
+      "id": 109,
+      "code": "b05",
+      "nameCn": "电力",
+      "nameEn": "Electricity power"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2534,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2025-01-10T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2025-01-01T00:00:00+08:00",
+      "scheduleId": 2534,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2025-01-10T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2025-01-01T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 10
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 399,
+    "cmptId": 1095,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2025-01-07T03:03:12.000Z"
+  },
+  "avatar": [],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

@@ -1,0 +1,82 @@
+{
+  "id": 1429,
+  "matchName": "直驱机组主轴承损伤诊断（2025年华电电科院新能源算法竞赛-赛题一）",
+  "matchAbs": "赛题一：直驱机组主轴承损伤诊断\n该赛道初赛算法模型结果，请点击“提交结果”页面进行提交。",
+  "statusCode": 1,
+  "createTime": "2025-11-05 10:11:50",
+  "updateTime": "2025-12-05 17:34:03",
+  "matchKey": "",
+  "processId": 5354,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "赛题一：直驱机组主轴承损伤诊断\n该赛道初赛算法模型结果，请点击“提交结果”页面进行提交。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "参赛选手需要提交一个.zip压缩包(<5000M)，压缩包内至少包含以下内容 ：\n```\n|-- model # 模型文件夹，请将模型权重放在该文件夹下\n|-- predict.py # 用于预测测试集的代码\n|-- requirements.txt # 存放依赖库\n```\n其中，压缩包的一级目录下必须包含predict.py，参赛选手在代码提交页面提交后，测评系统会解压选手提交的压缩包，安装完选手提供的依赖项后，会执行predict.py预测测试集，并保存到后台指定路径，评测系统会根据保存的预测结果和真实结果做比对，计算出评测结果。\n\n我们提供一个[源代码压缩包示例](https://pan.baidu.com/s/1_DnIhOxJ5-eOBdbfPBw-xw )（提取码: je8i），供参赛选手参考。其中，predict.py示例如下：\n```\n\"\"\"\n预测脚本\n\"\"\"\nimport os\nimport pandas as pd\nfrom pathlib import Path\n\ndef predict(input_data:str, output_file:str):\n    \"\"\"\n    :param input_data: 特征数据路径, 例如：/root/test_features/\n    注意：该路径下含有多个样本，每个样本就一个txt文件，选手需要将该路径所有结果预测完，收集预测结果保存成一个csv文件\n    :param output_file: 输出文件名称, 例如：main_bearing_result.csv\n    :return: 预测结果\n    \"\"\"\n    # 1、整理数据集 - 读取目录下所有txt文件\n    # 将字符串路径转换为Path对象\n    input_path = Path(input_data)\n    if not input_path.exists():\n        raise ValueError(f\"输入路径不存在: {input_data}\")\n    \n    # 获取所有txt文件\n    txt_files = list(input_path.glob(\"*.txt\"))\n    if len(txt_files) == 0:\n        raise ValueError(f\"输入路径下没有找到txt文件: {input_data}\")\n    \n    # 提取文件名（不含路径）\n    fnames = [f.name for f in txt_files]\n    \n    # 2、加载模型\n    # model = load_model()\n    \n    # 3、预测结果\n    # 对每个txt文件进行特征提取和预测\n    # 这里先用随机预测作为占位符，实际使用时需要替换为真实的模型预测\n    import random\n    predictions = []\n    for fname in fnames:\n        # TODO: 实际使用时，需要：\n        # 1. 读取txt文件内容\n        # 2. 提取特征\n        # 3. 使用模型进行预测\n        # txt_path = input_path / fname\n        # features = extract_features(txt_path)\n        # prediction = model.predict(features)\n        predictions.append(random.choice([0, 1]))\n    \n    # 4. 返回预测结果\n    pred_df = pd.DataFrame({\n        'fname': fnames,\n        'prediction': predictions\n    })\n    \n    # 保存到当前predict.py同级路径下\n    pred_df.to_csv(output_file, index=False)\n```\n注意：不要修改predict.py的入参input_data和output_file。\n\n模型预测结果的csv的示例如下：\n\n| fname | prediction | \n| -------- | -------- |\n| xxfdc_FJ001_主轴承_前_径向_4120_加速度_1000RPM_20200914052058.txt     | 0     |\n| ...     | ...     |\n| xxfdc_FJ001_主轴承_前_径向_4120_加速度_1000RPM_20201014052058.txt     | 0     |\n\n注意：预测结果必须包含fname和prediction列，且一定要包括测试集所有fname的预测结果。以上fname命名格式仅供参考，具体以实际测试文件名为准。\n\n**提交注意事项**\n每支队伍每天参与评测的提交次数不超过3次。我们使用的是基础镜像，若线上提交环境缺发相关依赖项，请选手自行在提交源码压缩包内准备好requirements.txt（安装依赖的耗时不会计入模型性能得分time中）。比赛测评环境为Base，CPU核数为4，显存和内存均为8G，代码运行时间不得超过2小时。\n\n初赛结束后，主办方会根据模型效果分数score和模型性能得分time综合计分，判断进入复赛的队伍。同时，进行代码审核，会淘汰代码相似或以其它形式作弊的队伍；选手需要保证比赛过程中提交的文件及使用的数据、代码来源合法合规。\n\n\n\n我们提供一个源代码压缩包示例，供参赛选手参考：\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5354,
+      "matchId": 1429,
+      "processName": "345",
+      "startTime": "2025-11-05 10:11:28",
+      "endTime": "2025-12-05 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-11-24 09:34:03",
+      "signupDeadline": "2025-12-05 23:59:59",
+      "columns": "{\"en\":[\"score\",\"time\"],\"zh\":[\"score\",\"time\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "故障诊断",
+  "reward": "40万",
+  "signupCount": 40,
+  "startTime": "2025/11/14",
+  "endTime": "2025/12/05",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/9e787478313f4c6b8d4ba9b4c4922ed03f854f0f5130458dae0ca0bba850668d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-14T06%3A27%3A00Z%2F-1%2F%2Fa59f3d787c563665c62403c73f1b2d182d7088a041afbd98295d1bffb607dd0a",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b888144509b6477abe10ba3804d2ec954be093e82245439b993c278119133fc1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-14T07%3A04%3A22Z%2F-1%2F%2Fe38d35fbf24833e243b34c259aeca3beaac7876c884cde116a90f20d33ed30ea",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

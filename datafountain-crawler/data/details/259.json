@@ -1,0 +1,160 @@
+{
+  "id": 259,
+  "title": "肉鸡销售预测",
+  "titleEn": "",
+  "totalBonus": "20000",
+  "icon": "https://competition-oss.datafountain.cn/wid/image/WechatIMG2.png",
+  "rewardType": 1,
+  "reward": "20000",
+  "cmptDescription": "\n#### 大赛介绍\n“2017首届广州大学城大数据挑战赛”由华南理工大学软件学院主办，赞助方以及出题方为广东温氏食品集团股份有限公司和唯品会（中国）有限公司。希望通过此次比赛能让参赛者对大数据的研究和处理有更深的见解和更独到的方法思路，能为企业发掘更多大数据的人才。\n\n#### 赛题背景\n农产品行情具有很强的周期性，随着国内大型农业集团的崛起，信息化在农业领域得到广泛的应用。温氏集团有30多年的农牧业从业经历，从90年代初就开始使用信息化系统对生产经营进行管理，经历过多次市场周期，积累了海量的市场行情数据。利用这些数据发掘农产品价格周期的奥秘，可以帮助企业管理者把握行情动向，及时调整产品价格，对提高经营效益有很大意义。\n\n本题目以活禽产品价格预测为题，希望能够吸引对具体算法和技术感兴趣的参赛者，在全国范围内发现和培养大数据技术人才。\n\n#### 任务描述\n请根据题目提供的材料，完成下述工作：\n\n 1、以2014年到2016年的肉鸡销售价格数据为训练数据，建立肉鸡销售价格预测模型； \n\n2、基于你的模型，预测2017年1月到3月每一天每个地区的肉鸡销售价格;\n\n3、根据你的模型和分析结果提出相应的决策建议。\n\n#### 大赛赛程\n比赛赛程采用线上初赛+现场决赛答辩；\n\n5月22日18:00：开放报名及组队；\n\n5月25日18:00：开放评测；\n\n7月15日24:00：报名截止，关闭组队功能；\n\n7月20日24:00：关闭初赛作品提交；\n\n7月21日-7月31日：资料及成绩审核；\n\n8月1日18:00：公布决赛入围团队；\n\n8月2日-9月：决赛准备；\n\n9月：现场答辩及颁奖典礼；\n\n#### 交流QQ群\n竞赛交流QQ群：632792928\n\n#### 奖池奖项\n① 一 等奖，1队：1万/队\n\n② 二等奖，2队：5000元/队\n\n#### 参赛对象\n①  主要面向对大数据管理、分析及挖掘、大数据创意等主题有兴趣的，部分或全部校区在广州的高校学生团队;\n\n②  其他地区高等院校、科研单位、互联网企业等人员均可报名参赛，体验赛事乐趣，参与比赛排名，但无获取赛事奖金资格;\n\n③  大赛主办和协办单位有机会提前接触赛题和数据的人员不得参加比赛。\n\n#### 基本规则\n\n①  参赛队伍可以是单人组队或自由组合，每人只能参加一支队伍。一队不超过5人；\n\n②  报名成功后需组建队伍或加入一支已有的队伍才可以提交作品；\n\n③  参赛队伍每天最多只能提交1次。提交结果后，由评测后台评估结果，误差最低者胜出；\n\n④  参赛队伍可多次提交，以整个比赛截止日期前最后一次提交成绩为准；\n\n⑤  我们鼓励参赛者使用外部数据源。如使用外部数据，需在决赛提交答辩材料时，需附上数据源及来源说明，\n\n⑥  保证参赛队员报名信息准确有效，不得出现抄袭、使用小号案等作弊方式，否则会被取消参赛资格及奖励。\n",
+  "cmptDataDescription": "\n#### 数据介绍\n1、数据集：\n“温氏股份大数据赛数据源.csv”是训练数据集，提供给参赛者作为建立预测模型的数据源；\n“温氏股份大数据赛验证预测结果数据源.csv”是测试数据集，提供给参赛者作为评判模型预测准确性的数据源。\n\n2、数据介绍：\n本数据源为2014-2016年温氏集团在各地区的活体肉鸡销售数据，数据中保留了日期、地区、销售均价、销售量、均重。可能会存在某日期某地区缺失数据的情况。数据字段名称及介绍如下表：\n|字段|说明|\n|  :----:  |  :----:  |\n|日期| 销售业务发生的日期\n|地区 |销售市场所在地区，精确到省、直辖市\n|价格 |当日平均价格、单位：元/斤\n|数量| 销售数量，单位：万只\n|均重| 平均净重，单位：斤\n\n数据示例：\n2014-01-01日销售数据：\n|日期|地区|价格| 数量| 均重\n|  :----:  |  :----:  |  :----:  |  :----:  |  :----:  |\n| 2014-01-01 | 云南| 6.1|  2.68 | 4.65\n| 2014-01-01|  四川|  5.26|  11.45 | 4.63\n| 2014-01-01 | 安徽 | 5.28 | 17.03 | 3.63\n| 2014-01-01 | 山东|  5.52 | 104.56 | 3.38\n\n#### 评分标准\n以2017年1月到3月份的实际销售价格为测试数据，计算预测的平均绝对百分误差**MAPE**。\n平均绝对百分误差 MAPE的公式如下，其中 n 为样本数， Ti为实际值， Pi为预测值。\n\n$$MAPE=\\frac1n\\sum{^n_{i=1}}\\left|\\frac{T_i-T_p}{T_i}\\right|(i=1,2,\\ldots,n)$$\n\n#### 作品要求\n1、提交的数据为csv格式，每行为英文半角,分隔；\n\n2、提交数据的字段为：日期，地区，预测价格；\n\n3、日期格式必须以'-'分隔， 如：2017-01-01 \n",
+  "cmptFaq": "#### 常见问题\n1. 提交结果格式错误\n\n提交结果的格式为 时间，地区，价格严格的三列，若列数不是三列则报格式错误，其次是分隔符以\",\"为分隔符，若分隔符不对也报该错误。\n\n2. 提交结果格式正确，得分为1\n\n得分为1有几种情况：\n\n（1）真是得分为1，即全0结果，或者没有结果；\n\n（2）时间格式错误，时间格式以\"-\"分隔，例如2017-01-01， 由于excel显示.csv文件问题，会将2017-01-01 显示成2017/1/1, 提交结果的时间格式以程序读入的格式的为准，必须以YY-MM-DD格式；\n\n（3）编码错误，要求以utf8编码，不能是gbk编码，请选手提交前注意检查编码格式。",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2017-05-22T10:00:00.000Z",
+  "endTime": "2017-07-20T16:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 77,
+  "teams": 245,
+  "users": 516,
+  "submits": 1922,
+  "race": {
+    "id": 77,
+    "title": "2017首届广州大学城大数据挑战赛",
+    "reward": "   ",
+    "endTime": "2017-07-21T00:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1298,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2017-07-21T00:00:00+08:00",
+        "startTime": "2017-05-25T18:00:00+08:00",
+        "scheduleId": 1298,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 1,
+        "listAEndTime": "2017-07-21T00:00:00+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 1,
+        "listAStartTime": "2017-05-25T18:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 2
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/image/WechatIMG2.png",
+    "organizers": [
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 42,
+        "name": "广东温氏食品集团股份有限公司",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2017-05-22T18:00:00+08:00",
+    "description": "   ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 42,
+      "from": "race",
+      "name": "广东温氏食品集团股份有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1170,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2017-07-21T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2017-05-25T18:00:00+08:00",
+      "scheduleId": 1170,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2017-07-21T00:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 1,
+      "listAStartTime": "2017-05-25T18:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 2
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 10117,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 259,
+      "userId": 7591071
+    },
+    {
+      "id": 10193,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/7ReyTXeeVp9JYVZ9f2MFzeH9uhK4k5G8w9hNjuQY.jpeg",
+      "cmptId": 259,
+      "userId": 7600115
+    },
+    {
+      "id": 10403,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 259,
+      "userId": 7587027
+    },
+    {
+      "id": 10420,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 259,
+      "userId": 7586313
+    },
+    {
+      "id": 10436,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/XTi3oeViIyON8TnS4WcJKqI50IDYowDvkF9mSpRG.jpeg",
+      "cmptId": 259,
+      "userId": 7599425
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

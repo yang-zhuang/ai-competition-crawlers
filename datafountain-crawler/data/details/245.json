@@ -1,0 +1,196 @@
+{
+  "id": 245,
+  "title": "依据用户轨迹的商户精准营销",
+  "titleEn": "",
+  "totalBonus": "50000",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/e3fbaf36-670b-4e18-ad46-fade0182ea21.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n精准营销是互联网营销和广告营销的新方向，如何利用已有的用户画像对用户进行分类，并针对不同分类进行业务推荐，特别是在用户身处特定的地点、商户，如何根据用户画像进行商户和用户的匹配，并将相应的优惠和广告信息通过不同渠道进行推送。\n\n目前的主要解决问题能力有两点：一是用户实时位置和商户坐落位置的匹配，二是用户画像和商户店铺的匹配。\n\n#### 赛题名称\n\n依据用户轨迹的商户精准营销\n\n#### 赛题背景\n\n随着用户访问移动互联网的与日俱增，随着移动终端的大力发展，越来越多的用户选择使用移动终端访问网络，根据用户访问网络偏好，也形成了相当丰富的用户网络标签和画像等。如何根据用户的画像对用户进行精准营销成为了很多互联网和非互联网企业的新发展方向。本题目以其中一个营销场景为例，希望能够吸引对具体算法和技术感兴趣的参赛者， 在全国范围内发现和培养大数据技术人才。\n\n#### 赛题任务\n\n本次赛题需要参赛者根据商户位置及分类数据、用户标签画像数据提取用户标签和商户分类的关联关系，然后根据用户在某一段时间内的位置数据，判断用户进入该商户地位范围300米内（经纬度1秒越30米），则对用户推送符合该用户画像的商户位置和其他优惠信息。\n\n如下示例：\n用户当前停留在丝芙兰门店范围经纬度区域内，且用户的画像包括“化妆品爱好者”，则会将用户和丝芙兰门店匹配，并向该用户推送该丝芙兰门店的地理位置和折扣信息。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项\n\n奖金：总奖金5万，具体奖项待定！\n培训：进入复赛的队伍将获得联通研究院提供的在线技术培训\n岗位：决赛队伍将直接得到联通研究院实习Offer，实习表现优异可转正\n创业：对于有意向创业的团队，联通研究院可提供创业孵化机会 \n\n#### 交流QQ群\n\nQQ群：534030276\n\n#### 组织单位\n\n主办方：中国联通\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。\n",
+  "cmptDataDescription": "#### 数据描述\n\n1.数据集\n\n数据集的来源为数据库表，数据库存放在我们平台上，为保证数据安全，请参赛队伍提交IP和端口号后，再提供访问方式和用户名密码。\n\n| 数据库表 | 说明 | \n| -------- | :----: | \n| USER_PROFILE | 用户标签 |\n| SHOP_PROFILE | 商户标签 |\n| User_TRACE | 用户轨迹 |\n| US_MATCH | 匹配信息 |\n\n2.数据介绍\n\n本数据来源分为由三部分组成，一是用户在某段时间内的位置信息，二是商户的分类和位置信息，三是用户的标签属性信息。\n\n所有数据表格式及示例如下表1-表4所示：\n\n表1  USER_TRACE数据字段说明\n\n| 字段 | 数据类型 |  说明  |\n| -------- | :----: | :----:  |\n| 用户编码(USERID) | varchar2（50） | 标识用户唯一字段 |\n| 开始时间(BEGIN_TIME) | varchar2（50） | 标准时间,格式为yyyymmddhhmmss，精确到秒 |\n| 经度(STARTLONGTITUDE) | number | 该时间用户所在位置的经度 |\n| 纬度(STARTLANTITUDE) | number | 该时间用户所在位置的纬度 |\n| 停留时间(DURATION)\tvarchar2 |（50） | 在本条记录的经纬度的停留时间，单位为分钟 |\n\n数据示例：\n1801  20160213180000  116.463189  39.933118  1\n1801  20160213183403  116.463108  39.922987  15\n\n含义是：\n编码为1801的用户在2016年2月13日18点整，在经纬度为（116.463189，923118 ）的位置停留了一分钟。\n编码为1801的用户在2016年2月13日18点34分3秒，在经纬度为（116.463108，39.922987）的位置停留了十五分钟。\n\n表2  SHOP_PROFILE数据字段说明\n\n| 字段 | 数据类型 |  说明  |\n| -------- | :----: | :----:  |\n| 商户编码(ID) | varchar2（50） | 从1开始的自增自然数 |\n| 商户名称(NAME) | varchar2（50） | 商户的名称或品牌 |\n| 分类(CLASSIFICATION) | varchar2（2） | 01 食品 02 母婴 03 衣服鞋帽 04 箱包 05 通信 06 餐饮 07 娱乐 08 电子产品 09 办公用品 10 音像书刊 |\n| 经度(LONGTITUDE) | number | 商户所在位置的经度 |\n| 纬度(STARTLANTITUDE) | number | 商户所在位置的纬度 |\n\n数据示例：\n2 香港小厨 06  116.463108  39.922987\n\n含义是：\n编码为2的商户分类为06，即餐饮类商户，它所在位置的经纬度为（116.463108,39.922987）。\n\n表3  USER_PROFILE数据字段说明\n\n| 字段 | 数据类型 |  说明  |\n| -------- | :----: | :----:  |\n| 用户编码(USERID) | varchar2（50） | 标识用户的唯一字段 |\n| 收入标签(INCOME) | varchar2（2） | 01 高收入 02 中收入 03 低收入 04 零收入 |\n| 时尚轨迹标签(ENTERTAINMENT) | varchar2（2） | 01 购物中心  02 高档餐厅  03 影剧院  04 度假村  05 KTV  06 酒吧  07 歌舞场所 |\n| 母婴标签(BABY) | number | 1 属于该分类 0 不属于该分类 |\n| 网上购物标签(SHOPPING) | varchar2（2） | 01 服装内衣 02 鞋包配饰 03 运动户外 04 珠宝手表 05 手机数码 06 家电办公 07 护肤彩妆 08 母婴用品 09 家纺居家 10 家居建材 11 美食特产 12 日用百货 13 汽车摩托 14文化娱乐\t |\n\n数据示例：\n1801 01    02    01    02    01    01    1    01\n\n含义是：\n编码为1801的用户具有“高收入”、“高档餐厅”、“装修设计”、“导购”、“母婴”、“中餐”、“宠物”和“服装内衣”等标签。\n\n表4  US_MATCH数据字段说明\n\n| 字段 | 数据类型 |  说明  |\n| -------- | :----: | :----:  |\n| 用户编码(USERID) | varchar2（50） | 标识用户的唯一字段，对应train_user中的用户编码 |\n| 商户编码(SHOPID) | varchar2（50） | 标识商户的唯一字段，对应train_shop中的商户编码 |\n| 到达时间(ARRIVAL_TIME) | varchar2（50） | 标准时间,格式为yyyymmddhhmmss，精确到秒 |\n\n数据示例：\n1801  2  20150322180036 \n\n表示用户1801在2015年3月22日18点零36秒时到达的位置，将编码为2的商户推荐给该用户。\nUS_MATCH表存储用户到达某个商户300米范围内的时间。US_MATCH会拆分成训练集US_MATCH_TRAIN、测试评分集US_MATCH_TEST1和测试集US_MATCH_TEST2，其中US_MATCH_TEST1不对参赛者提供，US_MATCH_TEST2仅提供用户编码和到达时间2个字段，商户编码字段由参赛者填写。如果根据用户画像，该地区未找到符合用户画像的商户，对应值不填空着。\n\n#### 任务描述\n\n参赛选手依据USER_PROFILE表和SHOP_PROFILE表，USER_TRACE表和US_MATCH表训练集US_MATCH_TRAIN数据对用户标签和商户分类进行关联，得出两者的关联关系。\n\n依据关联关系对US_MATCH表测试集US_MATCH_TEST2中的用户进行推荐商户预测，即在某时段向用户推荐哪个商户的位置和优惠等相关信息。\n\n举例来说，若根据训练集，用户A在商户B停留了15分钟及以上，对用户A的标签和商户分类建立匹配联系，并依据此联系，在用户A或其他与A标签相似用户的进入商户范围内，进行商户的推荐，即商户信息推送。\n系统根据测试评分集US_MATCH_TEST1对参赛选手生成的商铺推送结果进行判定。\n\n#### 评分方式\n\n本赛题采用F1-score进行评价。\n\n1）设定条件Condition1和Condition2，Condition1为“给用户找到推荐商户”，Condition2 为“推荐商户与用户标签关联关系与测试集中关系一致”。\n\n2）设定 A、B、C三个变量，初始化都为0。\n\n3）当为Condition1=真 且 Condition2=真时，A=A+1；当为Condition1=真，且Condition2=假，B=B+1；当为Condition1=假时，C=C+1。\n\n4）按以下公式计算参赛者的成绩评分，依据准确率(公式1)和召回率（公式2），计算F1-score（公式3）,最后，按照F1-score对所有参赛者进行排序。其中，P为准确率,R为召回率。\n\n公式1：P = $\\frac{A}{A+B}$\n\n公式2：R = $\\frac{A}{A+C}$\n\n公式3：F1 = $\\frac{2*P*R}{P+R}$\n\n#### 作品要求\n\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明\n\n参赛者提交的数据为CSV文件，每行包括3个字段，以英文逗号\",\"分隔，分别为“用户编码,商户编码,到达时间”。\n\n3、示例提交文件\n\n1801,2,20150322180036\n表示用户1801在2015年3月22日18点零36秒时到达的位置，将编码为2的商户推荐给该用户。",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 1,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 63,
+  "teams": 544,
+  "users": 797,
+  "submits": 2041,
+  "race": {
+    "id": 63,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1284,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1284,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1243,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": null,
+        "startTime": "2017-12-04T00:00:00+08:00",
+        "scheduleId": 1243,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": "2017-12-04T00:00:00+08:00",
+        "listBStartTime": "2017-12-04T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/e3fbaf36-670b-4e18-ad46-fade0182ea21.png",
+    "organizers": [
+      {
+        "id": 29,
+        "name": "中国联通",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 29,
+      "from": "race",
+      "name": "中国联通",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1156,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1156,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1212,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1212,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2017-12-04T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 43038,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 245,
+      "userId": 7590341
+    },
+    {
+      "id": 43039,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 245,
+      "userId": 7590342
+    },
+    {
+      "id": 43040,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 245,
+      "userId": 7587460
+    },
+    {
+      "id": 43041,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 245,
+      "userId": 7590976
+    },
+    {
+      "id": 286320,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/0ba674ba-fdd9-4334-b69b-67fbaaede5d9.jpg",
+      "cmptId": 245,
+      "userId": 7651306
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

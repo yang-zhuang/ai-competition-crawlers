@@ -1,0 +1,201 @@
+{
+  "id": 1025,
+  "title": "AI芯片算子开发赛道",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-05-27/%E8%B5%9B%E9%A2%98%E5%9B%BE2-957081.jpg",
+  "rewardType": 1,
+  "reward": "270000",
+  "cmptDescription": "### 赛道介绍\n本赛道由腾讯开悟平台与燧原科技共同定制，以算子开发作为考察要点，链接国产芯片开发的真实场景，考察学生在人工智能深度学习领域的算子框架开发的学习和实践能力。\n\n### 面向对象\n本赛道接受全国全日制高等院校报名期间在读的专科生、本科生、硕士/博士研究生报名。 参赛者需以团队为单位参赛。每个团队成员需来自同一高校，最多5人，且拥有至少一名指导老师。团队成员专业不限，每人仅可加入一个团队。\n\n### 赛道奖励\n![image.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-05-27/image-948449.png)\n\n面向全部参赛团队，本赛道包含初赛、决赛两个赛程，决赛最终成绩包含【线上跑榜】及【线下评审】两部分。线上跑榜总分排名前12名的参赛团队，需参加线下答辩环节，综合参考两部分成绩评出总分，按序颁发一、二、三等奖证书及对应奖金等奖励。奖金金额为人民币（税前）。\n\n其他奖励：\n1.完成初赛赛程（成功提交模型并验证通过）即能获得官方参赛证书。\n2.优秀选手将获得燧原科技校园招聘及实习招聘绿色通道资格。具体细则另行通知。\n3.优秀选手将有机会获得AI算力券使用额度，具体细则另行通知。\n\n\n面向川渝地区参赛团队，本赛道初赛阶段特设奖项如下，颁发荣誉证书：\n1.“川渝地区”优秀团队奖。以“川渝地区”参赛队总数为基数，初赛阶段总分排名在前10%、20%、30%（小数点后四舍五入）的团队，分别评为一、二、三等奖。\n2.“川渝地区”优秀指导教师奖。面向“川渝地区”优秀团队奖一等奖团队的指导教师颁发。\n\n### 赛程简介\n![算子优化.png](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-05-27/%E7%AE%97%E5%AD%90%E4%BC%98%E5%8C%96-655385.png)",
+  "cmptDataDescription": "### 数据与评测说明\n本赛道报名、相关数据的获取与评测均在腾讯开悟平台 [【**腾讯开悟人工智能全球公开赛-AI芯片算子开发赛道**】](http://go.datafountain.cn/7mwaDZ) 进行。",
+  "cmptFaq": "### 数据与评测说明\n本赛道报名、相关数据的获取与评测均在腾讯开悟平台 [【**腾讯开悟人工智能全球公开赛-AI芯片算子开发赛道**】](http://go.datafountain.cn/7mwaDZ) 进行。",
+  "typeId": 1,
+  "cmptAgreement": null,
+  "startTime": "2024-05-20T16:00:00.000Z",
+  "endTime": "2024-12-31T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 1,
+  "isSyncData": 0,
+  "raceId": 227,
+  "teams": 0,
+  "users": 0,
+  "submits": 0,
+  "race": {
+    "id": 227,
+    "title": "2024年川渝大学生人工智能大赛暨腾讯开悟人工智能全球公开赛",
+    "reward": " ",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2332,
+        "sort": 0,
+        "title": "报名期",
+        "endTime": "2024-06-30T23:59:59+08:00",
+        "startTime": "2024-05-21T00:00:00+08:00",
+        "scheduleId": 2332,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 3,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 20
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-05-27/%E9%A6%96%E9%A1%B5-683835.jpg",
+    "organizers": [
+      {
+        "id": 264,
+        "name": "腾讯开悟",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-05-21T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 447,
+      "code": "a0416",
+      "nameCn": "人工智能",
+      "nameEn": "AI "
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 264,
+      "from": "race",
+      "name": "腾讯开悟",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2338,
+      "sort": 0,
+      "title": "报名期",
+      "endTime": "2024-07-15T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-05-21T00:00:00+08:00",
+      "scheduleId": 2338,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2339,
+      "sort": 1,
+      "title": "学习期",
+      "endTime": "2024-07-31T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-07-16T00:00:00+08:00",
+      "scheduleId": 2339,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2340,
+      "sort": 2,
+      "title": "初赛",
+      "endTime": "2024-09-15T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-08-01T00:00:00+08:00",
+      "scheduleId": 2340,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2341,
+      "sort": 3,
+      "title": "决赛",
+      "endTime": "2024-11-30T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-09-16T00:00:00+08:00",
+      "scheduleId": 2341,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": null,
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": null,
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 329,
+    "cmptId": 1025,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2024-05-27T11:14:32.000Z"
+  },
+  "avatar": [],
+  "thirdInfo": {
+    "id": 80,
+    "isThird": 1,
+    "cmptId": 1025,
+    "thirdUrl": "http://go.datafountain.cn/7mwaDZ"
+  },
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

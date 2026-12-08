@@ -1,0 +1,102 @@
+{
+  "id": 259,
+  "matchName": "第三届华南师范大学人工智能挑战赛B题：中文新闻文本标题分类",
+  "matchAbs": "基于THUCNews数据集的文本分类任务。 THUCNews是根据新浪新闻RSS订阅频道2005~2011年间的历史数据筛选过滤生成，包含74万篇新闻文档，参赛者需要根据新闻标题的内容用算法来判断该新闻属于哪一类别。",
+  "statusCode": 1,
+  "createTime": "2022-04-19 18:36:43",
+  "updateTime": "2022-09-14 14:52:00",
+  "matchKey": "",
+  "processId": 780,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题简介   \n本次比赛由华南师范大学学生会主办，华南师范大学计算机学院学生会承办，应用数学研究会协办，百度飞桨提供技术及赛题支持。本赛题作为第三届华南师范大学人工智能挑战赛的B题。\n   \n  # 赛题背景\n文本分类是借助计算机对文本集(或其他实体或物件)按照一定的分类体系或标准进行自动分类标记。本次比赛为新闻标题文本分类 ，根据给出的新闻标题文本和标签训练一个分类模型，然后对测试集的新闻标题文本进行分类。\n         \n# 赛程赛制  \n## 赛程赛制\n（1）本次比赛的时间为2022年5月1日9:00至2022年5月31日23:59；  \n（2）本赛题排行榜前5%的队伍将晋级决赛，评选出特等奖和一等奖。决赛以答辩的方式进行，时间和地点另行通知，请及时关注比赛群发布的消息；  \n（3）二等奖约占10%，三等奖约占20%。  \n \n# 参赛方式  \n## 参赛对象   \n本次比赛面向对象为华南师范大学全体全日制在校本科生 \n      \n## 参赛要求         \n（1）仅限华南师范大学在校生报名，各个同学可自行组队报名参赛（允许跨院组队），队伍人数不多于3人，每人只能报名1支队伍；  \n（2）为了方便参赛团队能够利用百度的算力快速训练，推荐选手使用飞桨平台，生成端到端深度学习模型；  \n（3）队伍名称格式为：SCNU_队伍名，如SCNU_0000，SCNU_1111。参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消；  \n（4）队伍必须要有成功提交结果的记录才有参赛证明；  \n（5）参赛选手报名必须保证提供的个人信息真实、准确、有效。如发放礼品时发现选手填写的报名信息与个人身份不相符，主办方将保留停止发放奖品的权利。  \n          \n## 参赛报名   \n请加入下方QQ群获取报名连接。\n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n比赛官方QQ咨询群：533544228   \n![q群.png](https://bj.bcebos.com/ai-studio-match/file/e4cf2fdda8ce4fc5a05f5a7cd8973afcc271fc58e72749a6af92730b3b931478?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F06eb6f2c0e92ff9c25f29e7d9483d84d33513cc253305f2fdd3357d8052c07de)\n       \n# 注意事项  \n严禁作弊行为：  \n（1）通过肉眼观察，直接写出结果；  \n（2）直接采用非团队开发的软件；  \n（3）私下交换模型；  \n（4） 从团队成员以外人员、组织等直接获取预测结果、答案；  \n（5）其它影响比赛公平性的行为。  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题介绍\n本次比赛为新闻标题文本分类 ，要求参赛者基于原始新闻标题文本数据训练模型，从而判断其所属类别。\n  \n# 数据简介\nTHUCNews是根据新浪新闻RSS订阅频道2005~2011年间的历史数据筛选过滤生成，包含74万篇新闻文档（2.19 GB），均为UTF-8纯文本格式。在原始新浪新闻分类体系的基础上，重新整合划分出14个候选分类类别：财经、彩票、房产、股票、家居、教育、科技、社会、时尚、时政、体育、星座、游戏、娱乐。       \n\n# 赛题基线\n\n1.基线1:由[PaddleNLP](https://aistudio.baidu.com/aistudio/usercenter)提供，[点击](https://aistudio.baidu.com/aistudio/projectdetail/1709811)查看完整基线项目。         \n          \n2.基线2:由飞桨比赛达人[炼丹师233](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/330406)提供，[点击](https://aistudio.baidu.com/aistudio/projectdetail/2311230)查看完整基线项目。 \n\n# 数据说明\n为了使参赛者快速进入比赛核心阶段，我们已将训练集按照“标签ID+\\t+标签+\\t+原文标题”的格式抽取出来，参赛者可以直接根据新闻标题进行文本分类任务，希望参赛者能够给出自己的解决方案。   \n     \n**训练集格式**     \n标签ID+\\t+标签+\\t+原文标题\n   \n**测试集格式**    \n原文标题     \n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 赛题基线\n\n1.基线1:由[PaddleNLP](https://aistudio.baidu.com/aistudio/usercenter)提供，[点击](https://aistudio.baidu.com/aistudio/projectdetail/1709811)查看完整基线项目。         \n          \n2.基线2:由飞桨比赛达人[炼丹师233](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/330406)提供，[点击](https://aistudio.baidu.com/aistudio/projectdetail/2311230)查看完整基线项目。 \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n1.选手将结果文件命名为result.txt ，然后**压缩成.zip文件**提交，文件中一行一个类别，样例如下：  \n     \n···\n\n游戏\n\n财经\n\n\n时政\n\n股票\n\n家居\n\n科技\n\n社会\n\n房产\n\n教育\n\n星座\n\n科技\n\n股票\n\n游戏\n\n财经\n\n时政\n\n股票\n\n家居\n\n科技\n\n社会\n\n房产\n\n教育\n\n···\n\n2.毎个参赛队伍每天最多可以提交5次，提交额度用尽后，当日内将无法申请token。\n\n3.参赛者历史提交结果将在本页下方展示，但排行榜页内仅显示该参赛者历史最佳成绩（如果新提交结果好于之前提交结果，该参赛者在排行榜中成绩将自动进行更新覆盖。反之，排行榜中成绩保持不变）。  \n\n# 提交注意事项\n1.本次比赛要求参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果；  \n2.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录；    \n3.**每个类别的行数和测试集原始数据行数应一一对应，不可乱序**；      \n4.**输出结果应检查是否总行数为83599，否则成绩无效**。     \n\n\n# 评价指标\nAccuracy = 分类正确数量 / 需要分类总数量\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 780,
+      "matchId": 259,
+      "processName": "中文新闻文本标题分类",
+      "startTime": "2022-05-01 09:00:00",
+      "endTime": "2022-05-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-01 09:00:00",
+      "signupDeadline": "2022-05-31 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "文本分类",
+  "reward": "华师特色AI赛事",
+  "signupCount": 149,
+  "startTime": "2022/05/01",
+  "endTime": "2022/05/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/f3c9c8bb33bc44f98ee768cf920df16ba2d0538d7c4243e59a3edd74c3d7fa95?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A55Z%2F-1%2F%2F2225d3c9b2d796a53a9acdc3715b2eabd824afe3b16b2dc2844202da909199fe",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b7e690f7e1c74e1898b74ff58e52f3b99e0dc48d45de4f76ab1cf00c6e38fa7a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A04Z%2F-1%2F%2F5c0228c1b7ef16d8fa9ef586e6ee4baf02aeca3ba3c48bc0618f29d11c5561db",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

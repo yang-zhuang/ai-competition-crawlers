@@ -1,0 +1,97 @@
+{
+  "id": 60,
+  "matchName": "人脸检测主题创意赛",
+  "matchAbs": "智海AI科教平台首次创意赛来了！我们为大家带来了人脸检测和人脸关键点检测的一系列模型，为了大家更好地实现自己的idea，我们会在比赛过程中逐步开放子方向的模型教程，给大家的创意进一步加码。",
+  "statusCode": 1,
+  "createTime": "2020-12-08 20:50:31",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 172,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### 竞赛简介\n智海AI科教平台首次创意赛来了！我们为大家带来了人脸检测和人脸关键点检测的一系列模型，为了大家更好地实现自己的idea，我们会在比赛过程中逐步开放子方向的模型教程，给大家的创意进一步加码。\n\n另外，本期还加大了筹码，根据选手的项目，组委会会挑选出优秀项目进行展示，并附送推广机会，向更多人分享你的创意。\n\n比赛结果分为图片、视频两类，选手须提交在智海AI科教平台上实现创意的代码项目，同时可分享自己的项目至其他技术社区：CSDN、开源中国、知乎、简书等，并鼓励选手在GitHub创建自己项目的repo，让更多人认识和认可自己的创意。\n\n### 赛程明细\n| 时间 | 事项 | \n| -------- | -------- | \n| 11月26日 00:01 | 比赛开始，选手可开始创建项目并提交项目链接 |\n| 11月26日 20:00 | 比赛内容直播：参赛说明、使用教学等|\n| 12月05日 23:59 | 比赛结束，不再统计新创建项目 |\n\n### 评测方式\n实力人气奖：以选手提交的项目页面浏览量累计计算总分。\n1.智海AI科教平台 notebook浏览量，每一个浏览计1分\n2.各类开发者社区文章浏览量，每一个浏览计1分\n3.视频类的实现项目，在浏览量总分的基础上，加乘25%\n4.在GitHub上提交repo，同在浏览量总分的基础上，加乘25%\n比赛结束后，统计选手在四个维度上的得分总和，前3名成为“实力人气奖”\n\n早鸟奖：活动开始后，前10名提交有效项目链接的选手获得“早鸟奖”。\n\n每日幸运奖：每日提交有效链接的选手中，随机抽取一名获得“每日幸运奖”。\n\n各奖项可叠加获得、获奖名单会在比赛结束的直播时同步公布。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "### 赛题说明\n\n本期比赛的主题是人脸检测，选手可通过人脸检测的一系列模型实现自己的创意，甚至复现P图软件的美颜及诸多特效。比赛开启时提供3个基础教程，在进行过程中会在社群中向大家同步更多模型和教程，为实现大家的创意添砖加瓦。\n\n比赛截止日期停止项目统计，但仍可进行自己的推广来让大家了解你的创意，其他关于比赛的任何疑问也可在社群中提问和交流。\n\n赛程结束时，组委会会挑选优秀的有创意的项目来展示，并提供额外的推广机会。\n\n教程地址：\n\n人脸检测：http://zhilight.baidu.com/aistudio/projectdetail/215962\n头部姿态识别：http://zhilight.baidu.com/aistudio/projectdetail/369186\n人像美颜：http://zhilight.baidu.com/aistudio/projectdetail/389512\n川剧变脸： http://zhilight.baidu.com/aistudio/projectdetail/402892\n\n\n严禁参赛选手通过作弊手段刷取浏览量提高分数，一经查处，取消参赛资格。\n禁止发布垃圾广告、色情淫秽、政治反动、侵犯权益、暴恐音视频、儿童色情信息、涉未成年人淫秽信息以及泄露个人隐私的内容，否则取消参赛资格并移交相关单位进行处理。\n\n智海在法律允许范围内保留活动的最终解释权。\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 提交结果\n提交方式（请忽视上方提交入口）\n在赛程开启时间内，每位选手可通过以下地址创建项目：\n1、智海AI科教平台项目链接（需要设为公开项目，否则提交无效）\n2、其他媒体发布的项目文章链接"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 172,
+      "matchId": 60,
+      "processName": "人脸检测主题创意赛",
+      "startTime": "2020-12-08 20:50:41",
+      "endTime": "2020-12-08 20:50:41",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-12-08 20:50:41",
+      "signupDeadline": "2020-12-05 23:59:58",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "目标检测",
+  "reward": "特别礼包",
+  "signupCount": 0,
+  "startTime": "2020/11/26",
+  "endTime": "2020/12/05",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/790413c7fb2b40fb82055029c7e4de0ecf5c58b761fe436d8ee787aa29b6e38f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A39Z%2F-1%2F%2F55ba6fec6624584b557973ab29f899894df63072fe6757d841bd8ef91898d7db",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/4692d4b9b6684e13984bf6afde9ac51e548fe1cdffe74e4bbdbef10093461000?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A53Z%2F-1%2F%2Fcfccca1e2c4b6b7fc06019e5f9cd98c72fd1de5343e77f6743da02eb368f7d68",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=254",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1193,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1193",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,87 @@
+{
+  "id": 307,
+  "matchName": "江苏科大计算机学院课程实训",
+  "matchAbs": "中文场景文字识别技术在日常生活中具有丰富的应用场景。本次比赛以中文场景文字识别为主题，提供轻量级的中文场景文字识别数据，要求选手使用飞桨框架，对图像区域中的文字行进行预测，并返回文字行的内容。",
+  "statusCode": 1,
+  "createTime": "2022-05-27 09:45:39",
+  "updateTime": "2022-12-08 16:09:26",
+  "matchKey": "",
+  "processId": 923,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "待补充"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 923,
+      "matchId": 307,
+      "processName": "排名榜单",
+      "startTime": "2022-05-27 09:42:56",
+      "endTime": "2022-12-31 09:42:56",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-27 09:42:56",
+      "signupDeadline": "2022-12-31 09:42:56",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "中文OCR",
+  "reward": "江苏科大计算机学院课程实训",
+  "signupCount": 10,
+  "startTime": "2022/05/27",
+  "endTime": "2022/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b9232ff5e4e1420d9aaa5db9076df11fca2a3aa1ef2148bba29bd28d4c9a45cb?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A58Z%2F-1%2F%2Fb09ef22d4ddbb248de7e2c6dc7acdeff2a665fa1d3bfc912de6dbabfe475f5d1",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

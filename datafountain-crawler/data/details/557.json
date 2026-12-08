@@ -1,0 +1,210 @@
+{
+  "id": 557,
+  "title": " AI based Channel Modeling and Generating",
+  "titleEn": " AI based Channel Modeling and Generating",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-12-23/OPPO-6G%E8%B5%9B%E9%A2%98%E5%9B%BE-192402.jpg",
+  "rewardType": 1,
+  "reward": "500000",
+  "cmptDescription": "点击查看[《6G AI大赛-参赛指南中文版》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2022%206GAIC-%E5%8F%82%E8%B5%9B%E6%8C%87%E5%8D%97%E4%B8%AD%E6%96%87%E7%89%88-874258.pdf)[《6G AI-Competition Guide》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2022%206GAIC-Competition%20Guide-819763.pdf)\n\n#### Competition Background\n\nThe deep integration of wireless communication and artificial intelligence (AI) has become an important direction for the construction of future wireless communication systems. At present, many researches with good results on AI solutions for specific modularization problems of 5G wireless communication systems have been carried out in academia and industry. At the same time, with the evolution from 5G to 6G, researchers have once again obtained the opportunity to ponder, define and build a new generation of wireless communication systems. In this process, many constraints in current system can be relaxed, and the direction and depth of the integration for 6G and AI can further be expanded.\n\nBased on the above background, we launched the \"6G AI Competition\", which aims to combine the strengths of all parties and the promotion of the competition to systematically and comprehensively study the impact of AI on the future wireless communication system and the solutions for key issues. In the first stage of the competition design, from the perspective of methodological innovation, we introduce some common problems that AI-based solutions need to face, and will comprehensively promote the technological breakthrough and industrial landing of smart 6G.\n\n\n#### Competition Task Name\n\nCompetition Task Name: **AI based Channel Modeling and Generating**\n\nOrganizer:Guangdong OPPO Mobile Telecommunications Corp., Ltd \n\n\n#### Competition Task Background\n\nAs the basis of wireless communication system design and performance evaluation, channel modeling has attracted lots of attentions in the 6th generation (6G) pre-research. There are various channel modeling approaches that have been proposed. However, considering the increasing complexity of wireless environments, the extension of frequency band and the introduction of large-scale multiple-input multiple-output (MIMO) systems, current channel modeling schemes are difficult extracting the complicated wireless characteristics effectively. Recently, deep learning (DL) based wireless communication has been regarded as a potential technology in the 6G. In addition to accurate channel modeling, DL-based wireless communication approaches also require amounts of high-quality wireless channel dataset to support the training of neural network (NN). However, the collection of large wireless channel data is quite costly and time-consuming, which motivates novel channel data generating solutions to support the training of NN. Therefore, to solve these problems, the first 6G AI competition will take **AI based Channel Modeling and Generating** as the topic to explore possible solutions.\n\n\n#### Competition Task\n\nAs shown in Fig. 1. The task considers utilize AI based method to realize the big set of wireless channel data generation which is seeded from a small set of real channel data. The similarity and diversity of the generated data are jointly used to perform the evaluation, in more detail:\n\na. Given a small set of real channel data, contestants design the AI based method to realize the big set of wireless channel data generation which is seeded from the small real channel set.\n\nb. The similarity between the distributions of the generated dataset and the real dataset is evaluated. \n\nc. Diversity of the generated dataset is evaluated.\n\nd. The design and evaluation are performed on two types of real channel datasets, where the complexity of the second type of channel is higher than that of the first type of channel.\n\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-12-14/image-896953.png)\n**<center>Fig. 1 Illustration of competition task</center>**\n\nHere we provide the reference paper for the information of model design[1].\n[1] H. Xiao, W. Tian, W. Liu and J. Shen, \"ChannelGAN: Deep Learning based Channel Modeling and Generating,\" in IEEE Wireless Communications Letters, doi: 10.1109/LWC.2021.3140102. (Download：[https://ieeexplore.ieee.org/document/9669188](https://ieeexplore.ieee.org/document/9669188))\n\n\n#### Competition Schedule\nThe competition will be held online, and technology sharing and awarding will be carried out offline. Contestants should register, team up, and submit the model for evaluation on the official platform DataFountain. After the online competition, the top ten teams or individuals whose submitted models have been reviewed need to participate in the seminar and attend the award ceremony.\nThe schedule is as follows:\n\n**December 24, 2021：** The competition tasks are released, contestants can log in to the official website for registering：[https://www.datafountain.cn/competitions/557?lang=en-US](https://www.datafountain.cn/competitions/557?lang=en-US)\n**January 4, 2022 12:00 (Beijing time)：** The dataset is released and the registration on the official website is open. Contestants registered can log in to the official website to download the dataset. At the same time, the competition officially enters the evaluation stage. Contestants can submit the required files online to the competition platform. Each team can submit up to 3 times a day. The evaluation system will automatically evaluate the score and update it to the leaderboard. The highest scores of each contestant will be recorded on the leaderboard, and the relevant teams must save the source code of the highest score for review. \n**March 8, 2022 12:00 (Beijing time)：** Deadline for registration and team formation.\n**March 11, 2022 24:00 (Beijing time)：** The evaluation platform is closed, and the list is locked.\n**March 11 - 31, 2022：** After reviewing the submission of the top ten teams, the teams will be awarded the Golden, Silver, Bronze and the Winning prize in descending order of the evaluation results. The winning teams must participate in the seminar and the award ceremony. Teams that do not participate will abandon the competition by default.\nNote: After receiving the notification from the organizing committee, if the top ten teams fail to submit their materials or abandon the game in time, the organizing committee will notify other teams to submit review materials based on the ranking.\n**April 24, 2022：** Seminar and award ceremony. \nNote: if the time is changed due to force majeure or other factors, the organizing committee will notify the winning teams as soon as possible. If the winning team is from outside of China, online access is recommended for participating in the seminar and the award ceremony.\n\n#### Irregularities\nIf the participating team has the following or other major irregularities, the qualifications and results of the competition can be cancelled after the discussion of competition organizing committee, and the list of winning teams will be postponed sequentially.\n&emsp;&emsp;a. Serious violation of competition rules,\n&emsp;&emsp;b. Cheating by using multiple accounts, colluding, plagiarizing others’ codes, etc.,\n&emsp;&emsp;c. Use of external data without permission, (Including but not limited to using external data directly or indirectly without permission)\n&emsp;&emsp;d. Other major violations.\n\n\n#### Bonus\n|Prize|Amount|Team number|\n|:--:|:--:|:--:|\n|Golden prize|300,000 RMB| 1 team|\n|Silver prize|50,000 RMB (per team)|2 teams|\n|Bronze prize|20,000 RMB (per team) |3 teams|\n|Winning prize|10,000 RMB (per team) |4 teams|\n\nNote 1 – the award can be settled in US dollars according to the exchange rate on the settlement date.\nNote 2 – the individual income tax or other forms of tax on the bonus will be borne by the winners, and will be withheld and paid by the organizer of the competition. The participating teams shall be responsible for the distribution and distribution of the bonus among their members, and the organizer will not be held responsible for this.\n\n\n#### Competition Rules\n**Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Guangdong OPPO Mobile Telecommunications Corp., Ltd and affiliated units of which can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in sharing activities. The winning team will be ranked in sequence except for this team).\n**Registration requirements**：Each person can only participate in one team (1-5 team member per team(s)) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation must be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n**Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must be no larger than 3 times of the number of days open for evaluation.\n**Submission of works**： Contestants can submit up to 3 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n**Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to quit the competition), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n**Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. It is forbidden for different contestants to submit similar works maliciously. The committee will cancel the unfair competition results and deal with it seriously.\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n **Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n**Special avoidance**：Personnel involved in track design and data provision in Guangdong OPPO Mobile Telecommunications Corp., Ltd,is prohibited from participating, or entrusting others to participate or guiding the participating team.\n**Notification and communication**：The committee will invite teams to participate in sharing seminar, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### Rights and Responsibilities\nThe committee has the right to judge and dispose of cheating in the competition.\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n\n\n#### Discussion and Sharing using Wechat\n- Official WeChat Group: OPPO 6G AI Competition Communication Group\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-03-03/image-267312.png)\n\n- Official WeChat Account: (Continue to release contest-related information) \n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-06-21/image-652270.png)\n\n#### Organization\n\n<table class=\"GeneratedTable\">\n<tr>\n<td style=\"width:150px;\"> <b>Host:</b></td>\n<td>Guangdong OPPO Mobile Telecommunications Corp., Ltd</td>\n</tr>\n<tr>\n<td style=\"width:150px;\"> <b>Platform:</b></td>\n<td>DataFountain</td>\n</tr>\n</table>\n\n#### Committee\n**Chairman:**\n<style>\ntable.GeneratedTable {\n   border: none!important;\n   background-color: #ffffff;\t\n}\n\ntable.GeneratedTable td, table.GeneratedTable th, table.GeneratedTable tr {\n  border-width: 0px;\n  padding: 2px;\n  background-color: #ffffff;\t\n  vertical-align: top;\n}\n</style>\n\n<table class=\"GeneratedTable\">\n<tr>\n<td style=\"width:150px;\">Ning Yang</td>\n<td>Head of the OPPO Standard and Research Department<br />Professorate Senior Engineer, OPPO Research Institute</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Shi Jin</td>\n<td>Vice President of Southeast University<br />Professor, Southeast University</td>\n</tr>\n</table>\n\n**Chairman of Technical Committee:**\n<style>\ntable.GeneratedTable {\n   border: none!important;\n   background-color: #ffffff;\t\n}\n\ntable.GeneratedTable td, table.GeneratedTable th, table.GeneratedTable tr {\n  border-width: 0px;\n  padding: 2px;\n  background-color: #ffffff;\t\n  vertical-align: top;\n}\n</style>\n\n<table class=\"GeneratedTable\">\n<tr>\n<td style=\"width:150px;\">Zhaoyang Zhang</td>\n<td>Leader of the IMT-2030 Wireless AI Work Group<br />Professor, Zhejiang University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Xiaofeng Liu</td>\n<td>Leader of the IMT-2020(5G) Promotion Group 5G+AI Work Group<br />Professorate Senior Engineer, China Academy of Information and Communications Technology</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Feifei Gao</td>\n<td>Associate Professor, Tsinghua University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Jia Shen</td>\n<td>Vice-Leader of the IMT-2020(5G) Promotion Group 5G+AI Work \tGroup<br />Professorate Senior Engineer, OPPO Research Institute</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Zheng Qin</td>\n<td>Director of Industry University Research Affairs Department, OPPO Technology strategy and planning center</td>\n</tr>\n</table>\n\n\n**Technical Committee:**\n<style>\ntable.GeneratedTable {\n   border: none!important;\n   background-color: #ffffff;\t\n}\n\ntable.GeneratedTable td, table.GeneratedTable th, table.GeneratedTable tr {\n  border-width: 0px;\n  padding: 2px;\n  background-color: #ffffff;\t\n  vertical-align: top;\n}\n</style>\n\n<table class=\"GeneratedTable\">\n<tr>\n<td style=\"width:150px;\">Caijun Zhong</td>\n<td>Professor, Zhejiang University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Jianhua Zhang</td>\n<td>Professor, Beijing University of Posts and Telecommunications</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Lingyang Song</td>\n<td>Professor, Peking University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Wei Chen</td>\n<td>Professor, Beijing Jiaotong University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Wenchi Cheng</td>\n<td>Professor, Xidian University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Zhaocheng Wang</td>\n<td>Professor, Tsinghua University</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Xiang Zhang</td>\n<td>Professorate Senior Engineer, China Academy of Information and Communications Technology</td>\n</tr>\n<tr>\n<td style=\"width:150px;\">Zhi Zhang</td>\n<td>Communication Standards Expert, OPPO Research Institute</td>\n</tr>\n</table>\n\n\n**Technical Working Group：**\nWenqiang Tian, Han Xiao, Wendong Liu, Dexin Li\n\n\n\n\n\n",
+  "cmptDataDescription": "#### Dataset\n\nThe competition provides two types of real datasets, i.e., H1_32T4R.mat with 500 samples and H2_32T4R.mat with 4000 samples, in which the samples are full MIMO channel tensors with the form of complex numbers and the shape of $N_{real}$ （number of samples）× 4 (receiving antennas) × 32 (transmitting antennas) × 32 (delay paths).\n\n**Direct or indirect use of external datasets or pre-trained models are not allowed. After the online evaluation phase, it is necessary for the winning teams to illustrate the training process during the reviewing phase. The reproduce of training process will be conducted if necessary. In the event of non-reproducible performance, illegal use of external data, etc., the results will be cancelled.**\n\n#### Result Submission\n\nContestants should design the model according to the following rules, and upload the zip package of the model to the scoring system of the competition platform.\n\nRecommended programming language version: Python 3.7，\n\nRecommended package version: tensorflow 2.4.2(2.1.0+), pytorch>1.7.0, Numpy 1.18.1, h5py 2.10.0,\n\nMaximum upload file size: 400MB,\n\nMaximum data generation time: 400s.\n\nThe scoring system supports the submission of model using TensorFlow or Pytorch. We provide the reference code generatorFun.py and evaluation.py for both versions, where \n\n1.generatorFun.py: Contains the functions of generator_1 and generator_2 for the two types of channels, respectively, which are evaluated on the platform and can be flexibly designed. Specifically, the inputs of the function include the number of generated data, the name of generator model file and the name of real channel dataset file. Whether to call and how to call these inputs in the generator function can be flexibly designed. The output is the generated channel set with corresponding number samples.\n\n2.evaluation.py: For evaluation offline. The code calls the functions generator_1 and \tgenerator_2 defined in generatorFun.py and generate channel data fake_1 and fake_2 \trespectively, which are used to compare with real data and evaluate the performance and score of the generated data (online evaluation will use independent real datasets).\n\nFiles need to be submitted:\n1.generatorFun.py (for TensorFlow) or generatorFun.py（for Pytorch）\n2.generator_1.h5 (for TensorFlow) or generator_1.pth.tar（for Pytorch）\n3.generator_2.h5 (for TensorFlow) or generator_2.pth.tar（for Pytorch） \n\nNote：For the sake of final code review and to avoid the risk of platform testing errors, participants are requested to submit in accordance with the submission requirements. Please put additional files into the generatorFun.py file，do not create other files.\n\n\n#### Submission Example\n\nFor TensorFlow: Zip the files with the following structure, name the zip package with the [submit_tf] and upload it, i.e.,\nsubmit_tf.zip\n&emsp;&ensp;┣━ submit_tf  <font color=Green>(folder)</font>\n&emsp;&ensp;&emsp;&ensp;┣━ generatorFun.py\n&emsp;&ensp;&emsp;&ensp;┣━ generator_1.h5\n&emsp;&ensp;&emsp;&ensp;┗━ generator_2.h5\n\nFor Pytorch: Zip the files with the following structure, name the zip package with the [submit_pt] and upload it, i.e.,\nsubmit_pt.zip\n&emsp;&ensp;┣━ submit_pt  <font color=Green>(folder)</font>\n&emsp;&ensp;&emsp;&ensp;┣━ generatorFun.py\n&emsp;&ensp;&emsp;&ensp;┣━ generator_1.pth.tar\n&emsp;&ensp;&emsp;&ensp;┗━ generator_2.pth.tar \n\n\n#### Score\n\n1.Contestants need to train the models on two types of real datasets respectively and submit to the platform. Different schemes can be designed for different real datasets. There are no restrictions on the scheme design for the first type of channel, while the scheme design for the second type of channel is limited to the deep learning based generating model, e.g., generative adversarial network, variational autoencoder, etc.\n\n2.For each type of channel, the similarity between the distribution of the generated data set and the total real data set is evaluated by\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-12-10/image-109118.png)\nwhere $N_{fake}$ denotes the number of generated channel samples, $N_{real}$ denotes the number of real channel samples, $h_{j}$and $h'_{i}$denote the vectorized *j* th generated channel sample and *i* th real channel, respectively. For the first type of channel, $N_{fake}$ =10000 and $N_{real}$=10000. For the second type of channel, $N_{fake}$=40000 and $N_{real}$=40000.\n\n3.For each type of channel, the diversity of the generated channel is evaluated by\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-12-10/image-329140.png)\nwhere Var(·) calculates the variance of the input vector. The element $l_{i_{0}}$ of $l_{ }$=[$l_{1}$,$l_{2}$,⋯,$l_{N_{real}}$ ] is defined as \n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-12-10/image-194070.png)\nwhere N(·) denotes the total number of fake samples whose most similar real sample is the given i_0 the real sample\nFor the first type of channel, $N_{fake}$ =10000 and $N_{real}$=10000. For the second type of channel, $N_{fake}$ =40000 and $N_{real}$=40000.\n\n4.Scoring\n \n<table>\n  <tr>\n    <th></th>\n    <th>The first dataset</th>\n    <th>The second dataset</th>\n  </tr>\n  <tr>\n    <td> Valid Score</td>\n    <td> sim1>0.2 and multi1/sim1<20</td>\n    <td> sim2>0.1and multi2/sim2<40</td>\n  </tr>\n  <tr>\n    <td> Score </td>\n    <td> score1=(20-multi1/sim1)/ 20 </td>\n    <td> score2=(40-multi2/sim2)/40 </td>\n  </tr>\n  <tr>\n    <td> Final Score</td>\n    <td colspan=\"2\" style=\"text-align: center;\"> score_final=(score1+score2)/2</td>\n  </tr>\n</table>                       \n\nNote1: sim1, multi1, sim2, multi2 and score_final are displayed on the scoring platform and ranking is according to score_final.\n\nNote2: score1=0 if score1 is invalid, score2=0 if score2 is invalid.\n",
+  "cmptFaq": "**首届6G AI大赛线上直播分享交流会全程视频回顾**：[https://www.bilibili.com/video/BV1A44y1s7J7?spm_id_from=333.999.0.0](https://www.bilibili.com/video/BV1A44y1s7J7?spm_id_from=333.999.0.0)\n\n**首届6G AI大赛线上分享会暨颁奖典礼直播回看**：\n上集[https://www.bilibili.com/video/BV1R94y1m7jj?spm_id_from=333.999.0.0](https://www.bilibili.com/video/BV1R94y1m7jj?spm_id_from=333.999.0.0)\n下集[https://www.bilibili.com/video/BV1mS4y1i7gi?spm_id_from=333.999.0.0](https://www.bilibili.com/video/BV1mS4y1i7gi?spm_id_from=333.999.0.0)\n\n\n\n**Q1：如何组队？组队需要注意什么？何时截止组队？**\nA：所有报名参赛的参赛者，可进行组队操作，每队1-5人。需要注意：参赛选手不可重复组队，团队名称不得违反中国法律法规或社会公序良俗，不得出现违规字样。组队及变更成员信息截止时间请参考赛程安排。\n\n**Q1：How to form a team? When is the deadline for teaming?**\nA：All participants who register for the competition can form a team of 1-5 people each. Note: Participants may not duplicate forming teams, team names may not violate Chinese laws and regulations or social order and morals, and no illegal names. Please refer to the competition schedule for the deadline of team forming and change of members.\n\n**Q2:非大陆用户如何实名认证？**\nA：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n**Q2: How do non-Chinese mainland users finish the real-name certification?**\nA：Non-mainland users can complete their real name authentication through the \"Overseas Real-name authentication Channel \".\n\n\n**Q3：忘记了注册账号、密码等信息了怎么办？**\nA：可以通过DataFountain平台登录界面“忘记密码”选项进行找回。\n\n**Q3：What should I do if I forget my registration account, password and other information?**\n\nA：You can retrieve your password through the \"Forgot Password\" option on the DataFountain platform login interface.\n\n**Q4：每天最多可以进行多少次提交**\nA：参赛者每日最多可在竞赛平台提交3次作品，测评系统自动评测得分；为保证每支队伍享有相对平等的提交机会，组队需满足各成员提交总次数≤开放评测天数*3。\n\n**Q4：What is the maximum number of submissions I can make per day ？**\nA：Contestants can submit up to 3 works per day on the competition platform, and the evaluation system will automatically evaluate the score；In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must be no larger than 3 times of the number of days open for evaluation.\n\n**Q5:此次竞赛是否会有赛题解读活动？后续如果有疑问需要如何沟通？**\nA：我们会在竞赛中期邀请技术专家进行赛题解读并提供回放，在竞赛过程中遇到的问题可以通过加入竞赛微信交流群联系我们。\n\n**Q5: Will there be any question interpretation activities for this competition? How do I communicate if I have questions afterwards?**\nA：We will invite technical experts to interpret the competition questions and provide replay during the competition, and you can contact us through the Wechat group if you encounter any problems during the competition.\n\n官方微信交流群：OPPO 6G AI 大赛交流群\nOfficial WeChat Group: OPPO 6G AI Competition Communication Group\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2022-03-03/image-267312.png)\n\n\n**Q6: 是否可以跨区域组队，比如国内选手和海外选手进行组队？**\nA:允许跨区域组队，我们鼓励多元化背景选手组队参赛。\n\n**Q6: Is it allowed to team up across regions, for example, domestic players and overseas players to team up?**\nA: It is encouraged to team up from diverse backgrounds.\n\n**Q7: 是否有中文参赛指南作为参考？**\nA:我们在赛题规则页提供了中英文参赛指南下载链接。\n\n**Q7: Is there any official Chinese competition guidebook?**\nA: We provide download links for the Chinese and English competition guide in the competition rule.\n\n点击查看[《6G AI大赛-参赛指南中文版》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2022%206GAIC-%E5%8F%82%E8%B5%9B%E6%8C%87%E5%8D%97%E4%B8%AD%E6%96%87%E7%89%88-874258.pdf)[《6G AI-Competition Guide》](\nhttps://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/505/2022%206GAIC-Competition%20Guide-819763.pdf)",
+  "typeId": 1,
+  "cmptAgreement": "#### 竞赛规则 Competition Rules\n**参赛人群**：大赛面向全球社会各界开放，不限年龄、国籍，各高等院校、科研单位、企事业单位、创客团队、个人等均可登录官网报名参赛。OPPO广东移动通信有限公司及其关联单位所属员工可参赛但不可获奖，不占用获奖名额；（榜单锁定后，如果该团队进入榜单前十名，不可获奖，不占用获奖名额，可参加分享活动，获奖团队顺延）；\n**Participants**：The competition is open to all the people around the world, regardless of age or nationality. All colleges and universities, scientific research institutions, enterprises, maker teams, individuals, etc. can log on to the official website to register for the competition. Guangdong OPPO Mobile Telecommunications Corp., Ltd and affiliated units of which can participate the competition but cannot win prizes, and will not occupy the prize quota (i.e. if the team is in the top 10 of the rank after the rank is locked, the team will not be awarded, nor will it occupy the award quota. The team can participate in sharing activities. The winning team will be ranked in sequence except for this team).\n**报名要求**：每人每道赛题仅能参加一支团队（1-5人），报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍；\n**Registration requirements**：Each person can only participate in one team (1-5 team member per team(s)) for each track. All team members must provide basic personal information and pass the real-name certification when registering the competition. The team formation must be completed before the deadline. Once the formation of the team is completed, team members cannot quit from the team.\n**组队条件**：为保证每支队伍享有相对平等的提交机会，组队需满足各成员提交总次数≤开放评测天数*3；\n**Team up conditions**：In order to ensure that each team has a relatively equal opportunity for submission, the total number of submissions of all members in a team must be no larger than 3 times of the number of days open for evaluation.\n**作品提交**：参赛者每日最多可在竞赛平台提交3次作品，测评系统自动评测得分。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或其他权利；一经发现或经权利人提出并查证（大赛最终获奖名单公示1个月内），组委会将取消其比赛成绩并进行严肃处理；\n**Submission of works**： Contestants can submit up to 3 works per day on the competition platform, and the evaluation system will automatically evaluate the score. Entries must guarantee originality, do not violate any relevant laws of the People’s Republic of China, and do not infringe any third-party intellectual property rights or other rights. Once discovered or submitted and verified by the right holder (within 1 month after the publishing of final winner list of the competition), the committee will cancel its competition results and deal with it seriously.\n**获奖条件**：线上评测结束时榜单前10支团队为获奖团队；若有团队弃赛（组委会按照选手注册时提供的联系方式连续三天未能联系到该团队任一成员，或该团队主动向组委会提出弃赛），获奖名单递补。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，组委会不负责对比赛作品进行更改和调整；\n**Winning conditions**：The top 10 teams on the list at the end of the online evaluation will be the winning teams. If any team quits the competition (the committee failed to contact any member of the team for three consecutive days according to the contact information provided by the contestants, or the team took the initiative to quit the competition), the list of winners will be filled with following teams by sequence. Contestants need to cooperate with the committee to verify the validity and authenticity of the submitted competition works, and at the same time check the correctness of the works by themselves, and submit them after confirming that they are correct. The committee is not responsible for making changes and adjustments to the submitted competition works.\n**公平竞技**：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号提交作品、不同队伍使用雷同作品恶意提交，经发现将取消比赛成绩并严肃处理，也请参赛者保持竞赛公平秩序；\n**Fair competition**：Participants are not allowed to use rule loopholes or technical loopholes to improve their rankings outside the scope of the designated assessment technical ability, and it is forbidden to copy other people’s works, exchange answers, and use multiple IDs in the competition. It is forbidden for different contestants to submit similar works maliciously. The committee will cancel the unfair competition results and deal with it seriously.\n**组织声明**：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n**Organization statement**：The committee reserves the right to adjust and modify the rules of the competition, the right to determine and dispose of cheating in the competition, and the right to withdraw or refuse the award of the participating team that affects the organization and fairness.\n**竞赛数据**：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n**Competition data**：The committee authorizes participants to use the provided data to conduct model training for the designated contest. Participants are not allowed to use the data for any commercial purposes. If it is used for scientific research, please indicate the relevant data provider.\n**作品知识产权**：参赛作品(包含但不限于算法、模型等)知识产权归参赛者所有，组委会经选手同意后可以将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛相关组织单位享有优先合作权利；\n**Intellectual property rights of works**：The intellectual property rights of the works (including but not limited to algorithms, models, etc.) belong to the contestants. The committee can use the works, works-related materials, and participating team information for promotional materials and related publications, e.g. designated and authorized media releases, official website browsing and downloads, exhibitions (including touring exhibitions) and other activities, under the consent of the contestants. The organizers of the competition have the priority of cooperation.\n**特别回避**：OPPO广东移动通信有限公司涉及题目编写、数据接触的人员禁止参赛，禁止委托他人参赛或指导参赛团队；\n**Special avoidance**：Personnel involved in track design and data provision in Guangdong OPPO Mobile Telecommunications Corp., Ltd,is prohibited from participating, or entrusting others to participate or guiding the participating team.\n**通知沟通**：组委会通过参赛团队预留的联系方式邀请参赛团队参与分享会、颁奖典礼等活动。若参赛团队在上述相关通知发出后3日内未答复则视为自动放弃相应机会，主办方有权顺位递补其他参赛团队。\n**Notification and communication**：The committee will invite teams to participate in sharing seminar, awards ceremony and other activities through the contact information reserved by the participating teams. If the participating team does not reply within 3 days after the above-mentioned related notice is issued, it will be deemed to have automatically given up the corresponding opportunity, and the organizer has the right to replace other participating teams in order.\n\n#### 权责说明 Rights and Responsibilities\n组委会拥有比赛作弊行为的判定权利和处置权利；\nThe committee has the right to judge and dispose of cheating in the competition.\n\n组委会保留修改比赛作品的提交截止日期、答辩日期和颁奖日期的权利，组委会有权在特殊条件下暂停或终止比赛；\nThe organizing committee reserves the right to modify the submission deadline, defense date and awards date of the competition works. The organizing committee reserves the right to suspend or terminate the competition under special conditions.\n\n对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\nThe organizing committee reserves the right to withdraw or refuse awards to participating teams that affect the organization and fairness of the competition.\n\n若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评并更新排行榜；\nIn case of data update, review code update, cheating check and other reasons, the committee has the right to re-evaluate the results of the competition and update the rankings.\n\n大赛组委会保留对比赛规则进行调整修改的权利，大赛主办方拥有对大赛的最终解释权。\nThe committee reserves the right to adjust and modify the rules of the competition. The organizers of the competition have the final right to interpret the competition.\n\n\n",
+  "startTime": "2021-12-23T16:00:00.000Z",
+  "endTime": "2022-03-11T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 170,
+  "teams": 727,
+  "users": 834,
+  "submits": 4506,
+  "race": {
+    "id": 170,
+    "title": "OPPO  6G AI 大赛",
+    "reward": "无线通信与人工智能技术的深度融合已成为未来无线通信系统构建的一个重要方向。",
+    "endTime": "2022-03-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1899,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2022-03-31T23:59:59+08:00",
+        "startTime": "2021-12-24T00:00:00+08:00",
+        "scheduleId": 1899,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2022-03-31T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 3,
+        "listAStartTime": "2021-12-24T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 3
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-12-24/OPPO-6G%E9%A6%96%E9%A1%B5%E5%A4%A7banner-867238.jpg",
+    "organizers": [
+      {
+        "id": 166,
+        "name": "OPPO",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2021-12-24T00:00:00+08:00",
+    "description": "无线通信与人工智能技术的深度融合已成为未来无线通信系统构建的一个重要方向。",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 422,
+      "code": "a0106",
+      "nameCn": "数据增强",
+      "nameEn": "Data Augmentation"
+    },
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 23,
+      "code": "a0305",
+      "nameCn": "生成对抗网络GAN",
+      "nameEn": "GAN, Generative Adversarial Networks"
+    }
+  ],
+  "industries": [
+    {
+      "id": 113,
+      "code": "b09",
+      "nameCn": "通信",
+      "nameEn": "Communication"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 166,
+      "from": "race",
+      "name": "OPPO",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1900,
+      "sort": 0,
+      "title": "竞赛阶段#Competition",
+      "endTime": "2022-03-11T23:59:59+08:00",
+      "subRank": [
+        {
+          "value": "sim1",
+          "key": 1639042889333
+        },
+        {
+          "value": "multi1",
+          "key": 1639042891618
+        },
+        {
+          "value": "sim2",
+          "key": 1639042892868
+        },
+        {
+          "value": "multi2",
+          "key": 1639042893932
+        }
+      ],
+      "startTime": "2021-12-24T00:00:00+08:00",
+      "scheduleId": 1900,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2022-03-11T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2021-12-24T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 3
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 95,
+    "cmptId": 557,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2021-12-09T09:34:26.000Z"
+  },
+  "avatar": [
+    {
+      "id": 245002,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 557,
+      "userId": 7586500
+    },
+    {
+      "id": 245003,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 557,
+      "userId": 7584063
+    },
+    {
+      "id": 245005,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/18e22a58-0da7-442e-8190-60aea2ee7881.jpg",
+      "cmptId": 557,
+      "userId": 7617597
+    },
+    {
+      "id": 245069,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/3276778c-7a2a-4ae3-af82-6f92897f1996.jpg",
+      "cmptId": 557,
+      "userId": 7662507
+    },
+    {
+      "id": 245301,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/qGIw7MQPF2ASE59sOKZAdQxVFxOYTtcCj2o4TPAL.jpeg",
+      "cmptId": 557,
+      "userId": 7600614
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 109,
+      "tabName": "交流讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

@@ -1,0 +1,70 @@
+{
+  "id": 1261,
+  "matchName": "飞桨多模态大模型套件PaddleMIX开发大赛",
+  "matchAbs": "飞桨多模态大模型套件PaddleMIX整合了业界前沿的多模态大模型与飞桨框架底层高性能技术，全面兼顾高性能算法、便捷开发、高效训练和完备部署，其丰富的多模态模型库覆盖图像、文本、视频、音频模态模型。为完善百度飞桨多模态大模型套件PaddleMIX的数据分析和处理能力，参赛项目有机会将验证有效的数据处理方案合入企业实际产品中，包括数据分析和处理功能、单元测试适配、文档适配等，从而为千万用户降本增效。",
+  "statusCode": 1,
+  "createTime": "2024-10-25 10:45:14",
+  "updateTime": "2024-11-20 23:13:41",
+  "matchKey": "",
+  "processId": 4260,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 有意向参赛的开发者无需在星河社区报名，在开放原子官网报名视为有效  \n### 报名链接：https://competition.atomgit.com/competitionInfo?id=d65b849bc916bd42e1bc5f5ee2562efa  \n  \n  \n* 飞桨多模态大模型套件PaddleMIX整合了业界前沿的多模态大模型与飞桨框架底层高性能技术，全面兼顾高性能算法、便捷开发、高效训练和完备部署，其丰富的多模态模型库覆盖图像、文本、视频、音频模态模型，以及LLaVA系列等理解模型及视频生成能力，适用金融文档多模分析、多模态医疗辅诊、电商智能营销、教育拍照解题等产业场景。预训练性能领先同类产品8%。精调阶段吞吐量提升68%，推理性能优于同类技术34%。\n* 然而在实际项目开发过程中，各个领域的用户除了使用训练好的模型进行推理，也会使用专有数据微调来提升模型效果。在这个过程中，需要对数据进行大量的分析和处理操作。用户依赖这些数据处理的工具，可在套件完成端到端的开发体验，进一步扩大其用户数量和应用范围。\n* 本次多模态数据提质大赛赛题名称为“为飞桨多模态大模型套件丰富数据分析和处理的能力”。旨在从多模态大模型数据的领域开展工具组件的建设工作，完善飞桨多模态大模型套件数据分析和处理能力，减少用户开发成本。\n* 本类赛事申报单位主要面向高校、企业、科研院所等，参赛对象不设限，国内/全球开发者都可报名。\n* 赛事报名&技术交流：https://www.wjx.top/vm/PqXSMTc.aspx?udsid=421805\n* 奖项设置\n一等奖：5万，一支队伍  \n二等奖：3万，两支队伍  \n三等奖：1万，四支队伍  \n开源贡献奖：荣誉证书，三支队伍 \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "**（一）目标实现对象：**\n\n将验证有效的数据处理方案合入PaddleMIX套件，包括数据分析和处理功能、单元测试适配、文档适配。\n\n**（二）技术路径：**\n\n采用开源数据llava_v1_5_mix665k，有效性验证试验在LLaVA1.5 sft阶段进行。技术方案可从单条数据和数据集多个角度进行数据质量的分析过滤，也可以从训练数据配比的角度分析训练数据的均衡性。最后通过一个PR的形式，提交到仓库，由仓库的负责人和百度飞桨研发导师，共同完成代码review，最终合入仓库主分支。 \n\n**（三）任务描述：**\n\n1、调研多模态数据分析，过滤，配比，可视化等技术。\n\n2、实现基本的数据处理算子，并在llava_v1_5_mix665k数据集上验证。\n\n3、根据上述算子集合，探索训练数据处理策略，并在LLaVA1.5 sft阶段验证方案，提交评估结果和日志。\n\n4、整理代码并提交PR至 PaddleMIX官方仓库，协同飞桨导师，完成代码修改与合入。\n\n**（四）参考方向：**\n\n单样本（图文相关性、文本质量、图片质量、问题是否合理、回复是否有幻觉），数据集整体（重复样本，配比分析，多样性分析） \n\n**（五）操作环境：**\n\n能够满足LLaVA模型进行sft训练的环境。在模型上验证数据策略请使用4张或8张 A100卡。 参与一等奖评选必须自行验证过。\n\n**（六）注意事项：**\n\n1、比赛相对开放，可以从数据过滤，数据配比和数据生成等多个角度进行思考。\n\n2、数据分析结果可视化。\n\n3、数据处理粒度尽可能小，复杂功能通过小算子组合。\n\n**（七）评审规则：**\n\n由线上评审得到客观评分，客观评分>=40分的队伍可参加现场答辩。\n\n**（八）评分标准：**\n\n**线上评分标准（客观评分）**\n\n1、提交RFC并通过评审：获得参加决赛的资格 \n\n2、通过模型验证数据方案的有效性，代码、单测、文档全部适配完成，并成功合入代码：100分 \n\n3、通过可视化验证数据处理算子的有效性,代码、单测、文档：60分+30分\\*max(已适配的数据处理算子数量/12, 1) \n\n4、通过可视化验证数据处理算子的有效性，代码适配未完成：60分\\*max(已适配的数据处理算子数量/12，1) \n\n**线下评分标准（专家评审）**\n\n<img src=\"https://openatom-competition.oss-cn-beijing.aliyuncs.com/images/saiti-template/%E8%AF%84%E5%AE%A1.png\" alt=\"图\" width=\"507\" height=\"233\">\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "**（一）视频课程**\n\nhttps://aistudio.baidu.com/education/group/info/32178\n\n**（二）技术交流**\n\n官方技术社群答疑交流：https://www.wjx.top/vm/PqXSMTc.aspx?udsid=421805\n\n**（三）资料下载**\n\nhttps://arxiv.org/abs/2309.02033\n\nhttps://arxiv.org/abs/2407.08583\n\nhttps://github.com/haotian-liu/LLaVA\n\nhttps://github.com/modelscope/data-juicer\n\nhttps://github.com/PaddlePaddle/PaddleMIX/tree/release/2.0/paddlemix/datacopilot\n\nhttps://github.com/PaddlePaddle/Paddlelease/2.0/paddlemix/examples/llava\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 有意向参赛的开发者无需在星河社区报名，在开放原子官网报名视为有效  \n### 报名链接：https://competition.atomgit.com/competitionInfo?id=d65b849bc916bd42e1bc5f5ee2562efa  \n                  \n\t\t\t\t  \n**（一）作品提交：**\n\n1.参赛作品提交方式\n\n（1）报名成功的同学在github上fork最新的PaddleMIX版本，地址https://github.com/PaddlePaddle/PaddleMIX/tree/develop 。\n每一个队伍需基于develop新建一个分支并在同一个分支上开发，开发的代码放到paddlemix/datacopilot/ops目录下，开发完成并验证后提PR到PaddleMIX，并发邮件提醒飞桨工程师进行Review。\n\n（2）在作品提交周期内，参赛队伍可在不改变作品名称和主要功能的基础上多次提交。参赛队伍在所参加赛程中多次提交作品的，以其最后一次提交的作品视为其在该赛程中参与评审的参赛作品。同时在竞赛期间，如赛项组织方有需要，参赛队伍需配合补充提交其它作品相关材料。\n\n（3）所有已提交的参赛作品和相关材料原则上不予退还。\n\n2.参赛作品提交规范\n\n（1）参赛作品须符合本赛项及所属赛道方向，作品名称应能体现其主要特征。\n\n（2）参赛作品必须为原创作品，不得侵犯任何第三方的专利权、著作权、商标权及其他知识产权，且不得违反国家相关法律法规，否则将取消该作品的参赛资格。\n\n（3）作品允许使用他人开源代码，但必须在符合该代码的开源许可基础上，注明出处，以及与作品其它代码的依赖关系，且不得使用GPL、LGPL、Mozilla协议等强约束性开源协议的其他开源代码；提交作品时，必须在分析设计文档中明确说明作品中其他开源代码的协议、作用及所占比例。\n\n（4）作品应能正常运行并可达到预期结果。作品应与设计文档描述的功能一致，如未能实现设计文档中描述的所有功能，应注明未实现功能及其所占比例和重要程度。\n\n（5）参赛作品的代码注释量应足够高，原则上不得低于代码量的5%。\n\n**（二）初赛作品要求：**\n\n初赛阶段要求提交RFC文档至：https://github.com/PaddlePaddle/community/blob/master/rfcs/PaddleMIX \n\n参考模板： https://github.com/PaddlePaddle/community/blob/master/rfcs/PaddleMIX/template.md\n\n**（三）初赛晋级：** \n\n提交RFC并通过评审即获得晋级决赛资格，晋级决赛的名额不作限制。初赛后视根据情况可能提供机器资源。 \n\n**（四）决赛作品要求：**\n\n1. 需提交包含作品代码的PR链接。\n\n2. PPT展示。\n\n**（五）决赛评选：**\n\n按照分数从高到低排名，依次给予对应的奖项（允许奖项空缺）。\n\n一等奖要求分数>=90分\n\n二等奖要求分数>=60分\n\n三等奖要求分数>=40分"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "1",
+  "reward": "150000",
+  "signupCount": 16,
+  "startTime": "2024/10/25",
+  "endTime": "2024/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/32fcd967fc6c4fa68100492eb3dfc53f632042a178ba4a43967bb232666fbafe?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A03Z%2F-1%2F%2Fb47d4bd10dfc29f18c06d60c2df811b887e3f79a88d4e6375d658e5c60113d5b",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/311dd1884ed34087bd476f52061566ee06fa8a77d3674c0a81ddad14953d589d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A03Z%2F-1%2F%2F17a6ccd4b604debf5067b15a9c83bc271e243e358255563d6650471cd67fc491",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 10,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

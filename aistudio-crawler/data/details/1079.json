@@ -1,0 +1,118 @@
+{
+  "id": 1079,
+  "matchName": "精品课视频资源分析",
+  "matchAbs": "鼓励参赛者运用多种技术手段对所提供的精品课资源（微课视频）进行教学特征深度挖掘，通过对视频资源中关键教学资源的析取，找出有助于提升视频资源利用率和有效性感知的创新见解与解决方案。本赛题包含4个任务，视频内容摘要，例题练习析取，概念关系图示，教学进程分段。",
+  "statusCode": 1,
+  "createTime": "2023-09-24 11:39:25",
+  "updateTime": "2023-11-07 09:23:22",
+  "matchKey": "",
+  "processId": 3110,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题背景**\n\n鼓励参赛者运用多种技术手段对所提供的精品课资源（微课视频）进行教学特征深度挖掘，通过对视频资源中关键教学资源的析取，找出有助于提升视频资源利用率和有效性感知的创新见解与解决方案。本赛题包含4个任务，参赛者可以根据自身专长和偏好选择完成全部或部分任务。<br>\n可选任务1：视频内容摘要。针对给定视频，自动解析和提取教学视频的核心内容，生成一段简洁的文本摘要，用于帮助用户快速把握主要教学内容。字数在500字以内。<br>\n可选任务2：例题练习析取。针对给定视频，准确识别并抽取视频中老师讲解的示例题目、课堂练习题及答案，提供视频中这些内容的定位点。<br>\n可选任务3：概念关系图示。针对给定视频，绘制出该堂课涉及的学科概念网状时序图。如果是跨学科课堂，用不同颜色标记不同学科概念。依据概念词频决定概念圈大小。<br>\n可选任务4：教学进程分段。针对给定视频，快速而准确地划分整堂课教学阶段，如新课导入环节、新课讲授环节、教学示范环节、课堂练习环节、课堂总结环节等，并提供视频中存在的各教学阶段定位点。有些视频含有更丰富的阶段，可以补充分类。<br>\n\n# **赛程赛制**\n\n\n|      重要节点 | 时间 |\n| -------- | -------- |\n| 比赛开放报名时间            | 2023.9.28    |\n| 初赛作品提交截止时间    | 2023.11.15   |\n| 复赛作品提交截止时间     | 2024.12.15   |\n| 榜单公布时间                    | 2024年1月中旬         |\n\n# **奖项设置**\n\n| 奖项 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖     | 一名    | 50000     |\n| 二等奖     | 两名    | 30000     |\n| 三等奖     | 三名    | 20000     |\n\n# **参赛对象及要求**\n## **参赛对象：**\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。\n\n## **参赛要求：**\n*  支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n*  参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n# **参赛方式及规则**\n* 所有参赛选手在AI Studio平台报名及提交作品，作品提交要求见【提交结果】页\n* 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n* 队伍名的设定不得违反中国法律法规或社会公序良俗，若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n* 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格。\n\n# **参赛须知**\n* 公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n* 组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n* 作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n\n# **反作弊说明**\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n* 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n* AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛题背景**\n鼓励参赛者运用多种技术手段对所提供的精品课资源（微课视频）进行教学特征深度挖掘，通过对视频资源中关键教学资源的析取，找出有助于提升视频资源利用率和有效性感知的创新见解与解决方案。本赛题包含4个任务，参赛者可以根据自身专长和偏好选择完成全部或部分任务。\n\n# **比赛任务**\n可选任务1：视频内容摘要。针对给定视频，自动解析和提取教学视频的核心内容，生成一段简洁的文本摘要，用于帮助用户快速把握主要教学内容。字数在500字以内。<br>\n可选任务2：例题练习析取。针对给定视频，准确识别并抽取视频中老师讲解的示例题目、课堂练习题及答案，提供视频中这些内容的定位点。<br>\n可选任务3：概念关系图示。针对给定视频，绘制出该堂课涉及的学科概念网状时序图。如果是跨学科课堂，用不同颜色标记不同学科概念。依据概念词频决定概念圈大小。<br>\n可选任务4：教学进程分段。针对给定视频，快速而准确地划分整堂课教学阶段，如新课导入环节、新课讲授环节、教学示范环节、课堂练习环节、课堂总结环节等，并提供视频中存在的各教学阶段定位点。有些视频含有更丰富的阶段，可以补充分类。<br>\n\n# **数据简介**\n主办方提供测试视频100个：\n①学科覆盖：语文、数学、物理、地理；\n②学段：小学、初中、高中\n部分测试视频提供教学设计文档和教案文件。\n\n# **评测指标**\n评委会将综合参赛者完成任务的数量、质量、实用性及创新性进行打分和排名。下列是可选任务的“评价指标与预期成果”参考表。\n<style>\ntable th:first-of-type {\n    width: 50pt;\n}\ntable th:nth-of-type(2) {\n    width: 120pt;\n}\ntable th:nth-of-type(3) {\n    width: 180pt;\n}\ntable th:nth-of-type(4) {\n    width: 180pt;\n}\ntable th:nth-of-type(5) {\n    width: 180pt;\n}\n</style>\n<table>\n<tr>\n<th style=\"text-align: center;\"><b>可选<br>任务</b></th>\n<th style=\"text-align: center;\"><b>视频内容摘要</b></th>\n<th style=\"text-align: center;\"><b>例题练习<br>析取</b></th>\n\t<th style=\"text-align: center;\"><b>教学进程<br>分段</b></th>\n\t<th style=\"text-align: center;\"><b>概念关系图示</b></th>\n</tr>\n<tr>\n<td>评价<br>维度 </td>\n<td>1）摘要的准确性和完整性；<br>\n2）摘要的清晰度和简洁性；<br>\n3）摘要生成的速度。 <br></td>\n<td>1）正确提取题目、答案和解析，自动形成可下载打印的练习单和答案页；<br>\n2）准确提供例题、练习及解答在视频中的起止定位点。<br> </td>\n<td>1）精准定位每种教学环节的始点，时间卡点准确率 ；<br>\n2）属性（打标签）判断准确率 ；<br>\n3）同等精度下，速度快者胜；<br>\n 4）支持批量导入导出；<br>\n5）允许根据学科特点补充教学环节分类。<br> </td>\n<td>基于学科术语字典、学科术语表；或参考《义务教育课程方案和课程标准（2022年版）》，以及《普通高中课程方案与课程标准（2017年版2020年修订）》：<br>\n1）析出视频中涉及的所有学科概念；<br>2）正确绘制出这堂课概念出现时序关系网状图；<br>\n3）所形成的关系图美观，且与视频关联；<br>\n4）不同学科的核心概念用不同颜色标识。<br> </td>\n</tr>\n<tr>\n<td>预期<br>成果</td>\n<td>500字以内文字摘要（文本格式）</td>\n<td>可打印课堂温习作业单（文本格式）</td>\n<td>视频教学阶段切片点（时间、阶段标签）</td>\n<td>通过可视化方式展示课堂内容的密度和发散度</td>\n</tr>\n</table>"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# **文本资料**\n静待后续公布......\n\n# **视频资料**\n静待后续公布......\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **提交内容及格式**\n静待后续公布......\n\n# **提交方式**\n静待后续公布......\n\n# **提交注意事项**\n静待后续公布......\n\n# **提交示例**\n静待后续公布......\n\n# 评价指标\n静待后续公布......"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3110,
+      "matchId": 1079,
+      "processName": "复赛",
+      "startTime": "2023-11-15 23:59:59",
+      "endTime": "2023-12-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-12-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3109,
+      "matchId": 1079,
+      "processName": "初赛",
+      "startTime": "2023-09-28 00:00:00",
+      "endTime": "2023-11-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-11-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "教育资源智能理解",
+  "reward": "￥170000元",
+  "signupCount": 15,
+  "startTime": "2023/09/28",
+  "endTime": "2024/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/2c28fb0e20e74f5795b1ba4bd0a38711eb3d1e1dba254879a267fdde72de7db6?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A51Z%2F-1%2F%2Fccc1c8f090311e1dc478ccc26044dce4b4a02b59ee4e9bcf0f681036f54b9b62",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

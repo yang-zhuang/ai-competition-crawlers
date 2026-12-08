@@ -1,0 +1,102 @@
+{
+  "id": 18,
+  "matchName": "Automatic Simultaneous Translation Challenge",
+  "matchAbs": "We introduce two submission tracks in this workshop: a shared task track for simultaneous translation quality and latency competition; and a research track for related research paper submissions.",
+  "statusCode": 1,
+  "createTime": "2019-12-25 09:14:12",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "AutoSim",
+  "processId": 71,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# Overview\r\n\r\nSimultaneous translation, which performs translation concurrently with the source speech, is widely useful in many scenarios such as international conferences, negotiations, press releases, legal proceedings, and medicine. It combines the AI technologies of machine translation (MT), automatic speech recognition (ASR), and text-to-speech synthesis (TTS), is becoming a cutting-edge research field.\r\n\r\nAs an emerging and interdisciplinary field, simultaneous translation faces many great challenges, and is considered one of the holy grails of AI. As an evidence of the growing importance of simultaneous translation within NLP, one of us (Liang) gave an invited talk at ACL 2018 on the recent advances in this field. This workshop will bring together researchers and practitioners in machine translation, speech processing, and human interpretation, to discuss recent advances and open challenges of simultaneous translation, including:\r\n\r\n- The architecture of simultaneous translation: traditional pipeline (ASR-MT-TTS) or end-to-end (speech-speech);\r\n- Translation models: robust, high quality, and low latency;\r\n- Data resources: large and high-quality corpora for training simultaneous translation systems.\r\n- Evaluation methods: metrics to evaluate the translation quality and time latency;\r\n- Machine aided simultaneous translation (MAST): improve the efficiency and quality of human interpreters;\r\n- Meanwhile, the workshop will also explore challenges for developing practical simultaneous translation systems and will provide opportunity for participants show their products.\r\n\r\nMeanwhile, the workshop will also explore challenges for developing practical simultaneous translation systems and will provide opportunity for participants show their products.\r\n\r\nWe introduce two submission tracks in this workshop: [**a shared task track**](https://autosimtrans.github.io/shared) for simultaneous translation quality and latency competition; and [a research track](https://autosimtrans.github.io/cfp) for related research paper submissions (see more details below)."
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# Challenge\r\nOur challenge includes 4 tasks on Chinese-to-English translation (Zh->En) and English-to-Spanish translation (En->Es). Participants can choose to join one or more tasks.\r\n\r\n1. Zh->En Translation, input: streaming transcription  \r\n2. Zh->En Translation, input: streaming ASR[1]  \r\n3. Zh->En Translation, input: audio file  \r\n4. En->Es Translation, input: streaming transcription  \r\n\r\nThere are three types of inputs involved:\r\n\r\n1. **Streaming transcription** provides the golden transcripts in streaming format, where each sentence is broken into lines whose length is incremented by one word until the end of the sentence.  \r\n2. **Streaming ASR** provides the realtime streaming ASR results[1]. During the ASR, errors may occur, and the recognition result of one line may be modified compared with the previous ones. Note that there is no punctuation predicted during ASR.  \r\n3. **Audio**: You can also choose to use your own ASR system with the audio as input.\r\n\r\nAn example of the three types of input is illustrated in Table 1. We process input data into streaming format to evaluate the system delay (refer to Evaluation).\r\n\r\n|Streaming Transcript|Streaming ASR|Audio|\r\n|---|---|---|\r\n|大|大家|click [here](https://autosimtrans.github.io/assets/105-[AudioTrimmer.com].wav)|\r\n|大家|大家好||\r\n|大家好|大家好欢迎||\r\n|大家好！|大家好欢迎大||\r\n|欢|大家好欢迎大家||\r\n|欢迎|大家好欢迎大家关注||\r\n|欢迎大|大家好欢迎大家关注注||\r\n|欢迎大家|大家好欢迎大家关注祝英||\r\n|欢迎大家关|大家好欢迎大家关注祝unit||\r\n|欢迎大家关注|大家好欢迎大家关注祝unit对话性||\r\n|欢迎大家关注UNIT|大家好欢迎大家关注祝unit对话性和||\r\n|欢迎大家关注UNIT对|大家好欢迎大家关注祝unit对话性和高级||\r\n|欢迎大家关注UNIT对话|大家好欢迎大家关注祝unit对话性和高级可||\r\n|欢迎大家关注UNIT对话系|大家好欢迎大家关注祝unit对话性和高级课程||\r\n|欢迎大家关注UNIT对话系统|||\r\n|欢迎大家关注UNIT对话系统的|||\r\n|欢迎大家关注UNIT对话系统的高|||\r\n|欢迎大家关注UNIT对话系统的高级|||\r\n|欢迎大家关注UNIT对话系统的高级课|||\r\n|欢迎大家关注UNIT对话系统的高级课程|||\r\n|欢迎大家关注UNIT对话系统的高级课程。|||\r\nTable 1. Illustration of three types of input\r\n\r\n# Important Dates (Update)\r\n- **February 24th 2020** Datasets released via email  \r\n- **March 1st 2020**: evaluation period  \r\n- **May 6th 2020**: end of evaluation period  \r\n- **May 6th 2020**: system description paper due & research paper due  \r\n- **May 11th 2020**: paper notification  \r\n- **May 18th 2020**: camera-ready paper due  \r\n\r\nAll submission deadlines are 11:59 PM GMT-12 (anywhere in the world) unless otherwise noted.\r\n\r\n# Rewards\r\nFor each team, we define the number of submitted points as n_i (n_i<=5), and the number of points on the optimal line as m_i (m_i <= n_i).  \r\nThe score of each team is defined as :s_i=(m_i/n_i) x0.9+m_i x2.  \r\nEach team with m_i > 0 can get reward of $1500 * s_i / sum_i{s_i}.  \r\n\r\nThe package of cash reawards is USD 1,500. Here is a proposal for rewards distribution.\r\n\r\n|Team|optimal points|submitted points|Ratio of optimal points|Rewards|\r\n|--|--|--|--|--|\r\n|A|3|5|3/5|$486.49|\r\n|B|2|5|2/5|$324.32|\r\n|C|2|5|2/5|$324.32|\r\n|D|1|4|1/4|$202.70|\r\n|E|1|5|1/5|$162.16|\r\n\r\n# Baseline System Release \r\n\r\nAn open sourced baseline system based on PaddlePaddle will be provided. The source codes of the baseline will be available on AI Studio. Please refer to [https://aistudio.baidu.com/aistudio/projectDetail/315680](https://aistudio.baidu.com/aistudio/projectDetail/315680) for more details. \r\n\r\nIn addition, AI Studio platform of Baidu will provide free GPU resources to help the developers to train their models.\r\n\r\nShould you have any questions, feel free to contact zhangshuxia01@baidu.com.\r\n\r\n# Challenge Chair\r\n- Ruiqing Zhang (zhangruiqing01@baidu.com)\r\n- Kaibo Liu (kaiboliu@baidu.com)\r\n\r\n# Committee\r\n- Ying Chen (chenying04@baidu.com), Data\r\n- Junjie Li (lijunjie02@baidu.com), Data\r\n- Zhiming Huang (huangzhiming01@baidu.com), Data\r\n- Zhi Li (lizhi02@baidu.com), Data\r\n- Boxiang Liu (boxiangliu@baidu.com), Data\r\n- Hairong Liu (liuhairong@baidu.com)\r\n- Mingbo Ma (mingboma@baidu.com)\r\n- Di Song (songdi@baidu.com), Platform\r\n- Lei Sun (sunlei18@baidu.com), Platform\r\n- Meng Wang (wangmeng09@baidu.com), Platform\r\n- Shuxia Zhang (zhangshuxia01@baidu.com), Platform\r\n- Wenxi Zhang (zhangwenxi@baidu.com), Platform\r\n- Baigong Zheng (baigongzheng@baidu.com), Data\r\n- Renjie Zheng (renjiezheng@baidu.com), Data\r\n\r\n# Contact\r\nFor any questions regarding our shared task, please use our [twitter page](https://twitter.com/autosimtrans), [github issues](https://github.com/autosimtrans/AutoSimTrans-Shared-Task-2020/issues), or email to [autosimtrans.workshop@gmail.com](autosimtrans.workshop@gmail.com). We are here to answer your questions and looking forward to your submissions!\r\n\r\n[1] Chinese ASR by Baidu Speech."
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# Output\r\n\r\nFor all the four tasks, you output only one text file containing source sentences and translations. The Table 3 is an example with streaming ASR input. Your system needs to decide when to translate given the input, and to write the translation after corresponding source. Your translations will be concatenated with **SPACEs** to evaluate BLEU. Note that the left part (streaming source) should **NOT** be modified in streaming ASR and streaming transcription tasks.\r\n\r\n|Streaming ASR|Translation|\r\n|---|---|\r\n|大家||\r\n|大家好||\r\n|大家好欢迎|Hello everyone.|\r\n|大家好欢迎大||\r\n|大家好欢迎大家|Welcome|\r\n|大家好欢迎大家关注|to|\r\n|大家好欢迎大家关注注||\r\n|大家好欢迎大家关注祝英||\r\n|大家好欢迎大家关注祝unit||\r\n|大家好欢迎大家关注祝unit对话性|unit|\r\n|大家好欢迎大家关注祝unit对话性和||\r\n|大家好欢迎大家关注祝unit对话性和高级|dialog and|\r\n|大家好欢迎大家关注祝unit对话性的高级可|advanced|\r\n|大家好欢迎大家关注祝unit对话性和高级课程\t|cources|\r\nTable 3. Illustration of output file\r\n\r\nFor Zh-En translation with audio input, you also have to output this source-translation file, with the left part as your recognition source and right part as the corresponding translation.\r\n\r\n# Submit methods\r\nYou have two ways to submit your system:\r\n\r\n1. **For AISTUDIO Project owner**: You can use the calculation resources for free (one V100 card for each participant) if your system ONLY RELIES ON PADDLEPADDLE as the deep-learning framework. The free resources are provided by AISTUDIO. In this case, you can submit your system by specifying your projectID on AISTUDIO. Note that using other deep-learning platforms (as Tensorflow or Pytorch) is forbidden by AISTUDIO.\r\n2. **For Other submitters**, you are required to submit your docker system, along with your own implementation of specific APIs for input and translation output. We will evaluate all the submissions on our environment. Please refer to the [tutorial](https://autosimtrans.github.io/tutorial) page if you need help to convert your model to docker image, or train in docker container.\r\n\r\nThere are some requirements for your uploaded system:\r\n\r\n1. script **run.sh**: the interface to execute your translate program. For text-to-text tasks, use\r\n`sh run.sh < streaming_asr.txt > output_asr/source_translation.txt\t` or   \r\n`sh run.sh < streaming_transcription.txt >    output_transcript/source_translation.txt`;   \r\nFor audio-to-text task, use\r\n`sh run.sh < audioid.wav > output_audio/source_translation.txt`   \r\n\r\n2. directory **output_xxx**: your environment should have a directory named `output_asr`, `output_transcript` or `output_audio`, depends on the task you involved in. You can also prepare multiple output directories of them, if you participate in multiple challenge tasks.\r\n3. file **output_xxx/dev_translation.txt**: we suggest you to put the source-translation result file of the development set under the corresponding task output directory, with the file name as `output_xxx/dev_translation.txt`. This is very helpful for us to eliminate the execution problems of your system.\r\n\r\nUnless coming across system execution error, each participant has only one chance to submit on each task.\r\n\r\n# Evaluation Metrics\r\nFollowing previous work, we evaluate simultaneous translation results based on BLEU and [AL (average lagging)](https://github.com/SimulTrans-demo/STACL). BLEU is the measurement for translation quality and AL measures system delays. The evaluation results of all teams will be plotted on BLEU-AL two-dimensional coordinates.\r\n\r\n## BLEU\r\nWe use [multieval](https://github.com/moses-smt/mosesdecoder/blob/master/scripts/generic/mteval-v13a.pl) to calculate BLEU.\r\n## AL\r\nWe use `python gen_rw.py < output_xxx/source_translation.txt > sample_rw.txt && python `[metricAL.py](https://github.com/SimulTrans-demo/STACL) to measure system delays.\r\n\r\n1. **gen_rw.py** is used to count Read/Write (R/W) operations during system execution. For each generated partial translation fragment, we count the number of source words read before it. For example, the R/W result of Table 3 is “R R R R R W W R R W R R W R R R R R W R R R W W R W R W”.\r\n2. **metricAL.py**. According to the generated R/W file, we calculate the system latency according to metricAL.py, the output is a single value as AL."
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "acl-leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 71,
+      "matchId": 18,
+      "processName": "Evaluation",
+      "startTime": "2019-12-31 00:00:00",
+      "endTime": "2020-05-07 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-03-10 00:00:00",
+      "signupDeadline": "2020-03-22 23:59:59",
+      "columns": "{\"zh\":[\"Score\",\"Channel\"],\"en\":[\"Score\",\"Channel\"]}",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "AutoSimTrans",
+  "reward": "USD 1,500",
+  "signupCount": 227,
+  "startTime": "2019/12/31",
+  "endTime": "2020/05/07",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/8fe0c86d-9ec7-46bb-8197-ea0b775e68a8.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://github.com/autosimtrans/AutoSimTrans-Shared-Task-2020/issues",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 750,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 1,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

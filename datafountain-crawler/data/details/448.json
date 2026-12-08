@@ -1,0 +1,202 @@
+{
+  "id": 448,
+  "title": "虚假职位招聘预测",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-05-15/%E8%99%9A%E5%81%87%E8%81%8C%E4%BD%8D%E6%8B%9B%E8%81%98%E9%A2%84%E6%B5%8B-535446.png",
+  "rewardType": 2,
+  "reward": "0",
+  "cmptDescription": "#### 大赛介绍\n【训练赛】是DataFountain平台推出的全新概念赛事，旨在帮助平台用户了解竞赛参与流程，用户报名参赛后不限制作品总提交次数，利用平台自动评测功能，帮助用户自我检验，自我提升。\n\n#### 赛题名称\n虚假职位招聘预测\n\n#### 赛题背景\n招聘市场会受到国内经济的影响，大量的招聘信息中会存在一些虚假描述，如果能够有效鉴别出这些不实信息，对于招聘平台和求职者都具有一定的价值。\n\n#### 赛题任务\n训练一个二分类模型，该分类模型可学习欺诈的职位描述，以预测职位描述是虚假还是真实的。赛题的难点在于数据集包括表格信息和文本信息，如果要提升预测效果很可能要使用多模态的数据挖掘。\n\n#### 赛题赛程\n\n本赛题为训练赛，如无特别通知，永久开放\n\n#### 奖池奖金\n本赛题为训练赛，如无特别通知不设置奖金\n\n#### 参赛交流\n- 大赛QQ交流群：![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-09-28/image-582835.png)\n  群名称：DataFountain训练赛交流群\n  群  号：622011254\n- 官方公众号：一碗数据汤（持续发布赛事相关信息）\n\n![qrcode_for_gh_50f30e80aeb1_258.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-769962.jpg)\n\n#### 出题人介绍\n李海：\n华科码农里最帅的；\n华科帅哥中最会写代码的；\n原ACM选手；\n连续参加两届CCF BDCI，都侥幸苟进了决赛。\n\n#### 出题人寄语\n一起在萌新的道路上越走越远吧！总得有梦想，说不定哪天就一只脚踏进大佬的门槛。（手动狗头）\n\n\n#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题实时自动评测；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，鼓励参赛选手进行开源分享；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。\n\n#### 致谢\n\n感谢华中科技大学人工智能与自动化学院李海对本赛题的大力支持",
+  "cmptDataDescription": "#### 数据简介\n该数据集包含18K职位描述，其中约800个是伪造的。数据包括文本信息和有关作业的元信息。考虑到入门者的机器配置，数据集大小不超过50MB。数据来源：爱琴海大学| 信息与通信系统安全实验室http://emscad.samos.aegean.gr/\n\n#### 数据说明\n[fake_job_postings.csv数据集包含18列，其中16列为特征。company_profile、description、requirements、benefits是4个文本信息，其余12列为表格信息。\n\n- job_id:样本编号。\n- title:具体职位。\n- location：工作地点。\n- department：工作领域。\n- salary_range：薪资范围。\n- company_profile：公司简介。\n- Description：招聘描述。\n- Requirements：岗位要求。\n- Benefits：工作福利。\n- Telecommuting：是否接受远程办公。\n- has_company_logo：公司是否有标志。\n- has_questions：是否存在疑问。\n- employment_type：工作性质。\n- required_experience：要求的工作经验。\n- required_education：要求的学历。\n- Industry：行业类别。\n- Function：职能。\n- fraudulent:标签0或1。\n\n#### 提交要求\n参赛选手以csv/json结果提交：针对算法竞赛，参赛者以csv/json等文件格式，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；\n\n#### 提交示例\n提交csv文件包含2列，一列是样本编号，一列是置信度，使用utf-8编码，示例如下：\n|job_id|label|\n|:-----:|:-----:|\n|1|0.1|\n|2|0.9|\n\n#### 评分方式\n\nAUC(Area under Curve)：Roc曲线下的面积，介于0.1和1之间。Auc作为数值可以直观的评价分类器的好坏，值越大越好。在本赛题中我们选取AUC作为评价指标。现介绍如下：\n\n1.混淆矩阵\n\n对于一个二分类问题，混淆矩阵如下： \n\n| 字段名 | 预测1 |  预测0  |  合计  |\n| -------- | :----:  | :----:  | :----:  |\n|实际1|TP|FN|TP+FN|\n|实际0|FP|TN|TP+TN|\n|合计|TP+FP|FN+TN|TP+FN+TP+TN|\n \n* True negative(TN)，称为真阴率，表明实际是负样本预测成负样本的样本数\n\n* False positive(FP)，称为假阳率，表明实际是负样本预测成正样本的样本数\n\n* False negative(FN)，称为假阴率，表明实际是正样本预测成负样本的样本数\n\n* True positive(TP)，称为真阳率，表明实际是正样本预测成正样本的样本数\n\n通过上表我们可以计算一下两个值：\n\n（1）真正类率(true postive rate， TPR)：TPR =  TP/(TP+FN)，代表分类器预测的正类中实际正实例占所有正实例的比例\n\n（2）负正类率(false postive rate，FPR)：FPR =  FP/(FP+TN)，代表分类器预测的正类中实际负实例占所有负实例的比例\n\n2.ROC曲线： \n\n以FPR为横轴，以TPR为纵轴，变回获得如下图所示的ROC曲线。 \n\n![UNwu32mkRTZy1PNy5OBvbREN52BSR89i40nWcv7R.png](https://competition-oss.datafountain.cn/wid/uploads/admin/editor/2018-07-06/UNwu32mkRTZy1PNy5OBvbREN52BSR89i40nWcv7R-697860.png)\n\n\n3.AUC也就是上图中蓝色阴影的面积，计算公式如下：\n\n$$Score = \\int ^1_0 {TPR(X)FPR'(x)dx}$$",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ:如何组队？组队需要注意什么？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。\n",
+  "typeId": 11,
+  "cmptAgreement": "#### 参赛规则\n\n- 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录官网www.datafountain.cn报名参赛；\n- 报名要求：每道赛题每人仅能拥有一支团队（1-5人），可同时选择多道赛题进行研究，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证，并建议有一位指导老师做赛题相关辅导；\n- 组队规则：在单赛题内，满足团队成员总计已提交次数少于3n（n为开赛天数）的情况下，支持由单人团队加入其它单人或多人团队，一旦加入不可离队；\n- 作品提交：参赛者每日最多在官方竞赛平台提交3次作品，算法题实时自动评测；\n- 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归主办方、参赛者、官方竞赛平台三方共享，鼓励参赛选手进行开源分享；\n- 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。比赛过程中将持续自动化反作弊，针对系统的封禁可发邮件至contact@datafountain.cn申诉；\n- 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。",
+  "startTime": "2020-04-17T16:00:00.000Z",
+  "endTime": "2030-04-18T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 1,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 129,
+  "teams": 856,
+  "users": 894,
+  "submits": 1095,
+  "race": {
+    "id": 129,
+    "title": "训练赛",
+    "reward": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+    "endTime": "2030-04-18T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1642,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2030-04-18T23:59:59+08:00",
+        "startTime": "2020-04-18T00:00:00+08:00",
+        "scheduleId": 1642,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2030-04-18T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 10,
+        "listAStartTime": "2020-05-14T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2020-04-17/%E8%AE%AD%E7%BB%83%E8%B5%9B%E5%9B%BE-295489.png",
+    "organizers": [
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 5,
+        "name": "DataFountain",
+        "role": 7,
+        "roleName": "官方竞赛平台",
+        "roleNameEn": "jing-sai organizer"
+      }
+    ],
+    "startTime": "2020-04-18T00:00:00+08:00",
+    "description": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 2,
+      "code": "a02",
+      "nameCn": "自然语言处理",
+      "nameEn": "Natural language processing"
+    },
+    {
+      "id": 9,
+      "code": "a0201",
+      "nameCn": "文本预处理",
+      "nameEn": "Text preprocessing"
+    },
+    {
+      "id": 12,
+      "code": "a0204",
+      "nameCn": "文本分类",
+      "nameEn": "Text Categorization"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 5,
+      "from": "race",
+      "name": "DataFountain",
+      "role": 7,
+      "roleName": "官方竞赛平台",
+      "roleNameEn": "jing-sai organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1652,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2030-04-18T23:59:59+08:00",
+      "subRank": null,
+      "startTime": "2020-04-18T00:00:00+08:00",
+      "scheduleId": 1652,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2030-04-18T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2020-05-14T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 3
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 158,
+    "cmptId": 448,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2022-11-30T02:47:11.000Z"
+  },
+  "avatar": [
+    {
+      "id": 350273,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/84e71a2f-9773-4128-8b17-4195b44cd57a.jpg",
+      "cmptId": 448,
+      "userId": 13301846
+    },
+    {
+      "id": 350424,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/015e50d2-6079-484b-8515-8013294e9d6c.jpg",
+      "cmptId": 448,
+      "userId": 13176010
+    },
+    {
+      "id": 350489,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/b29606cb-728e-44f7-a5b2-dd418ce34bda.jpg",
+      "cmptId": 448,
+      "userId": 13310320
+    },
+    {
+      "id": 350532,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/d0127faa-c8d7-4499-9edf-354b41ce6d12.jpg",
+      "cmptId": 448,
+      "userId": 7681367
+    },
+    {
+      "id": 353960,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/962697ca-6169-4609-a9d2-4ba9c2e568d9.jpeg",
+      "cmptId": 448,
+      "userId": 13320293
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 41,
+      "tabName": "技术讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

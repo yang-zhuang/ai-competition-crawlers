@@ -1,0 +1,65 @@
+{
+  "id": 1255,
+  "matchName": "飞桨星河社区 Robotics Hackathon",
+  "matchAbs": "开发一个基于文心大模型或PaddleMIX/PaddleNLP和硬件（例如传感器、舵机等硬件模块）的软硬件结合应用。",
+  "statusCode": 1,
+  "createTime": "2024-10-14 19:35:40",
+  "updateTime": "2024-11-30 21:22:02",
+  "matchKey": "",
+  "processId": 4240,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "本活动为飞桨星河社区六周年系列Hackathon之一，完成全部Hackathon任务，瓜分额外奖金。\n\n## Robotics Hackathon\n\n随着LLM、多模态模型、端侧模型的发展，AI机器人已可以实现语音识别、语音对话、视觉识别、视觉搜索等功能。\n无论您是AI专家、硬件达人，诚邀您加入这场AI探索之旅，来一场思维火花的碰撞，发挥想象力，“手搓”你的AI小伙伴！用别出心裁的创意和炫酷的展示，做一个有趣可用的产品！\n它可以是：\n* 陪你互动聊天、游戏娱乐的情感陪伴电子宠物；\n* 提供信息查询、日程管理的个人助理；\n* 提供互动式学习体验的学习、工作伴侣。\n是时候发挥你的想象力，基于这些能力，创造出你心中的机器人了！\n<br /> \n\n### 一、任务说明\n不限制主题，开发一个基于文心大模型或PaddleMIX/PaddleNLP和硬件（例如传感器、舵机等硬件模块）的软硬件结合应用，满足用户某个需求。\n* 划重点，该应用要求必须使用文心大模型或飞桨套件能力，并和硬件有所交互。参赛者需要确保硬件本体与智能核心（即算法和模型）之间的无缝对接和高效协同工作，以及自己定义的用户需求得到有效解决。您可以通过OpenAI SDK或 OpenAl兼容的HTTP方式调用文心大模型，体验相关功能，使用手册：[https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns](https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns)。 在配置文件中把调用模型的API接口换成自己的（API_KEY替换为自己AI Studio的Acesstoken），并可以选择更改模型、搜索参数等更多配置。AcessToken获取链接：[https://aistudio.baidu.com/account/accessToken](ttps://aistudio.baidu.com/account/accessToken)。\n* 提交内容：需包含【项目名称+项目简介（包含解决的用户需求）+软硬件框架图（包含硬件介绍）+特色功能+产品演示视频】，以zip文件提交至本页面。<br /> \n* 评分标准：创新性—— 考察需求洞察、产品定义能力（30%）、实用性与可行性—— 考察对于产品落地的可行性思考（30%）、技术实践——对文心大模型&PaddleMIX/PaddleNLP能力运用及软硬件结合技术思路&难度（40%）。\n<br /> \n<br /> \n\n赛事群：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e0e9c96c3c3c4d95ad3e7f65a86a276547b5cdd06c544ca19031e3713ae6c1d6?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-10-28T05%3A38%3A46Z%2F-1%2F%2Fc77d7a8139e4a5b9d6927f4a6803d7438f8e1cdd885c236738697293f4755a91\" width=\"30%\">\n\t\n\n<br /> \n\n### 二、硬件推荐\n硬件不作限制，下面简单介绍一种硬件控制方法——“树莓派Pico”，在本赛道获得前三名的选手，采购硬件费用可报销（上限1000元，根据实际使用情况报销）。<br /> \n**树莓派Pico**：树莓派Pico是一个微型控制器，不到一个鼠标的大小，价格在20~30元，能够通过USB连接到电脑上，并通过电脑烧录对应的程序。你可以将Pico的引脚和舵机相连，通过一段Python代码控制舵机旋转。<br /> \n**ESP32**：一款高度集成的低功耗系统级芯片（SoC），专为物联网（IoT）和嵌入式系统应用设计。这款芯片集成了Wi-Fi和蓝牙功能，支持IEEE 802.11 b/g/n Wi-Fi标准（工作在2.4GHz频段）以及蓝牙4.2（包括BR/EDR和BLE）。ESP32同样支持MicroPython编程，价格更亲民一点。烧录的步骤相比树莓派Pico略微复杂一点点。\n\n\n### 三、奖金设置\n| 名次 |奖金金额 | 数量 |\n| -------- | -------- | -------- |\n| 一等奖   | 10,000元    | 1   |\n| 二等奖   | 5,000元    | 2   |\n| 三等奖   | 3,000元    | 3   |\n\n<br /> \n\n### 四、项目样例\n如果你对于赛题毫无思路，希望以下项目样例可以帮助你打开思路：<br /> \n\n### 样例1:\n**项目名称**：基于树莓派Pico和机械臂的智能批改机<br /> \n**项目简介**：基于树莓派Pico和机械臂的智能批改机能够完全自动化地，完成拿取试卷到批阅的全过程处理。<br /> \n**软硬件介绍**：主要软硬件构成包括了：\n* 1） 电脑\n* 2）基于PP-ChatOCR和文心一言的阅卷批改软件\n* 3）目标检测软件\n* 4）摄像头\n* 5）机械臂（由1个树莓派Pico和4个舵机组成）\n<br /> \n\n其主要工作流程如下：<br /> \n1）将摄像头连接电脑，通过摄像头捕捉桌面画面，电脑端通过摄像头获取桌面上试卷的位置A；<br /> \n2）电脑端通过Wifi（或UWB）发送指令到树莓派Pico，树莓派Pico控制机械臂拿起一张试卷移动到位置B；<br /> \n3）电脑端通过摄像头获取试卷信息，通过PP-ChatOCR获取试卷填写信息，并通过文心一言给出批阅得分；<br /> \n4）电脑端电脑端发送指令到树莓派Pico，树莓派Pico将试卷移动到位置C；<br /> \n5）重复上述过程，直至没有试卷。\n<br /> \n\n### 样例2:\n**项目名称**：基于树莓派Pico的桌面宠物<br /> \n**项目简介**：基于树莓派PICO的桌面宠物能够自动化地实现协助你工作的能力，它具有一定的自主性交互性（类似于电脑上的桌面宠物的现实版）。<br /> \n**软硬件介绍**：主要软硬件构成包括了：<br /> \n* 1）桌面宠物（树莓派Pico、若干舵机、OLed屏、其他传感器）\n* 2）电脑（可选）<br /> \n其主要工作流程如下：<br /> \n1）桌面蟑螂获取各个传感器采集到的信息；<br /> \n2）通过wifi（或者你的数据线足够长，也可以通过USB口进行交互）调用大模型接口，由大模型返回行动决策。其中你的Prompt可以写作：\nf“””\n你是一个桌面宠物，我在一张桌面上移动，我采集到的信息是{information}。这些信息可能是主人和我互动产生的信息，也可能是我自行移动产生的信息。请帮我决策我的下一步行动内容，保证我有一定的互动性和自主性。返回内容是一个list：[“移动方向”，”LED屏显示字样”]\n“””\n<br /> \n3）解析大模型返回内容，进行行动；<br /> \n4）重复上述流程。<br /> \n<br /> \n### 样例3:\n**项目名称**：基于文心大模型的智能对话机器人<br /> \n**项目简介**：你需要构建一个硬件机器人，能够对人的行为进行反应。<br /> \n**硬件说明：**\n* 1）硬件控制板：Arduino/树莓派等\n* 2）硬件扩展：180度舵机 * 1，Oled屏 * 1\n* 3） PC（带有摄像头、音响、麦克风）\n<br /> \n\n**功能描述**（仅描述上述设备能够做到的功能，并非缺少了某些功能无法构成这样一个机器人）：\n* 1）能够通过摄像头对人脸进行检测，从而控制舵机摆动，让LED屏幕始终面向用户；\n* 2）当用户交互时（建议采用语音，因为我们希望降低用户印象中，电脑在整个过程中的存在感），电脑将语音转化为文字，交由ErnieBot生成{\"回复\"，\"机器人颜表情\"，\"舵机摆动方向\"}其中舵机摆动方向能够辅助表情的展示，并通过电脑音响播放文字对用户的疑问进行回复；\n* 3）可以适当的删减或者增加功能，例如可以不做问答机器人，而是纯粹关注于机器人对人类行为的颜文字和动作反应。（此时同样可以依赖大模型能力，只是机器人比起给出完整的答复，只能通过摇头、点头或者颜文字，给出一个类似于是/否的回答）。\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型应用",
+  "reward": "100000",
+  "signupCount": 177,
+  "startTime": "2024/10/22",
+  "endTime": "2024/11/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e91a0c72e9844797ba2af4296e4b0bf13087d5f7935448618684d485b87d8ec7?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A02Z%2F-1%2F%2F55ce5e13d6519c4e868678573bd9cb49cccebf30415cab1e65f2e0af23893161",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/8b960fc920a44ea7a9babbcceb285d891d93b25fa9f14715b9e54ad0d6a81f4e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A03Z%2F-1%2F%2Fb11047f80da1b73dc65f2187a12e3c6c8bd9fd66bfcabba8b7162d8c4c460eec",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

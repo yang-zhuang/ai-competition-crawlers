@@ -1,0 +1,92 @@
+{
+  "id": 1169,
+  "matchName": "2024中国软件杯”大学生软件设计大赛——飞桨小汪赛道",
+  "matchAbs": "中国软件杯——基于文心大模型的智能四足机器狗森林巡检系统开发，将引导参赛团队基于飞桨与四足仿生机器人，首次结合大语言模型，打造融技术、人文和竞技于一体的高水平赛事。",
+  "statusCode": 1,
+  "createTime": "2024-04-12 10:04:17",
+  "updateTime": "2024-07-11 19:44:41",
+  "matchKey": "",
+  "processId": 3690,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **大赛介绍**\n“中国软件杯”大学生软件设计大赛是一项面向中国在校学生的公益性赛事，是2023年全国普通高校大学生竞赛榜单内竞赛，致力于正确引导我国在校学生积极参加软件科研活动，切实增强自我创新能力和实际动手能力，为我国软件和信息技术服务业培养出更多高端、优秀的人才。\n\n# **2024赛道介绍**\n\n森林资源是地球上最宝贵的自然遗产之一，它们不仅为我们提供清新的空气、宜人的环境，还是众多野生动植物的家园。由于非法狩猎、盗伐林木等违法犯罪活动的频发，森林资源面临着严重的威胁。为了保护这片绿色净土，我们急需一种高效、智能的巡逻与监控手段。\n\n在此背景下，本次比赛应运而生。**通过模拟真实森林巡逻与打击非法狩猎场景**，我们旨在测试参赛队伍的智能机器狗在**自主导航**、**环境感知**、**大模型交互**、**任务执行**等方面的综合能力。我们希望借助这次比赛，推动智能机器狗技术在森林资源保护领域的应用与发展，为打击非法狩猎、保护森林资源贡献科技力量。\n\n此次赛题由百度飞桨和宇树科技联合设置，要求选手基于百度飞桨PaddlePaddle，结合宇树科技四足机器狗，设计一个能够在规定地图完成模拟森林巡检任务的软硬件系统。\n\n官方QQ交流群：\n\n <img src=\"https://bj.bcebos.com/ai-studio-match/file/5291738acc4847518760fe78fc44a1bec384a5fbc27148a8a5303846e1418935?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9f0c00e613c9f8e6ce7d06625258edb3d4d531b4eb2cc5c2abd0ed2c77f7822f\" alt=\"图\" width=\"200\" height=\"200\"> \n \n # **比赛任务**\n\n**不限学历，高职和本科（及以上）在初赛中分开单独排名，总决赛在一起排名。比赛分为线上练习赛、线下初赛和线下总决赛。线上练习赛不进行团队的筛选，所有参加练习赛的团队，均将直接晋级初赛。**\n\n在初赛最终成绩中，线上练习赛占10%，线下赛占90%，均依据排名赋分；在决赛成绩中，线下赛占100%：\n\n1. 在线上练习赛中，要求选手要求参赛者基于PaddlePaddle，利用企业提供的训练数据，在飞桨AI Studio星河社区上，实现一个能够对特定元素，实现一个能够对国家重点保护动物、森林障碍物进行识别的深度学习模型（模型化;\n2. 在初赛和总决赛中，要求选手基于搭载PaddlePaddle框架的国产四足机器狗宇树Go1/2机器狗，在规定的地图上进行自动巡检、避障越障和指定任务的完成，根据各任务的完成质量和完成速度进行评分。\n\n\n\n| 赛段 | 时间 | 提交位置 |\n| -------- | -------- | -------- |\n| 线上练习赛    | 至2024年6月30日    | AI Studio    |\n| 初赛    | 2024年7月    | 线下完赛    |\n| 决赛    | 2024年8月    | 线下完赛+答辩    |\n\n\n# **提交方式**\n\n1. 线上练习赛中，选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测，得到分数。\n2. 初赛和总决赛：选手统一在线下地图进行竞技。初赛需要同时提交技术报告word和技术演示视频，总决赛需要进行答辩。\n（备赛所用地图和真实地图可能有差异）\n\n# **任务要求**\n\n* 线上赛/线下赛指定深度学习框架：PaddlePaddle；\n* 指定大模型调用工具：星河社区ERNIE SDK；\n* 地图赛指定平台：搭载PaddlePaddle框架的宇树科技机器狗Go 1/2。\n\n\n# **参赛形式**\n\n以组队报名形式参赛，**每队成员不超过3名 (含3名，其中队长1名，其他队员不超过2名)**，指导教师应为学生所在学校的专职教师担任。\n\n1. 登陆AI Studio，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，并前往[“中国软件杯”](http://www.cnsoftbei.com/)大赛官网报名组队，最终报名信息以“中国软件杯”大赛官网为准。（队长在软件报名平台组队后，选此赛题，填写本人UID，UID可在AI Studio平台个人中心查看，最终AI Studio线上模型测评成绩将以此账号成绩为准）。每所院校报名队伍数量不限。\n\n3.   **组队报名方法**：队长确认报名参赛后，点击【复制链接邀请队员】，并将内容发送给 1名 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 1名 队员加入战队。组队报名注意：邀请队员仅在 比赛报名截止前有效，邀请链接仅用于单名队员加入。自比赛报名截止前一天起（报名截止日期以“中国软件杯”大赛官网所发通知为准），队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": " # **比赛任务**\n\n**不限学历，高职和本科（及以上）在初赛中分开单独排名，总决赛在一起排名。比赛分为线上练习赛、线下初赛和线下总决赛。线上练习赛不进行团队的筛选，所有参加练习赛的团队，均将直接晋级初赛。**\n\n在初赛最终成绩中，线上练习赛占10%，线下赛占90%，均依据排名赋分；在决赛成绩中，线下赛占100%：\n\n1. 在线上练习赛中，要求选手要求参赛者基于PaddlePaddle，利用企业提供的训练数据，在飞桨AI Studio星河社区上，实现一个能够对特定元素，实现一个能够对国家重点保护动物、森林障碍物进行识别的深度学习模型；\n2. 在初赛和总决赛中，要求选手基于搭载PaddlePaddle框架的国产四足机器狗宇树Go1/2机器狗，在规定的地图上进行自动巡检、避障越障和指定任务的完成，根据各任务的完成质量和完成速度进行评分。\n\n\n| 赛段 | 时间 | 提交位置 |\n| -------- | -------- | -------- |\n| 线上练习赛    | 至2024年6月30日    | AI Studio    |\n| 初赛    | 2024年7月    | 线下完赛    |\n| 决赛    | 2024年8月    | 线下完赛+答辩    |\n\n\n# **提交方式**\n\n1. 线上练习赛中，选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测，得到分数。由官方提供自动评测所需的全部算力。\n2. 初赛和总决赛：选手统一在线下地图进行竞技。初赛需要同时提交技术报告word和技术演示视频，总决赛需要进行答辩。\n（备赛所用地图和真实地图可能有差异）\n\n\n# **任务要求**\n\n* 线上赛/线下赛指定深度学习框架：PaddlePaddle；\n* 指定大模型调用工具：星河社区ERNIE SDK；\n* 地图赛指定平台：搭载PaddlePaddle框架的宇树科技机器狗Go 1/2。\n\n\n\n# **线上练习赛**\n\n\n2024中国软件杯”大学生软件设计大赛飞桨小汪赛道目标检测[数据集](https://aistudio.baidu.com/datasetdetail/272342/0)\n\n\n参赛选手需要提交一个命名为`submission.zip`的压缩包，至【提交结果tap】，并且压缩包内应包含：\n```\n| -- model # 存放模型，并且大小不超过200M\n| | -- xxx.pdmodel\n| | -- xxx.pdiparams\n| | … \n| -- env # 存放依赖库，如PaddleDetection、PaddleSeg\n| | -- \n| |…\n| -- predict.py # 评估代码\n| -- …\n```\n\n参赛选手在代码提交页面提交压缩包后，测评系统会解压你提交的压缩包，并执行如下命令：\n```\npython predict.py data.txt result.json\n```\n\n其中，`predict.py`用来读取模型，并将模型结果保存至`result.json`。执行完毕后，测评系统会根据`result.json`自动计算最终得分。\n\n具体地，模型预测速度在后台V100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n\n# **线下赛规则**\n请加入官方QQ交流群，在群文件中获取：\n\n <img src=\"https://bj.bcebos.com/ai-studio-match/file/5291738acc4847518760fe78fc44a1bec384a5fbc27148a8a5303846e1418935?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9f0c00e613c9f8e6ce7d06625258edb3d4d531b4eb2cc5c2abd0ed2c77f7822f\" alt=\"图\" width=\"200\" height=\"200\"> \n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "参赛选手需要提交一个命名为`submission.zip`的压缩包，并且压缩包内应包含：\n```\n| -- model # 存放模型，并且大小不超过200M\n| | -- xxx.pdmodel\n| | -- xxx.pdiparams\n| | … \n| -- env # 存放依赖库，如PaddleDetection、PaddleSeg\n| | -- \n| |…\n| -- predict.py # 评估代码\n| -- …\n```\n\n参赛选手在代码提交页面提交压缩包后，测评系统会解压你提交的压缩包，并执行如下命令：\n```\npython predict.py data.txt result.json\n```\n\n其中，`predict.py`用来读取模型，并将模型结果保存至`result.json`。执行完毕后，测评系统会根据`result.json`自动计算最终得分。\n\n具体地，模型预测速度在后台V100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3690,
+      "matchId": 1169,
+      "processName": "线上练习赛",
+      "startTime": "2024-04-12 09:14:36",
+      "endTime": "2024-06-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-05-29 00:00:00",
+      "signupDeadline": "2024-07-18 23:59:59",
+      "columns": "{\"en\":[\"score\",\"F1 Score\",\"FPS\"],\"zh\":[\"score\",\"F1 Score\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "CV与大语言模型",
+  "reward": "教育部榜单赛事",
+  "signupCount": 521,
+  "startTime": "2024/04/12",
+  "endTime": "2024/07/18",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e390135da8414913ba7220b2fd5da8670ac7af5bac7f447cacff5eababe116af?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A57Z%2F-1%2F%2F40cddc37304fb5ebe21b4a2d86da1b3592b0460baf45b7cabd6c13688963e263",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/7c42fc62ee0c452b94646d02de5769a5ff8ed9ac23574e68b9343214a06a3acf?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A57Z%2F-1%2F%2Fcc144645d0c070a2299004d5a95c3fa634e8a74fa540432fe1d5babf959ab719",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1657,
+  "teamUserLimit": 5,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1169?activityId=1657",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

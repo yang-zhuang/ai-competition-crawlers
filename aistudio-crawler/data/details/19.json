@@ -1,0 +1,97 @@
+{
+  "id": 19,
+  "matchName": "练习赛：AI中草药识别",
+  "matchAbs": "图像分类练习赛，选手需使用飞桨对已有多类中药材图片进行训练并预测，返回中药材的名称。",
+  "statusCode": 1,
+  "createTime": "2019-12-26 12:10:52",
+  "updateTime": "2021-05-10 22:16:24",
+  "matchKey": "herbal",
+  "processId": 73,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛简介\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。\n\n本次比赛基于飞桨，专为中医药院校深度学习专业培训班量身打造，通过真实的中药材图片数据，旨在检验同学们的学习成果，得到更多真实场景的实践经验。\n\n# 赛题背景\n本次比赛主题为基于中药材图片数据集的图像识别，选取了5类中药材图片，每类分别150张训练集图片以及30张测试集图片。图像分类是根据不同类别的目标在图像信息中所反映的不同特征，将其区分开来的图像处理方法。\n\n# 比赛赛程\n|时间|日程|\n|---|---|\n|2019/12/26|启动报名，公布比赛规则|\n|2020/1/6|评测入口开启，选手开始提交结果|\n|2020/1/20|评测入口关闭，比赛截止报名|\n\n# 赛程赛制\n1.比赛总周期从2019年12月26日开始，直到2020年1月20日比赛结束。\n\n2.比赛不设初赛、复赛，以评测入口开放期间每位参赛同学提交的最优成绩排名。\n\n3.竞赛期间选手可提交多次作品（预测结果+原始代码），系统自动选取最优成绩作为记录。\n\n# 参赛方式\n\n1.参赛资格\n\n本次练习赛面向北京中医药大学全体学生，不限年龄、身份、国籍，相关领域的个人、团队等人员均可报名参赛。\n\n2.参赛要求\n\n参赛选手报名需保证所提供的个人信息真实、准确、有效。\n\n3.比赛报名\n\n（1）注册百度账号并登录AI Studio---比赛—AI中药材识别报名参加，已有百度账号在线完善相关信息即可报名。\n\n（2）AI Studio是本次比赛的官方唯一指定报名网站。\n\n（3）参赛者须为 **北京中医药大学学生**\n\n# 反作弊声明\n1.参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。\n\n2.参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取\n消成绩并严肃处理。\n\n3.可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n# 其他\n\n百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛任务说明\r\nAI中药材识别的主要任务是对已有多类中药材图片进行训练并预测，返回中药材的名称。\r\n\r\n# 数据集介绍\r\n本次比赛数据集共包括20类中药材，每类中药材150张图片；用于评分的中药材每类30张图片。\r\n\r\n特别注意：竞赛数据集由参赛老师单独提供给学生，后续将根据实际情况判断是否公开。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交方式\r\n\r\n1.各赛段结果提交, 需要使用提交命令及token。在AI Studio Notebook项目代码页面最下方模块中将token写入, 并执行该模块代码即可。（了解Notebook项目如何创建并运行, 请点击 [这里](https://ai.baidu.com/ai-doc/AISTUDIO/Dk3e2vxg9#%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%BF%90%E8%A1%8Cnotebook%E9%A1%B9%E7%9B%AE) )\r\n\r\n```\r\n!rm -rf submit.sh\r\n!wget -O submit.sh http://ai-studio-static.bj.bcebos.com/script/submit.sh\r\n!sh submit.sh 结果文件路径 token\r\n```\r\n\r\n样例：\r\n\r\n```\r\n!sh submit.sh /home/aistudio/data/data01/result.csv cabaa03dd98893\r\n```\r\n\r\n2.如比赛赛程需要, 或工作人员联系您提交比赛代码。在工程代码页最下方模块中写入下方代码并执行即可。（同样会产生成绩）\r\n\r\n```\r\n!rm -rf submit2.sh\r\n!wget -O submit2.sh http://ai-studio-static.bj.bcebos.com/script/submit2.sh\r\n!sh submit2.sh 结果文件路径 token 源码文件绝对路径\r\n```\r\n\r\n样例:\r\n\r\n```\r\n!sh submit2.sh /home/aistudio/data/data01/result.csv  cabaa03dd98893 /home/aistudio/data/data01/sourcecode.zip\r\n```\r\n\r\n3.毎个参赛队伍每天最多可以提交5次，提交额度用尽后，当日内将无法申请token。\r\n\r\n4.历史提交结果将出现在本页下方，排行榜页内仅显示该参赛者最佳成绩。\r\n\r\n# 提交说明\r\n\r\n1.test.txt文件需位于zhongyao目录中。\r\n\r\n2.herb_train.zip压缩到用户目录：/home/aistudio，该文件中图片为训练数据。\r\n\r\n3.herb_test.zip压缩到用户目录：/home/aistudio，该文件中图片为测试数据，测试结果会生成result.txt。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 73,
+      "matchId": 19,
+      "processName": "AI中草药识别排行榜",
+      "startTime": "2019-12-26 12:20:31",
+      "endTime": "2020-01-21 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-01-06 15:00:00",
+      "signupDeadline": "2020-01-21 00:00:00",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "图像分类",
+  "reward": "特别礼包",
+  "signupCount": 112,
+  "startTime": "2019/12/26",
+  "endTime": "2020/01/21",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/1de6fd40-e121-4b51-b1ba-96335a4d0e0b.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=254",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 751,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=751",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 1,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

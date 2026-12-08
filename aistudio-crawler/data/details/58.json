@@ -1,0 +1,123 @@
+{
+  "id": 58,
+  "matchName": "千言数据集：面向中文短文本的实体链指任务",
+  "matchAbs": "本次评测任务旨在借助实体链指技术，对于给定的一个中文短文本（如搜索 Query、微博、对话内容、文章/视频/图片的标题等），将其中的实体与给定知识库中对应的实体进行关联。",
+  "statusCode": 1,
+  "createTime": "2020-11-20 10:59:25",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "",
+  "processId": 193,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛背景\n\n近年来，随着深度学习的重燃以及海量大数据的支撑，知识图谱领域迎来了蓬勃发展，百度拥有全球最大的中文知识图谱，拥有数亿实体、千亿事实，具备丰富的知识标注与关联能力，不仅构建了通用知识图谱，还构建了汉语语言知识图谱、关注点图谱、以及包含业务逻辑在内的行业知识图谱等多维度图谱。我们希望通过开放百度的数据，邀请学界和业界的青年才俊共同推进算法进步，激发更多灵感和火花。  \n\n面向中文短文本的实体链指，简称 EL（Entity Linking），是NLP、知识图谱领域的基础任务之一，即对于给定的一个中文短文本（如搜索 Query、微博、对话内容、文章/视频/图片的标题等），EL将其中的实体与给定知识库中对应的实体进行关联。  \n\n传统的实体链指任务主要是针对长文档，长文档拥有在写的上下文信息能辅助实体的歧义消解并完成链指。相比之下，针对中文短文本的实体链指存在很大的挑战，主要原因如下：  \n（1）口语化严重，导致实体歧义消解困难；  \n（2）短文本上下文语境不丰富，须对上下文语境进行精准理解；  \n（3）相比英文，中文由于语言自身的特点，在短文本的链指问题上更有挑战。  \n本次评测任务旨在借助实体链指技术，拓展其对应的AI智能应用需求，并将技术成果实践于更多的现实场景。  \n\n\n# 赛程赛制  \n\n| 时间 | 赛程 |\n| ---- | ----- |\n| 2020/11/20 | 正式启动注册报名，A榜数据集开放下载 |\n| 2020/12/01 00:00:00 | A榜评测入口开启（每天可评测5次）|\n| 2021/01/19 23:59:59 | 报名截止，A榜评测入口关闭 |\n| 2021/01/20 00:00:00 | B榜数据集开放下载，B榜评测入口开启（每天可评测3次）|\n| 2021/01/22 23:59:59 | B榜评测入口关闭|\n| 2021/01/25 00:00:00-2021/01/29 23:59:59 |提交审查材料，正式榜单发布 |\n\n\n# 参赛方式及规则  \n\n（1）所有参赛选手都必须在百度AI Studio平台注册报名；  \n（2）**参赛者在规定时间内须使用深度学习平台飞桨进行模型的设计、训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛；**  \n（3）参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；  \n（4）参赛选手报名后可在“我的团队”页面组队，每支队伍最多不超过5名队员，报名截止日期之后不允许更改队员名单；  \n（5）每支队伍需指定一名队长，队伍名的设定不得违反中国法律法规或公序良俗词汇，否则组织者有可能会解散队伍；  \n（6）每名选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格；    \n（7）**参赛队伍命名中不可出现“飞桨官方”，“paddle官方”，“官方baseline”等字样，否则成绩自动取消；**    \n（8）除主办方提供的数据集外，参赛选手不能使用任何其他标注数据；  \n（9）参赛队伍可在参赛期间随时上传测试集的预测结果，A榜阶段每天最多评测5次，B榜阶段每天最多评测3次，管理系统会实时更新各队伍的最新排名情况；  \n（10）赛事交流QQ群：773460806。  \n<img height=\"200\" width=\"200\" alt=\"图\" src=\"https://ai.bdstatic.com/file/47CA69F8050B446BB6CAFA339D552629\">  \n          \n\n# 比赛福利\n（1）专属算力：百度大脑AI Studio为参赛选手额外发放100小时 GPU Tesla V100算力卡，报名即可在数据下载页获得算力码申请地址。  \n（2）直播讲解：来自百度知识图谱部的算法工程师将于12月20日为参赛选手详细介绍赛题，敬请期待！\n\n# 奖项设置  \n\n\n| 名称 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖 | 1支队伍 | 3万元人民币+荣誉证书 |\n| 二等奖 | 2支队伍 | 2万元人民币+荣誉证书 |\n| 三等奖 | 3支队伍 | 8千元人民币+荣誉证书 |\n| 优胜奖 | 6支队伍 | 1千元人民币+荣誉证书 |\n\n**附加奖励：在A榜阶段排名前30并超过基线成绩的团队可获得飞桨精美周边一份**    \n              \n**备注：** 队伍获奖后，奖金将会全部支付给本队队长，经队内自行协商，由队长分配给本队伍其他队员。     \n\n# 反作弊说明  \n\n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；  \n（2）参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；  \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；  \n（4）AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等比赛相关事项。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题介绍  \n\n此次赛题任务的输入输出定义如下：  \n\n**输入：**  \n中文短文本以及该短文本中的实体集合。  \n\n**输出：**  \n输出文本指中文短文本的实体链指结果。每个结果包含：实体mention、在中文短文本中的位置偏移、其在给定知识库中的id，如果为NIL情况，需要再给出实体的上位概念类型（封闭体系的概念详见第（3）小节）  \n\n**示例输入：**  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}\n```\n\n**示例输出：**  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"kb_id\":\"2135131\",\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"kb_id\":\"10572965\",\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"kb_id\":\"215143\",\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"kb_id\":\" NIL_Work \",\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}\n```\n**说明：** 对于实体有歧义的查询，系统应该有能力来区分知识库中链接的候选实体中哪个实体为正确链指的实体结果。例如，知识库中有8个不同的实体都可能是『琅琊榜』的正确链指结果，因为知识库中的这8个实体都可以通过『琅琊榜』的字面表达查找到，但是我们在给定的上下文（『海燕』、『原创小说』、『权谋小说』），有足够的信息去区分这些候选实体中，哪个才是应该被关联到的结果。此外，关联结果包括所有可关联的命名实体（mention）和概念。  \n\n\n# 数据描述  \n\n本次竞赛的数据从自然网页标题、多模标题、搜索query中抽取得到，通过人工众包标注，知识库实体重复率约5%，实体上位概念准确率95.27%，数据集标注准确率95.32%。  \n\n**（1）知识库**  \n该任务的知识库来自百度百科知识库。知识库中的每个实体都包含一个subject_id(知识库id)，一个subject名称，实体的别名，对应的概念类型，以及与此实体相关的一系列二元组&lt; predicate，object&gt;（&lt;属性，属性值&gt;）信息形式。知识库中每行代表知识库的一条记录（一个实体信息），每条记录为json数据格式。  \n示例如下所示：  \n```\n{\n    \"subject_id\":\"1000131\",\n    \"subject\":\"小王子\",\n    \"alias\":[\n        \"Le Petit Prince\",\n        \"The Little Prince\",\n        \"リトルプリンス 星の王子さまと私\",\n        \"小王子\"\n    ],\n    \"type\":[\n        \"Work\"\n    ],\n    \"data\":[\n        {\n            \"predicate\":\"外文名\",\n            \"object\":\"Le Petit Prince\"\n        },\n        {\n            \"predicate\":\"发行公司\",\n            \"object\":\"派拉蒙影业\"\n        },\n        {\n            \"predicate\":\"类型\",\n            \"object\":\"奇幻\"\n        }\n    ]\n}\n```\n      \n**（2）标准数据集**  \n标注数据集由训练集、验证集和测试集组成，整体标注数据大约10万条左右，数据均通过百度众包标注生成，详细标注质量将会在数据发布时一并给出。\n标注数据集中每条数据的格式为：  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"kb_id\":\"2135131\",\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"kb_id\":\"10572965\",\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"kb_id\":\"215143\",\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"kb_id\":\" NIL_Work \",\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}   \n```\n标注数据集主要来自于：真实的互联网网页标题数据、视频标题数据、搜索Query标注文本对象的示例数据如下：  \n\n| **标注文本对象** |\n| ----------------- |\n| 刘德华演过无间首第几部 |\n| 小米枪战游戏不可以玩跳伞 |\n| 圣杯传奇，「探宝者」圣杯传说，圣杯传奇的起源 |\n| 佛歌100首经典歌李娜 |\n| 杨洋郑爽再度携手《爱上你是我做过最好的事》 |\n      \n**（3）NIL实体的上位类型集合**  \n\n| 概念体系 | 类型定义 | 说明 |\n| ------ | ------ | ------ |\n| Event | 事件活动 | 突发事件,政治事件,历史事件,网络事件,社会事件,颁奖活动,案件,事故,仪式,慈善活动,军事活动,体育赛事,娱乐活动,展出活动,学术活动,宗教活动,考试等... |\n| Person | 人物 | 娱乐人物,政治人物,经济人物,军事人物,医护人物,专家学者,体育人物,文化人物,宗教人物,艺术人物,历史人物,教育人物,新闻人物,法律人物,虚拟人物... |\n| Work | 作品 | 著作,动漫作品,栏目,文学作品,音乐作品,美术作品,舞蹈作品,摄影作品,戏剧作品,工艺品,剧场表演,节目,系列作品,诗词古文,电影,电视剧，电视节目（综艺等）... |\n| Location | 区域场所 | 行政区划,景点,建筑物,POI,地名等.... |\n| Time&amp;Calendar | 时间历法 | 节日,日期,时代和历法等... |\n| Brand | 品牌 | 服饰品牌,电脑品牌,橱柜品牌,护肤品品牌,汽车品牌,饮料品牌,皮具品牌,家具品牌,白酒品牌,手表品牌,厨具品牌,珠宝品牌,运动品牌,建材品牌,零食品牌,金融品牌等... |\n| Natural&amp;Geography | 自然地理 | 生命现象,化学现象,物理现象,天文现象,天气现象,山川,河流,湖泊等... |\n| Game | 游戏 | 手机游戏,网络游戏,线下游戏等各种游戏 |\n| Biological | 生物 | 动物,微生物,真菌,植物 |\n| Medicine | 药物 | 药物,药品 |\n| Food | 食物 | 饮品,食材,菜肴,乳类,甜点,小吃,零食 |\n| Software | 软件 | 手机软件,游戏软件,应用软件等 |\n| Vehicle | 车辆 | 汽车,卡车,救护车,摩托车,以及各种车辆和车辆相关的... |\n| Website | 网站平台 | 平台网站,社区网站,行业门户等 |\n| Disease&amp;Symptom | 疾病症状 | 疾病,症状 |\n| Organization | 组织机构 | 组织团体,企业,政府机构,医疗机构,金融机构,传媒机构,教育机构,法律服务机构，科研机构，医疗机构等... |\n| Awards | 奖项 | 科技奖项,电影奖项,音乐奖项,文学奖等... |\n| Education | 教育 | k12教育,职业教育,成人教育,考研,留学,在线教育,职业教育等... |\n| Culture | 文化 | 专业术语,成语,习俗,民俗,文艺,艺术 |\n| Constellation | 星座 | 天文学和占星学以及其他星座相关的... |\n| Law&amp;Regulation | 法律法规 | 法律,法规,规章,制度,协议,条约等... |"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "**实体链指比赛方案分享**      \n[https://aistudio.baidu.com/aistudio/projectdetail/1331020](https://aistudio.baidu.com/aistudio/projectdetail/1331020)   \n   \n         \n**WAVE SUMMIT+2020深度学习开发者峰-百度资深工程师视频讲解**   \n[https://www.itdks.com/Home/Act/apply?id=5508&amp;mUid=3081318](https://www.itdks.com/Home/Act/apply?id=5508&amp;mUid=3081318)    \n03:00:00开始    \n         \n   \n**往届获胜选手直播PPT资料**      \n<img height=\"200\" width=\"200\" alt=\"图\" src=\"https://ai.bdstatic.com/file/77B3C9D623134C6CACDF06E5B73E824D\">     \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式  \n\n（1）本次任务将采取刷榜的方式，验证集发布后，允许参赛队伍多次向平台提交结果，文件命名为“result.json”，格式与任务描述中的示例输出相同。  \n（2）B榜评测入口关闭后，排名前12的队伍，最终需在规定时间内额外提交以下材料，届时请留意邮箱通知：    \n           - 模型代码、checkpoint、模型文件  \n           - 系统报告\n           \n\n# 提交注意事项  \n\n（1）实体偏移是基于utf8编码的字符偏移，如果实体为起始mention，则偏移为0。  \n（2）数据集发布后，允许参赛队伍多次提交验证集结果文件，A榜阶段每天最多评测5次，B榜阶段每天最多评测3次。\n           \n\n# 评价指标  \n对于给定的中文短文本查询，EL系统输出的结果中包含给定中文短文本查询中出现的所有命名实体的链接结果。我们通过将输出结果与人工标注的集合进行比较来计算准确率(Precision)，召回率(Recall)和F-1分值(F-1 score)。  \n具体计算过程如下所示：  \n给定短文本输入（用Text表示，其属于golden标注集），此Text中有N个mention：$M_n=\\{m_1,m_2,m_3,...,m_n\\}$，每个mention链接到知识库的实体id为：$E_n=\\{e_1,e_2,e_3,...,e_n\\}$，实体标注系统输出标注结果如下：$E'_n=\\{e'_1,e'_2,e'_3,...,e'_n\\}$，  \n则实体标注的准确率定义如下：  \n$$ P= \\frac{\\sum_{n\\in N}\\vert E_n\\bigcap E'_n \\vert}{\\sum_{n\\in N}\\vert E'_n \\vert} $$  \n实体标注的召回率定义如下：  \n$$ R= \\frac{\\sum_{n\\in N}\\vert E_n\\bigcap E'_n \\vert}{\\sum_{n\\in N}\\vert E_n \\vert}$$  \n实体标注的F1值定义如下：  \n$$ F1= \\frac{2*P*R}{P+R}$$  \n  \n特别注意，在计算评价指标时，对NIL实体的上位概念类型判断结果NIL_Type与实体的关联id等价处理。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 193,
+      "matchId": 58,
+      "processName": "面向中文短文本的实体链指任务-B榜",
+      "startTime": "2021-01-20 00:00:00",
+      "endTime": "2021-01-22 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-01-20 00:00:00",
+      "signupDeadline": "2021-01-19 23:59:58",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 164,
+      "matchId": 58,
+      "processName": "面向中文短文本的实体链指任务-A榜",
+      "startTime": "2020-11-20 00:00:00",
+      "endTime": "2021-01-19 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-12-01 00:00:00",
+      "signupDeadline": "2021-01-19 23:59:58",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "知识图谱",
+  "reward": "¥100,000",
+  "signupCount": 1131,
+  "startTime": "2020/11/20",
+  "endTime": "2021/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/33f8408feb2241cbae112193e0addad87bf0e9dc60fa4c87887027be269038ff?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A11Z%2F-1%2F%2Fed09040f278d2537244f38f86fa82591170dc41298561c08c12aab775f21c3d7",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1182,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1182",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

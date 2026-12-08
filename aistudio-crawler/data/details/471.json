@@ -1,0 +1,79 @@
+{
+  "id": 471,
+  "matchName": "“兴智杯”全国人工智能创新应用大赛：基于大规模预训练模型的应用创新赛",
+  "matchAbs": "人工智能大规模预训练模型可类比于人工智能领域的算法基础设施，具备直接解决语言理解、语言生成等多类任务问题能力。当前我国AI大模型技术发展处在从研发建设迈向产业化应用的关键过渡阶段。本赛题任务基于大赛指定的大规模预训练模型系统，以基础模型+微调方式，围绕智能问答、文化创意、高价值行业场景等应用方向，遴选一批能够充分发挥大模型优势、解决领域痛点的创新解决方案。",
+  "statusCode": 1,
+  "createTime": "2022-08-08 16:45:46",
+  "updateTime": "2022-10-19 20:16:22",
+  "matchKey": "",
+  "processId": 1337,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛背景  \n人工智能大规模预训练模型可类比于人工智能领域的算法基础设施，具备直接解决语言理解、语言生成等多类任务问题能力。当前我国AI大模型技术发展处在从研发建设迈向产业化应用的关键过渡阶段，各界正积极推动相关技术加速与符合大模型特性的高价值场景进行更大范围融合，努力实现更深层次的落地应用。  \n\n## 请大家务必前往大赛官网报名并提交结果文件，最新赛程安排也将通过官网注册手机号/邮箱通知。赛事官网：[http://www.aiinnovation.com.cn/#/trackDetail?id=26](http://www.aiinnovation.com.cn/#/trackDetail?id=26)\n\n# 专题赛激励    \n## 1-专题赛-算力加油包 \n<font color=\"#dd0000\"> 在此页面 [https://aistudio.baidu.com/aistudio/competition/detail/471/0/introduction](https://aistudio.baidu.com/aistudio/competition/detail/471/0/introduction) 完成信息填报（立即报名）后，即可免费领取50点GPU算力（最多可运行100小时），每周一三五发放算力，届时请留意邮件信息。</font>    \n       \n备注：此页面报名及信息填报不等同于在兴智杯大赛官网报名，赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（赛事官网：http://www.aiinnovation.com.cn/#/trackDetail?id=26）    \n        \n## 2-专题赛-奖金 \n基于大规模预训练模型的应用创新专题赛奖池共计20万元(奖金分配另行[官网通知](http://www.aiinnovation.com.cn/#/trackDetail?id=26))，评选一、二、三等奖并向专题赛优胜团队颁发证书。\n      \n# 大赛总决赛激励  \n1.**证书奖金：** 所有赛道共同角逐百万级奖金池(奖金分配另行[官网通知](http://www.aiinnovation.com.cn/#/trackDetail?id=26))、获奖证书，评选一、二、三等奖及优胜奖；在全参赛作品中评选50强高价值应用方案、最佳商业投资价值奖。     \n2.**宣传推广：** 为优胜团队及项目提供国家级媒体和科技媒体的宣传报道机会。优秀解决方案、算法模型等大赛成果入选《全国人工智能创新应用大赛优秀项目案例集》。     \n3.**合作对接：** 向优秀项目提供与投融资机构、产业园区/孵化器进行深度合作沟通机会，推动投资洽谈。推动项目与行业需求单位对接，促进项目成果转化。择优推荐工业和信息化部、科学技术部及地方部门相关项目、人才评选； 提供检验检测、技术转移、应用推广等服务。     \n4.**政策支持：** 结合各地实际情况，为企业/人才落地提供资金、场地、落户等政策支持；对接提供岗位招聘、实习绿色通道。推荐参与工信部人工智能产业创新任务揭榜工作。   \n   \n  \n  \n# 赛程赛制   \n\n| 时间 | 日程 | \n| -------- | -------- | \n| 2022/8/4   | 专题赛启动报名  |   \n| 2022/9/26  | 专题赛报名截止、提交截止 |   \n| 敬请期待 |专题赛结果公布  |   \n| 敬请期待 | 总决赛   |     \n      \n最新赛程赛制见大赛官网： [http://www.aiinnovation.com.cn/#/trackDetail?id=26](http://www.aiinnovation.com.cn/#/trackDetail?id=26)\n# 参赛须知  \n##  参赛对象  \n 参赛对象为国内外企事业单位开发者团队和个人开发者群体。  \n   \n     \n## 参赛要求  \n1.每个参赛团队人数不限，每个参赛选手同一赛题不得重复参赛。   \n2.参赛报名须保证所提供的信息准确、真实、有效，团队名称不得包含敏感、不文明字样。   \n3.参赛作品必须符合国家相关法律法规和产业政策，不得侵犯他人专利权、著作权、商标权及其他知识产权，并确保提交作品的真实性、准确性、完整性。参赛作品的创意、技术及相关知识产权归参赛团队所有。    \n4.以末次提交的有效作品为准。   \n5.专题赛相关支持单位不得参加本赛题。  \n\n# 赛事支持\n大赛组委会为参赛团队提供算力支持，如参赛团队有算力需求，可发送邮件至aiac@caict.ac.cn。邮件命名【算力申请】+赛题名称+队伍名称（与大赛官网报名一致）+队长姓名+队长联系方式。   \n      \n请务必在赛事官网：[http://www.aiinnovation.com.cn/#/trackDetail?id=26](http://www.aiinnovation.com.cn/#/trackDetail?id=26) 报名后，再发送邮件申请算力。\n\n# 赛事交流  \n关注官方微信公众号（搜索兴智杯全国人工智能创新应用大赛），及时获取赛事讯息；扫码添加兴智杯大赛官方群小助手，加入大赛交流群（如添加时遇繁忙可稍后再进行添加），并备注姓名+单位+赛道名称；关注活动公众号（搜索人工智能创新应用洞察），直击赛事最前线。  \n\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/ef50e49fd18447cda442f837e21a3522d6df59503bf74682a6623d91c8e80ec9?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F5efaed3f61a4216126960753ec1ed3e7719af85a8bd3e5d95853884d0fe84375\" width = \"900\"  alt=\"未标题-2.png\" align=center />  \n  \n  \n# 赛事支持单位  \n百度、中科院自动化所、华为、武汉人工智能研究院、联汇科技、浙江大学滨江研究院\n\n# 其他说明\n赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（赛事官网：http://www.aiinnovation.com.cn/#/trackDetail?id=26）\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题任务  \n基于大赛指定的大规模预训练模型系统，以基础模型+微调方式，围绕智能问答、文化创意、高价值行业场景等应用方向，遴选一批能够充分发挥大模型优势、解决领域痛点的创新解决方案。  \n  \n# 大模型资源  \n大赛提供开源大模型及大模型开放API两种方式，选手可根据实际需求选择  \n[详见大模型资源池下载算法模型代码](http://www.aiinnovation.com.cn/#/ecology)  \n  \n## 1 百度-文心  \n### 文心NLP大模型、文心CV大模型、文心多模态大模型\n\n\n| 产品类型| 产品能力 | 场景化能力示例 |使用链接 |\n| -------- | -------- | -------- |-------- |\n| 开发平台|文本分类 | \t意图分类，垃圾文本过滤 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| 开发平台| 短文本相似度 | 相似文本检索|[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| 开发平台| 情感倾向分析 | 情感倾向分析 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/)|  \n| 开发平台| 评论观点抽取 | 评论观点抽取 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| 开发平台| 文本实体抽取 | 命名实体识别、简历抽取、文档抽取 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| 开发平台| 文本实体关系抽取 | 提取知识图谱三元组 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| 开发平台| 评论观点抽取| 小样本抽取评论观点|  [https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/)  |  \n| 开发平台| 文本创作 | 文本生成、自动摘要 |[https://ai.baidu.com/easydl/nlp/](https://ai.baidu.com/easydl/nlp/) |  \n| API| 文心ERNIE 3.0 Zeus Prompt | 千亿大模型零样本prompt范式体验（作文创作，文案创作，摘要生成，古诗创作，对联续写） |[https://wenxin.baidu.com/younger/apiDetail?id=20006](https://wenxin.baidu.com/younger/apiDetail?id=20006) |  \n|API| 文心ERNIE 3.0 Zeus文本生成 | 千亿大模型文本续写能力 |[https://wenxin.baidu.com/younger/apiDetail?id=20005](https://wenxin.baidu.com/younger/apiDetail?id=20005) |  \n| API| 文心PLATO | 大规模生成式开放域对话能力 |[https://wenxin.baidu.com/younger/apiDetail?id=20007](https://wenxin.baidu.com/younger/apiDetail?id=20007) |  \n  \n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交须知\n# <font color=\"#dd0000\">请前往大赛官网，提交参赛作品：[http://www.aiinnovation.com.cn/#/trackDetail?id=26](http://www.aiinnovation.com.cn/#/trackDetail?id=26)</font><br />\n      \n<img src=\"https://ai.bdstatic.com/file/FC6B340DB40241AB9F14B5A95AB86BDA\" width = \"1200\"  alt=\"未标题-2.png\" align=center /><br>\n    \n# 提交内容及格式    \n1. 提交作品方案包括作品简介、团队介绍、解决方案（Word格式）、演示视频（如有，请以网盘链接形式提供，清晰度不低于720P，文件命名“演示视频.txt”）等。  \n2. 格式要求：请将参赛作品打包成zip压缩包，作品命名建议为：单位简称-作品名称-队长姓名-队长手机号-日期.zip，点击下方上传按钮上传。  \n  \n  \n# 评价标准  \n组织专家评委从解决方案完整性、创新性、技术性、价值性等维度对基于大规模预训练模型的应用创新方案进行评价。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型",
+  "reward": "¥100,000",
+  "signupCount": 223,
+  "startTime": "2022/08/08",
+  "endTime": "2022/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c4e188633f5d40f5b1a827aa3d1d7044efeb55d60c154e5990dd2adc20812328?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A08Z%2F-1%2F%2F61f25b93012d15b5597eaeb04d0cebd349ce67546ca2892ce340ebb44baa82b5",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/67917b4ca70c4f078b6616522f4288da64031229a91d465a8fc8a16a6e4dd39f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A14Z%2F-1%2F%2F45a2df918c5bdc684be3e860cb06d0079ba08442c85ec6cdd372aa36f46e3fd8",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=304",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 100,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "请勿在此处提交",
+  "btnSubmitText1": "请勿提交",
+  "submitText2": "请勿在此处提交",
+  "btnSubmitText2": "请勿提交",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

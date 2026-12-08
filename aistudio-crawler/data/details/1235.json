@@ -1,0 +1,118 @@
+{
+  "id": 1235,
+  "matchName": "“百度搜索·文心智能体创新大赛”技术赛道：基于多工具调用的开放域问答智能体构建",
+  "matchAbs": "随着大规模语言模型（LLM）的发展，如何有效利用这些模型利用外部工具回答复杂问题成为一个重要课题。本次比赛赛题旨在通过开发基于 LLM Agent 的智能工具调用系统，提升LLM回答复杂问题的能力。",
+  "statusCode": 1,
+  "createTime": "2024-08-19 19:49:24",
+  "updateTime": "2024-10-25 14:13:12",
+  "matchKey": "",
+  "processId": 4244,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### **决赛得奖名单**\n\n| 序号 | 队名 | 队名 | 队名 | 队名 | 队名 |\n| -------- | -------- | -------- | -------- | -------- | -------- |\n|  1-5  | MM Agent | Glin0626的团队  | tiancai的团队 | SkyFire | 安普诺克的团队 |\n|  6-10  | LLMASTER | 小太阳 | 初级程序员的团队 | Lipp牧的团队 | :) |\n\n#  赛事背景：\n\n“百度搜索创新大赛”是自2022年起由百度搜索发起，联合全国各大高校、技术社区、科研组织共同举办的一项全国性科技竞赛。赛事围绕人工智能、搜索等技术赛题面向全国企业、高校、科研机构、项目团队及个人广发英雄帖，着力挖掘和培育人工智能人才，促进工作交流、产教融合，并推动产品、算法和技术应用创新。\n\n2024年赛事升级为“百度搜索·文心智能体创新大赛”（官网：https://agents.baidu.com/activity/center  ），方向聚焦“AI大模型”与“智能体应用”，以探索AI时代最有应用价值的智能体为出发点，与开发者群体一同打造真正“有分发、有消费价值、有钱赚”的智能体应用。\n\n**组织单位：**\n* 大赛主办：百度搜索\n* 大赛技术合作伙伴：NVIDIA\n* 大赛承办：飞桨、文心智能体平台\n\t\n# 赛程设置：\n本届大赛分为初赛、决赛两个阶段，初赛与决赛均将依据总排名进行选拨及评比。\n\n**1、初赛（2024年8月29日-2024年10月7日）**\n* 8月29日，大赛正式发布，启动报名\n* 8月30日，发布大赛baseline，在线评测开放，每支队伍每天有5次在线评测机会，排行榜每日实时更新\n* 9月1日-30日，举行区域workshop（具体时间及地点另行通知）\n* 10月7日，初赛作品截止提交\n\n**2、决赛（2024年10月18日-2024年10月25日）**\n* 10月17日，公布进入决赛名单\n* 10月18日，发布决赛赛题，在线评测开放，每支队伍每天有5次在线评测机会，排行榜每日实时更新；\n* 10月25日，决赛作品截止提交\n\n**3、作品分享+颁奖（11月中旬，具体时间待通知）**\n* 作品分享，邀请获奖选手参与，放下竞技，共同分享自己的作品\n* 颁奖，前3名获奖选手将现场接受荣誉授予\n\n# 奖项规划\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/139d8e9ece124a6d80734807df8203b6e81f9ec841d844f8994135dd7e61c416?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-25T03%3A56%3A20Z%2F-1%2F%2Fa80f077572f6936b0fd10116b89beffd0156503e522217af956b83ed15edc241\" width=\"800\" alt=\"[infoflow 2024-09-25 11-56-09.png]\">\n\n初赛前30队伍进入决赛\n# 参与方式\n\n**参加对象**\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与。（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍，每位选手仅可选择一条赛道）。\n\n注：大赛主办或合作单位的员工（包含正式员工、实习生和外包人员）报名参赛将单独设置排名和奖励，不参与官网评奖排名（队伍内有一位主办或合作单位的员工，即属于内部参赛团队，不确定可咨询大赛主办方）；\n\n**报名规则**\n*  使用参赛者拥有合法使用权并实名认证的AI Studio 帐号登入官网，完成个人信息注册、签署参赛协议、实名认证流程后即可参赛。\n*  参赛者需要在AI Studio的个人信息中如实填写所在单位或院校，如发现不符，按照违规处理。 注：参赛选手须保证报名信息合法、准确、有效、及时、唯一，不得重复注册账号或使用个人小号，一经查实，主办方有权取消该团队参赛资格并撤销相关奖项。\n\n**组队规则**\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每人只能参加一支队伍：\n* 团队规模：团队最多不超过 5 人；\n* 队长职责：团队组建及管理，作品进度把控，提交比赛结果；\n* 队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；\n* 队伍变更截止：北京时间 10月07 日 11:59 之后将不能加入、变更、退出队伍，此外，不得修改队名。\n\n**反作弊声明**\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理 （除因丢失账号或更换团队等合理原因）。\n* 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。\n* 参与者需使用官方指定数据集进行竞赛，不允许使用其他数据集，否则成绩无效。\n* AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题名称\n基于多工具调用的开放域问答智能体构建\n\n# 赛题背景\n随着大规模语言模型（LLM）的发展，如何有效利用这些模型利用外部工具回答复杂问题成为一个重要课题。本次比赛旨在通过开发基于 LLM Agent 的智能工具调用系统，提升LLM回答复杂问题的能力。\n\n# 任务定义\n参赛者的任务是开发一个基于LLM的Agent，在给定大量工具集合的条件下，智能地编排和调度这些工具，以回答开放域的复杂问题。LLM基座必须使用eb-系列。开发者必须使用ernie基座开发工具召回模块，为给定问题召回最相关的工具集合。工具召回模块可以使用nvidia加速套件进行推理加速。\n\n# query集介绍\nquery集合覆盖旅游、天气、金融等领域，与所提供工具集合的功能密切相关，例如城市间路线查询，基金查询等。每一个任务需要调用一个或者多个工具来解决。100道详细赛题可见本页最后。\n\n# 工具集介绍\n本次赛题提供 49 个 API 工具供选手们使用。API 包含 \"name\"、\"description\" 和 \"parameters\" 三个字段。\"name\" 表示 API 的名称；\"description\" 是 API 功能的基本概述；\"parameters\" 是 API 的参数，其中包含各个参数的类型 \"type\" 以及描述 \"description\"。\n\n**API 的样例如下：**\n```\n{\n    \"name\": \"ticket_info_query\",\n    \"description\": \"获取火车(火车/高铁/城际/动车)、飞机、汽车的最短耗时和最低票价，如不可直达则返回中转信息\",\n    \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n            \"departure\": {\n                \"type\": \"string\",\n                \"description\": \"需要传入出发地点，例如，北京、上海\"\n            },\n            \"destination\": {\n                \"type\": \"string\",\n                \"description\": \"需要传入目的地，例如，北京、上海\"\n            },\n            \"travel_mode\": {\n                \"type\": \"string\",\n                \"description\": \"选择的出行方式，火车/高铁/城际/动车/飞机/汽车\"\n            }\n        },\n        \"required\": [\n            \"destination\",\n            \"travel_mode\"\n        ]\n    },\n    \"paths\": \"/plugins?id=1\"\n}\n```\n\n# 数据集介绍\n本场大赛对训练数据集不做限制，选手们可以基于quary集和工具集的情况，自己构建需要的训练集。\n\n# 评估指标\nprediction为模型输出的答案，answer为正确答案\npredict_api为模型在解题过程中使⽤的api, 类型为list (例如['API_name1','API_name2']）， correct_api为正确的api, 类型为list。\n* **答案评估**\n\t* 答案正确性：与标准答案计算token粒度的F1值：$score['correctness'] = F1 (unique(prediction),unique(answer))$ (unique表示去重)\n\t\t* $F1 = 2 * recall * precision / (recall + precision)$\n```\nprediction = '百度科技园'\nanswer = '科技园附近地铁站' # 每⼀个字为⼀个token\nrecall = 3 / 8\nprecision = 3 / 5\nF1 = 2 * recall * precision / (recall + precision) = 0.4615 # 保留三位⼩数\n```\n* **⼯具调⽤评估**\n\t* 计算模型⼯具调⽤的完整性程度，即对于正确⼯具的召回率，$score['comprehensiveness'] =overlap(|predict_api|, |correct_api|) / |correct_api|$\n（overlap(A, B)表示集合A和B之间的重叠的个数）\n* **效率评估**\n\t* 评估模型是否能够准确调⽤正确的⼯具，通过尽量少次数的⼯具调⽤完成任务$score['efficiency'] =overlap(|predict_api|, |correct_api|) / |predict_api|$\n\n总分数：score['overall'] = 0.5 * score['correctness'] + 0.3 * score['comprehensiveness'] + 0.2 *score['efficiency']\n\n# baseline说明\n**baseline 关键技术点：**\n赛题的baseline主要分为两个模块：\n* 检索\n使用一个 ERNIE 3.0 的模型对用户的 query 和 API 的描述做相似度计算、排序以及召回，从完整的 API 列表中检索出与之相关性最高的 topK 个 API 工具。\n* 工具调用\n利用文心大模型，从检索到的 topK 个 API 工具中单步调用工具，最终完成用户query指定的任务。具体而言，文心大模型在此过程中扮演智能体的角色，包括 assistant 和 function 两个角色。首先，assistant 会分析所需调用的工具，并生成相应的参数。接着，baseline 获取到工具和参数后执行调用，并将返回的结果传递给 function。整个过程通过对话形式进行交互。\n\n**赛题难度与优化方向：**\n可以优化的方向大体上有3点：\n* 检索模块。目前的 ERNIE 模型没有在赛题上做过微调。选手们可以考虑自己构造一些「用户query-API描述」的 pairs 数据来训练一个自己的 ERNIE 模型。\n* 工具调用通路。目前的工具调用是单步线性设计的，选手们可以考虑更多样性的方法，如：ReACT、DFS等方式。\n* prompt 设计与 muti-agent。baseline 所使用的文心大模型是 ERNIE-Functions-8K（ https://cloud.baidu.com/doc/WENXINWORKSHOP/s/5ltxyqupn#sdk%E8%B0%83%E7%94%A8 ），prompt 也是默认设置的。选手们可以自由发挥，设计更出色的 prompt，还可以配合其他文心大模型组建 muti-agent 系统。\n\n# 其它\n1. 结果评估使用统一的Nvidia L20 GPU环境；\n2. 超时不计入成绩；\n3. 任何作弊行为将会取消队伍成绩。\n\n# 赛题、插件集、baseline资料\n\n链接:https://pan.baidu.com/s/1DtEs0L1iWFyRq2_W2quXXA?pwd=lwg3 提取码:lwg3 \n\n重要：baseline中需要选手自行替换ak/sk，获取教程https://cloud.baidu.com/doc/Reference/s/9jwvz2egb\n\n# 算力资源支持\n**资源说明**：本次比赛我们为参赛队伍准备了AI Studio会员和A币，初赛期间统一为发放AI Studio月卡会员（每月1000免费A币和100万token）后续发放规则将在群内通知\n**申请规则**：请每支队伍的队长，发送邮件包括【组队截图、队长UID、有效提交截图】到lijiarui03@baidu.com，每天早9点、晚20:00会统一处理大家的申请。\n\n\n\n"
+    },
+    {
+      "tabName": "评估环境",
+      "tabKey": "related-material",
+      "md": "# 相关软硬件环境\n评测机器默认不可联网，如果使用方有安装软件需求，需要打包上传通过build.sh自定义编译安装\n\n# 系统环境\n操作系统：Ubuntu 20.04.6 LTS\nGPU: Nvidia L20 SM89\nCUDA：12.0\ncudnn：8.8\nPaddle版本： 2.6.1\nPaddleNLP: 2.7.2\n\n# GCC环境\n```\nUsing built-in specs.\nCOLLECT_GCC=gcc\nCOLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper\nOFFLOAD_TARGET_NAMES=nvptx-none:hsa\nOFFLOAD_TARGET_DEFAULT=1\nTarget: x86_64-linux-gnu\nConfigured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu120.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu\nThread model: posix\ngcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu120.04.2)\n```\n\n# Python环境\nPython版本：Python 3.10.14 安装路径：\n```\nPYTHON_HOME=/home/aistudio/.conda/envs/paddlepaddle-env/\nexport PATH=$PYTHON_HOME/bin:$PATH\nexport LD_LIBRARY_PATH=$PYTHON_HOME/lib/:${LD_LIBRARY_PATH}\n```\n\n# pip默认安装软件\n```\nPackage                           Version\n--------------------------------- -----------\naiohttp                           3.9.5\naiosignal                         1.3.1\naistudio-sdk                      0.2.4\nannotated-types                   0.6.0\nanyio                             4.3.0\nastor                             0.8.1\nasync-timeout                     4.0.3\nattrs                             23.2.0\nBabel                             2.15.0\nbackports.entry-points-selectable 1.3.0\nbce-python-sdk                    0.9.10\nblinker                           1.8.2\ncertifi                           2024.2.2\ncfgv                              3.4.0\ncharset-normalizer                3.3.2\nclick                             8.1.7\ncolorama                          0.4.6\ncoloredlogs                       15.0.1\ncolorlog                          6.8.2\ncontourpy                         1.2.1\ncycler                            0.12.1\ndatasets                          2.19.1\ndecorator                         5.1.1\ndill                              0.3.4\ndistlib                           0.3.8\ndnspython                         2.6.1\nemail_validator                   2.1.1\nexceptiongroup                    1.2.1\nfastapi                           0.111.0\nfastapi-cli                       0.0.4\nfilelock                          3.14.0\nflake8                            7.0.0\nFlask                             3.0.3\nFlask-Babel                       2.0.0\nflatbuffers                       24.3.25\nfonttools                         4.51.0\nfrozenlist                        1.4.1\nfsspec                            2024.3.1\nfuture                            1.0.0\ngast                              0.5.4\nh11                               0.14.0\nhnswlib                           0.8.0\nhttpcore                          1.0.5\nhttptools                         0.6.1\nhttpx                             0.27.0\nhuggingface-hub                   0.23.0\nhumanfriendly                     10.0\nidentify                          2.5.36\nidna                              3.7\nimageio                           2.34.1\nimportlib_metadata                7.1.0\nitsdangerous                      2.2.0\njieba                             0.42.1\nJinja2                            3.1.4\njoblib                            1.4.2\nkiwisolver                        1.4.5\nlazy_loader                       0.4\nlightgbm                          4.3.0\nmarkdown-it-py                    3.0.0\nMarkupSafe                        2.1.5\nmatplotlib                        3.9.0\nmccabe                            0.7.0\nmdurl                             0.1.1\nmpmath                            1.3.0\nmultidict                         6.0.5\nmultiprocess                      0.70.12.2\nnetworkx                          3.3\nnodeenv                           1.8.0\nnumpy                             1.26.4\nonnx                              1.16.0\nonnxruntime                       1.18.0\nopencv-python                     4.9.0.80\nopt-einsum                        3.3.0\norjson                            3.10.3\npackaging                         24.0\npaddle-bfloat                     0.1.7\npaddle2onnx                       1.2.2\npaddlefsl                         1.1.0\npaddlenlp                         2.8.0.post0\npaddlepaddle-gpu                  2.6.1\npandas                            2.2.2\npillow                            10.3.0\npip                               24.0\nplatformdirs                      4.2.2\npre-commit                        3.7.1\nprettytable                       3.10.0\nprotobuf                          5.26.1\npsutil                            5.9.8\npyarrow                           16.1.0\npyarrow-hotfix                    0.6\npybind11                          2.12.0\npycodestyle                       2.11.1\npycryptodome                      3.20.0\npydantic                          2.7.1\npydantic_core                     2.18.2\npyflakes                          3.2.0\nPygments                          2.18.0\npyparsing                         3.1.2\npython-dateutil                   2.9.0.post0\npython-dotenv                     1.0.1\npython-multipart                  0.0.9\npytz                              2024.1\nPyWavelets                        1.6.0\nPyYAML                            6.0.1\nrarfile                           4.2\nregex                             2024.4.16\nrequests                          2.31.0\nrich                              13.7.1\nsafetensors                       0.4.3\nscikit-image                      0.23.2\nscikit-learn                      1.4.2\nscipy                             1.13.0\nseaborn                           0.13.2\nsentencepiece                     0.2.0\nseqeval                           1.2.2\nsetuptools                        69.5.1\nshellcheck-py                     0.10.0.1\nshellingham                       1.5.4\nsix                               1.16.0\nsniffio                           1.3.1\nstarlette                         0.37.2\nsympy                             1.12\nthreadpoolctl                     3.5.0\ntifffile                          2024.5.10\ntoml                              0.10.2\ntool-helpers                      0.1.1\ntqdm                              4.66.4\ntyper                             0.12.3\ntyping_extensions                 4.11.0\ntzdata                            2024.1\nujson                             5.10.0\nurllib3                           2.2.1\nuvicorn                           0.29.0\nuvloop                            0.19.0\nvirtualenv                        20.26.2\nvisualdl                          2.4.2\nwatchfiles                        0.21.0\nwcwidth                           0.2.13\nwebsockets                        12.0\nWerkzeug                          3.0.3\nwheel                             0.43.0\nxgboost                           2.0.3\nxxhash                            3.4.1\nyarl                              1.9.4\nzipp                              3.18.2\nqianfan                           0.4.6\n```"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交环节\n选手的代码需要通过 sh inference.sh 生成一个 result.json 的文件，需要包括 \"query_id\"、\"result\" 和 \"relevant APIs\"。其中， \"query_id\" 是每一个query独有的标识，在query集合中可以获得；\"result\" 是智能体最终的回答；\"relevant APIs\" 是智能体调用工具的实际情况，包括 API 名称 \"api_name\" 和 API 的参数 \"required_parameters\"。例如：\n```\n{\"query_id\": \"3406905498\", \"result\": \"根据最新数据，黄金价格暂时无法获取到。同时，1美元兑换约7.125人民币。请注意，汇率会随时变动，建议在实际操作前再次确认汇率信息。\", \"relevant APIs\": [{\"api_name\": \"get_noble_metals_price\", \"required_parameters\": {\"query\": \"golden\"}}, {\"api_name\": \"get_exchange_rate\", \"required_parameters\": {\"query\": \"1美元兑换多少人民币\"}}]}\n{\"query_id\": \"1759746757\", \"result\": \"2024年3月23日中国银行的纸黄金价格为575.21元。如果您想买入10万元的纸黄金，那么相当于575.21 x 100000 / 100 = 57521克黄金。\", \"relevant APIs\": [{\"api_name\": \"get_noble_metals_price\", \"required_parameters\": {\"query\": \"2024年3月23日中国银行纸黄金价格\"}}, {\"api_name\": \"unit_converter\", \"required_parameters\": {\"from_unit\": \"元\", \"from_num\": \"100000\", \"to_unit\": \"克\"}}]}\n```\nnference.sh 文件需要按 baseline 的要求来执行 python，否则会有环境上的报错。请求文心大模型需要有 ACCESS_KEY 和 SECRET_KEY。如何获取请参考文档 https://cloud.baidu.com/doc/Reference/s/9jwvz2egb。baseline 使用的是「应用AK/SK鉴权」，建议选手们仔细阅读参考文档后使用「安全认证AK/SK鉴权」。\n\n最终提交时，必须是一个命名为xxx.zip（eg : test.zip）的压缩文件，压缩文件包含模型以及相关的代码，需保证解压后的基本目录结构如下：\n```\n-test\n--inference.sh\n--api_list.json\n--dataset.json\n--xxx.py\n--model\n--...\n```\n![提交.png](https://bj.bcebos.com/v1/ai-studio-match/file/b15cb4b51374459286fb97795c430bcb60c901ad8d6f41879e78d07b2c4c0f5d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-25T03%3A58%3A02Z%2F-1%2F%2Fe2b4ad41046d9e5cec4160fd3751dd61cd855b6752fb0f2c810183fdc7641a7a)\n\n注意事项：\n\n1. 选手需要在model.zip中包括运行所必需的所有文件和脚本；\n2. inference.sh 是最终执行的代码入口，最终需要能生成一个 result.json 的文件；\n3. api_list.json 是工具集，dataset.json 是测试集，建议和 inference.sh 在同一目录下避免不必要的麻烦；\n4. model_checkpoint 是模型相关的文件/文件夹；\n5. 脚本中涉及调用的文件不要使用绝对路径。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 4244,
+      "matchId": 1235,
+      "processName": "复赛",
+      "startTime": "2024-10-18 14:46:00",
+      "endTime": "2024-10-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-10-18 14:46:00",
+      "signupDeadline": "2024-10-07 23:59:59",
+      "columns": "{\"en\":[\"score\",\"correctness\",\"efficiency\",\"comprehensiveness\"],\"zh\":[\"score\",\"correctness\",\"efficiency\",\"comprehensiveness\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 14400,
+      "evalType": 4
+    },
+    {
+      "id": 4066,
+      "matchId": 1235,
+      "processName": "初赛",
+      "startTime": "2024-08-29 15:00:00",
+      "endTime": "2024-10-17 11:56:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-08-30 00:00:00",
+      "signupDeadline": "2024-10-07 23:59:59",
+      "columns": "{\"en\":[\"score\",\"correctness\",\"efficiency\",\"comprehensiveness\"],\"zh\":[\"score\",\"correctness\",\"efficiency\",\"comprehensiveness\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 4
+    }
+  ],
+  "tags": "智能体技术",
+  "reward": "12w奖金",
+  "signupCount": 1008,
+  "startTime": "2024/08/29",
+  "endTime": "2024/11/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/bf1420affa9e4752a663828baa73eccf266a9e3861f44aedaafa78d5758ba14d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A01Z%2F-1%2F%2Fb2a378299b8dcf45a3b5e7a0f8ee5eaba87e73772f492bdef34d66bbd1a1786c",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/2b3f76bbf5964c7fb11a21f61a1c7ceab5d8e9ed82b9493baf0408a083b81c2e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A01Z%2F-1%2F%2F64686d4655faf00729d566ad02a4adecb5c299a6d1581835cb83d30f69d4420c",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

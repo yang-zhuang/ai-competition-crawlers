@@ -1,0 +1,196 @@
+{
+  "id": 239,
+  "title": "大数据精准营销中搜狗用户画像挖掘",
+  "titleEn": "",
+  "totalBonus": "总奖金：5万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/392f05cf-5163-4bac-95fe-8b040dda4163.png",
+  "rewardType": 1,
+  "reward": "150000",
+  "cmptDescription": "#### 大赛介绍\n\n在现代广告投放系统中，多层级成体系的用户画像构建算法是实现精准广告投放的基础技术之一。其中，基于人口属性的广告定向技术是普遍适用于品牌展示广告和精准竞价广告的关键性技术。人口属性包括自然人的性别、年龄、学历等基本属性。\n\n在搜索竞价广告系统中，用户通过在搜索引擎输入具体的查询词来获取相关信息。因此，用户的历史查询词与用户的基本属性及潜在需求有密切的关系。\n\n举例如下：\n1、 年龄在19岁至23岁区间的自然人会有较多的搜索行为与大学生活、社交等主题有关\n2、 男性相比女性会在军事、汽车等主题有更多的搜索行为\n3、 高学历人群会更加倾向于获取社会、经济等主题的信息\n\n#### 赛题名称\n \n 大数据精准营销中搜狗用户画像挖掘\n \n#### 赛题背景\n\n\"物以类聚，人以群分\"这句古语不仅揭示了物与人的自组织趋向，更隐含了“聚类”和“人群”之间的内在联系。在现代数字广告投放系统中，以物拟人，以物窥人，才是比任何大数据都要更大的前提。如何把广告投放给需要的人，是大数据在精准营销中最核心的问题，如何越来越精确的挖掘人群属性，也一直是技术上的天花板。对于企业主来说，了解自身产品的受众有助于进行产品定位，并设计营销解决方案。本题目以精准广告中一个具体问题为例，希望发掘到数据挖掘的优秀人才。\n\n#### 赛题任务\n\n本题目提供用户历史一个月的查询词与用户的人口属性标签（包括性别、年龄、学历）做为训练数据，要求参赛人员通过机器学习、数据挖掘技术构建分类算法来对新增用户的人口属性进行判定。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日3\n#### 奖池奖项\n\n| 奖项 | 奖金 | 数量 |\n| -------- | :----: | :---: |\n|一等奖|3万元/队|1支|\n|二等奖|1万元/队|2支|\n\n#### 交流QQ群\n\nQQ群：516278375\n\n#### 组织单位\n\n主办方：Sogou\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "#### 数据描述\n\n1、数据集：\n| 数据文件 | 备注 | \n| -------- | :----: | \n|Train.csv|\t带标注的训练集|\n|Test.csv|\t测试集|\n\n2、数据介绍：\n\n本数据来源于搜狗搜索数据，ID经过加密，训练集中人口属性数据存在部分未知的情况（该情况为竞赛题目特定设置，需要参赛人员的解决方案能够考虑数据缺失对算法性能的影响）。数据所有字段如下表所示：\n\n| 字段 | 说明 | \n| -------- | :----: | \n|ID\t|加密后的ID|\n|age|\t0：未知年龄; 1：0-18岁; 2：19-23岁; 3：24-30岁; 4：31-40岁; 5：41-50岁; 6： 51-999岁|\n|Gender\t|0：未知1：男性2：女性|\n|Education|\t0：未知学历; 1：博士; 2：硕士; 3：大学生; 4：高中; 5：初中; 6：小学|\n|Query List\t|搜索词列表|\n\n数据示例：\n对于train.csv中的数据记录：\n00627779E16E7C09B975B2CE13C088CB     4     2     0     钢琴曲欣赏100首     一个月的宝宝眼睫毛那么是黄色     宝宝右眼有眼屎    小儿抽搐怎么办    剖腹产后刀口上有线头    属羊和属鸡的配吗\n\n#### 任务描述\n\n本题目提供用户历史一个月的查询词与用户的人口属性标签（包括性别、年龄、学历）做为训练数据，要求参赛人员通过机器学习、数据挖掘技术构建分类算法来对新增用户的人口属性进行判定。即对test.csv文件中的每条记录进行年龄、性别、学历的判断。\n\n#### 评分方式\n\n本赛题采用分类准确率进行评价。\n对参赛者提供的结果文件，全部与标准结果匹配计算准确率。其中，性别、年龄、学历分别计算准确率，最终以平均准确率作为评判依据。\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上结果文件格式说明\n\n1）提交的数据为csv格式，第一列为用户ID，第二列为年龄标签、第三列为性别标签、第四列为学历标签，全部以单空格分隔\n\n2）文件采用“GBK”编码\n\n3、提交示例\n000000010004576C616E000000040012 1 1 4\n005B78A4E280B707B6CE3FCE13B788CB 4 2 3",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 57,
+  "teams": 1816,
+  "users": 1787,
+  "submits": 6949,
+  "race": {
+    "id": 57,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1278,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1278,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1237,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2016-12-23T14:00:00+08:00",
+        "startTime": "2016-11-15T00:00:00+08:00",
+        "scheduleId": 1237,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": "2016-12-09T23:59:59+08:00",
+        "listBEndTime": "2016-12-23T14:00:00+08:00",
+        "maxSubmitCount": 20,
+        "listAStartTime": "2016-11-15T00:00:00+08:00",
+        "listBStartTime": "2016-12-10T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/392f05cf-5163-4bac-95fe-8b040dda4163.png",
+    "organizers": [
+      {
+        "id": 24,
+        "name": "Sogou",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": null,
+  "industries": null,
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 24,
+      "from": "race",
+      "name": "Sogou",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1150,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1150,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1206,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1206,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": "2016-12-23T14:00:00+08:00",
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2016-12-10T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 37355,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 239,
+      "userId": 7585146
+    },
+    {
+      "id": 37356,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 239,
+      "userId": 7585154
+    },
+    {
+      "id": 37357,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 239,
+      "userId": 7585303
+    },
+    {
+      "id": 37358,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 239,
+      "userId": 7590976
+    },
+    {
+      "id": 37359,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 239,
+      "userId": 7585203
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

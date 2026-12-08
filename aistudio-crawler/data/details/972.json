@@ -1,0 +1,92 @@
+{
+  "id": 972,
+  "matchName": "“中国软件杯”大学生软件设计大赛——大模型软件开发赛",
+  "matchAbs": "本赛题要求选手基于文心大模型ERNIE相关技术，利用包括但不限于大模型API、套件ERNIEKit、BML/Easydl开发平台和场景化平台等百度领先的大模型能力，进行针对大模型时代下的创意软件开发。",
+  "statusCode": 1,
+  "createTime": "2023-04-28 09:57:43",
+  "updateTime": "2023-07-31 14:52:18",
+  "matchKey": "",
+  "processId": 2549,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **大赛介绍**\n“中国软件杯”大学生软件设计大赛是一项面向中国在校学生的公益性赛事，是2021年全国普通高校大学生竞赛榜单内竞赛。大赛由国家工业和信息化部、教育部、江苏省人民政府共同主办，致力于正确引导我国在校学生积极参加软件科研活动，切实增强自我创新能力和实际动手能力，为我国软件和信息技术服务业培养出更多高端、优秀的人才。\n\n\n# **赛道介绍**\n当前，大模型作为人工智能领域的热点研究技术之一，在模型规模和性能方面不断创出新高，正在以前所未有的速度成为AI新时代的新基座。大模型能够关联来自多种模态的信息、涌现出先进的信息表达能力，对人工智能技术研发和产业应用起到新一轮推动性作用，也为高校同学们带来了全新的开发范式、场景空间和创新创业机会。\n\n\n# **赛道任务**\n\n* Prompt方向：10号初步提交 word+excel（不筛人）\n* API方向：7月中旬，设计方案word+初步软件demo视频（如有）（不筛人）\n\n\n\n# **赛段设计**\n本届大赛分为： \n* 区域赛（2023年7月中旬） \n* 总决赛（2023年8月。）\n\n# **比赛官方交流群**\n![infoflow_2023-5-5_21-55-38.png](https://bj.bcebos.com/v1/ai-studio-match/file/07ff210ddadb4981a12bb498ade761c246b4106814834267a92b09178db85fff?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-05T13%3A56%3A06Z%2F-1%2F%2F5192843998a6b82f0ecc93315c652af3ea3fc76f359cf92dffaa05500c1b9b5c)\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛道任务**\n\n* Prompt方向：三步走，prompt、大模型社区应用上架和软件制作，具体内容见群！\n* API方向：7月中旬截至。\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2549,
+      "matchId": 972,
+      "processName": "预选赛",
+      "startTime": "2023-04-28 20:59:59",
+      "endTime": "2023-07-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-06-01 23:59:59",
+      "signupDeadline": "2023-07-31 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "大模型技术",
+  "reward": "教育部榜单赛事",
+  "signupCount": 953,
+  "startTime": "2023/04/28",
+  "endTime": "2023/08/01",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/383e8b0895ac4b4cb59bac3d1c7d6908f5f8e0fc8a80414b83dffe31c27141b0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A45Z%2F-1%2F%2Fdd2636ae91e2eaccf8039545a8cd214e44c69878c4bf35ac4ff2f9f982dee5d8",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1636,
+  "teamUserLimit": 4,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

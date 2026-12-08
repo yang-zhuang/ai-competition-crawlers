@@ -1,0 +1,181 @@
+{
+  "id": 497,
+  "title": "智慧海洋建设，AI轨迹预测保护海洋活动安全",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-02-03/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210203170548-101297.png",
+  "rewardType": 1,
+  "reward": "160000",
+  "cmptDescription": "## 赛道背景\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-03-20/image-220738.png)\n\n## 赛题介绍\n![智慧海洋.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-02-19/%E6%99%BA%E6%85%A7%E6%B5%B7%E6%B4%8B-149767.png)\n\n## 赛道组织\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-03-09/image-238935.png)\n\n## 参赛规则\n![参赛规则.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-02-11/%E5%8F%82%E8%B5%9B%E8%A7%84%E5%88%99-379322.png)\n![权责说明.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-02-11/%E6%9D%83%E8%B4%A3%E8%AF%B4%E6%98%8E-394863.png)\n\n## 赛程赛制\n\n| 时间 | 赛程阶段 |\n| :--------: | :----:  |\n| 2021年1月17日 |赛道启动发布|\n| 2021年2月20日 |报名通道开启|\n| 2021年2月20日-4月7日 |线上A榜|\n| 2021年4月8日 |线上B榜|\n| 2021年4月9日-4月18日 |晋级团队资格审核|\n| 2021年4月19日-4月20日 |线上决赛答辩|\n| 2021年4月25日-4月26日|总决赛路演及系列活动|\n\n\n## 奖项激励\n\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 |1|100000|\n| 二等奖 |1 |40000|\n| 三等奖 |1 |10000|\n| 优胜奖 |2 |5000|\n\n\n## 参赛交流\n\n官方微信号：添加小助理，申请加入赛事交流群！\n\n<img src=\"https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-05-07/df%E5%B0%8F%E5%8A%A9%E7%90%86-236328.png\" width = \"235\" height = \"235\" alt=\"图片名称\" \nalign=center>\n\n官方公众号：一碗数据汤（持续发布赛事相关信息）\n\n![qrcode_for_gh_50f30e80aeb1_258.jpg](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2019-08-18/qrcode_for_gh_50f30e80aeb1_258-769962.jpg)\n\n",
+  "cmptDataDescription": "## 数据更新说明\n**2021/3/18 新增 20191208 的海流数据。**\n**2021/3/17 海洋参考数据更新，之前数据截取范围偏小，有浮子漂移到之前给的数据范围之外，因此将数据范围扩大3倍。**\n**2021/3/3  增加风场文件说明及海流文件说明**\n\n## 数据说明\n\n1、通过将仿真人体模型在指定位置抛放，通过仿真人体模型上的GPS/北斗定位模块进行实时定位，记录仿真人体模型的实际漂移轨迹；\n\nTrain.csv 文件包含仿真人体在海上漂移的轨迹路径。文件格式如下：\n\n|字段|\t说明|\n| :----:  | :----:  |\n|id|\t仿真人体设备ID|\n|date|\t采样日期，格式示例：2020-08-24|\n|time|\t采用的时间点，格式示例：05:16|\n|lng|\t北斗GPS的经度值|\n|lat\t|北斗GPS的纬度值|\n\nTest.csv为人员落水的起始坐标点，文件格式同Train.csv。要求参赛者按照提供的其实点坐标进行预测，预测未来48小时内漂移轨迹，且每半小时预测一个点。\n\n2、辅助数据方面，赛题提供部分NC格式的洋流数据跟气象数据，如参赛选手需要更多的数据本赛题允许引入更多的外部数据。\nNetCDF(network Common Data Form)网络通用数据格式是一种面向数组型并适于网络共享的数据的描述和编码标准。目前，NetCDF广泛应用于大气科学、水文、海洋学、环境模拟、地球物理等诸多领域。用户可以借助多种方式方便地管理和操作 NetCDF 数据集。\n更多辅助数据推荐，参赛者可自行从公开互联网站点上获取气象以及海洋洋流数据。\n例如下面网站信息可以提供对应的海上风浪流的数据：\n实时及历史风浪流数据：https://earth.nullschool.net\n当前及预报的风浪流数据： https://www.windy.com\n*注意：其他参考网站我们没有读取数据接口，仅供选手了解模型预报结果形式。*\n\n**本次提供的是福建省海域预报台制作的风和海流数据产品\nhttp://www.fjhyyb.cn/Ocean863Web_MAIN/default.aspx#szyb\n选手也可以选择其他类似的风和海流数据产品。**\n\n**3、风场文件说明**\n以风场文件wind_hour_2020040212.nc为例\n\n本文件是截取自WRF风场模型的当天的预报数据，分辨率20km一个网格点，共51*51个点，\n每个文件以UTC12时为起点，文件是2020年4月2日12时（对应北京时间20时）包含169个小时的预报数据。\n风主要关注时间、位置及风速。\n\n**变量说明如下：**\n\n> * TIME：时间  minutes since 2020-04-02 00:00:00 （在漂移中需要注意加8个小时以匹配时间）\n*注意：时间可以参考文件名，当日北京时20时为起点，每条记录间隔为1个小时*\n> * LONGITUDE51_101： 经度 \n> * LATITUDE51_101 ：纬度 \n> * U10 ：风的东向分量\n> * V10： 风的北向分量\n\n**4、海流文件说明**\n以海流文件current_hour_20200913.nc为例\n\n本文件截取自ROMS海流模型当天的预报数据，模型采用曲线正交网格，共211*301个点，\n每个文件以UTC00时为起点，上面文件是2020年9月13日01时（对应北京时间09时）包含24个小时的预报数据。\n流主要关注时间、位置及流速。\n\n> * ocean_time：时间 seconds since 1900-01-01 00:00:00\n*注意：时间在不同平台上可能差异，请参考文件名，当日北京时09时为起点，每条记录间隔1小时*\n> * lon：网格中心位置经度\n> * lat：网格中心位置纬度\n> * u: 网格中心流速的东向向量\n> * v: 网格中心流速的北向向量\n\n## 提交要求\n参赛者按照Test.csv提供的人员落水的起始坐标点，进行未来48小时内漂移轨迹预测，且每半小时预测一个点。\n提交文件格式为：\n\n|字段|\t说明|\n| :----:  | :----:  |\n|id|\t仿真人体设备ID|\n|date|\t采样日期，格式示例：2020-08-24|\n|time|\t采用的时间点，格式示例：05:16|\n|lng|\t北斗GPS的经度值|\n|lat\t|北斗GPS的纬度值|\n\n具体提交内容可以参考submit_example.csv文件。参赛选手预测的总行数需要跟当前文件的时间点一致文件行数一致。\n\n## 赛事评审\n本赛题的评价指标为平均距离误差（mean distance error），对应预报时段内距离误差的平均值，单位为公里（km）。漂移轨迹平均距离误差的计算见式如下。\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-02-28/image-786820.png)\n\n式中：\n*MDE*     ——平均距离误差（km）；\n*N*        ——样本数；\n*DEi*      ——第i个样本的距离误差，i=1，2，…，N。\n线上排名得分Score值计算方法如下（得分越趋近于1排名越靠前）：\n![image.png](https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/admin/editor/2021-02-28/image-374355.png)",
+  "cmptFaq": "#### 平台使用\n\n Q：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n\nQ:如何组队？组队需要注意什么？何时截止组队？\n\n> A：所有报名参加同一赛题的参赛者，可进行组队操作。每队1-5人，不可重复组队。",
+  "typeId": 1,
+  "cmptAgreement": "#### 权责说明\n- 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n- 组委会拥有比赛作弊行为的判定权利和处置权利；\n- 组委会保留修改比赛作品的提交截止日期、答辩日期和颁奖日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n- 若出现不可控因素，组委会保留调整比赛各阶段入选团队数量的权利，以及调整奖项设置的权利；\n- 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n- 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评并更新排行榜。",
+  "startTime": "2021-01-31T16:00:00.000Z",
+  "endTime": "2021-04-20T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 149,
+  "teams": 1567,
+  "users": 1607,
+  "submits": 1697,
+  "race": {
+    "id": 149,
+    "title": "2021数字中国创新大赛",
+    "reward": " ",
+    "endTime": "2021-04-20T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 1761,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2021-04-20T23:59:59+08:00",
+        "startTime": "2021-02-01T00:00:00+08:00",
+        "scheduleId": 1761,
+        "isShowRank": 1,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/uploads/images/2021-02-04/f15d684cf0c6ac0d4d30285860eff5c-310061.jpg",
+    "organizers": [
+      {
+        "id": 168,
+        "name": "数字中国建设峰会组委会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2021-02-17T00:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 7,
+      "code": "a0104",
+      "nameCn": "回归预测",
+      "nameEn": "Regression prediction"
+    }
+  ],
+  "industries": [
+    {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 168,
+      "from": "race",
+      "name": "数字中国建设峰会组委会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1764,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2021-04-08T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2021-02-18T00:00:00+08:00",
+      "scheduleId": 1764,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2021-04-07T23:59:59+08:00",
+      "listBEndTime": "2021-04-08T23:59:59+08:00",
+      "maxSubmitCount": 5,
+      "listAStartTime": "2021-02-18T00:00:00+08:00",
+      "listBStartTime": "2021-04-08T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": true,
+  "signupSetting": {
+    "id": 40,
+    "cmptId": 497,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2021-02-03T09:31:28.000Z"
+  },
+  "avatar": [
+    {
+      "id": 275425,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/05cecb7d-8f97-4d26-94a1-00ab907fb060.jpg",
+      "cmptId": 497,
+      "userId": 13175020
+    },
+    {
+      "id": 276210,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/16942832-bd0f-45d6-a580-fcd0fd333476.jpg",
+      "cmptId": 497,
+      "userId": 13213418
+    },
+    {
+      "id": 286822,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/RiyWRDdLIqQJYgAi3fB3NvvEgBDH4RzfNYzUw5IP.jpeg",
+      "cmptId": 497,
+      "userId": 7592978
+    },
+    {
+      "id": 296529,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/74b3abb7-9dde-49b4-9b8b-2d4c9a0b479c.png",
+      "cmptId": 497,
+      "userId": 13166790
+    },
+    {
+      "id": 324903,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/ede8657c-3e6b-4b26-85c0-1fb0fa3140ce.jpg",
+      "cmptId": 497,
+      "userId": 13166584
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [
+    {
+      "id": 76,
+      "tabName": "交流讨论",
+      "tabUrl": ""
+    }
+  ],
+  "invite": false
+}

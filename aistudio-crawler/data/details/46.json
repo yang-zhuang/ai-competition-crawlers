@@ -1,0 +1,113 @@
+{
+  "id": 46,
+  "matchName": "千言数据集：信息抽取",
+  "matchAbs": "从非结构化自然语言文本中提取实体、关系、事件等结构化知识",
+  "statusCode": 1,
+  "createTime": "2022-06-02 15:12:30",
+  "updateTime": "2026-01-27 14:50:45",
+  "matchKey": "extraction",
+  "processId": 377,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "数据介绍",
+      "tabKey": "task-definition",
+      "md": "# 整体介绍\n千言是全面的面向自然语言理解和生成任务的中文开源数据集合，目前，千言项目已经针对8个任务，汇集了来自11所高校和企业的23个开源数据集，更多详情查看[首页](https://www.luge.ai/)，旨在为研究人员带来一站式的数据集浏览、整理、下载和评测的科研体验，共同推动中文信息处理技术的进步。  \n# 赛题介绍\n信息抽取旨在从非结构化自然语言文本中提取结构化知识，如实体、关系、事件等。目前，大多数研究工作仅关注单一类型信息的抽取效果，缺乏在不同类型信息抽取任务上的统一评价。因此，本开源项目收集了两种不同类型的中文信息抽取任务，包括关系抽取和事件抽取，同时涵盖句子和篇章两种粒度的自然语言文本，并提供了统一的评测方式，期望从不同维度对结构化知识抽取效果进行综合评价。该开源数据集旨在为研究人员和开发者提供学术和技术交流的平台，进一步提升信息抽取的研究水平，推动自然语言理解和人工智能领域技术的应用和发展。\n\n本项目设立两种不同形态的信息抽取任务，包括一个关系抽取任务和两个事件抽取任务。每个子任务的具体定义如下：  \n\n## 关系抽取   \n该任务的目标是对于给定的自然语言句子，根据预先定义的schema集合，抽取出所有满足schema约束的SPO三元组。schema定义了关系P以及其对应的主体S和客体O的类别。根据O值的复杂程度可以将目标关系划分为以下两种：   \n\n\n**1.简单O值：**      \n也就是说O是一个单一的文本片段。例如，「妻子」关系的schema定义为：   \n\n```\n{\n    S_TYPE: 人物,\n    P: 妻子,\n    O_TYPE: {\n        @value: 人物\n    }\n}\n```\n简单O值是最常见的关系类型。为了保持格式统一，简单O值类型的schema定义也通过结构体保存，结构体中只有一个@value字段存放O值。      \n\n       \n**2.复杂O值：**        \n也就是说O是一个结构体，由多个语义明确的文本片段共同组成，多个文本片段对应了结构体中的多个槽位 (slot)。例如，「饰演」关系中O值有两个槽位@value和inWork，分别表示「饰演的角色是什么」以及「在哪部影视作品中发生的饰演关系」，其schema定义为：      \n\n```\n{\n    S_TYPE: 娱乐人物,\n    P: 饰演,\n    O_TYPE: {\n        @value: 角色,\n        inWork: 影视作品\n    }\n}\n```\n在复杂O值类型的定义中，@value槽位可以认为是该关系的默认O值槽位，对于该关系不可或缺，其他槽位均可缺省。     \n   \n         \n\t\t         \n**关系抽取输入/输出：**            \n     \n- 输入：一个或多个连续完整句子。          \n     \n- 输出：句子中包含的所有符合给定schema约束的SPO三元组。            \n     \n输入示例：     \n```\n{\n    \"text\":\"王雪纯是87版《红楼梦》中晴雯的配音者，她是《正大综艺》的主持人\"\n}\n```\n        \n输出示例：     \n```\n{\n    \"text\":\"王雪纯是87版《红楼梦》中晴雯的配音者，她是《正大综艺》的主持人\",\n    \"spo_list\":[\n        {\n            \"predicate\":\"配音\",\n            \"subject\":\"王雪纯\",\n            \"subject_type\":\"娱乐人物\",\n            \"object\":{\n                \"@value\":\"晴雯\",\n                \"inWork\":\"红楼梦\"\n            },\n            \"object_type\":{\n                \"@value\":\"人物\",\n                \"inWork\":\"影视作品\"\n            }\n        },\n        {\n            \"predicate\":\"主持人\",\n            \"subject\":\"正大综艺\",\n            \"subject_type\":\"电视综艺\",\n            \"object\":{\n                \"@value\":\"王雪纯\"\n            },\n            \"object_type\":{\n                \"@value\":\"人物\"\n            }\n        }\n    ]\n}\n```\n    \n## 句子级事件抽取\n该任务的目标是对于给定的自然语言句子，根据预先指定的事件类型和论元角色，识别句子中所有目标事件类型的事件，并根据相应的论元角色集合抽取事件所对应的论元。其中目标事件类型 (event_type) 和论元角色 (role) 限定了抽取的范围，例如 (event_type：胜负，role：时间，胜者，败者，赛事名称)、(event_type：夺冠，role：夺冠事件，夺冠赛事，冠军)。     \n     \n**句子级事件抽取输入/输出：**        \n     \n- 输入：包含事件信息的一个或多个连续完整句子。            \n     \n- 输出：属于预先定义的事件类型、论元角色的事件论元。       \n      \n输入示例：      \n```\n{\n   \"text\":\"历经4小时51分钟的体力、意志力鏖战，北京时间9月9日上午纳达尔在亚瑟·阿什球场，以7比5、6比3、5比7、4比6和6比4击败赛会5号种子俄罗斯球员梅德韦杰夫，夺得了2019年美国网球公开赛男单冠军。\",\n   \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45d\"\n}\n```\n    \n输出示例：      \n```\n{\n    \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45d\",\n    \"event_list\":[\n        {\n            \"event_type\":\"竞赛行为-胜负\",\n            \"arguments\":[\n                {\n                    \"role\":\"时间\",\n                    \"argument\":\"北京时间9月9日上午\"\n                },\n                {\n                    \"role\":\"胜者\",\n                    \"argument\":\"纳达尔\"\n                },\n                {\n                    \"role\":\"败者\",\n                    \"argument\":\"5号种子俄罗斯球员梅德韦杰夫\"\n                },\n                {\n                    \"role\":\"赛事名称\",\n                    \"argument\":\"2019年美国网球公开赛\"\n                }\n            ]\n        },\n        {\n            \"event_type\":\"竞赛行为-夺冠\",\n            \"arguments\":[\n                {\n                    \"role\":\"时间\",\n                    \"argument\":\"北京时间9月9日上午\"\n                },\n                {\n                    \"role\":\"夺冠赛事\",\n                    \"argument\":\"2019年美国网球公开赛\"\n                },\n                {\n                    \"role\":\"冠军\",\n                    \"argument\":\"纳达尔\"\n                }\n            ]\n        }\n    ]\n}\n```\n     \n## 篇章级事件抽取\n该任务也是事件抽取任务，其任务形式与前一任务基本相同。但与前一任务不同的是，该任务将输入的待抽取文本片段从句子级升级为篇章级，同时将待抽取的事件类型限定为金融领域。    \n\n**篇章级事件抽取输入/输出：**          \n    \n- 输入：经过处理后的篇章内容，包含标题和处理后的正文。        \n     \n- 输出：属于预先定义的事件类型、论文角色的事件论元。    \n     \n输入示例：     \n```\n{\n    \"text\":\"【亿邦动力讯】9月21日消息，“卡方科技”今日宣布获得数千万元B轮融资，由广发信德领投，老股东华盖资本跟投，由义柏资本担任独家财务顾问。卡方科技以算法交易执行切入量化交易领域，拥有自主知识产权的交易服务平台ATGO，为客户提供算法交易策略和量化投资的解决方案。本轮融资将用于进一步的研发投入及人才引进。\",\n    \"title\":\"定位算法交易服务商“卡方科技”获数千万元B轮融资\",\n    \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45c\"\n}\n```\n    \n输出示例：    \n```\n{\n    \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45c\",\n    \"event_list\":[\n        {\n            \"event_type\": \"企业融资\",\n            \"arguments\":[\n                {\n                    \"role\": \"投资方\",\n                    \"argument\": \"广发信德\"\n                },\n                {\n                    \"role\": \"投资方\",\n                    \"argument\": \"华盖资本\"\n                },\n                {\n                    \"role\": \"被投资方\",\n                    \"argument\": \"卡方科技\"\n                },\n                {\n                    \"role\": \"融资轮次\",\n                    \"argument\": \"B\"\n                },\n                {\n                    \"role\": \"融资金额\",\n                    \"argument\": \"数千万元\"\n                },\n                {\n                    \"role\": \"事件时间\",\n                    \"argument\": \"9月21日\"\n                },\n                {\n                    \"role\": \"披露时间\",\n                    \"argument\": \"9月21日\"\n                }\n            ]\n        }\n    ]\n}\n```\n      \n# 数据简介\n本项目使用百度自建的三个大规模中文信息抽取数据集——DuIE2.0、DuEE1.0和DuEE-fin。    \n\nDuIE2.0是业界规模最大的基于schema的中文关系抽取数据集，包含超过43万三元组数据、21万中文句子及48个预定义的关系类型。[表1](https://ai.baidu.com/file/18FAC5D981664C07B7314731229C214B) 展示了其中43个简单O值的关系类型及对应的例子，[表2](https://ai.baidu.com/file/7660F27FA19E43D2AC6CF2CBD6A2D271) 展示了其中5个复杂O值的关系类型及对应的例子。数据集中的句子来自百度百科、百度贴吧和百度信息流文本。       \n      \nDuEE1.0是百度发布的中文事件抽取数据集，包含65个事件类型的1.7万个具有事件信息的句子（2万个事件）。事件类型根据百度风云榜的热点榜单选取确定，具有较强的代表性。65个事件类型中不仅包含「结婚」、「辞职」、「地震」等传统事件抽取评测中常见的事件类型，还包含了「点赞」等极具时代特征的事件类型。具体的事件类型及对应角色见[表3](https://ai.baidu.com/file/B4DFB12284064359A0AA915D5A261927)。数据集中的句子来自百度信息流资讯文本，相比传统的新闻资讯，文本表达自由度更高，事件抽取的难度也更大。 \n       \nDuEE-fin是百度最新发布的金融领域篇章级事件抽取数据集，包含13个事件类型的1.17万个篇章，同时存在部分非目标篇章作为负样例。事件类型来源于常见的金融事件，具体的事件类型及对应角色见[表4](https://ai.baidu.com/file/84759A69F8BA475E92382391D4ABFD3D)。数据集中的篇章来自金融领域的新闻和公告，覆盖了真实场景中诸多问题。       \n     \n三个数据集都划分为训练集、验证集和测试集。数据集的具体统计数据如下表所示：        \n      \n| 任务 | 数据集 | 训练集 | 测试集 |\n| -------- | -------- | -------- | -------- |\n| 关系抽取 | DuIE2.0 |  171135 |  21055（外加80184条混淆数据）|\n| 句子级事件抽取 | DuEE1.0 |  11908| 3488（外加31416条混淆数据）|\n| 篇章级事件抽取 | DuEE-fin |  7015 | 3513（外加55881条混淆数据）|\n\n    \n# 基线系统  \n\n本项目将提供基于飞桨框架PaddlePaddle2.0和PaddleNLP的开源基线系统，提供丰富的高层API，全面支持动态图开发模式，从开发、训练到预测部署提供优质的整体体验。推荐您参照基线方案，基于PaddleNLP的丰富API库进行二次开发、模型调优和方案创新。  \n \n**GitHub 基线系统**    \n关系抽取 ：[https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/information_extraction/DuIE](https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/information_extraction/DuIE)    \n事件抽取 :[https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/information_extraction/DuEE](https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/information_extraction/DuEE)    \n\n**AI Studio 基线系统**    \n关系抽取 ：[https://aistudio.baidu.com/aistudio/projectdetail/1639963](https://aistudio.baidu.com/aistudio/projectdetail/1639963)    \n事件抽取 ：[https://aistudio.baidu.com/aistudio/projectdetail/1639964](https://aistudio.baidu.com/aistudio/projectdetail/1639964)   \n\n# 奖励设置  \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：  \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。点击学习后台任务运行教程；  \n（2）完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；  \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。  \n\n# 数据集引用\n如在学术论文中使用千言数据集，请添加相关引用说明，具体如下：\n\n**关系抽取数据集DuIE引用：**  \n[1 ] Li S., et al. (2019) DuIE: A Large-Scale Chinese Dataset for Information Extraction. In: Tang J., Kan MY., Zhao D., Li S., Zan H. (eds.) Natural Language Processing and Chinese Computing. NLPCC 2019. Lecture Notes in Computer Science, vol 11839. Springer, Cham. \n论文地址：[https://doi.org/10.1007/978-3-030-32236-6_72](https://doi.org/10.1007/978-3-030-32236-6_72)\n\n**句子级事件抽取数据集DuEE引用：**  \n[2] Li, X., et al.: DuEE: a large-scale dataset for Chinese event extraction in real-world scenarios. In: Zhu, X., Zhang, M., Hong, Yu., He, R. (eds.) NLPCC 2020. LNCS (LNAI), vol. 12431, pp. 534–545. Springer, Cham (2020). \n论文地址：[https://doi.org/10.1007/978-3-030-60457-8_44](https://doi.org/10.1007/978-3-030-60457-8_44)\n\n**篇章级事件抽取数据集DuEE-fin引用：**  \n[3] Li, X., et al. (2021) DuEE-fin: a document-level event extraction dataset in the financial domain released by Baidu. Retrieved from https://aistudio.baidu.com/aistudio/competition/detail/46.\n\t\n# \t反作弊声明\n\n- 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理，\n- 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理\n- 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n\n# 交流沟通  \n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。  \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "注：提交的结果文件大小上限为50M。\n\n# 评测方法  \n\n在评测阶段，首先分别给出提交结果在DuIE2.0、DuEE1.0和DuEE-fin三个数据集上的得分，并采用宏平均作为最终计算系统综合得分的方法。具体计算方式如下：      \n    \n## 关系抽取   \n对测试集上参评系统输出的SPO结果和人工标注的SPO结果进行精准匹配，采用F1值作为评价指标。注意，对于复杂O值类型的SPO，必须所有槽位都精确匹配才认为该SPO抽取正确。针对部分文本中存在实体别名的问题，使用百度知识图谱的别名词典来辅助评测。F1值的计算方式如下：     \n\nF1 = (2 * P * R) / (P + R)     \n\n其中，   \nwhere    \n\n- P = 测试集所有句子中预测正确的SPO个数 / 测试集所有句子中预测出的SPO个数     \n        \n- R = 测试集所有句子中预测正确的SPO个数 / 测试集所有句子中人工标注的SPO个数   \n     \n## 句子级事件抽取\n对测试集上参评系统输出的事件论元结果与人工标注的事件论元结果进行匹配，采用字级别匹配F1作为评价指标。匹配过程不区分大小写。如论元有多个表述，则取多个匹配中F1的最高值。F1值的计算方式如下：         \n     \nF1 = (2 * P * R) / (P + R)    \n     \n其中，     \nwhere     \n\n- P=预测论元得分总和 / 所有预测论元的数量         \n    \n- R=预测论元得分总和 / 所有人工标注论元的数量            \n      \n- 预测论元得分=事件类型是否准确 * 论元角色是否准确 * 字级别匹配F1值          \n     \n- 字级别匹配F1值 = 2 * 字级别匹配P值 * 字级别匹配R值 / (字级别匹配P值 + 字级别匹配R值)           \n     \n- 字级别匹配P值 = 预测论元和人工标注论元共有字的数量/ 预测论元字数            \n     \n- 字级别匹配R值 = 预测论元和人工标注论元共有字的数量/ 人工标注论元字数        \n     \n## 篇章级事件抽取  \n对测试集上参评系统输出的事件论元结果与人工标注的事件论元结果进行匹配，采用预测论元F1值作为评价指标。对于每个篇章，采用不放回的方式给每个目标事件寻找最相似的预测事件（事件级别匹配），搜寻方式是优先寻找与目标事件的事件类型相同且角色和论元正确数量最多的预测事件。F1值的计算方式如下：    \n      \nF1 = (2 * P * R) / (P + R)   \n   \n其中，           \n\n- 正确预测论元=事件类型和角色相同且论元正确（注：在事件级别匹配条件下）       \n    \n- P=正确预测论元数量 / 所有预测论元的数量        \n      \n- R=正确预测论元数量 / 所有人工标注论元的数量        \n       \n## 最终得分    \n最终采用三个任务非加权平均的方法计算综合得分，计算方式如下：     \n     \nAVG F1 = (关系抽取F1 + 句子级事件抽取F1 + 篇章级事件抽取F1) / 3     \n     \n# 提交结果格式  \n\n请将各子任务的结果以zip文件的形式打包提交，其中zip文件的格式如下所示：      \n      \n**主目录**       \n|----duie.json  //每个结果文件以数据集名称+.json命名    \n|----duee.json     \n|----duee-fin.json    \n      \nduie.json为关系抽取任务的预测结果，以json文件格式提交，其样例格式如下：       \n\n```\n{\n    \"text\": \"input sentence\",  // 输入的句子，需与给定的原句完全一致\n    \"spo_list\":[               // 抽取到的所有SPO list\n        {\n            \"predicate\":\"XX\",      // 句子中对应的predicate\n            \"subject\":\"s_value\",   // 主体subject对应的值\n            \"subject_type\":\"XX\",   // 主体subject对应的type\n            \"object\":{\"@value\":\"o_value\", ...},  // 客体object对应的值\n            \"object_type\":{\"@value\":\"XX\", ...}   // 客体object对应的type\n        }, \n        ...\n    ]\n}\n```\n\nduee.json为句子级事件抽取任务的预测结果，以json文件格式提交，其样例格式如下：      \n\n```\n{\n    \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45d\",     // 输入的句子ID，需与给定的原句ID完全一致 \n    \"event_list\":[                               // 抽取到的所有事件列表\n        {\n            \"event_type\":\"竞赛行为-胜负\",          // 事件类型\n            \"arguments\":[                        // 该事件类型对应的论元\n                {\n                    \"role\":\"时间\",                // 论元角色\n                    \"argument\":\"北京时间9月9日上午\" // 论元\n                },\n                ...\n            ]\n        },\n        ...\n    ]\n}\n```\n\nduee-fin.json为篇章级事件抽取任务的预测结果，以json文件格式提交，其样例格式如下：      \n\n```\n{\n    \"id\":\"6a10824fe9c7b2aa776aa7e3de35d45c\", // 输入的篇章ID，需与给定的原篇章ID完全一致\n    \"event_list\":[                           // 抽取到的所有事件列表\n        {\n            \"event_type\":\"企业融资\",          // 事件类型\n            \"arguments\":[                   // 该事件类型对应的论元\n                {\n                    \"role\":\"被投资方\",       // 论元角色\n                    \"argument\":\"卡方科技\"    // 论元\n                },\n                ...\n            ]\n        },\n        ...\n    ]\n}\n```\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 377,
+      "matchId": 46,
+      "processName": "千言数据集：信息抽取（更新数据集，欢迎持续打榜！）",
+      "startTime": "2021-08-02 13:28:28",
+      "endTime": "2026-01-31 13:26:28",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-08-02 13:29:28",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"zh\":[\"Score\",\"DuEE(precision/recall/f1)\",\"DuEE-Fin(precision/recall/f1)\",\"DuIE(precision/recall/f1)\"],\"en\":[\"Score\",\"DuEE(precision/recall/f1)\",\"DuEE-Fin(precision/recall/f1)\",\"DuIE(precision/recall/f1)\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 142,
+      "matchId": 46,
+      "processName": "千言数据集：信息抽取",
+      "startTime": "2020-08-25 00:00:00",
+      "endTime": "2021-08-02 13:27:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-08-25 00:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"zh\":[\"Score\",\"DuEE(precision/recall/f1)\",\"DuEE-Fin(precision/recall/f1)\",\"DuIE(precision/recall/f1)\"],\"en\":[\"Score\",\"DuEE(precision/recall/f1)\",\"DuEE-Fin(precision/recall/f1)\",\"DuIE(precision/recall/f1)\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "信息抽取",
+  "reward": "特殊大礼包",
+  "signupCount": 2697,
+  "startTime": "2020/08/25",
+  "endTime": "2026/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/4505653d-6922-4b1f-b355-163aef510710.jpg",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b2b169a365c9462aa67fbeaabc61bd54771bdad54e2742819e509c7b68300a65?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A52Z%2F-1%2F%2F83a2abf0c1a94061f12112fb2a4e99775fcd1675c8c316f66373eafbc9f1c747",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 979,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

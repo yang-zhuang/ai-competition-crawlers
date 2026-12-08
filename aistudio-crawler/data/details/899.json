@@ -1,0 +1,113 @@
+{
+  "id": 899,
+  "matchName": "华南师范大学第四届人工智能算法挑战赛",
+  "matchAbs": "华南师范大学第四届人工智能算法挑战赛",
+  "statusCode": 1,
+  "createTime": "2023-03-29 17:18:12",
+  "updateTime": "2023-05-20 00:38:50",
+  "matchKey": "",
+  "processId": 2669,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "\n## 更新赛后阶段提交入口\n\n# **赛题背景**\n\n ### &emsp;&emsp;近年来，随着以裁判文书为代表的司法大数据不断公开，以及自然语言处理技术的不断突破，如何将人工智能技术应用在司法领域，辅助司法工作者提升案件处理的效率和公正性，逐渐成为法律智能研究的热点。\n\n### &emsp;&emsp;类案检索作为人工智能支持司法审判的重要内容，对于提升法院整体裁判水平、实现类案适法统一、促进司法公正有极其重要的积极意义。\n\n\n\n\n# **参赛对象**\n\n### &emsp;&emsp;华南师范大学全体全日制在校本科生\n\n\n\n\n# **活动组织**\n\n### &emsp;&emsp;主办单位：华南师范大学学生会\n\n### &emsp;&emsp;承办单位：华南师范大学计算机学院学生会\n\n### &emsp;&emsp;技术支持：百度飞桨\n\n\n\n# **报名方式**\n\n### &emsp;&emsp;（1）仅限华南师范大学在校生报名，各个同学可自行组队报名参赛（允许跨院组队），队伍人数不多于3人，每人只能报名1支队伍。\n\n### &emsp;&emsp;&emsp;&emsp;&emsp;具体步骤请参见学生会的推送通知。\n\n### &emsp;&emsp;（2）平台报名截止时间：2023年5月19日23:59\n\n\n\n# **初赛时间**\n\n### &emsp;&emsp;2023年4月19日0:00至2023年5月19日23:59\n\n\n\n\n# **提交次数**\n\n### &emsp;&emsp;比赛期间选手每天最多可提交 3 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；\n\n\n\n\n# **参赛要求**\n\n### &emsp;&emsp;（1）为了方便参赛团队能够利用百度的算力快速训练，推荐选手使用飞桨平台，生成端到端深度学习模型。\n\n### &emsp;&emsp;（2）队伍名称格式为：<font color=\"#dd0000\">**SCNU_队伍名**</font>，如SCNU_0000，SCNU_1111。参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。\n\n### &emsp;&emsp;（3）队伍必须要有成功提交结果的记录才有参赛证明。\n\n### &emsp;&emsp;（4）建议参赛队伍自行安装好竞赛所用的相关软件和工具，并自主运用软件工具去测试数据得出成果。本次大赛秉持着“公平、公正、公开”的原则，参赛学生要遵守比赛规则，对违反参赛规则和评奖工作规定的评价结果，组织方不予承认。\n\n\n\n# **算力机制**\n\n### &emsp;&emsp;正常每天运行项目即可获得算力。如果比赛时使用飞桨框架并且通过代码审查的登榜top10选手，会额外奖励50h算力。\n\n\n\n# **官方QQ群**\n\n### &emsp;&emsp;526763624\n\n\n![c9d43a95e034dec13e8a03c43f42fb0.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/dac8230a7c884662812d6e21f0f9522f762d40f41b88470dac8b461e73e28117?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-04-03T13%3A48%3A03Z%2F-1%2F%2Fb281907a06cbe8d3176ed35026db2309ac57ff0ba43dab7bc2d00c99a82cd7b1)"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **Task**\n\n### 给定若干查询案例，每一个查询案例均对应一个大小为100的候选案例池给定一个查询文本，要求从候选案例池中筛选出与查询案例相关的类案，即对100个候选案件进行相似度排序，使得类似案件尽可能排在前面。  \n\n### 输入：查询文本、候选案件  \n\n### 输出：候选案例相似度由高到低的排名列表\n\n\n\n# **Dataset**\n\n### 本次类案检索任务数据集使用中国民事类案检索数据集，包含15181个查询案例和总数为1518100的候选案例池，所有案例文本均来自公开的中国民事案件判决书，涉及84种类别的民事案件。\n\n### 数据集由若干<查询文本，候选集，类案序号>组成。\n\n### 比赛数据集划分为训练集、测试集和验证集，训练集共8500条数据，测试集共2181条数据，验证集共4500条数据，其中验证集的数据不包含gt_idx字段。\n\n#### 下载链接：https://aistudio.baidu.com/aistudio/datasetdetail/205651\n\n\n# **Query**\n\n### 查询文本是对一个民事案件的指控信息，描述了案件的基本情况。\n\n### 对于每个查询文本，在候选集中包含3～30个类似案件。\n\n```\n\"query\": \"我是原告，在北京市朝阳区甘露园南里XX号，向被告提供供暖服务工作。供暖期间，但被告拒不支付费用，故我通过张贴通知和多次上门找被告协商也未果。……现拖欠我2013-2014年度供暖费1610.1元。\"\n```\n\n\n\n# **Ctxs**\n\n### 候选集包含100个候选民事案件。每个候选案件的字段如下：\n\n* ### Case: 案件名\n\n* ### Category: 案件分类，包含一级分类cat_1和二级分类cat_2\n\n* ### JudgeAccusation: 案件指控信息，描述了案件的基本情况\n\n* ### JudgeReason: 法院判决过程分析\n\n* ### JudgeResult: 法院判决结果\n\n* ### Keywords: 关键词\n\n* ### Parties: 实体信息\n\n* ### 其他非重要字段CaseId: 案件id, CaseProc: 案件程序, CaseRecord: 案件记录情况, CaseType: 案件类型\n\n  \n\n\n```\n\"Case\": \"京铜牛集团有限公司与王金海供用热力合同纠纷一审民事判决书\",\n\"CaseId\": \"b139b5166ba74fd98bcf505f5845d7eb\",\n\"CaseProc\": \"民事一审\",\n\"CaseRecord\": \"原告北京铜牛集团有限公司（以下简称原告）与被告王金海（以下简称被告）供用热力合同纠纷一案，本院受理后，依法组成合议庭，公开开庭进行了审理。原告的委托代理人高邵军、栗文山，被告均到庭参加了诉讼。本案现已审理终结\",\n\"CaseType\": \"民事案件\",\n\"Category\": [\n{\n\"cat_1\": \"合同事务\",\n\"cat_2\": \"合同纠纷\" }\n],\n\"JudgeAccusation\": \"原告诉称：被告居住在北京市朝阳区甘露园南里ＸＸＸ号，原告为被告提供供暖服务工作。在供暖服务期间内，原告的供暖工作完全符合京政容发（2010）126号《北京市市政市容管理委员会关于印发贯彻执行住宅采暖室内空气温度测量方法若干规定的通知》的规定，达到了供暖标准。……\",\n\"JudgeReason\": \"本院认为：原告已为包括被告在内的小区业主提供了供暖服务，双方形成事实上供暖服务合同关系。民事活动应当遵循公平和等价有偿的原则，被告享受了原告提供的供暖服务，理应交纳供暖费。……综上，依照《中华人民共和国民法通则》第一百零六条之规定，判决如下\",\n\"JudgeResult\": \"一、被告王金海于本判决生效后七日内给付原告北京铜牛集团有限公司二〇一三年至二〇一四年的供暖费一千六百一十元一角。\\n二、驳回原告北京铜牛集团有限公司的其他诉讼请求。……如不服本判决，可在判决书送达之日起十五日内，向本院递交上诉状，并按对方当事人的人数提出副本，上诉于北京市第三中级人民法院\",\n\"Parties\": [\n{\n\"NameText\": \"王金海\",\n\"Name\": \"王金海\",\n\"LegalEntity\": \"Person\",\n\"Prop\": \"被告\"\n}\n]\n```\n\n\n\n# **Gt_idx**\n\n### 对于每个类案序号i，表示候选集中的第i个案件为查询文本的类似案件。\n\n```\n\"gt_idx\": [8, 31, 37, 54, 58]\n```\n\n\n\n# **评价方式**\n\n### 检索常用评价指标MAP，NDCG@k，MRR@k。\n\n### 本任务评价标注采用NDCG@30（Normalized Discounted Cumulative Gain），返回候选案例为按相关性排序后结果列表的前30位。  \n\n![DCG.png](https://bj.bcebos.com/v1/ai-studio-match/file/09007cdd47c6477caf1de1de78a1f3b551beb7b307df45f2ad7091db356f97df?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-03-29T14%3A22%3A17Z%2F-1%2F%2F072713e59de1a7c4b9c964e87fac4a2512b7630c2b52ca43d83668ed276a422a)\n\n![NDCG.png](https://bj.bcebos.com/v1/ai-studio-match/file/166772d7c00841149245a18cdc09aa209b4b922a695c4b079399ab72ac326b84?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-03-29T14%3A22%3A23Z%2F-1%2F%2F0101d97941c6ca6e95fe5d3a735c11f43784500b412c435c70be899fd57911ac)\n\n\n# **Baseline**\n\n### 本次比赛提供BM25基线模型，只使用JudgeAccusation一个字段进行检索。  \n\n### LegalRerank_baseline：https://aistudio.baidu.com/aistudio/projectdetail/5838151?sUid=130934&shared=1&ts=1680229396321\n\nbaseline score: 59.93\n```\nScore-Function: bm25\nMRR@30: 0.6917\nNDCG@30: 0.5993\nMAP@100: 0.5336\nORACLE@F1: 0.5994\nORACLE@DCG: 2.0056\n```"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "排序结果存储为json格式，key为query_id（字符串形式），value为对应的排名列表。\n```\n{\n\t'10681': [0, 1, 2, ..., 99], \n\t...,\n\t'15180': [0, 1, 2, ..., 99]\n}\n```\n提交结果时请将json文件压缩为zip文件。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2669,
+      "matchId": 899,
+      "processName": "赛后阶段",
+      "startTime": "2023-05-22 00:00:00",
+      "endTime": "2023-06-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-22 00:00:00",
+      "signupDeadline": "2023-05-19 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 2461,
+      "matchId": 899,
+      "processName": "初赛",
+      "startTime": "2023-04-19 00:00:00",
+      "endTime": "2023-05-19 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-19 00:00:00",
+      "signupDeadline": "2023-05-19 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "文本检索",
+  "reward": "比赛证书及礼品",
+  "signupCount": 182,
+  "startTime": "2023/04/19",
+  "endTime": "2023/06/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/a787ba4bb52a41feb9924f1e20a59c1bea5835547a9346b886cec378ab30817e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A40Z%2F-1%2F%2Fe2a8fe00345858b4c28aad3572689e5c5c7a86e5b8142d57bf05ebf36d234466",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/3f1fcfc078b640138bc88ea97a9452ed37ba525772ff47f985aaa1339a885426?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A41Z%2F-1%2F%2Fb7c361b24d6b84a0ec0940b7bccfd3d2061c7105bae82412c8fd02ba950f0b81",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,97 @@
+{
+  "id": 767,
+  "matchName": "第四届CSIG图像图形技术挑战赛-AMD赛道：光照渲染及渲染优化",
+  "matchAbs": "CSIG图像图形技术挑战赛是由中国图象图形学学会（CSIG）主办的系列赛事，旨在促进图像图形技术及相关产业的发展和应用，扩大企业产品开源技术的推广，帮助企业吸引更多的优秀人才。本届CSIG图像图形技术挑战赛-AMD赛道比赛结果将在学会竞赛网站（http://challenge.csig.org.cn）公布。",
+  "statusCode": 1,
+  "createTime": "2023-01-30 12:49:39",
+  "updateTime": "2023-09-12 13:43:07",
+  "matchKey": "",
+  "processId": 2979,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "**【CSIG图像图形技术挑战赛-AMD赛道】**        \n\n主办方:中国图象图形学学会（CSIG）  \n合作方:AMD \n参赛要求：本竞赛面向全球开放，支持个人或团体参赛（仅限在校学生），每支队伍不超过5位选手参与。  \n\n**点击链接填写问卷并报名参加比赛，可获得精美礼品，数量有限，先到先得（礼品将于比赛报名结束后陆续发出）：**[https://csig-forms.mikecrm.com/eDV6MqX](https://csig-forms.mikecrm.com/eDV6MqX)   \n\n**奖项设置**        \n\n一等奖 1支参赛队伍，奖金3万元人民币  \n二等奖 1支参赛队伍，奖金1万元人民币  \n三等奖 3支参赛队伍，奖金各4000元人民币  \n此外，进入决赛的参赛队伍，主办方将在决赛前为其提供 AMD Radeon显卡。完成基于AMD显卡的代码实现和性能优化。  \n\n![1111.png](https://bj.bcebos.com/v1/ai-studio-match/file/68b38496812144949f1e039426c874b14c4965957e1942ffb48747620fb05c17?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-16T09%3A20%3A06Z%2F-1%2F%2F566ffbaa4c8d178624fb229932f62daa9f195208e1ef0dde43cd281f7f549407)\n\n**总决赛**  \n2023年9月22-24日在南京举办的第十二届国际图象图形学学术会议（ICIG2023）会议期间进行  \n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "**赛题要求**  \n\n本次比赛需要参赛选手搭建一套支持硬件光线追踪渲染技术的引擎  \n使用DXR或者VulkanRT来利用如今GPU的硬件光追能力，表现例如RT reflection/refraction/shadow/GI/AO中的一个，多个或全部技术  \n可以考虑使用混合渲染(传统光栅化+光线追踪)方案来提高引擎的效率  \n比赛用场景为指定的glTF2.0格式文件，会由赛事方提供。   \n\n**建议硬件配置**  \n\n比赛对开发用硬件平台没有限制，只要能正常支持硬件光线追踪，支持DXR或Vulkan RT即可但考虑到最终评判时需要运行在AMD平台，所以请避免使用针对部分硬件的特殊代码。\n\n**开发环境和其他软件要求**  \n\n选手可以根据情况，选择尚未支持光追的开源引擎或自制引擎，来减少开发所需的时间光追技术没有限定，可以选择RT reflection/refraction/shadow/GI/AO等各种技术中的一个，多个或全部来实现光追API可以用DXR或Vulkan RT。  \n\n不得使用第三方开源或闭源光追库/代码集成来实现光追功能，必须由选手自己实现，开发中如使用到其他第三方库，也必须满足开源协议。  \n\n开发软件平台需要使用VS2019或更高，可以使用cmake。  \n\n对于第三方引擎，我们推荐Cauldron，Cauldron是AMD开源的图形引擎。Cauldron作为一个轻量级引擎，非常适合用来做各种技术实验与小规模演示。AMD在其GPUOpen网站上发布的各种开源图形技术也都使用了Cauldron作为演示程序的底层架构。  \n\nCauldron支持glTF2.0场景格式和材质系统，内置对各种图像格式的读写，支持完整的延迟渲染管线和各种常用的功能，同时支持DX12和Vulkan两套API，方便使用者快速跳过基础内容的搭建，直接进入重点图像技术的开发。\n\n访问 [https://github.com/GPUOpen-LibrariesAndSDKs/glTFSample](https://github.com/GPUOpen-LibrariesAndSDKs/glTFSample) 仓库下载使用Cauldron 1.4.1搭建的实例程序，或者通过赛事方提供的网盘链接直接下载    \n\n**赛题一比赛场景要求及下载链接**  \n \n1.平台使用   \na.题目下载   \n参赛选手可以从百度AI Studio下载比赛用场景：    \n点击并登录[ https://aistudio.baidu.com/aistudio/datasetdetail/188839/0](https://aistudio.baidu.com/aistudio/datasetdetail/188839/0)   \n挑选需要的场景文件并点击下载按钮   \n\n![1.png](https://bj.bcebos.com/v1/ai-studio-match/file/b2d5e1c0c92d4625bb89f681237c605fe96dc215a7934c4383c1be101219420f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A31%3A24Z%2F-1%2F%2F58d0d24ef7445e853b0fcbcdd7bfeff75872f8a824ce34eaf9f7c848b29b4ef8)  \n将下载的文件解压到本地即可  \nb.作品上传   \n\n2.场景说明  \na.Caustics  \n\n![2.png](https://bj.bcebos.com/v1/ai-studio-match/file/60357949ff804853adb4e4b7f91adb03c78d07f3b620459d85ed455e1b3a8316?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A32%3A28Z%2F-1%2F%2Fa63f864e0000b5a8bd805020e1b0d21eb290b423758c2af700ec4644cf70b793)    \n\n本场景主要测试水体焦散的渲染。  \n本场景对底层大厅增加水体，并在水中放置了四个点光源，水面上放置一个面光源，水体表面波浪已预先生成。  \n参赛者需要渲染出水底地板上以及水中模型表面上焦散的效果。不需要动态模拟波浪的效果。  \n\nb.Deferred  \n\n![3.png](https://bj.bcebos.com/v1/ai-studio-match/file/b4b374659f634873a678b3016bfe95f7923e8d66dd5c4d8a99a1f78f7837f177?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A32%3A55Z%2F-1%2F%2F1f4ed61635a20e481e1b66e8f9a17d6b419054145bf335e5c707bef286b79b28)  \n\n本场景主要测试多光源的渲染。  \n本场景在底层大厅一侧放置了一个遮挡物和100个点光源。参赛者需要渲染多光源的光照和阴影效果，并加入泛光效果。  \n\nc.GI  \n![4.png](https://bj.bcebos.com/v1/ai-studio-match/file/10bbed64d8d24c7786da8645057167b88f112964105c4965bc82fc0ae34136be?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A33%3A36Z%2F-1%2F%2Fcf66dca0a8fca15aba0ec15ce7338970e5c0c3d6fb0abf0962110cb109c96aa1)    \n\n本场景主要测试全局光照的渲染。  \n本场景在中庭放置了一个全镜面材质的模型，并入了环境光照贴图，同时在场景上方放置了一个面光源。参赛者可以选择利用环境贴图或者面光源，对模型表面材质进行渲染。  \n\nd.PBR    \n![5.png](https://bj.bcebos.com/v1/ai-studio-match/file/f6443d153eac4fb48f1532accf2a1d6cb92cddf51ce4498cbdae0782913a671e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A34%3A09Z%2F-1%2F%2Fdf39b814cdf9d545c5d4d13fc13714a6744a8a9c2160b157a08fc2fb4cf00375)    \n\n本场景主要测试基于物理的渲染。 \n本场景在模型二楼一侧放置多个不同材质的机器人模型，包括玻璃、玉石、大理石、拉丝金属、镜面金属和布料。参赛者需要根据规定的材质，利用提供的材质贴图，渲染模型。  \n\ne.Shadow  \n\n![6.png](https://bj.bcebos.com/v1/ai-studio-match/file/09792b79178b40c0bb3b7e8acc4fce069f2997bdfca34619b5f90e786187e0a0?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-02-02T01%3A34%3A35Z%2F-1%2F%2Fd09213f3033cf72482cabc576126e3a51b3eebea5bd4329040a9f818f8903938)    \n\n本场景主要测试阴影的渲染。  \n本场景在二楼一侧走廊放置了杂草、树木和石头等遮挡物，并添加了多种光源。参赛者需要渲染各种遮挡物对不同类型光源的遮挡。 \n\n**赛题一加分项部分**  \n\n**加分项题目说明**    \n渲染优化：AI upscaling，用AI算法的图像保真放大 （基于上题渲染场景，或自定义独立场景完成此题）AI denoiser用AI方法实现渲染降噪（基于上题渲染场景，或自定义独立场景完成此题）   **\n\n**建议硬件配置**    \nAMD RX 6000系列或RTX系列GPU，优先考虑AMD GPU  \n\n**开发环境和其他软件要求**    \nDXR或Vulkan RT，使用C++，纯光追或混合渲染模式。使用自制或开源引擎(例如AMD的Cauldron)，不能使用商业或闭源引擎 (UE,Unity等)，如使用的第三方库，必须是开源的。需要支持gltf场景格式。  \n\n**Cauldron已支持的技术如下**    \n•\t[glTF 2.0](https://github.com/KhronosGroup/glTF/tree/main/specification/2.0) File loader  \no\tAnimation for cameras, objects, skeletons and lights  \no\tSkinning  \n\tBaking skinning into buffers (DX12 only)  \no\tPBR Materials  \n\tMetallic-Roughness  \n\tSpecular-Glossiness (KHR_materials_pbrSpecularGlossiness)  \no\tLighting  \n\tKHR_lights_punctual extension  \n\tPoint  \n\tDirectional  \n\tSpot Lights w/ Shadows (up to 4)  \n\tImage-based Lighting (IBL) CubeMaps  \no\tShadow techniques  \n\tshadow maps (PCF)  \n\tshadow masks (DX12 only)  \n•\tConfigurable GBuffer, supported techniques:  \no\tFull forward  \no\tMotion vectors  \no\tNormals  \no\tDepth  \no\tSpecular-roughness  \no\tDiffuse-alpha  \n•\tPostprocessing  \no\tTAA  \no\tBloom  \no\tHDR/Tonemapping  \n•\tTexture Loaders for DDS (including the BCn formats), JPEG and PNG formats  \no\tMIP Map generation for powers-of-two textures  \n•\tIn-app user interface using Dear ImGui  \n•\tRendering Resource Management  \no\tCommand Buffer Ring  \no\tTimestamp Queries  \no\tMemory Heap Manager (Linear Allocator)  \no\tStatic buffers for VB/IB/CB with suballocation support  \no\tDynamic buffers for VB/IB/CB using a ring buffer  \n•\tDebug Rendering  \no\tWireframe Bounding Boxes  \no\tLight Frustums  \n•\tWindow management & swapchain creation  \no\tFullscreen/Windowed Modes  \n•\tSupport for DXC/SM6.x  \n•\tShader Binary & PSO caching  \n•\tFreeSync ™️ 2 HDR support  \n•\tMultithreading loading & creation of resources  \no\tTextures & MIP map generation  \no\tShader compilation  \no\tPipeline creation  \n•\tVK extensions can be enabled from the app side  \n•\tBenchmarking  \n更详细内容和使用方法可以查看引擎自带的readme.md文件  \n\nCauldron支持glTF2.0场景格式和材质系统，内置对各种图像格式的读写，支持完整的延迟渲染管线和各种常用的功能，同时支持DX12和Vulkan两套API，方便使用者快速跳过基础内容的搭建，直接进入重点图像技术的开发。\n访问 [https://github.com/GPUOpen-LibrariesAndSDKs/Cauldron](https://github.com/GPUOpen-LibrariesAndSDKs/Cauldron) 仓库下载Cauldron，或者通过赛事方提供的网盘链接直接下载[Cauldron 1.4.5](https://aistudio.baidu.com/aistudio/datasetdetail/189036)\n"
+    },
+    {
+      "tabName": "参赛者协议",
+      "tabKey": "related-material",
+      "md": "本《第四届CSIG图像图形技术挑战赛-AMD赛道参赛者协议》（“本协议”）适用于您（“参赛者”）作为飞桨AI Studio 平台参赛者对百度、AI Studio平台（统称“平台方”）及赛事举办方【中国图象图形学学会】（“举办方”）网站、比赛及相关服务、应用及开放存取数据集（合称**“信息”** ）的访问及使用。请仔细阅读本协议，若参赛者对本协议有任何疑问，请与平台方及举办方联系。若参赛者采取任何方式访问或使用信息，则表示参赛者同意受本协议约束：  \n\n  **1 参赛者的一般义务**  \n  \n1.1 若参赛者代表某一实体（例如其雇主）订立本协议，则参赛者声明其具有使本协议对该实体产生约束力的法律权限。若参赛者在访问或使用服务的相关事项中使用某一公司或某一组织的名称，则他/她将被视为代表该公司或组织订立本协议。  \n1.2 参赛者可以授权其助手、同事或其他合作者访问和使用信息，但应确保前述人员已经认真阅读并同意接受本协议约束。  \n1.3 如平台方及举办方对参赛者使用的部分信息（或使用信息所涉及到的由其他数据平台提供的信息）有额外要求的，参赛者应同时遵守上述所有要求或在达到上述要求后方可使用该等信息。  \n1.4 经平台方及举办方不时要求，参赛者应当向平台方及举办方提供身份信息、文件、资料、信息、源代码等（“参赛者信息”）。 参赛者应当保证参赛者信息真实、有效、合法，且不侵犯任何第三方的权利，且参赛者对其拥有合法、有效、完整的知识产权或所有权。平台方及举办方保留委托第三方机构调查参赛者信息的权利，如果参赛者信息存在失实或违法等情况，平台方及举办方有权立即终止本协议并禁止参赛者访问或使用信息及参赛资格。   \n1.5 参赛者在访问或使用信息过程中不得以任何方式：  \n1.5.1 侵犯或违反任何人（包括举办方）的知识产权或其他权利；   \n1.5.2 从事任何具有有害、欺诈、欺骗、威胁、骚扰、诽谤，淫秽性质的活动；  \n1.5.3 未经举办方书面允许，采取爬虫或其他方式获取任何与信息中或与信息相关的页面、数据或信息（无论采取人工方式或自动方式）；使用反编译、反向工程等方式试图获取信息中或与信息相关的源代码、基本理念或信息；或从事任何其他违反适用法律、法规、规章或本协议的活动。  \n\n  **2 数据集下载**  \n  \n2.1 在参赛者访问或使用信息期间，举办方会酌情授权参赛者访问、使用、下载一定数据集（“数据集”）。    \n2.2 在任何时候，举办方均有权取消或终止授权参赛者使用数据集，并有权要求参赛者删除数据集。  \n\n  **3 隐私政策**  \n  \n3.1 参赛者同意并允许平台方及举办方通过任何线上线下方式，出于参赛和获取信息的目的调查、获取和收集参赛者的个人数据。    \n参赛者的个人数据包括：    \n3.1.1 参赛者在访问或使用服务时，向平台方及举办方提供的相关个人信息，包括但不限于：姓名、单位/学校、电子邮件、社交账号、电话号码等；  \n3.1.2 参赛者访问或使用信息时，平台方及举办方系统通过Cookies、Web Beacon或其他方式自动采集的技术信息。  \n3.2 参赛者进一步同意，平台方及举办方有权在全球范围内、永久、无偿出于以下目的使用参赛者个人数据：   \n3.2.1 为参赛者提供个性化服务；   \n3.2.2 向参赛者发送可能感兴趣的产品和服务的信息；邀请参赛者参与平台方及举办方的活动和市场调查；或向参赛者发送营销信息。如果参赛者不想接收此类信息，则可经书面通知平台方及举办方进行退订；  \n和 3.2.3 开展内部审计、数据分析和研究，改善平台方及举办方的服务及参赛者之间的沟通。  \n3.3 除下列情形外，平台方及举办方将不公开或向第三方提供参赛者的个人数据：  \n3.3.1 参赛者同意披露或提供； 3.3.2 参赛者根据本比赛的规则同意披露或提供；   \n3.3.3 参赛者与第三方已经签订的协议要求举办方披露或提供；  \n或 3.3.4 法律法规、国家机关依法要求披露或提供。   \n3.4 为确保平台方及举办方网站的正常运转，平台方及举办方不时会在计算机或移动设备上存储名为Cookies的小数据文件。Cookies是一种网络服务器存储在计算机或移动设备上的纯文本文件。Cookies的内容只能由创建它的服务器检索或读取。每个Cookies对参赛者的网络浏览器或移动应用程序都是唯一的。Cookies 通常包含标识符、站点名称以及一些号码和字符。借助于Cookies，网站能够存储参赛者偏好等数据。平台方及举办方不会将Cookies用于本协议所述目的之外的任何用途。参赛者可根据自己的偏好管理或删除Cookies。  \n3.5 在本次赛事中，平台方及举办方对参赛者信息的处理适用其隐私政策，各自对自身行为承担相应责任。百度及其关联方不对任何第三方的行为承担任何责任。  \n3.6 参赛者在任何情况下均不得将举办方提供的所有信息（包括但不限于语料、内容、数据、代码等）用于除本次赛事外的其他任何用途，包括但不限于商业及非商业目的用途。  \n\n  **4 知识产权**  \n  \n4.1 除本协议另有约定外，举办方对本次赛事中所提供的所有信息（包括但不限于语料、内容、数据、代码等）享有合法的所有权利。除本协议另有约定外，参赛者不得使用、修改、复制、公开传播、发行或以其他任何方式利用或处理前述信息。   \n4.2参赛者通过比赛独立开发的成果（包括但不限于算法、源代码、数据、设计方案、论文等，合称**“成果”）及相应的知识产权，归参赛者、举办方和合作方（依据与举办方签订合同认定）共同所有。共同所有的任一方有权不经其他方的同意使用上述成果或知识产权。上述知识产权均有权进行后续开发，由此衍生的知识产权归开发方所有。但产生该等成果所依附或使用的语料、内容、数据等（以下简称“基础数据”**），如属于举办方提供，则该等基础数据的所有权利并不因提供行为发生转移。参赛者如在使用该等成果过程中使用了举办方享有知识产权或其他合法权利的基础数据，应向举办方提出申请。   \n  4.3 参赛者应确保任何实际或预期的出版或公开披露（包括但不限于在科学出版物、任何手稿或演示文稿中出版），包括任何信息（包括但不限于引用的参考文献，数据集提供者）关于AI Studio上举办的竞赛任何方面，包括根据分配科学学分的标准惯例，通过作者身份或确认（视情况而定）对组织者贡献的认可。   \n  4.4 参赛者同意授予平台方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。  \n  \n  **5 知识产权争议报告**  \n  \n5.1 若参赛者或任何知识产权权利人认为比赛中或通过比赛获取的材料或内容侵犯其（或其被授权代表的主体）的知识产权，则请将包含下述信息的通知发送至aistudio@baidu.com, info@csig.org.cn：  \n5.1.1 被侵权知识产权权利人授权代表的信息，包括名称、电话号码和邮箱地址；  \n5.1.2 被侵权作品或材料的信息；  \n5.1.3 被控侵权作品或材料的信息，若知识产权权利人希望从某一位置移除该等被控侵权作品或材料，则还应提供该等位置的充分信息，使举办方能够找到该等被控侵权作品或材料并进行确认；  \n和 5.1.4 关于通知方善意认为被控侵权材料未经知识产权权利人、其代理人或法律授权的声明。   \n5.2 在收到关于侵犯知识产权的恰当通知后，举办方将保留下述权利：   \n5.2.1 移除或禁止访问侵权材料；  \n5.2.2 将举办方已移除或禁止访问材料的事项，告知被控侵权的内容提供者；   \n5.2.3 若被控侵权的内容提供者存在多次侵权行为，则举办方将终止其访问或使用服务的权利。  \n\n  **6 保密义务**    \n  \n6.1 保密信息的范围包括举办方在比赛中向参赛者提供的，或参赛者通过比赛获取的关于举办方的所有非公众所知的信息，包括但不限于：   6.1.1 举办方数据集、任务内容、排名信息、运营记录、程序代码、操作手册、FAQ等；  \n6.1.2 举办方从第三方处获得但应承担保密责任的信息；   \n6.1.3 任何其他机密或专有信息以及通常不为举办方以外的其他方所知晓、未在公共领域被正式公开的信息。  \n6.2 举办方及参赛者认可前款所有信息为保密信息（“保密信息”），且该等信息对于举办方具有重要作用和价值，如有泄露或不当利用将造成严重影响和经济损失。参赛者同意对上述保密信息严格保密，如无法确认某些信息是否为保密信息，则参赛者亦应将此类信息作为保密信息进行保护。   \n6.3 保密信息的使用及保护：  \n6.3.1 参赛者应承诺按照举办方的指定要求在指定区域、指定场景内使用保密信息，参赛者不得以不符合举办方要求的方式获取、使用保密信息，不得对保密信息进行效仿、逆向工程、反编译、试图破译源代码及潜在信息，也不得以任何形式向任何第三方泄露、传播、出售、转让、用于任何商业用途或用于获取任何商业利益等。  \n6.3.2 严禁参赛者利用保密信息从事任何本协议约定之外的目的；   \n6.3.3 参赛者应有意识地保护保密信息，并采取所有必要的保密措施。  \n6.4 举办方无须对保密信息的真实性、适用性、完整性和合理性承担责任，以及并未对此做出一切明确表达的或暗含的陈述和担保。举办方无须因参赛者对保密信息的使用行为承担任何责任。  \n6.5 参赛者对保密信息的保密义务于本协议生效之日起至举办方对外公开此等保密信息为止，并不因本协议终止而终止。  \n\n  **7 违约责任**  \n  \n7.1 若参赛者违反本协议任何规定，举办方有权立即终止本协议并禁止参赛者使用或接触信息。  \n7.2 就参赛者使用平台方及/或举办方比赛信息而造成的任何损失、损害或法律后果，举办方不承担任何责任。若参赛者或其雇员或代理人错误地或误导性地使用平台方及/或举办方比赛信息，而对平台方及/或举办方造成任何声誉损失或经济损失，则参赛者应当就该等法律后果负责，并向平台方及/或举办方做出赔偿。   \n7.3 若参赛者违反了本协议下的或任何与本协议相关的义务而直接或间接导致平台方及/或举办方发生了任何性质的损失、损害、费用、索赔、命令、责任或开支，参赛者同意向平台方及/或举办方做出全部赔偿，未免歧义，该等赔偿包括但不限于平台方及/或举办方为执行本条款的过程中，或由于主张本协议下责任的索赔而产生的任何费用或开支（包括但不限于公证费、调查费、鉴定费、律师费、差旅费、诉讼费、公告费、执行费等）。  \n\n  **8 第三方比赛服务说明**    \n  \n8.1 飞桨AI Studio 平台上的比赛包括百度及其关联方举办、第三方举办、百度及其关联方与第三方联合举办等类型，赛事举办方以每一赛事的比赛介绍为准。   \n8.2 在由第三方单独举办及第三方主办的比赛中，AI Studio平台仅负责提供报名或竞赛平台服务，比赛的资格选拔、评奖、颁奖、奖金发放等比赛事宜均由赛事主办方负责，因第三方比赛引发的相关纠纷，由您与第三方主办方协商解决，由第三方承担相应法律责任，与百度及其关联方无关。  \n\n  **9 协议修改**  \n  \n平台方及举办方保留在任何时候修改本协议的权利。在该等情况下，平台方及举办方将通过在[https://aistudio.baidu.com ](https://aistudio.baidu.com)发布、发送邮件和/或其他方式通知参赛者。若参赛者不同意该等修改，则参赛者有权拒绝接受，但参赛者将无权继续使用比赛信息。若对本协议做出的任何修改生效后，参赛者以任何方式继续参加比赛并使用比赛信息的，则将视为参赛者同意接受所有该等修改的约束。  \n\n**10 语言、法律适用及争议解决**  \n\n10.1 本协议以中英文版本准备，中英文版本内容相冲突的，应以本协议中文版本为准。   \n10.2 本协议的有效性、履行和与本协议及其修订本有关的所有事宜，将受中华人民共和国大陆法律管辖，本协议下及和本协议相关的任何争议均仅适用中华人民共和国大陆法律。  \n10.3 本协议下及和本协议相关的任何争议，参赛者与平台方及举办方首先应友好协商解决，协商不成的，任何一方可向北京市海淀法院提起诉讼。  \n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "**点击链接填写问卷并报名参加比赛，可获得精美礼品，数量有限，先到先得（礼品将于比赛报名结束后陆续发出）：**[https://csig-forms.mikecrm.com/eDV6MqX](https://csig-forms.mikecrm.com/eDV6MqX)   \n\n**初赛作品提交要求**  \n\n比赛需要提交所有源码，以及运行所需要的额外文件。  \n\n无论使用自研引擎，还是第三方引擎，请确保提交的源码符合开源协议。参赛场景文件不需要提交，请确保你开发测试时使用的场景和赛事方提供的一致，避免最终评判时出现偏差。  \n\n确保您最终提交的项目可以使用VS2019编译工具正常编译，并能运行在Windows 10或11上（评判平台硬件会使用AMD CPU+GPU）\n如果运行需要额外文件目录结构或运行命令行参数，请附上详细文档并随代码一起提交。  \n\n**分赛道决赛作品提交要求**  \n\n最终的评判标准会依据光追效果，运行性能，代码质量等多方面综合考虑  \n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2979,
+      "matchId": 767,
+      "processName": "榜单",
+      "startTime": "2023-08-25 16:13:26",
+      "endTime": "2023-09-20 16:13:26",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-25 16:13:26",
+      "signupDeadline": "2023-09-13 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "光线追踪图像处理仿真",
+  "reward": "双赛共10万元奖金+AMD显卡",
+  "signupCount": 169,
+  "startTime": "2023/02/07",
+  "endTime": "2023/09/24",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/d53e54fefb044c429e614aaa86418388b93ff8c2c26b4c3cae4ee5a05cdeb8a0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A30Z%2F-1%2F%2F8c00cdae623cc4725da9a00dba5b3736f9587223176ff5b74aab8bd30f4663e9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/472a70c46670462cbe241fcad58b78e6375eed9e95c0452b85ad495d46975a74?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A32Z%2F-1%2F%2Fe0d06d6a82df7c92edbed9b7b4f3919a001f5c88c3a5ea55800d9bb6638488a7",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

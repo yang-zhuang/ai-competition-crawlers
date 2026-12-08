@@ -1,0 +1,96 @@
+{
+  "id": 198,
+  "matchName": "厦门大学第一届人工智能创新驱动赛-驱动赛道：验证码识别",
+  "matchAbs": "厦门大学第一届人工智能创新驱动赛旨在激发学生创新意识，提升人工智能创新实践应用能力，培养团队合作精神，丰富校园气氛，推动人工智能知识体系下的人才培养。",
+  "statusCode": 1,
+  "createTime": "2022-03-31 16:12:51",
+  "updateTime": "2022-09-14 11:10:11",
+  "matchKey": "",
+  "processId": 771,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# （一）比赛背景\n\n厦门大学第一届人工智能创新驱动赛由共青团厦门大学委员会、厦门大学教务处、厦门大学现代教育技术与实践训练中心、厦门大学信息学院（国家示范性特色化软件学院）主办，共青团厦门大学信息学院委员会、人工智能系团总支、信息学院本科生团总支科创部承办，由百度公司提供平台与算力支持，厦门大学第一届人工智能创新驱动赛旨在激发学生创新意识，提升人工智能创新实践应用能力，培养团队合作精神，丰富校园气氛，推动人工智能知识体系下的人才培养。\n\n# （二）比赛内容\n\t\n参赛队伍围绕人工智能核心技术，探索有使用价值的技术应用创意方案，参赛作品须使用**百度 AI 开放平台**相关技术并遵循相关设计、开发指南与规范。参赛者应充分发挥创新能力，自由探索应用场景并自行获取相关数据，最终提交具有原创性并能够进行可视化应用展示的参赛作品。   \n               \n竞赛分为**创新组、驱动组**两个赛道：   \n**创新赛道**由参赛者自行选择题目，适合人工智能零基础的同学，同学们可以使用**零门槛的AI开发平台EasyDL**将自己丰富的创意变为现实。       \n**驱动赛道**由组委会统一命题，更适合具备一定的深度学习基础知识的同学们参加，同学们将使用**百度飞桨开源深度学习平台**进行创意应用的开发。     \n      \n每支参赛队伍可根据自身兴趣及技术能力基础任意选择组别参赛，同一参赛队伍只允许报名参加一个组别。  \n\n# （三）赛程赛制\n\n\n| 时间 | 日程| \n| -------- | -------- | \n| 2022/4/1| 正式启动比赛注册报名 |\n| 2022/4/20| 比赛培训阶段 |\n| 2022/4/25| 发布比赛题目，发布训练集数据和测试集数据 |\n| 2022/4/26| 初赛赛段正式开始 |\n| 2022/5/10| 初赛赛段结束 |\n| 2022/5/11| 复赛赛段开始 |\n| 2022/6/15| 复赛赛段结束 |\n| 2022/6/20 左右| 决赛路演 |\n\n# （四）报名地点\n\n厦门大学翔安校区+百度飞桨（[点击报名](https://aistudio.baidu.com/aistudio/competition/detail/198/0/introduction)）\n\n# （五）参赛对象及要求\n\n1. 厦门大学的学生，不限院系、不限专业、不需高深技术，任何有创意，敢追梦，爱创造的学子都可以参加。  \n\n2. 参赛者以团队形式报名，每支参赛队伍人数最多不超过 3 人，允许跨年级、跨专业组队。    \n\n3. 各个参赛队队员不可重复组队，并且要求每个参赛团队只能申报一件参赛作品。    \n\n4. 鼓励21级新生参加此次比赛，若队伍分数一致时优先选择具有21级新生的队伍作为优胜队。  \n\n5. 参赛者有责任了解其出席并参加此次活动的合法权利与义务。  \n\n# （六）参赛作品相关要求\n\n1. 参赛作品的主题、内容等应符合价值观要求，报名信息和文档必须完整规范。  \n\n2. 所有作品必须为作者原创，和已发表、展出、在其他赛事中获奖的作品雷同或相似的作品（包括任何作者前期的作品），均不得参赛。  \n\n3. 无论何时，参赛作品一经发现如有设计剽窃、抄袭、历史曾参赛等违规行为，主办方有权取消该作品参赛资格。若已获奖，则取消该奖项，收回参赛奖状、奖品、奖金等。  \n\n# （七）比赛流程\n\n1. 报名阶段：本次比赛采取线上结合线下报名形式：扫描二维码加入QQ群，在QQ群中按要求完成报名。  \n\n![第一届人工智能创新驱动赛群聊二维码.png](https://bj.bcebos.com/ai-studio-match/file/016f57fb939445fb90d7d9b6fcd80a06ff198dfe6b974a66b4ac409bdf89a778?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe0cfc5d241f92e9adff343c0a56841be9f2d98fd8521ce4ab7e3c70d8fca76a7)\n\n2. \t培训阶段：我们将视报名情况在报名结束后开展一次培训，邀请百度工程师对EasyDL 零门槛 AI 开发平台和飞桨开源深度学习平台进行介绍。  \n\n3. \t策划材料提交：各组提交关于作品简介、应用场景、设计理念、技术方案的文档\n\n4. \t成果材料提交：在策划材料的基础上提交作品说明书以及作品可视化展示视频，内容包括：配套代码、参赛作品创意点、应用场景、工作原理、解决的实际问题、技术方案、团队分工、用户手册\n\n5. \t现场路演：统一在指定的地点进行作品演示，海报或视频展示，参赛成员现场向前来观展师生的解答问题。作品展示时间一天，展示途中，进行作品项目的演示答辩环节。最后由专业的评审老师进行评选。\n\n# （八）\t奖项设置\n\n（创新赛赛道）\n\n  一等奖：1队    1000元及荣誉证书\n  \n  二等奖：2队    600元及荣誉证书\n  \n  三等奖：3队    200元及荣誉证书\n  \n  优秀奖：5队    100元及荣誉证书\n  \n（驱动赛赛道）\n\n一等奖：1队    1500元及荣誉证书\n\n  二等奖：2队    800元及荣誉证书\n  \n  三等奖：3队    400元及荣誉证书\n  \n  优秀奖：5队   100元及荣誉证书\n  \n****  奖项设置会根据报名队伍的数量进行调整****\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 赛题背景\n\n《人工智能导论》课上，老师希望同学们列举几个经典的图灵测试问题，你的好朋友小H提出了“验证码”。2002年，路易斯·冯·安斯和他的小伙伴在卡内基梅隆第一次提出了“验证码（CAPTCHA）”这样一个程序概念。该程序基于重要假设：提出的问题要容易被人类解答，并且让机器无法解答。\n\n但是你提出了反对意见，随着人工智能技术与大数据的不断发展，机器也可以正确地回答验证码上所记载的内容。但口说无凭，请你动手完成验证码识别任务。\n\n# 赛题任务\n\n本次比赛中提供12000张jpg图片以及其对应标签，图片包含五位数字（或字母）。选手也可以自行寻找其他验证码数据，完成模型训练。\n\n\n## 训练数据集\n示例图片如下图所示：\n\n![000e4.jpg](https://bj.bcebos.com/ai-studio-match/file/d45730e453724d5dbd55bb39991d9c8cb0c805017b1a4d78aee62cc09f643d4b?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F0612001e170a7afb7ce9f14e8bd5e3e32fdc7bca4031331b2e28d05bff2b20f7)\n\t\n训练数据集文件名称：train，详细介绍如下：\n* 包含12000张JPG格式，尺寸为150*30的验证码图片，图片名称为验证码中的内容。\n\n## 测试数据集\n示例图片如下图所示：\n\n![0.jpg](https://bj.bcebos.com/ai-studio-match/file/4314361800d64225aaf043e6c7b5004d1ae338f0815d436ea434b98fc371b546?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F41a2a477e178f53e539f23eab94e7c2324540323ad72b8644293b1f6142adb4f)\n\n\n测试数据集文件名称：test，详细介绍如下：\n* 包含8000张JPG格式，尺寸为150*30的验证码图片，不包含标注。\n\n\t\n# 评价指标\n评比标准为分类正确的准确率，计算方式如下：       \n准确率= 正确的识别个数/ 测试集图片个数\t\n\t  \n\t\n\t\n\t\n\t\n\t"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "参赛者训练模型并对测试集数据进行预测，并将预测结果写到 **result.csv** 文件中\n\n**提交注意事项**\n\n1.结果文件总行数应为8001行，其中第一行为标签。标签名分别为QID和Prediction。\n\n2.结果文件命名应为result.csv，列数应为2列，第1列为图片编号，第二列为识别结果（要求在每个识别结果后加一个大写字母Q，因此答案的字符数为6位字符）否则成绩无效；提交格式如下：\n\n| QID | Prediction | \n| -------- | -------- | \n| 0    | epVYGQ    | \n\n\t\n3.本次比赛要求**参赛者必须使用飞桨（PaddlePaddle）深度学习框架训练的模型提交结果**；\n\n4.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 771,
+      "matchId": 198,
+      "processName": "复赛赛段",
+      "startTime": "2022-05-11 00:00:00",
+      "endTime": "2022-06-19 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-11 00:00:00",
+      "signupDeadline": "2022-05-10 23:59:59",
+      "columns": "",
+      "btnSubmitText1": "复赛在线评测",
+      "btnSubmitText2": "初+复赛材料",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "图像识别",
+  "reward": "厦门大学品牌赛事",
+  "signupCount": 107,
+  "startTime": "2022/04/26",
+  "endTime": "2022/06/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/3d93b4a565274db2a065042107828d090cce78b3fa1540dd855ceccfdf829eaf?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A51Z%2F-1%2F%2Fa30b9e529c7155611defc8303ba6841c4d85a794dc0ba345882246670f965071",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/791c06059018401fa0dd3b2bf51fea5137708bcd5ab049e3a7d41b1c181c16c7?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A01Z%2F-1%2F%2F29fdea74c4147d6e0d6a8921aca3d1aac09c37bac74966f515d83c84a8d521d2",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "btnSubmitText1": "复赛在线评测",
+  "btnSubmitText2": "初+复赛材料",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

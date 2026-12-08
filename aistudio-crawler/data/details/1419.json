@@ -1,0 +1,65 @@
+{
+  "id": 1419,
+  "matchName": "星河超级个体Hackathon",
+  "matchAbs": "星河超级个体Hackathon诚邀您的参与，由文心大模型、文心快码、百度风投联合发起，期待开发者、创业者、创作者在真实场景中，用AI创造出可落地、可运行的产品原型，用想象力来创造AI真正的现实影响力。",
+  "statusCode": 1,
+  "createTime": "2025-10-23 12:11:23",
+  "updateTime": "2025-12-17 00:07:49",
+  "matchKey": "",
+  "processId": 5275,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "从写一行代码开始，搭一个原型、训练一个模型、创造一个产品，Build And Create，从一场Hackathon开始。<br>\n2025年10月24日到2025年12月15日，星河超级个体Hackathon正式启动报名，由百度文心大模型、百度飞桨、百度文心快码、百度风投联合发起，带来一场面向全球开发者的AI黑客松挑战赛。携手浦东新区AI种子基金、模力社区、科创领军·上地专属孵化器、Vπ张江孵化器、云晖资本、INNONATION创新国度国际孵化器、焕新社区、mixlab、DataWhale、WaytoAGI、RTE开发者社区、北大创新学社、清华创业协会、上海交大创新创业协会、上海科技大学创业指导站等投资机构、云算力平台、开发者社区、高校协会共建生态。<br>\n我们期待开发者、创业者、创作者基于真实场景，用AI创造出可落地、可运行的产品原型。<br>\n\n## Build And Create\n鼓励参与者以个人或核心团队，在限时内，基于文心大模型，结合Vibe Coding平台、多元AI工具，快速构建一个解决真实问题、具备商业潜力/公益价值的MVP（最小可行产品）或内容IP原型（播客）。鼓励大家以“真实场景”为锚，不设主题限制，我们特别鼓励参赛者探索以下方向：<br>\n\n| 推荐方向 | 示例 | \n| -------- | -------- | \n| AI生产力与提效   | 智能办公、代码辅助、财务助手等多智能体工作流创新 | \n|  AI赋能社会价值  | 无障碍创新、银发关怀、教育普惠、文化活化、公共健康等 | \n| AI出海与营销   |出海电商与营销增长工具、出海AI玩具/挂件、AI出海教育产品等  | \n|  AI赋能内容IP  |一个完整的播客系列或一个内容IP的完整设定与首批内容展示（如视频、图文等）  | \n\n\n### 联合mixlab发布AIGC创新赛道，可自选以下任意主题参与，本赛道单独评奖：<br>\n\n| 文心大模型✖️mixlab AIGC创新赛道 | \n| -------- |\n| 叙事与内容生成引擎    | \n|  复杂工作流自动化Agent  | \n|  多模态信息处理与合成Agent  | \n|  仿真对话与陪伴Agent  | \n\n评审标准：<br>\n\n| 评分项 | 占比 | \n| -------- | -------- | \n|  创新性与痛点洞察   | 25%   | \n|  产品设计与用户体验   | 25%   | \n|  商业模式与市场潜力  | 25%   | \n|  技术实现效率与AI工具运用  | 25%   | \n\n\n## 报名参与\n1.赛事报名：在本页面报名并且组队。<br>\n2.提交创意：\n* 初赛：在本页面提交项目说明文档（包括创意来源、用户需求、竞品调研、技术架构、商业规划/商业计划书）；<br>\n* 决赛：<br>\n1）提交项目代码库（如GitHub链接、飞桨星河社区项目链接）<br>\n2）项目演示视频（3-5分钟，展示核心功能）<br>\n3）可访问的Demo（飞桨星河社区应用中心、Hugging Face Space等）<br>\n\n3.加入社群，获取活动一手资讯、招募队友：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/df42dab88cac474c8b50bd487a03cfc6c2efd8ea8d814f0b90d582ef8b09f3de?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-24T05%3A37%3A58Z%2F-1%2F%2Fdf9189aa3bd1473b1d27098cee63cc50fb39d1ee58f778d757241faae86c69f3\" width=\"25%\">\n</p>\n\n注：提交创意后，如成功通过初审将有工作人员主动与您取得联系。<br>\n\n## 百万级奖励池\n我们准备了丰富的资源与舞台为这趟AI之旅加速：<br>\n### 总奖金池\n| 奖项名称 | 数量 | 奖金/奖品 | 其他奖励/说明 |\n|---------|------|-----------|--------------|\n| 主赛道冠军 | 1名 | ¥20,000 | 投资机构对接 + 媒体专访机会 |\n| 主赛道亚军 | 1名 | ¥10,000 | 云资源赞助 |\n| 主赛道季军 | 1名 | ¥7,000 | 技术大礼包 |\n| 最佳技术实践奖 | 1名 | ¥5,000 或 等值奖品/服务 | 结合多种技术框架和技术方法，解决复杂技术问题 |\n| 最佳社会影响力奖 | 1名 | ¥5,000 或 等值奖品/服务 | 项目致力于解决环保、教育公平、健康、公益等社会问题，并经评估可取得显著成效 |\n| 最佳商业模式奖 | 1名 | ¥5,000 或 等值奖品/服务 | 项目具备清晰的盈利模式和市场推广策略，最具商业化潜力 |\n| 文心大模型✖️mixlab AIGC赛道优胜奖 | 3名 | ¥5,000 | 联合mixlab发布创新赛道，优胜者有机会推荐至官方案例包装 |\n| 文心大模型✖️mixlab AIGC赛道优秀奖 | 5名 | ¥1,000 | 联合mixlab发布创新赛道，优胜者有机会推荐至官方案例包装 |\n### 资源包\n* 工具与资源：文心大模型API资源包、AI平台算力支持、文心快码专业版账号；<br>\n* 超级导师团：百度技术专家、 知名独立开发者、投资人和行业应用专家，提供赛前培训、赛中指导、路演评审，资深技术大咖沟通；<br>\n* 多维曝光机会：媒体资源曝光、技术大会展示、社区渠道推广与个人IP打造支持；<br>\n* 投融资对接：对接顶尖投资机构、优质孵化器入驻机会、创业空间及创新生态持续加速权益；<br>\n\n\n\n## 赛程赛制\n| 时间段 | 阶段 | 主要活动与安排 |\n| :--- | :--- | :--- |\n| 10月24日 - 11月12日  | **预热与报名** | • 活动报名通道开启 <br>• 线上宣讲会 (10月27日)<br>• 创意与团队征集 |\n| 11月13日 - 11月26日  | **创意与组队** | • 技术工作坊 (四场线上分享)<br>• 创意点子市集：参与者提交初步想法<br>• 组队匹配|\n| 11月27日 - 12月8日  | **线上黑客松&线下Coding Party** | • 集中开发与创作<br>• 中期线上答疑<br>• 创意提交截止 |\n| 12月9日 - 12月15日  | **Demo Day & 孵化** | • 评委初审 (线上评审)<br>• Demo Day暨颁奖典礼 <br>• 赛后资源对接与孵化计划启动 |\n\n<br>"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型应用",
+  "reward": "¥100000奖励池",
+  "signupCount": 417,
+  "startTime": "2025/10/24",
+  "endTime": "2025/12/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/cd46af21721042dabdb85b02b7ce5bb8c87b848dc9c44e7098d344c63ac65da5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-23T07%3A27%3A36Z%2F-1%2F%2F7ae213df4883aa63946ff8396fab262260c5f4e2108c2c57e23ab989d0e54cc9",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/bff462fed3104df3b13206e07e06588d0c7781a1d3154f2eb9f6ab946f3ac287?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-23T09%3A24%3A47Z%2F-1%2F%2F1dea42a5832cef88e353fa05622865225028fa953b4f5212f06a794344dba1cb",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

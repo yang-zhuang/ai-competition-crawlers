@@ -1,0 +1,118 @@
+{
+  "id": 982,
+  "matchName": "国防科技大学人工智能挑战赛-命名实体识别",
+  "matchAbs": "任务为：命名实体识别",
+  "statusCode": 1,
+  "createTime": "2023-05-07 21:12:20",
+  "updateTime": "2025-04-24 19:46:13",
+  "matchKey": "",
+  "processId": 4553,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "NER即命名实体识别任务，主要目的是识别出一个句子中的实体词，以及其对应的实体类型。在不同场景中，需要识别的实体类型也是不同的。\n\n* 报名时间：2025年2月26日至2025年3月15日\n* 比赛时间：2025年3月8日至2025年5月30日"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "\n输入：一个连续完整句子。\n输出：句子中的实体mention以及实体开始符所对应位置offset，对应的实体类型type。\n输入示例：\n\n1.\"text\": \"小伙想不认账，没想到花魁一句话，竟让他瞬间改变主意\"\n\n2.\"text\": \"夏目友人帐：猫咪老师怎么回事，该吃饭了却不见猫！\"\n\n输出示例：\n\n1.\"mention_data\": [{\"mention\": \"小伙\", \"offset\": \"0\", \"type\": \"Other\"}, \n{\"mention\": \"认账\", \"offset\": \"4\", \"type\": \"Other\"}, \n{\"mention\": \"花魁\", \"offset\": \"10\", \"type\": \"Other\"}]}\n\n2.\"mention_data\": [{\"mention\": \"夏目友人帐\", \"offset\": \"0\", \"type\": \"Work\"}, \n{\"mention\": \"猫咪\", \"offset\": \"6\", \"type\": \"Biological\"}, \n{\"mention\": \"老师\", \"offset\": \"8\", \"type\": \"Other\"}, \n{\"mention\": \"猫\", \"offset\": \"22\", \"type\": \"Biological\"}]}\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "任务提示\n\nNER任务的基本解决方法当成一个序列分类任务，一般采用BIO、BIOES等标注预测方法，这里主要介绍BIO标注方法。BIO标注方法，就是给句子中的每一个单词都标注一个标签，这个标签由两部分组成：一部分是该单词所属实体的位置，其中B表示该单词是实体的第一个单词，I表示该单词是实体的中间单词，O表示不是实体；另一部分是该单词对应的实体类型，例如在上面的News类型NER任务中，就需要预测单词属于location还是person。因此，最终每个单词都被标注为BIO+实体类型的形式，这是一个文本序列分类任务。\n而假如说获得了一个句子的BIO的标注，就可以根据标注，提取出每一个实体的信息，包括实体对应的文本，对应的位置，以及实体的类型。举一个例子：\n\n对于Text: \"2015春晚 廖昌永 殷秀梅歌曲《共筑中国梦》\", \n假如标注序列为：\n\n2-O 0-O 1-O 5-O 春-B-Event晚-I-Event 廖-B-Person昌-I-Person永-I-Person 殷-B-Person秀-I-Person梅-I-Person歌-B-Other曲-I-Other《-O共-B-Work筑-I-Work中-I-Work国-I-Work梦-I-Work 》-O\n\n那么可以提取出以下实体以及对应的实体信息\n[{\"mention\": \"春晚\", \"offset\": \"4\", \"type\": \"Event\"}, \n{\"mention\": \"廖昌永\", \"offset\": \"7\", \"type\": \"Person\"}, \n{\"mention\": \"殷秀梅\", \"offset\": \"11\", \"type\": \"Person\"},\n{\"mention\": \"歌曲\", \"offset\": \"14\", \"type\": \"Other\"}, \n{\"mention\": \"共筑中国梦\", \"offset\": \"17\", \"type\": \"Work\"}]}\n\n注意这里的Offset要计入空格，为对应的实体的开始位置，而结束位置可以根据offset加上实体的长度计算获得。\n这也是本任务的实现形式。\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "将自己得到的结果文件命名为mydev.json.\n自己得到的结果文件格式与data.json的格式一致，格式如下：\n\n{\"text_id\": \"1\", \"text\": \"小品《战狼故事》中，吴京突破重重障碍解救爱人，深情告白太感人\", \"mention_data\": [{\"mention\": \"小品\", \"offset\": \"0\", \"type\": \"Other\"}, {\"mention\": \"战狼故事\", \"offset\": \"3\", \"type\": \"Work\"}, {\"mention\": \"吴京\", \"offset\": \"10\", \"type\": \"Person\"}, {\"mention\": \"障碍\", \"offset\": \"16\", \"type\": \"Other\"}, {\"mention\": \"爱人\", \"offset\": \"20\", \"type\": \"Other\"}]}\n\n{\"text_id\": \"2\", \"text\": \"甄嬛传：安陵容怀孕时，雍正经常摸她的肚子，原来这动作大有深意\", \"mention_data\": [{\"mention\": \"甄嬛传\", \"offset\": \"0\", \"type\": \"Work\"}, {\"mention\": \"安陵容\", \"offset\": \"4\", \"type\": \"Person\"}, {\"mention\": \"怀孕\", \"offset\": \"7\", \"type\": \"Culture\"}, {\"mention\": \"雍正\", \"offset\": \"11\", \"type\": \"Person\"}, {\"mention\": \"肚子\", \"offset\": \"18\", \"type\": \"Culture\"}, {\"mention\": \"动作\", \"offset\": \"24\", \"type\": \"Other\"}, \n{\"mention\": \"深意\", \"offset\": \"28\", \"type\": \"Other\"}]}\n\n注意自己的结果文件的text_id需要与测试集的text_id保持一致，text_id对应文本保持一致。\n\n对于给定的中文短文本，系统输出的结果中包含给定中文短文本中出现的所有命名实体的预测结果。我们通过将输出结果与人工标注的集合进行比较来计算准确率(Precision)，召回率(Recall)和F1分值(F1 score)并计算score。\n\n具体计算过程如下所示：\n\n对于给定的第 i 条短文本输入（假设golden标注集中共有 I 条中文标注数据），此短文本输入中有 n 个mention：\n\n$M_i=\\{m_1,m_2,m_3…m_n\\}$，\n\n每个mention的实体为：\n\n$E_i=\\{e_1,e_2,e_3…e_n\\}$ ，\n\n实体标注系统输出标注结果如下：\n\n$E’_i=\\{e’_1,e’_2,e’_3…e’_n\\}$ ，\n\n则实体标注的准确率定义如下：\n$$\nP=\\frac{\\sum_{i \\in I}\\left|E_i \\bigcap E_i^{\\prime}\\right|}{\\sum_{i \\in I}\\left|E_i^{\\prime}\\right|}\n$$\n实体标注的召回率定义如下：\n$$\nR=\\frac{\\sum_{i \\in I}\\left|E_i \\bigcap E_i^{\\prime}\\right|}{\\sum_{i \\in I}\\left|E_i\\right|}\n$$\n其中，I 表示golden标注集的Text数目。 实体标注的F1值定义如下：\n$$\nF 1=\\frac{2 * P * R}{P+R}\n$$\n\n最终的score值为P+R+F1。\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 4553,
+      "matchId": 982,
+      "processName": "2025命名实体识别",
+      "startTime": "2025-02-26 00:00:00",
+      "endTime": "2025-05-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-02-26 00:00:00",
+      "signupDeadline": "2025-04-26 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Precision\",\"Recall\",\"F1\"],\"zh\":[\"score\",\"Precision\",\"Recall\",\"F1\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3795,
+      "matchId": 982,
+      "processName": "2024命名实体识别",
+      "startTime": "2024-05-28 00:00:00",
+      "endTime": "2024-06-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-06-01 00:00:00",
+      "signupDeadline": "2025-04-26 23:59:59",
+      "columns": "{\"en\":[\"score\",\"Precision\",\"Recall\",\"F1\"],\"zh\":[\"score\",\"Precision\",\"Recall\",\"F1\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "学分",
+  "signupCount": 368,
+  "startTime": "2025/02/26",
+  "endTime": "2025/05/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/ea7500b2cda34c9ebad71b5323d197f54257b3ea657c4901b27dd4e5bfb66be9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A46Z%2F-1%2F%2Fd2fd64b54c84701f7185d505d515b9f223bd50dc4f0b17ba4dce686677483240",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f7abeae0daf0419dbc557932d6c2b26ff9f81b901acb4e4da2bc30f0a6f46880?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A46Z%2F-1%2F%2F84ce57eadc84c5c717120e06c1d734d2be52d02d08c5d41fd7fad65b20e90720",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

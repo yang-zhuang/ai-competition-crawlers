@@ -1,0 +1,65 @@
+{
+  "id": 1099,
+  "matchName": "文心一言Prompt模版应用赛",
+  "matchAbs": "「0️⃣代码」三步搞定最简单的提示应用，下一个爆款应用缔造者就是你！赢取文心一言专业版体验卡",
+  "statusCode": 1,
+  "createTime": "2023-10-25 16:44:16",
+  "updateTime": "2023-10-31 20:27:37",
+  "matchKey": "",
+  "processId": 3199,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 点击前往比赛交流：[https://aistudio.baidu.com/community/channel/105]( https://aistudio.baidu.com/community/channel/105 )\n\n\n![98b584b595e56dd761d731d01.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/3dbe3ec61e0446ff947120228921cb7690d0f05094cc4af3add2c5c641b8fb79?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-10-25T08%3A50%3A37Z%2F-1%2F%2F064b0617f8f5fc5d4b89d710f751c387e6b838e368d137fee81aabdb68d62b24)"
+    },
+    {
+      "tabName": "应用发布教程",
+      "tabKey": "related-material",
+      "md": "# 点击前往查看教程：[https://aistudio.baidu.com/community/channel/105]( https://aistudio.baidu.com/community/channel/105 )"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "无需于该处提交结果，报名并发布应用即可"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "Prompt",
+  "reward": "文心一言专业版体验卡",
+  "signupCount": 135,
+  "startTime": "2023/10/24",
+  "endTime": "2023/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/5706c3dda6bb4ad29cb02ddc395d505d15cb0ae30904441293b4b54794ea7e08?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A52Z%2F-1%2F%2F85c98f34f0c8cbea576e23139436d85a3bcfe9825bd6aa15acd91fff235ade9c",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/ad3dc31db5d643aea9bd3c0907934aec0c11dee218e74784b7b224353cc238e0?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A53Z%2F-1%2F%2F65dcee73ddaf62454c8caf0374c906a7facd82b4e297f4b4485f4c3cf941a892",
+  "forumUrl": "https://aistudio.baidu.com/community/channel/105",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

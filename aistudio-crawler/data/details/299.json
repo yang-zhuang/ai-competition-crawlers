@@ -1,0 +1,75 @@
+{
+  "id": 299,
+  "matchName": "2022中意青年未来时尚设计大赛",
+  "matchAbs": "面向时尚领域，通过使用飞桨的框架和产品进行艺术与科技相结合的算法设计、视觉设计、产品设计或技术创新。",
+  "statusCode": 1,
+  "createTime": "2022-05-16 13:59:43",
+  "updateTime": "2022-09-14 11:10:12",
+  "matchKey": "",
+  "processId": 902,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 大赛背景\n\n2021年4月19日，在清华大学建校110周年校庆之际，习近平总书记来到清华大学考察，与师生代表座谈并发表重要讲话。为积极引导广大青年贯彻落实习近平总书记指示的“美术、艺术、科学、技术相辅相成、相互促进、相得益彰”，“要增强文化自信，以美为媒，加强国际文化交流”，中意青年未来时尚设计大赛其应若响，隆重起航。\n\n本届大赛倡导艺术与科技相融合，以美为媒，搭建国际化时尚创新平台，探索前沿时尚趋势，引领未来时尚主张。\n\n近日，百度飞桨（PaddlePaddle）与清华大学中意设计创新基地（CIDIH）达成合作，共同设立了飞桨AI时尚设计专区，希望来自各个学科的选手们面向时尚、设计、艺术等领域，通过使用飞桨的框架和产品进行艺术与科技相结合的算法设计、视觉设计、产品设计或技术创新。\n\n\n# 赛题任务\n\n赛道关注于纺织、印染、服装和配饰领域的智能化和数字化，希望选手充分挖掘在时尚设计中，体现可持续理念的材料创新、技术创新、消费场景创新、环境友好发展等方面的数字化和智能化潜力，打造优秀的科技+时尚解决方案，包括但不限于：流行色分析、智能穿搭、面料数字纹样生成、电子服装、智能包装设计、智能质检、生产智能化与数据可视化等领域。\n\n\n# 奖项设置 \n\n| 名称 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 中国轻纺城杯特奖 | 3名 | 税前奖金12万元人民币|\n| 最佳创意奖 | 3名 | 税前奖金2万元 |\n| 最具商业价值奖| 12名 | 税前奖金1万元|    \n| 创新设计师奖 | 12名 | 税前奖金1万元 |   \n\n\n**各奖项均由组委会分别颁发奖金、证书和奖杯；**\n\n\n# 比赛福利  \n\n**1. 报名参赛即可免费申领算力**      \n\t100小时 GPU Tesla V100算力卡；  \n**备注：** 报名成功后，即可在「数据集介绍」tab 获取申请地址。\n     \n**2. 优秀项目官方推荐机会**    \n* 文章宣传：飞桨公众号官方渠道送你出道；  \n* 直播讲解：飞桨B站直播间供你一展身手；  \n*  比赛期间，选手可随时在AI Studio提交项目，获得AI Studio提供的更多曝光机会。     \n\n**3. Paddle Paddle工程师1对1指导**       \n* 加入比赛交流群，即可与百度资深工程师零距离交流，优秀项目作者更有机会接受1对1技术指导。   \n        \n**4. 飞桨PPDE 绿色通道**    \n* 优秀项目作者将获得飞桨PPDE技术专家申请绿色通道。    \n\n\n# 赛程安排\n\n| 时间 | 赛程 | \n| -------- | -------- |\n| 2021/05/16  | 正式启动飞桨专区注册报名和提交 |\n| 2021/08/31  | 飞桨专区评审 |\n| 2021/09| 总决赛评审及颁奖典礼 |\n\n\n# 参赛方式及规则\n\n1. 所有参赛选手都必须在百度大脑AI Studio平台注册报名。百度大脑AI Studio作为官方指定的竞赛日常训练平台，集开放数据、开源算法、免费算力为一体，帮助开发者提供高效的学习和开发环境。登录[AI Studio](https://aistudio.baidu.com/aistudio/index)查看更多内容；     \n2. 所有参赛选手**必须同时在中意青年未来时尚设计[大赛官网](https://http://ciyff.cidih.tsinghua.edu.cn/index.htm )注册报名；**  \n3. 队伍名的设定不得违反中国法律法规或社会公序良俗，且**参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等 字样**。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n4. 欢迎加入比赛交流群！\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/960b727c2e3541edb61faa375e5ed6d38b1775f021e54ea3800663011435dbcf?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9e00855251619bdcd97813a1f588cf1ff18f8182c00a2a3871fd114ce09fd7ba\" alt=\"图\" width=\"200\" height=\"200\">    \n\n# 反作弊说明     \n\n1. **公平竞技：** 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；  \n2.  **组织声明：** 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；   \n3.  **作品产权：** 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。  \n\n# 其他\n\n1. 本次比赛不收取任何报名费用；  \n2. 百度在法律法规许可范围内对本比赛规程享有解释权。  \n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "赛道关注于纺织、印染、服装和配饰领域的智能化和数字化，希望选手充分挖掘在时尚设计中，体现可持续理念的材料创新、技术创新、消费场景创新、环境友好发展等方面的数字化和智能化潜力，打造优秀的科技+时尚解决方案，包括但不限于：流行色分析、智能穿搭、面料数字纹样生成、电子服装、智能包装设计、智能质检、生产智能化与数据可视化等领域。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "AI+纺织业",
+  "reward": "￥660,000",
+  "signupCount": 147,
+  "startTime": "2022/05/16",
+  "endTime": "2022/07/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/953c191c796142488ccea1bfe2c531daaec093843e1648059e31ec412adec425?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A58Z%2F-1%2F%2Ff4460078ec7f35fec4acbd3520fa5a104545f646b7f20f3b30275a833d38d66b",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/42111d67264948b89cadd13e69b585a313945c18e6394c9791e01a0d3a9f65c9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A06Z%2F-1%2F%2Fad069dcff3adc330b56e98f2b97c035fce8f80733eda5eda0fa6590496c0a9f9",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

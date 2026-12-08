@@ -1,0 +1,118 @@
+{
+  "id": 1093,
+  "matchName": "2023 CCF BDCI 文心一言插件设计与开发",
+  "matchAbs": "CCF大数据与计算智能大赛（简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。本赛题参赛作品应为具有适用场景和对应功能的原创性文心一言插件，期望参赛队伍以文心一言平台的插件机制为基础，设计和开发具有实际使用场景的创新应用。",
+  "statusCode": 1,
+  "createTime": "2023-10-07 13:24:49",
+  "updateTime": "2023-11-27 21:49:24",
+  "matchKey": "",
+  "processId": 3193,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "大赛介绍",
+      "tabKey": "introduction",
+      "md": "CCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛迄今已成功举办十届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的18万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n本赛题为大赛赛题之一，查看全部赛题可进入[ 2023 CCF大数据与计算智能大赛（CCF BDCI） 官网](https://www.datafountain.cn/special/BDCI2023?target=1000010&special=BDCI2023)\n\n<br />\n\n**【赛题介绍】**\n聚焦跨模态能力、专业领域数据信息、外部服务打通等设计方向，以文心一言平台的插件机制为基础，设计开发符合场景需求的插件应用。\n\n<br />\n\n开发思路：\n<br />\n1.插件能充分应用LLM的理解、推理、记忆、生成能力\n<br />\n2.插件能在文心一言基础上引入新的信息或服务\n<br />\n3.插件不仅聚焦高频场景，也欢迎面向小而精的长尾需求\n<br />\n<br />\n希望选手洞察真实需求，开发解决实际问题的生产力工具\n<br />\n希望选手有专业领域数据信息，可以打造特定行业的AI助手\n<br />\n或擅长跨模态技术，可以接入酷炫的AIGC影音生成\n<br />\n或有好玩有趣的游戏点子，可以带来令人耳目一新的娱乐体验\n<br />\n![截屏2023-11-08 下午5.41.20.png](https://bj.bcebos.com/v1/ai-studio-match/file/99d1f128ba4e4c67834a3b2a09bd3ccffabe53a34902446e8f798228f4ce1c70?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-08T09%3A41%3A40Z%2F-1%2F%2F6b7816d3dc7d0ff9d24901182490996bd381de8580c015cecbc8f6f190861ac8)\n<br />\n参赛作品必须遵循文心一言插件的[开发指南](https://yiyan.baidu.com/developer/doc)、开发标准等相关协议及规定，并且能够在文心一言平台上正常运行。\n\n\n<br />\n\n**【赛程规划】**\n\n该赛题采用初赛、决赛的“二级赛制”，具体赛程安排如下：\n\n2023/09/25-11/27，初赛阶段：\n\n* 2023/09/25（12:00），发布大赛赛题，选手可登录飞桨AI Studio星河社区或大赛官网报名百度赛题；\n* 2023/11/27（24:00），截止报名组队；\n* 2023/11/27（24:00），截止初赛作品提交，以参赛团队最后一次提交的资料为准进行作品评审；\n* 2023/11/28-12/6，初赛作品评审，TOP10团队入围决赛；\n\n2023/12/7-12/17，决赛阶段：\n\n* 2023/12/7-12/12，决赛资料提交;\n* 2023/12/15，决赛评审（线下）；\n* 2023/12/16-12/17，决赛嘉年华系列活动（详情请关注后续通知）\n\n<br />\n\n**备注：**\n**本页面作为赛题训练场，在初赛阶段为各位选手提供免费的大模型生产力工具、算力资源、技术支持与指导，助力大家在主赛场中取得优异成绩。选手可在AI Studio免费调用文心一言的能力并调试应用，并在本页面提交初赛作品，提交有效作品即可获得技术方案指导和精美伴手礼，作品提交请在PC端进行操作；<br />\n该赛题最终排名榜单以大赛官网发布的结果为准；<br />\n以上赛程安排均为北京时间计算，赛程时间根据实际情况有调整的可能。**\n\n[**点击加入赛事交流频道**](https://aistudio.baidu.com/community/channel/957)\n<br />\n\n**【奖项设置】**\n\n* 赛题奖项\n![截屏2023-10-07 下午2.54.29.png](https://bj.bcebos.com/v1/ai-studio-match/file/714595ae1f34456ab74f5d1ca36118cff901c6cfdf024a1893bd08038c9ed7b1?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-10-07T06%3A55%3A06Z%2F-1%2F%2Fcb058beae4cf0afc52a22a11f56c5555281d9b87a321b3b5e34526962058feb0)\n<br />▪ 比赛中获得有效成绩的参赛者，比赛结束后可获得电子证书。\n\n* 赛事奖项\n![截屏2023-10-07 下午2.55.34.png](https://bj.bcebos.com/v1/ai-studio-match/file/f26771cb8b174046b2ca261d93305df47a8494ba783c45689f8248de40c67d03?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-10-07T06%3A55%3A43Z%2F-1%2F%2Feb23a79ab0a8dba851ce91ea406de2403b85394d20f5f644ef88e6c1308d6176)\n\n<br />\n\n**【参赛规则】**\n\n* 报名组队\n\n参赛人群：大赛面向全球征集参赛团队，不限年龄、国籍，高校、科研院所、企业从业人员等均可登录官网报名参赛；\n报名要求：参赛选手可报名不同赛道多个赛题，但在同一赛题中仅能报名参加一支团队。报名时所有团队成员需提供个人基本信息，并进行实名认证；参赛选手应当保证身份信息的真实性。大赛组委会承诺其中涉及个人隐私的内容予以保密；\n组队要求：所有报名参加同一赛题的参赛者，可进行组队操作。所有参赛选手应在截止日期前自行完成组队，每队1-5人，不可重复组队。并以团队身份提交各阶段的作品材料，一旦进入团队，不可退出队伍。为保证每支参赛团队享有相对平等的提交机会，各赛题组队需满足组队成员在赛题中的提交总次数≤开赛天数*赛题每天提交次数；\n队长责任制：各团队队长作为团队的负责人，需自行进行团队内部分工和协调，并承担与大赛组委会对接沟通（包括但不限于晋级入围、团队信息收集、作品审核、线下活动、奖金发放等）的责任；\n回避原则：大赛出题的人员及所在部门人员禁止参与所出具的赛题（可参与其他赛题），直接参与大赛策划、组织、技术服务的工作人员等相关人士禁止参赛，禁止委托他人参赛或违规指导参赛团队。\n\n* 作品要求\n\n作品原创：参赛作品必须保证原创性，不违反任何中华人民共和国有关法律法规，不侵犯任何第三方知识产权或其他权利，一经发现或经权利人提出并查证，大赛组委会将取消其比赛资格和成绩并进行严肃处理；\n作品知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归出题单位、参赛者、官方竞赛平台三方共享，大赛组织单位拥有对参赛作品组织投资对接和产品孵化服务的优先权利；大赛组织方及竞赛平台均有权利将参赛作品、比赛信息、参赛团队信息用于宣传品、相关出版物、制定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n竞赛数据说明：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；\n作品合规性：参赛团队需保证提交作品的合规性，若出现下列或其他重大违规的情况，经大赛组委会合议后，取消参赛团队的参赛资格和成绩，获奖团队名单依次顺延。重大违规情况如下：1）使用小号、串通、剽窃他人代码等涉嫌违规、作弊行为；2）不经允许使用外部数据；3）团队提交的材料内容不完整，或提交任何虚假信息；4）参赛团队无法就作品疑议进行足够信服的解释说明；5）提交的作品包含不健康、淫秽、色情或诽谤任何第三方的内容等其他重大违规行为。\n\n* 评审规则\n\n评审条件：所有符合资格的参赛团队在初赛截止日期前所提交的作品均会纳入评审。大赛组委会不对任何因电脑、互联网、移动网络故障而造成的参赛作品损坏、缺失、提交延时等后果承担责任；\n公平竞技：参赛团队禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理；\n评审方向：大赛组委会将组织评审专家对作品进行评审，包括但不限于作品的成熟度、先进性、创新性、实用性、普适性、社会效益、商业价值等因素；\n作品复现及验证：参赛选手需要配合大赛组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，大赛组委会不负责对比赛作品进行更改和调整；\n评审结果确认：大赛专家委员会对作品的评审结果一旦给出则为最终结果，不另对评审结果给出反馈意见。\n\n* 通知和获奖\n\n选手通知：大赛组委会将通过参赛团队预留的联系方式邀请参赛团队参与大赛各项活动，若参赛团队在相关通知发出后3日内未答复，则视为自动放弃相应机会，主办方有权顺位递补其他参赛团队；\n奖金纳税：所有获奖的参赛团队将得到相应比赛奖金（奖金以人民币计算）或配套基金，奖金个人所得税或其他形式税费将由获奖者承担，由大赛组委会代缴；\n奖金分配：获奖团队的奖金统一发放给团队队长，团队队长应自行负责在其成员之间分配和分发奖金与奖品，主办方对此将不承担任何责任。\n\n* 组织方权利\n\n大赛组委会保留拒绝某人、某团队参赛或提交作品的权利；\n大赛组委会拥有对比赛违规、作弊行为的判定权利和处置权利，对影响比赛组织及比赛公平性的参赛团队，大赛组委会保留收回或拒绝授予其奖项、奖金的权利；\n若因故出现数据更新、评审代码更新、作弊检查等原因，大赛组委会有权对参赛结果进行重新测评并更新排行榜；\n大赛组委会保留修改比赛各环节时间，包括但不限于作品提交截止日期、线上线下活动日期以及路演、颁奖典礼日期的权利；\n大赛组委会保留调整比赛各阶段入围团队数量的权利，调整奖项设置及奖金数额的权利，收回或拒绝授予某个特定参赛团队奖项、奖金的权利；\n大赛组委会保留对比赛规则进行调整修改的权利，大赛主办方拥有对大赛的最终解释权。\n\n<br />\n\n**【组织结构】**\n\n• 主办单位\n中国计算机学会\n\n• 承办单位\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、CCF软件工程专业委员会、教育部易班发展中心、LandInn兰亭、DataFountain\n\n• 专题赛合作\n360未来安全研究院\n\n• 金牌赛题合作\n京东、蚂蚁技术研究院、智谱清言、百度文心一言、联通数科\n\n• 银牌赛题合作\n百度Apollo、算能\n\n• 官方竞赛平台\nLandInn兰亭、DataFountain\n\n• 生态合作伙伴\n深圳数据交易所、Datawhale、aifuture、赛氪"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "**赛题任务**\n聚焦跨模态能力、专业领域数据信息、外部服务打通等设计方向，以文心一言平台的插件机制为基础，设计开发符合场景需求的插件应用。\n<br />\n<br />\n开发思路：\n<br />\n1.插件能充分应用LLM的理解、推理、记忆、生成能力\n<br />\n2.插件能在文心一言基础上引入新的信息或服务\n<br />\n3.插件不仅聚焦高频场景，也欢迎面向小而精的长尾需求\n<br />\n<br />\n希望选手洞察真实需求，开发解决实际问题的生产力工具\n<br />\n希望选手有专业领域数据信息，可以打造特定行业的AI助手\n<br />\n或擅长跨模态技术，可以接入酷炫的AIGC影音生成\n<br />\n或有好玩有趣的游戏点子，可以带来令人耳目一新的娱乐体验\n<br />\n![截屏2023-11-08 下午5.41.20.png](https://bj.bcebos.com/v1/ai-studio-match/file/52019f961c29423eb603706ff0420f5c8354279ca9644e2581a3fae38208fae8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-08T09%3A41%3A57Z%2F-1%2F%2F754a0904718106de8570686b606145a55069b4c40bd27a4f79035b2cdfc20d71)\n\n参赛作品必须遵循文心一言插件的[开发指南](https://yiyan.baidu.com/developer/doc)、开发标准等相关协议及规定，并且能够在文心一言平台上正常运行。\n<br />\n**评测标准**\n<br />\n![WechatIMG115.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/d435ca8874b94d57b592285dfad82ed653784a4976c84b699365b479afcb1e3f?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-10-08T02%3A55%3A32Z%2F-1%2F%2F6f4e09192ea20973c62e988e1cab1f684c328ea82984280067374a6533477c4d)"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "[文心一言官网](https://yiyan.baidu.com)\n<br />\n[文心一言插件开发权限申请](https://yiyan.baidu.com/developer)（提交申请后将在2小时内开通权限）\n<br />\n[文心一言插件开发者文档](https://yiyan.baidu.com/developer/doc)\n<br />\n[星河社区ERNIE-Bot SDK 使用说明](https://aistudio.baidu.com/cooperate/erniebotsdk)\n<br />\n[ERNIE Bot SDK基础使用教程](https://aistudio.baidu.com/projectdetail/6779542) 讲解 EB SDK快速完成包含文本创作、通用对话、语义向量、AI作图在内的多项任务\n<br />\n[ERNIE Bot SDK进阶教程](https://aistudio.baidu.com/projectdetail/6779597) 讲解 EB SDK提供的函数调用(Function Calling)功能，用户可以从大模型获取结构化数据，进而利用编程手段将大模型与已有的内外部API结合以构建应用\n<br />\n[ERNIE-Bot-SDK基础功能体验Demo](https://aistudio.baidu.com/application/detail/7545) \n<br />\n[ERNIE-Bot-SDK函数调用功能体验Demo](https://aistudio.baidu.com/application/detail/7514)\n<br />"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "本页面作为赛题训练场，在初赛阶段为各位选手提供免费的**大模型生产力工具、算力资源、技术支持与指导**，助力大家在主赛场中取得优异成绩。选手可在AI Studio免费调用文心一言的能力并部署应用，以调试和演示插件预期功能；<br />\n该赛题最终排名榜单以大赛官网发布的结果为准；<br />\n**11月20日前在本页面提交初赛作品可获得技术方案指导和精美伴手礼。**\n\n<br />\n\n**提交要求**\n\n初赛阶段：插件设计与开发策划书提交（提交zip文件命名为：团队名称-插件名称）\n\t参考模板：插件设计与开发策划书[模板](https://docs.qq.com/doc/DSU15ekxDcGR0eGFv)\n\t\n备注：如提交后显示状态“异常”无需担心，已经提交成功\n<br />\n决赛阶段：插件配置文件提交（提交zip文件命名为：团队名称-插件名称）\n\t插件配置文件demo：以本地调试为例的示例demo文件 [百度网盘下载链接](https://pan.baidu.com/share/init?surl=K7wjPMPMprxtosnF5D-3tQ&pwd=q7xa)，提取码: q7xa，可参考demo快速跑通。\n<br />"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3193,
+      "matchId": 1093,
+      "processName": "决赛",
+      "startTime": "2023-11-28 00:00:00",
+      "endTime": "2023-12-12 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-11-28 00:00:00",
+      "signupDeadline": "2023-11-27 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3192,
+      "matchId": 1093,
+      "processName": "初赛",
+      "startTime": "2023-10-07 00:00:00",
+      "endTime": "2023-11-27 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-10-07 00:00:00",
+      "signupDeadline": "2023-11-27 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "大语言模型、插件开发",
+  "reward": "10万",
+  "signupCount": 630,
+  "startTime": "2023/10/07",
+  "endTime": "2023/12/17",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e45052efc6af4ccda59f15b4506a4bec9653e7ff47a04341bde36f40bf111f07?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A52Z%2F-1%2F%2F0f8bda51db1ae7c3b271bbfcee4796621bee87375504ccf6bc2002739a4b4323",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/6aced0689f9d44be8fe223359fe5bfca3b43405188394965b972e7207c1f0e14?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A52Z%2F-1%2F%2F135b375896606cbd47a1c6f48a1acb248e2fd567e92d82f979f385633df78f83",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

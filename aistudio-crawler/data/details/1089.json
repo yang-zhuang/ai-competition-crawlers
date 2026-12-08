@@ -1,0 +1,118 @@
+{
+  "id": 1089,
+  "matchName": "应用数据可视化分析创意作品",
+  "matchAbs": "参赛选手须基于平台提供的丰富数据，进行分析挖掘与可视化呈现，辅助教育数字化决策，助力我国教育高质量均衡发展。",
+  "statusCode": 1,
+  "createTime": "2023-09-24 11:43:34",
+  "updateTime": "2023-11-12 02:40:41",
+  "matchKey": "",
+  "processId": 3112,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题背景**\n\n参赛选手须基于平台提供的丰富数据，进行分析挖掘与可视化呈现，辅助教育数字化决策，助力我国教育高质量均衡发展。选手的作品可包括但不限于数据新闻报告、数据可视化海报和交互式可视化网页等形式。 \n\n# **赛程赛制**\n\n\n|      重要节点 | 时间 |\n| -------- | -------- |\n| 比赛开放报名时间            | 2023.9.28    |\n| 初赛作品提交截止时间    | 2023.11.15   |\n| 复赛作品提交截止时间     | 2024.12.15   |\n| 榜单公布时间                    | 2024年1月中旬         |\n\n# **奖项设置**\n\n| 奖项 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖     | 一名    | 50000     |\n| 二等奖     | 两名    | 30000     |\n| 三等奖     | 三名    | 20000     |\n\n# **参赛对象及要求**\n## **参赛对象：**\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。大赛主办单位中有机会提前接触赛题和数据的人员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项。\n\n## **参赛要求：**\n*  支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n*  参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n# **参赛方式及规则**\n* 所有参赛选手在AI Studio平台报名及提交作品，作品提交要求见【提交结果】页\n* 参赛选手报名后可在“我的团队”页面组队。每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n* 队伍名的设定不得违反中国法律法规或社会公序良俗，若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍 ；\n* 每名参赛选手只能参加一支队伍，一旦发现某选手以注册多个账号的方式参加多支队伍，将取消相关队伍的参赛资格。\n\n# **参赛须知**\n* 公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；\n* 组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；\n* 作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。\n\n# **反作弊说明**\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n* 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n* AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n# **其他**\n本次比赛不收取任何报名费用；<br>\n主办方在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **赛题背景**\n参赛选手须基于平台提供的丰富数据，进行分析挖掘与可视化呈现，辅助教育数字化决策，助力我国教育高质量均衡发展。选手的作品可包括但不限于数据新闻报告、数据可视化海报和交互式可视化网页等形式。\n\n# **比赛任务**\n选手的作品可包括但不限于数据新闻报告、数据可视化海报和交互式可视化网页等形式。 \n\n# **数据简介**\n提供脱敏后5个区域的代表城市（匿名）师生在每个学期第二个月的内容访问数据。\n\n# **数据说明/数据描述**\n\n<style>\ntable th:first-of-type {\n    width: 100pt;\n}\ntable th:nth-of-type(2) {\n    width: 120pt;\n}\ntable th:nth-of-type(3) {\n    width: 180pt;\n}\n\t\n</style>\n<table>\n<tr>\n<th><b>角色</b></th>\n<th ><b>类型</b></th>\n<th><b>字段</b></th>\n</tr>\n<tr>\n<td rowspan=15>老师</td>\n<td rowspan=6>身份数据</td>\n<td>用户代码</td>\n</tr>\n<tr>\n<td>年龄</td>\n</tr>\n<td>性别 </td>\n</tr>\n</tr>\n<td>年龄 </td>\n</tr>\n</tr>\n<td>职称 </td>\n</tr>\n</tr>\n<td>学科领域 </td>\n</tr>\n</tr>\n<td rowspan=9>浏览数据 </td>\n</tr>\n</tr>\n<td>资源访问时间 </td>\n</tr>\n</tr>\n<td>资源类型 </td>\n</tr>\n</tr>\n<td>资源时长 </td>\n</tr>\n</tr>\n<td>资源标题 </td>\n</tr>\n</tr>\n<td>资源标签 </td>\n</tr>\n</tr>\n<td>资源访问时长 </td>\n</tr>\n</tr>\n<td>资源访问设备 </td>\n</tr>\n</tr>\n<td>资源访问动作 </td>\n</tr>\n</tr>\n<td rowspan=15>学生 </td>\n</tr>\n</tr>\n<td rowspan=3>身份数据 </td>\n</tr>\n</tr>\n<td>用户代码 </td>\n</tr>\n</tr>\n<td>年龄 </td>\n</tr>\n</tr>\n<td rowspan=9>浏览数据 </td>\n</tr>\n</tr>\n<td>资源访问时间 </td>\n</tr>\n</tr>\n<td>资源类型 </td>\n</tr>\n</tr>\n<td>资源时长 </td>\n</tr>\n</tr>\n<td>资源标题 </td>\n</tr>\n</tr>\n<td>资源标签 </td>\n</tr>\n</tr>\n<td>资源访问设备 </td>\n</tr>\n</tr>\n<td>资源访问时长 </td>\n</tr>\n</tr>\n<td>资源访问动作 </td>\n</tr>\n</table>\n\n# **评测指标**\n专家将根据作品的以下维度进行打分：\n* 选题定位；\n* 数据挖掘与分析；\n* 作品整体效果；\n* 决策参考价值。\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# **文本资料**\n静待后续公布......\n\n# **视频资料**\n静待后续公布......"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **提交内容及格式**\n静待后续公布......\n\n# **提交方式**\n静待后续公布......\n\n# **提交注意事项**\n静待后续公布......\n\n# **提交示例**\n静待后续公布......\n\n# 评价指标\n静待后续公布......\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3112,
+      "matchId": 1089,
+      "processName": "复赛",
+      "startTime": "2023-11-15 23:59:59",
+      "endTime": "2023-12-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-12-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3111,
+      "matchId": 1089,
+      "processName": "初赛",
+      "startTime": "2023-09-28 00:00:00",
+      "endTime": "2023-11-15 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-11-01 00:00:00",
+      "signupDeadline": "2023-11-15 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "应用数据挖掘与分析",
+  "reward": "￥170000元",
+  "signupCount": 38,
+  "startTime": "2023/09/28",
+  "endTime": "2024/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/f05a8815f5504b91a7d3606b977e432270522f312933416e8bab5874741489d3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A52Z%2F-1%2F%2F551ec3f6139190339258e4bd2eec550636c767f2a94051f54fb48a6ebedbcdf8",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

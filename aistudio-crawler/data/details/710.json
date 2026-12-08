@@ -1,0 +1,87 @@
+{
+  "id": 710,
+  "matchName": "广西科技大学第十届大学生科技节-百度人工智能大赛",
+  "matchAbs": "AI因我更精彩",
+  "statusCode": 1,
+  "createTime": "2022-11-12 00:13:54",
+  "updateTime": "2022-11-15 19:09:07",
+  "matchKey": "",
+  "processId": 1789,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **大赛主题：AI因我更精彩**\n\n# **参赛形式和要求**\n\n（一）全校全日制在册学生。以个人形式参赛，参赛选手名字都必须使用真实姓名和填写真实联系方式。具体填写附件1\n（二）本次大赛是由百度人工智能教研团队联合共同打造，参加本次大赛的团队成员可以先到百度提供的免费课堂中进行学习《深度学习》、《AI STUDIO平台学习》等基础课程。\n（三）以学院为单位收集报名名单，请于11月17日（星期四）17:00前统一交至启迪数字学院学生工作办公室，科技大楼11楼西侧11-21办公室，电子版材料一并报送邮箱：3127572505@qq.com。\n\n赛事联系人：李珍妮，电话：13907722363。\n\n# **评分标准**\n由百度公司会组织参赛选手进行线上集中考核评分。\n\n# **评比及奖励办法**\n由承办单位组织百度公司专家进行评比。大赛按照参赛人数比例以及所获得分数设置一等奖 1 名、二等奖 2 名、三等奖 3 名、优胜奖若干名。\n五、比赛时间、方式和比赛邀请码。\n比赛时间：2020年11月21日至12月9日 \n比赛方式：线上。\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1789,
+      "matchId": 710,
+      "processName": "比赛",
+      "startTime": "2022-11-12 00:06:58",
+      "endTime": "2022-12-09 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-12 00:06:58",
+      "signupDeadline": "2022-12-09 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "创意赛事",
+  "reward": "获奖证书",
+  "signupCount": 355,
+  "startTime": "2022/11/12",
+  "endTime": "2022/12/09",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/8014863a12584bb0a5eb4bd1ce440ea766d9915dc8f749f78aadb8b8b5f8a38f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A26Z%2F-1%2F%2Ffcaaf04aafae54e9c1b226435c86034ae5a67e8f3b67dc80455066a344a99736",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1587,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

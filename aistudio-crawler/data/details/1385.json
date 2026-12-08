@@ -1,0 +1,65 @@
+{
+  "id": 1385,
+  "matchName": "GitCode & 文心大模型 & 智源研究院AI 应用开发大赛",
+  "matchAbs": "GitCode联合百度文心4.5与智源研究院，基于文心大模型4.5和OpenSeek数据集，以FlagEval评测护航，邀全球开发者共赴AI应用创新赛！",
+  "statusCode": 1,
+  "createTime": "2025-09-04 11:30:56",
+  "updateTime": "2025-10-20 21:20:17",
+  "matchKey": "",
+  "processId": 5178,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### 赛事主题：构筑知识增强的多模态智能体\n\ngitcode报名页面：[https://competition.gitcode.com/competition/1957267936704454657/intro](https://)\n\n**你的任务：** 将强大的文心大模型多模态感知与深度科研级“智源研究院”数据相结合，创造出能够洞察、思考并解决真实世界复杂问题的超凡应用。\n\n**主题包括但不限于：**\n- “超级个体”生产力工具\n- “沉浸式”互动学习伴侣\n- “全域”智能生活顾问\n\n（创意灵感示例）\n- AI 历史剧本杀\n- AI 高考志愿规划师\n- 跨学科论文摘要生成\n- 与“AI 李白”对诗\n- 个人化投资模拟\n- 商品比价决策助手\n- 营养餐单规划师\n\n### 作品要求\n\n**技术要求：**\n本次大赛的核心，是探索“感知（文心多模态）与认知（智源知识库）”的深度融合。因此，所有参赛作品的技术基座必须满足以下两点：\n1. 模型层： 必须基于大赛官方提供的 百度文心大模型 4.5 系列进行开发。\n2. 知识层： 必须调用或利用 “智源研究院” 数据来增强应用的能力，无论是用于提升回答的专业性、生成内容的深度，还是作为 AI 决策的核心依据。\n\n**作品提交：**\n1. 部署平台： 参赛作品需部署到 GitCode AI Space，并设置为公开访问。\n2. 作品命名： 应用作品的公开名称中，必须包含关键词 “GitCode&文心大模型&智源研究院 AI 应用开发大赛”。\n  - Readme需包含：项目简介、部署指南和使用示例。\n\n**产品文档与演示：**\n需提供一份详尽的产品说明文档，必须附上一个1-3分钟的演示视频，清晰地展示应用的核心功能和亮点。 视频可上传至B站、抖音等平台，并附上 “GitCode&文心大模型&智源研究院 AI 应用开发大赛” 标题。\n\n### 大赛奖金\n\n![P4.png](https://bj.bcebos.com/v1/ai-studio-match/file/95f62ac53e254cd7b9e2d9e5d9f855186be2f6f4187f4419ba2ea8cb8673e858?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T03%3A18%3A11Z%2F-1%2F%2F390d57bcd9393e95bbac53553066a4da88e46b2edbfcb6297038e0bd4a6e10a7)\n\n一等奖综合评分>=80分、二等奖综合评分>=70分、三等奖综合评分>=60分。若某一奖项无作品达到相应标准，该奖项可空缺。\n\n**其他激励**\n\n* 社区孵化: 所有获奖的优秀项目将有机会获得GitCode社区的持续关注与扶持，助力项目落地。\n* 流量扶持: 获奖作品相关的项目发布在GitCode社区，将获得官方置顶推荐和流量扶持。\n\n### 赛程安排\n\n![P5_P6.png](https://bj.bcebos.com/v1/ai-studio-match/file/295a19b2ede0482fa20c692edf8ffc11ce5792ae69fa4999be9179248d651c0a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T03%3A19%3A57Z%2F-1%2F%2Fbc6545f206aef2db9352a2dc16fbdc0c323a51509de81f1ccf31235c9ba0be25)\n\n版权声明： 参赛者需保证所提交作品为原创作品，未侵犯任何第三方的知识产权或其他权益；因作品产生的法律纠纷，由该作品提交者承担全部法律责任。\n\n奖励发放： 大赛所有奖金均为税前金额，将由主办方依法代扣代缴个人所得税后发放。\n\n本期活动的最终解释权归主办方所有。\n\n![image__4_.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/fd5836ad42f44cfebe448386471d43989a7841d9e9ff4bf19653660b0f71d37f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T03%3A35%3A39Z%2F-1%2F%2F025ba562cd965dd4411236415e322c727a6e99fbe7678c33dc83d7d134887922)\n\n![image__4_.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/129f1a3d62df46d89dec6966535e6554aafd3b615b0f4b629aa6077b954c3509?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T03%3A28%3A59Z%2F-1%2F%2Fdfeead669309a17e85a5233f7ec71f9ab0363c6a584cf70a865421d7636476ae)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "开源赛事、应用开发",
+  "reward": "￥80,000总奖池 社区精美周边礼品",
+  "signupCount": 50,
+  "startTime": "2025/09/04",
+  "endTime": "2025/11/21",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/d4a725b61e6343098148769afbce41e8c158de89797248ab9061018d66a202c7?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T02%3A39%3A37Z%2F-1%2F%2Fd7fc69a2baddec0330210802661b4e191e12d99fe1f47a126f279f084b67c266",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/9c74432f66284a399955cd32152ebafe6b510972894a46ed9760082a6a3edc2d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-09-04T02%3A38%3A18Z%2F-1%2F%2F2477070e611533ae6341c90cd99742a8f1f9ad9eeddfbf8102fbfa6bf05da7ce",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 4,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

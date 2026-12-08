@@ -1,0 +1,87 @@
+{
+  "id": 1404,
+  "matchName": "星河产业应用创新奖-技术算法赛道",
+  "matchAbs": "依托飞桨、文心大模型开源技术，技术算法赛道聚焦PaddleX、PaddleOCR、ERNIEKit、FastDeploy、文心系列开源模型，面向产业智能化升级需求，征集创新AI产品、行业大模型前沿方案、最佳实践应用，贯通算法创新、模型优化与工程部署全流程。",
+  "statusCode": 1,
+  "createTime": "2025-10-16 19:10:37",
+  "updateTime": "2025-11-28 16:38:21",
+  "matchKey": "",
+  "processId": 5263,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "技术算法介绍",
+      "tabKey": "introduction",
+      "md": "### <font color=black> “星河产业应用创新奖”由深度学习技术及应用国家工程研究中心、中国人工智能产业发展联盟等联合指导评选。2025年，“星河产业应用创新奖”全新升级，基于飞桨和文心大模型开源技术，联合星河社区、硅基流动、国家超算互联网、Gitcode、魔乐社区等10+模型服务平台、开源社区共同参与评选，综合数据价值、开源创新、技术应用、业务效益、行业影响五大维度，遴选50个年度优质产业应用、创新技术方案和AI产品。</font> <br />\n* ### **官网直通车**：[「星河产业应用创新奖活动官网」](https://aistudio.baidu.com/intro/awards  \"「星河产业应用创新奖」\")</font>\n* ### **官方赛事咨询&交流群**\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/0ba34a596b774cd6b40d48519a03dfae758dd829cf4348949e01a43d11b2e45d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-04T11%3A38%3A19Z%2F-1%2F%2Fc3654ae329721fb98ffacf130a5e80141bc611b7293e205bd07a223635116f07\"  style=\"width: 200px;\" />\n\n<br />\n\n\n# <font color=black>技术算法赛道</font> \n\n#   <font color=black>一、任务介绍</font>\n <font color=black>依托飞桨、文心大模型开源技术，技术算法赛道聚焦PaddleOCR、ERNIEKit、PaddleX、FastDeploy、文心系列开源模型，面向产业智能化升级需求，征集创新AI产品、行业大模型前沿方案、最佳实践应用，贯通算法创新、模型优化与工程部署全流程。\n\t\n报名链接： [「星河产业应用创新奖报名」](https://paddle.wjx.cn/vm/OqiAXT0.aspx?udsid=764074\"「星河产业应用创新奖」\")</font>\n<br />\n\n| 赛题 | 赛题描述 |\n|  --------  | -------- | \n|  赛题一：创新AI产品 | 基于PaddleOCR、PaddleX、FastDeploy等飞桨开发套件或文心大模型，征集解决产业问题的前沿方案和具备商业价值的AI产品，优选大小模型结合、多模态融合创新方案。\n|  赛题二：行业领域大模型| 征集依托文心大模型开发套件ERNIEKit微调领域大模型的前沿方案，实现模型性能在复杂领域场景的显著提升。 | \n|  赛题三：文心最佳开源实践  | 聚焦文心4.5系列开源模型训练与优化的创新探索，征集文心4.5系列最佳实践应用，在飞桨星河社区、HuggingFace、ModelScope等开源技术社区发布实践教程或应用Demo。 | \n|  赛题四：FastDeploy最佳开源实践  | 面向创新应用和行业场景应用，基于大模型推理部署工具FastDeploy完成全场景实践下的最佳应用部署实践。 | \n\n<br />\n\n\n#  <font color=black>二、参评主体</font><br />\n\n<font color=black>1. 面向全行业的科研机构、企事业单位、高等院校、创业团队，不限参赛者年龄、身份、国籍。<br />\n <font color=black>2. 申报企业及项目应符合国家法律法规和国家产业政策、经营规范，社会信誉良好，无不良记录，不侵犯任何第三方知识产权。\n<br />\n\n# <font color=black>三、参评要求</font><br />\n <font color=black>1. 参评项目要求需使用飞桨或文心大模型，解决实际场景问题。 <br />\n<font color=black>2. 参评项目须提交应用方案（含产品体验Demo），其中赛题1、赛题2需在产业中落地应用。 </font>\n<br />\n\n# <font color=black>四、提交要求</font><br />\n <font color=black>1. 提交内容<br />\n <font color=black>提交内容参考PPT模版，包括但不限于企业及团队介绍、申报项目概述、技术方案介绍、产品Demo展示等内容</font>\n\t\n### <font color=black>PPT模版下载链接：[「提交方案模版下载」](https://pan.baidu.com/share/init?surl=WawmPhVy_mqkkuB5XIDGRw&pwd=8ujv \"「星河产业应用创新奖」\")；提取码: <font color=green>8ujv</font>\n\t\n\t\n <font color=black>2. 提交方式<br />\n<font color=black>申报方案命名格式为【技术算法赛道+方案名称+企业名称】，<font color=green>示例：【技术算法赛道】基于文心实现教育领域垂类大模型-百度</font>\n * <font color=black>提交方式一：报名时在问卷中上传参评方案，问卷链接： [「星河产业应用创新奖报名」](https://paddle.wjx.cn/vm/OqiAXT0.aspx?udsid=764074\"「星河产业应用创新奖」\")\n * 提交方式二：如暂时无法提交参评方案，请于 <font color=red>11月28日</font> 前将方案发送至邮箱 <font color=blue>PP-awards@baidu.com</font>\n\n<font color=red>温馨提示：为了尽快完成材料审核，确保您的方案通过材料初审环节，请提前提交参评方案，我们将在2个工作日内反馈审核结果和建议。</font>\n\n<br />\n\n\n# <font color=black>五、时间安排</font><br />\n| 时间 |安排 | 说明 | \n| -------- | -------- |-------- |\n|截止至11.28 | 报名提交     | 按各方向要求提交参评项目 | \n| 11.29-11.30 | 材料初审  | 每个赛道遴选20个项目进入复赛 | \n|12.01-12.05| 技术验证     | 完成技术及资质审核| \n|12.06-12.15| 复赛评审     | 每个赛道遴选10个项目进入决赛 | \n|12.16-12.30 | 决赛路演  | 遴选各赛道第一名 | \n|1月 | \t成果发布     | 星河产业应用创新奖 2025 TOP50 权威榜单 | \n\n\t\n<br />\n\t\n\t\n# <font color=black>六、参评权益</font><br />\n\t\n<font color=blue> **TOP1 特色权益**</font>：各赛道排名Top1的优秀项目，可享受奖金激励、硅基流动大模型云平台亿级 Tokens 资源包、产业应用创新奖优秀项目奖奖牌。<br />\n<font color=blue> **入选TOP50 榜单权益**</font>：排名Top50的优秀项⽬，可享受流量矩阵推⼴、产学研⽤⽣态赋能计划、 AI技术护航计划等全⽅位的陪伴式⽣态服务。<br />\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/9fed2e19be404d1b8a03bb9b79efee3bf70bb3b25efd4ecca2a63399384789a1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-04T11%3A42%3A28Z%2F-1%2F%2Fe25eb96580492eeec477031f567d8d1a1f893a6ba83a12f3e1ab64b802805719\"  style=\"width: 800px;\" />\n<br />\n\t\n\n# <font color=black>七、评选标准</font><br />\n\t\n\t\n1. <font color=green>数据价值（20%）</font>：数据来源的稀缺性与权威性，数据加工的合理性、对齐深度、创新性，数据使用的合法性与伦理考量，数据与应用场景是否有效结合解决了行业痛点、是否构建了数据飞轮。\n\t\n2. <font color=green>创新引领（20%）</font>：在产品研发、技术突破、场景应用、商业模式等方面的成果有鲜明的创新内涵、创新思路和创新举措。\n3.  <font color=green>技术应用（20%）</font>：项目所采用的技术代表当前或未来的发展趋势，能够充分运用飞桨或文心大模型进行自主研发和落地，同时与其他先进技术相融合，实现创新突破。\n4. <font color=green> 业务效益（20%）</font>：项目具有市场竞争力，能满足用户需求并提升用户体验，为企业和行业带来明显的经济效益，具有较高的商业价值或商业潜力。\n5. <font color=green> 行业影响（20%）</font>：在行业内具有一定的示范和借鉴意义，成为推动行业关键场景数字化的催化剂，具有一定的社会效益，能够为社会带来正向影响和价值。\n<br />\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "方式一：报名时在问卷中上传参评方案 [星河产业应用创新奖技术算法赛道](https://paddle.wjx.cn/vm/OqiAXT0.aspx?udsid=764074)\n\n方式二：如暂时无法提交参评方案，请于11月28日前将方案发送至邮箱 **PP-awards@baidu.com**\n\n温馨提示：为了尽快完成材料审核，确保您的方案通过材料初审环节，请提前提交参评方案，我们将在**2个工作日内**反馈审核结果和建议。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5263,
+      "matchId": 1404,
+      "processName": "报名提交",
+      "startTime": "2025-10-16 19:09:59",
+      "endTime": "2025-11-28 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-11-28 23:59:59",
+      "signupDeadline": "2025-11-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "飞桨、文心大模型",
+  "reward": "¥10000元奖金&Token+算力资源",
+  "signupCount": 20,
+  "startTime": "2025/10/14",
+  "endTime": "2025/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b569bc750d034711a767aa3392febdf556716fc3fd084837917e6244edef6027?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-10-16T11%3A11%3A37Z%2F-1%2F%2F3e664a1267c8e3cb2dc0f58ed118667e8b004f0be85f72016ff26178752f4a57",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/24155604c0c0427bb8e355f1699c894237bdeb9fca47498788466481589ea23c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-18T07%3A34%3A35Z%2F-1%2F%2Fd058a899b0808dadb8d7feb1932ba6706e76478a6ef2bc72a5a40a38e24147f2",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

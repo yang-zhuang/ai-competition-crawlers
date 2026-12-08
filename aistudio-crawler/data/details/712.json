@@ -1,0 +1,87 @@
+{
+  "id": 712,
+  "matchName": "人机对话数据集公开榜",
+  "matchAbs": "该数据集从电影和明星领域收集，包括票房、导演、评论等信息，以{实体、属性、价值}的形式组织。对话目标中给出的主题是实体，即电影或明星。数据集包括3万个对话，大约12万个对话回合，其中2万个对话为训练集，2万个对话为开发集，8万个对话用于构建测试样本。数据集中有两个测试集，其中一个包含黄金响应，名为 \"test_1\"，用于开发，另一个用于排行榜，没有响应参考，名为 \"test_2\"。",
+  "statusCode": 1,
+  "createTime": "2022-11-17 15:02:17",
+  "updateTime": "2022-11-17 19:18:16",
+  "matchKey": "",
+  "processId": 1797,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "该数据集从电影和明星领域收集，包括票房、导演、评论等信息，以{实体、属性、价值}的形式组织。对话目标中给出的主题是实体，即电影或明星。数据集包括3万个对话，大约12万个对话回合，其中2万个对话为训练集，2万个对话为开发集，8万个对话用于构建测试样本。数据集中有两个测试集，其中一个包含黄金响应，名为 \"test_1\"，用于开发，另一个用于排行榜，没有响应参考，名为 \"test_2\"。    \n    \n训练集和开发集是由对话组成的。每个对话包括对话目标、背景知识和对话。测试集中的每个样本包括对话目标、背景知识、历史和反应。该模型需要根据当前的对话历史来预测反应。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1797,
+      "matchId": 712,
+      "processName": "人机对话数据集公开榜",
+      "startTime": "2022-11-17 17:17:14",
+      "endTime": "2022-11-18 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-17 17:17:14",
+      "signupDeadline": "2022-11-17 19:12:35",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "特别礼包",
+  "signupCount": 0,
+  "startTime": "2022/11/17",
+  "endTime": "2022/11/18",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/84684f90839d435f9060ea5eaefa903e04020175bf2f4495a8d36808783d7cc1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A26Z%2F-1%2F%2Fc06f2da83cf3c96acc6c12f9c2f7cbdccc4a4cb20d0e2382f5d27c5cbb47728e",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 1,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

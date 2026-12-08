@@ -1,0 +1,75 @@
+{
+  "id": 430,
+  "matchName": "2022世界人工智能大会黑客马拉松：百度飞桨论文复现赛",
+  "matchAbs": "赛事评奖是世界人工智能大会“会、展、赛、用”四大板块之一，由世界人工智能大会组委会主办，上海市人工智能行业协会作为唯一组织、服务、支撑和管理单位。\n百度飞桨论文复现赛作为本次大会黑客马拉松的重要赛道，要求选手在指定时间内使用飞桨完成论文复现，考察复现模型的精度。",
+  "statusCode": 1,
+  "createTime": "2022-07-25 16:00:57",
+  "updateTime": "2022-09-14 11:10:12",
+  "matchKey": "",
+  "processId": 1321,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 飞桨论文复现挑战赛\n\n2022世界人工智能大会（WAIC 2022）将于2022年9月1-3日在上海举办。大会由国家发展和改革委员会、科学技术部、工业和信息化部、国家互联网信息办公室、中国科学院、中国工程院、中国科学技术协会和上海市人民政府共同主办。本届大会将通过“会展赛用”四大板块、围绕“人类、科技、产业、城市、未来”五大元素，以“元宇宙”为切入点，深度演绎“智联世界”这个主题。\n\n赛事评奖是WAIC “会、展、赛、用”四大板块之一，由世界人工智能大会组委会主办，上海市人工智能行业协会作为唯一组织、服务、支撑和管理单位。\n\nWAIC 2022现有品牌赛事包括：黑客马拉松、BPAA应用算法实践典范、AIWIN世界人工智能创新大赛和团市委青少年人工智能创新大赛。根据世界人工智能大会SAIL奖的推荐规则和资格要求，品牌赛事承办方将有机会推荐本赛事中的优秀项目参与SAIL奖评选。\n\n\n飞桨以百度多年的深度学习技术研究和业务应用为基础，集深度学习核心框架、基础模型库、端到端开发套件、工具组件和服务平台于一体，2016年正式开源，是中国首个也是全面开源开放、技术领先、功能完备的产业级深度学习平台。2020年正式发布飞桨框架2.0版本，全面升级了动态图的相关功能并带来了更加成熟完备的API。更多飞桨资讯，点击 [此处](https://www.paddlepaddle.org.cn/) 查看。 \n\n## 一、赛程赛制\n本次论文复现挑战赛以线上比赛的形式进行，参赛选手在规定时间内使用飞桨框架动态图最新版本复现模型， <font color=blue>共计10道赛题，最先达到 **指定精度** 的选手通过验收为本道赛题的冠军，可获得高额奖金。10位冠军所提交的Repo会接受来自飞桨专家和社区开发者的评审，根据Repo的完善度、文档的标准性等标准筛选出六位选手进入决赛。</font>\n\n### 1、飞桨论文复现赛整体说明如图：\n\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/189702d746e94529a8dafb9dce2583b4fe9da0fcd6e1464d929a05c7d56ef3fb?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F49411a06c96e96bc0f47cf3e4a7967c9eacaa87167118e2443f8ae047d3bcef1\" width=\"500\">\n </div>\n\n\n- 1、AI Studio 报名：你需要在AI Studio 填写相关信息，完成AI Studio报名；\n- 2、报名成功后，你需要进入百度飞桨挑战赛QQ交流群（159157422），所有大赛相关信息都会在群中及时同步；\n- 3、**重要：** 选择论文，在github 新建一个repo，并在GitHub实时榜单 [Pinned ISSUE](https://github.com/PaddlePaddle/Paddle/issues/44501) 按格式回复你的信息；\n- 4、为提升对论文的理解，选手需要跑通原论文参考代码（仅需跑通验证/预测即可，不需要完成训练）。\n- 5、**福利：** 跑通参考代码后，你可以发邮件至paddle-lwfx@baidu.com联系工作人员，简要描述模型重要信息并给出原论文代码的预测结果，邮件模板见[相关资料](https://aistudio.baidu.com/aistudio/competition/detail/406/0/related-material)，经邮件确认后可以进入 **专属** 答疑群，群内有百度资深研发工程师，一对一贴身提供论文复现答疑；\n-  6、参照[《论文复现赛指南》](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/article-implementation/ArticleReproduction_CV.md)、[《TIPC基础链条接入指南 - Linux GPU/CPU 基础训练推理开发文档》](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/tipc/README.md)（仅完成[TIPC - Linux GPU/CPU 基础训练推理](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/tipc/train_infer_python/README.md)即可）进行比赛，并按官方[《REPO 提交规范》](https://github.com/PaddlePaddle/models/blob/release/2.2/community/REPO_TEMPLATE_DESC.md)<font color=red>中的文档和规范，提供数据、模型、基本使用（模型训练、评估、预测）等信息</font>，在文档中体现训练过程的部分日志信息以及预测结果完成比赛；\n- 7、**重要：** 比赛完成后提交结果，（1）在GitHub实时榜单 Pinned ISSUE，按格式回复提交，最终提交时间以此为准；（2）按邮件模板（见相关资料），发送邮件至 paddle-lwfx@baidu.com ，<font color=red>Repo需要保证总的训练epoch数量不得多于参考代码或者论文，batch size与学习率与参考代码或者论文中比例相同，最终实现精度对齐，并且提供训练日志(train.log)文件，训练日志中需要包含loss、验证集精度（如果训练时开启评估），当前的epoch和iter数量，同时包括少量数据的预测代码与样例（[参考文档](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/article-implementation/ArticleReproduction_CV.md#311-%E9%A2%84%E6%B5%8B%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91)）</font>，**以此完成结果的正式提交**；\n- 8、提交后3个工作日内，组委会进行验收，如果需要修改，会及时通知选手，选手修改后再次完成提交；\n- 9、最终提交论文的精度、代码规范、Repo文档、PR代码符合要求后，宣布论文复现成功并更新比赛信息（**复现成功后，其他选手提交无效**）。\n\n\n\n### 2、大赛日程安排 \n\n| 时间                   | 日程                  |\n| ---------------------- | --------------------- |\n| 2022/7/27 12:00 GMT+8 | 报名入口开启&发布赛题 |\n| 2022/8/25 23:59 GMT+8 | 报名入口关闭&评审开启 |\n| 2022/8/28 16:00 GMT+8 | 发布冠军榜单 |\n| 2022/9/3  10:00 GMT+8 | 大会论坛颁奖 |\n\n\n## 二、奖项设置 \n\n### 1、现金奖\n\n（1）飞桨论文复现挑战赛，根据论文复现等级，对应奖励如下：\n\n| 复现等级 | 金额     |\n| -------- | -------- |\n| ⭐️        | ￥5,000 |\n\n\n### 2、名誉奖    \n\n（1）比赛中表现优异的同学有机会获得百度实习机会；\n（2）冠军模型有机会获得飞桨官方认证，提升开发者在开源生态中的影响力。\n\n**特别注意**\n\n**1、以上所有提及金额均为税前金额。**\n\n**2、获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）及团队成员名单。**\n\n## 三、参赛方式 \n\n### 1、参赛对象 \n\n   本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等校、科研机构、企业单位、初创团队等人员均可报名参赛。 \n\n**特别注意：**\n\n  大赛主办、协办单位，以及有机会接触赛题背景业务及数据的员工不得参赛 。\n\n### 2、参赛要求 \n\n（1）支持以个人或团队（线下自由组队）的形式参赛，**每支参赛队伍的人数不超过3人**，允许跨单位自由组队，每人只能参加一支队伍。 \n\n（2）参赛选手报名须保证所提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利。\n\n### 3、比赛报名 \n\n（1）组队报名 \n\n   - **组队报名方法**：队长确认报名参赛后，点击【复制链接邀请队员】，并将【您的好友邀请您组队参赛，详情查看：xxx】内容发送给 **1名** 即将加入队伍的队员，队员完善信息后可在“我的团队”中查看，此时表明队长已成功邀请 **1名** 队员加入战队。重复上述方法邀请更多队员加入战队，上限人数 **3人**。\n   - **组队报名注意**：邀请队员仅在 **比赛报名截止前** 有效，邀请链接仅用于 **单名队员** 加入。自比赛报名截止前一天起，队长不得转让队长身份、解散团队、移除队员，队员不得离开团队。\n\n（2）百度大脑AI Studio是基于百度深度学习平台飞桨的一站式AI开发实训平台，提供在线编程环境、免费GPU算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[AI Studio](https://aistudio.baidu.com/aistudio/index)查看更多内容。 \n\n（3）百度大脑AI Studio为参赛选手提供了免费GPU Tesla V100算力：       \n\n   -  **登录即送算力**：每天登录AI Studio并运行Notebook即可获得8小时GPU算力。 \n   - **更多算力**：按要求进入VIP专属群，可申请更多GPU算力。\n\n（4）官方交流群   \n\n  - 百度飞桨挑战赛QQ交流群：159157422。\n  - VIP答疑群：跑通原论文代码后，进入专属群，资深算法工程师贴身指导答疑。\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/bd26d65c2a994941ba833e1c91f32805488eb4bc5d5b48a68d4284bfb27b2632?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe6ebfa06b5462fe95b6494ed2362ca237f904bd27ba83111692dbe104643b3eb\"  width=\"200\">\n </div>\n\n\n### 4、结果提交\n\n**注意**：\n\n（1）大赛组委会会**按日更新**所有论文的实时信息到Pinned ISSUE中。\n\n（2）如果发现有恶意提交的现象，可能会取消比赛资格。\n\n### 5、最终冠军提交内容\n\n- GitHub repo: 使用 Paddle 动态图完成该论文的实现&python预测的代码，需要在 requirements.txt 中给出 PaddlePaddle 以及其他的依赖库；\n\n- AI Studio 项目：在AI Studio中给出该论文的复现项目，可以参考往期优秀示例：[【论文复现赛】前沿顶会论文解读，精品项目合集！](https://aistudio.baidu.com/aistudio/projectdetail/2880069)\n\n\n### 6、飞桨系列挑战赛不收取任何报名费用。 \n\n## 四、课程资源\n\n为了帮助大家更好更快的完成论文复现，复现赛提供官方论文复现视频课程，针对通用的复现流程、目标检测、NLP、推荐、分类、OCR、分割、GAN 等等场景，都有深耕该方向的百度工程师深入讲解！\n\n课程链接点击[此处](https://aistudio.baidu.com/aistudio/course/introduce/24681)。\n\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/f0eda9263b33476ea5915aab4c9c867a3b79648887784c6782fde6f8d0dfdf06?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F55738299809f94cc5b0a58f1e93d6c79eb3e43fc3e85c4fbfd785d5f908898d8\" width=\"500\">\n </div>\n\n## 五、反作弊声明 \n\n   - 参与者禁止注册多账户报名，一经发现将取消成绩\n   - 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，一经发现取消成绩 \n   - 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖 \n\n## 六、其他 \n\n百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "### 图像分类\n\n | 论文信息                                                     | 参考                                                         | 难度 |\n | ------------------------------------------------------------ | ------------------------------------------------------------ | ---- |\n | 论文名称：[Knowledge Distillation as Efficient Pretraining: Faster Convergence, Higher Data-efficiency, and Better Transferability](https://arxiv.org/pdf/2203.05180v2.pdf) <br />数据集：Caltech，DTD，CUB，CIFAR100 <br />验收标准：<br>1. resnet50蒸馏resnet18，Caltech top1 79.09%，DTD top1 74.34%，CUB 77.29%， CIFAR100 82.89% ；<br>2. 复现后添加TIPC | [kdep](https://github.com/cvmi-lab/kdep)                     | ⭐️    |\n | 论文名称：[MicroNet: Improving Image Recognition with Extremely Low FLOPs](https://openaccess.thecvf.com/content/ICCV2021/html/Li_MicroNet_Improving_Image_Recognition_With_Extremely_Low_FLOPs_ICCV_2021_paper.html) <br />数据集：ImageNet1k <br />验收标准：<br>1. ImageNet1k数据集, MicroNet-M3 top1-acc 62.5%；<br> 2.复现后合入PaddleClas套件，并添加TIPC | [micronet](https://github.com/liyunsheng13/micronet)         | ⭐️    |\n\n### 目标检测\n | 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n | 论文名称：[Anchor DETR: Query Design for Transformer-Based Object Detection](https://arxiv.org/abs/2109.07107) <br/>数据集：COCO <br/>验收标准：COCO ResNet-50 DC5 AP 44.3<br />复现后合入PaddleDetection套件，并添加TIPC | [AnchorDETR](https://github.com/megvii-research/AnchorDETR)  | ⭐️    |\n| [SimDR: Is 2D Heatmap Even Necessary for Human Pose Estimation?](https://arxiv.org/abs/2107.03332)<br />数据集：COCO <br />验收标准：COCO val HRNet-W48 384x288 keypint AP 76.9<br />复现后合入PaddleDetection套件，并添加TIPC | [SimDR](https://github.com/leeyegy/SimDR) | ⭐️ |\n\n### 图像分割\n\n| 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n | 论文名称：[Mask Guided Matting via Progressive Refinement Network](https://arxiv.org/pdf/2012.06722) <br/>数据集：Composition-1k testset 邮件联系Brian Price （bprice@adobe.com） <br/>验收标准：验收指标：<br>1.  Trimap FG 下 SAD=31.5， MSE=6.8*1e-3 参考论文Table.1 <br>2. 日志中包含周期 validation 和损失结果 <br>3. 复现后合入PaddleSeg/matting，并添加 TIPC | [MGMatting](https://github.com/yucornetto/MGMatting)         | ⭐️    |\n### OCR\n\n | 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n | 论文名称：[Text Spotting Transformer](https://openaccess.thecvf.com/content/CVPR2022/papers/Zhang_Text_Spotting_Transformers_CVPR_2022_paper.pdf) <br/>数据集：nan <br/>验收标准：ICDAR2015 Lexicon None, E2E-F: 65.27%<br />复现后合入PaddleOCR套件，并添加TIPC | [TESTR](https://github.com/mlpc-ucsd/TESTR)                  | ⭐️    |\n\n### 异常检测\n\n | 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n | 论文名称：[Self-Supervised Predictive Convolutional Attentive Block for Anomaly Detection](https://arxiv.org/pdf/2111.09099.pdf) <br/>数据集：MVTec AD <br/>验收标准：1. MVTec AD数据集，结合CutPaste方法，3-way detection AUROC 96.1%；2. 复现后添加TIPC | [sspcab](https://github.com/ristea/sspcab)                   | ⭐️    |\n\n### 视频\n\n | 论文信息                                                     | 参考                                                         | 难度 |\n | ------------------------------------------------------------ | ------------------------------------------------------------ | ---- |\n | 论文名称：[ActionCLIP: A New Paradigm for Video Action Recognition](https://arxiv.org/abs/2109.08472) <br/>数据集：nan <br/>验收标准：UCF101:top1=97.1<br />复现后合入PaddleVideo套件，并添加TIPC | [actionclip](https://github.com/sallymmx/actionclip)         | ⭐️    |\n\n### 3D\n\n| 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n | 论文名称：[FCOS3D: Fully Convolutional One-Stage Monocular 3D Object Detection](https://paperswithcode.com/paper/fcos3d-fully-convolutional-one-stage) <br/>数据集：nuScenes datasets 下载地址：https://www.nuscenes.org/ <br/>验收标准： nuScenes test dataset: mAP=0.358<br />复现后合入Paddle3D套件，并添加TIPC | [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | ⭐️    |\n\n### 其他方向：图像修复、推荐、自监督\n\n | 论文信息 | 参考 | 难度 |\n | --- | --- | --- |\n  | 论文名称：[PeCo: Perceptual Codebook for BERT Pre-training of Vision Transformers](https://arxiv.org/pdf/2111.12710v2.pdf) <br/>数据集：imagenet-1k <br/>验收标准：PeCo lite ViT-B 300 epoch @ImageNet-1k val acc 84.0% | [bevt](https://github.com/xyzforever/bevt)                | ⭐️    |\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 相关资料  \n\n- [【飞桨论文复现挑战赛（第七期）】榜单(Pinned ISSUE)](https://github.com/PaddlePaddle/Paddle/issues/44501)\n- 飞桨框架进行分布式训练官方文档：[资源配置](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/02_paddle2.0_develop/06_device_cn.html#id1) \n- AI Studio脚本任务使用技巧：[参考1：AIStudio 从单卡到多卡转换 demo](https://aistudio.baidu.com/aistudio/projectdetail/2643583) 、[参考2：【AI Studio使用技巧】手把手教你将Notebook转脚本任务](https://aistudio.baidu.com/aistudio/projectdetail/2641220)\n- 在复现过程中，可以灵活组合 [paddle.*](https://www.paddlepaddle.org.cn/documentation/docs/zh/api/paddle/tensor/Overview_cn.html) 下的与 `Tensor` 相关的API，实现 `Tensor` 计算相关的功能；也可以参考 [自定义外部算子(新)](https://www.paddlepaddle.org.cn/documentation/docs/zh/guides/07_new_op/new_custom_op.html)，在C++端自定义飞桨OP\n- 飞桨论文复现挑战赛讨论群：159157422\n- 如果复现中发现飞桨框架bug，欢迎提 [GitHub ISSUE](https://github.com/PaddlePaddle/Paddle/issues) 进行反馈，标题为【论文复现】XXXX  \n- 飞桨官网网址：点击 [此处](https://www.paddlepaddle.org.cn/) 查看详情\n-  飞桨GitHub地址：点击 [此处](https://github.com/PaddlePaddle/Paddle) 查看详情\n-  论文复现官方视频课程点击[此处](https://aistudio.baidu.com/aistudio/course/introduce/24681)\n\n## 邮件模板\n\n### 1、跑通原论文参考代码，发送邮件模板\n\n标题：【论文复现赛】论文题目\n\n正文：\n\t  \n- 队伍名称：xxx\n- 论文题目：xxx\n- 模型描述：写在邮件正文/添加附件均可\n- 预测结果：结果可直接附图/添加附件，如有可附上github的复现地址以及训练/预测结果，若无预训练模型需要选手提供前几个epoch的训练过程，确保趋势正确\n\n示例如下：\n\n【论文复现赛】Panoptic Feature Pyramid Networks\n\n飞桨团队你好，\n\n - 队伍名称：冠军\n - 论文题目：Panoptic Feature Pyramid Networks\n - 模型描述：详见附件-Panoptic-Feature Pyramid Networks算法分析笔记\n - 预测结果：\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/72c5fb1f2899481e8d026f4f48a08407d971ff5950254d7895c08ee83663cf87?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F2a37528483a9ba0ea2d14506890bb337824b74004ea4bfa58ae7e483b8c49c89\"  width=\"300\">\n </div>\n\n - 复现地址：www.github.com/champion/pfpn\n\n### 2、使用Paddle 复现成功后，提交邮件模板\n\n标题：\n\n【论文复现赛-提交】论文题目\n\n正文：\n\n- 队伍名称：xxx\n- 论文题目：xxx\n- 复现指标：xxx\n- 复现repo地址：优先github地址，如有aistudio地址可一并附上（复现信息描述和预测结果请写在repo readme中，便于我们尽快验收~）\n\n示例：\n\t\t\n【论文复现赛-提交】Panoptic Feature Pyramid Networks\n\t\t\n飞桨团队你好，\n\t\t\n- 队伍名称：冠军\n- 论文题目：Panoptic Feature Pyramid Networks\n- 复现指标：AUC 99.99%\n- 复现repo地址：www.github.com/champion/pfpn\n\t\t\n\n\n## 往期\n\n- [【论文复现赛】前沿顶会论文解读，精品项目合集！](https://aistudio.baidu.com/aistudio/projectdetail/2880069)\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "论文复现",
+  "reward": "￥100,000",
+  "signupCount": 17,
+  "startTime": "2022/07/27",
+  "endTime": "2022/08/25",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/6a38bb0f92aa47679e7f35f9aff8617f84914d8889604b7b8d158dd3b3fea9b1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A05Z%2F-1%2F%2F30607dfd9e315ff8aae43f31bdf95e660b83ab5aa8ba5955769a29886dde41a1",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/fa7a3d8032f54e71816fa4017291047554970af6f68b4e2c8706e30d7e332ee4?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A13Z%2F-1%2F%2F3e8107a1b23ef6ed026a09887ee228b038fed9c7eedbd5f09f4552dfc7adea2c",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,23 @@
+{
+  "flag": "mid-autumn",
+  "intro": "### 一、赛事背景\n\n中秋节起源于上古时代，普及于汉代，定型于唐朝初年，盛行于宋朝以后。中秋节是秋季时令习俗的综合，自古便有祭月、赏月、吃月饼、玩花灯、赏桂花、饮桂花酒等民俗，流传至今，经久不息。\n \n一千人眼中就有一千个哈姆雷特。对于中秋，我的第一印象就是嫦娥奔月的传说，裙带飞扬，美不胜收。那么，你眼里的中秋是什么样子呢，一起用代码绘制出来你眼中的中秋节吧！\n\n![](https://ai-contest-static.xfyun.cn/2021/image1.png)\n \n### 二、赛事任务\n\n使用Python代码绘制中秋文字画，展现你眼中的中秋节。选手需要提供最终绘制代码的Notebook，并提交绘图代码进行评选。\n \n### 三、评审规则\n\n#### 1. 数据说明\n\n本实践没有训练数据，只提供绘制案例，在赛题数据页面可以下载。\n\n#### 2. 评估指标\n\n● 文字画是否美观\n\n● 文字画是否与中秋节日相关\n\n● 绘制代码是否高效\n\n● 绘制代码是否有自己的创新或改进；\n \n#### 3. 评测及排行\n\n1、选手在本地进行算法调试，在比赛页面提交绘制作品及配套Notebook文件。\n\n2、每支团队每天最多提交3次。\n\n3、最终以最后提交的Notebook作为评选依据、\n \n### 四、作品提交要求\n\n文件格式：以视频或图片的形式展示作品最终的效果，同时需提交作品的代码源文件，将所有文件打包成zip格式进行提交上传。\n\n文件大小：无要求\n\n提交次数限制：每支队伍每天最多3次\n \n### 五、参与时间\n9月14日——9月22日\n\n绘制案例可随时下载实践，截止时间为10月24日；\n\n作品提交截止日期为9月22日17:00，之后会对作品进行评选；\n\n评选结果公示时间为9月28日10:00；\n\n9月22日后仍可下载实践案例，但不再收集提交作品。\n\n### 六、奖项设置\n\n本赛题设立一、二、三等奖共32名，具体详情如下：\n\n● 一等奖：2支队伍，奖金：每支队伍500元；\n\n● 二等奖：10支队伍，奖金：每支队伍100元；\n\n● 三等奖：20支队伍，奖品：Datawhale精品月球灯。\n\n### 七、绘制案例\n\n[点击下载](https://ai-contest-static.xfyun.cn/2021/PF2H6L3gyv5NrwUg/%E8%B6%A3%E5%91%B3%E4%B8%AD%E7%A7%8B%E7%BB%98%E5%9B%BE%E6%A1%88%E4%BE%8B.ipynb)",
+  "faq": "",
+  "meta": {
+    "semiFinalEnd_basic_problem": "1999-09-09",
+    "prelimEnd_basic_problem": "2021-09-22",
+    "semiFinalBegin_basic_problem": "1999-09-09",
+    "week_match": "1",
+    "bonus_basic_problem": "0.2",
+    "registerBegin_basic_problem": "2021-09-14",
+    "cover_basic_problem": "https://fdfs.xfyun.cn/group1/M00/06/13/rBWhFWFAZjKAXPxHAACt139n6Q0953.png",
+    "registerEnd_basic_problem": "2021-09-22",
+    "finalBegin_basic_problem": "2021-09-28",
+    "type_basic_problem": "children",
+    "prelimBegin_basic_problem": "2021-09-14",
+    "desc_basic_problem": "一千人眼中就有一千个哈姆雷特。对于中秋，我的第一印象就是嫦娥奔月的传说，裙带飞扬，美不胜收。那么，你眼里的中秋是什么样子呢，一起用代码绘制出来你眼中的中秋节吧",
+    "name_basic_problem": "python实践 - 绘制趣味中秋",
+    "finalEnd_basic_problem": "2021-09-28",
+    "sponsorName_basic_problem": "科大讯飞xDatawhale"
+  },
+  "page_style": "1"
+}

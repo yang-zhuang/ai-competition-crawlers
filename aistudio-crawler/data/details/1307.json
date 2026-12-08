@@ -1,0 +1,118 @@
+{
+  "id": 1307,
+  "matchName": "百度商业AI技术创新大赛赛道二：视频广告生成推理性能优化",
+  "matchAbs": "随着广告行业对个性化和创意内容的需求不断增加，利用大模型生成高质量视频素材已经成为一种创新趋势。然而，现有的大模型视频推理存在严重的性能挑战，如何在保证生成视频质量的同时加速推理，成为多模态视频生成的业内挑战。本次比赛将聚焦于如何提升大模型在广告视频生成任务中的推理效率，参赛者需要在加速推理速度的同时，保持一定的生成精度。",
+  "statusCode": 1,
+  "createTime": "2025-03-28 14:05:41",
+  "updateTime": "2025-08-12 17:26:39",
+  "matchKey": "",
+  "processId": 4734,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 竞赛背景\n百度商业AI技术创新大赛（简称CTI），首届创办于2023年，是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。    \n2025年大赛聚焦“生成式广告推荐算法优化”、“视频广告生成推理性能优化”、“搜索场景视频广告AIGC产品优化”三大议题，为参赛团队提供海量百度商业脱敏业务数据进行训练及测试，促进业内交流、产教融合，推动算法和技术应用创新。    \n大赛分为初赛、复赛、决赛三个阶段，各赛段将依据总排名进行选拔和评比。本次大赛的获奖团队不仅可获得丰厚奖金，也将有机会获得百度校招实习直通机会。   \n大赛官网：[http://cti.baidu.com](http://cti.baidu.com)  \n\n## 参赛阶段\n本届大赛分为初赛、复赛、决赛三个阶段。\n\n### 各赛段时间安排：\n\n初赛：4月17日官网上线起-6月27日11:59:59   \n复赛：7月4日12:00:00-7月25日11:59:59   \n总决赛：待定8月\n\n### 各赛段评分机制\n\n**初赛**\n\n◆ 初赛阶段，赛道一、二各参赛队每天（北京时间中午12点开始的24小时内）限提交10次结果，AI Studio将实时计算得到此次结果的评分。赛道三详情请见赛道三报名页面），Al Studio将根据赛题测试集对各队伍提交的作品进行打分，并于提交问卷后定期将成绩展示在排行榜上。\n\n◆ 最终成绩排行榜将以各参赛队伍的历史最好成绩进行排名。最终结果提交时间为北京时间6月27日11:59:59。\n\n◆ 初赛结束时，各赛道成绩总排名前20名的队伍进入复赛并进行代码复核。（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n\n**复赛**\n\n◆ 复赛阶段，赛道一、二将更换测试数据集。同时，各参赛队每天（北京时间中午12点开始的24小时内）限提交 5次结果。赛道三各参赛队伍的作品将沿用初赛最后一次提交的文档及生产视频，可以在此基础上持续调优，最终评分机制包含机器打分和人工打分。\n\n◆ 最终成绩排行榜将以各参赛队伍的复赛阶段最好成绩进行排名。最终结果提交时间为北京时间7月25日11:59:59。\n\n◆ 复赛结束时，按照 AI Studio 成绩排名顺序向参赛队伍发起代码提交请求，对代码进行检查和复现后，确认进入决赛的队伍。【不可对测试集进行训练,测评环境不支持联网】\n\n**总决赛**\n\n◆ 各赛道成绩排名在各自赛道复赛前6强的队伍，（大赛举办方有权根据复赛情况等确定最终数量）进入总决赛，参与最终现场答辩环节（需准备PPT，答辩时间15min）。\n\n◆ 评委将对复赛阶段成绩、答辩成绩和代码质量进行综合评估，作为最终的比赛成绩。\n\n◆ 最终成绩在决赛活动中公布，如不能参加决赛活动的队伍成绩将取消。\n\n◆ 对于 AI Studio 打榜成绩相同的选手，按提交时间早晚排序。\n\n## 参赛方式\n\n### 参赛对象\n\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍，每位选手仅可选择一条赛道）。\n\n为鼓励在校生参加，社会人员获奖占比不超过20%（决赛每赛道不超过1支社会队伍获奖，初赛每赛道不超过4支社会队伍获奖）。\n\n**报名规则**\n\n使用参赛者拥有合法使用权并实名认证的ai studio 帐号登入官网，完成个人信息注册、签署参赛协议、实名认证流程后即可参赛。\n\n请在6月27日前完成实名认证，否则无法继续后续比赛。\n\n注：参赛选手须保证报名信息合法、准确、有效、及时、唯一，不得重复注册账号或使用个人小号，一经查实，主办方有权取消该团队参赛资格并撤销相关奖项。\n\n**组队规则**\n\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每人只能参加一支队伍：\n\n团队规模：团队最多不超过 5 人；    \n队长职责：团队组建及管理，作品进度把控，提交比赛结果；     \n队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；    \n队伍变更截止：初赛截止后将不能加入、变更、退出队伍，修改队名。    \n\nPS：学生队伍需要成员队长为学生、队员为学生（允许一名高校指导老师，占用队伍总人数），社会队伍不做限制。\n\n**其他**\n\n大赛设置有答疑群，赛事若有变动会在答疑群更新，务必加群。此外：如您在参赛过程中有任何疑问，可发送邮件至[cti@baidu.com](https://cti@baidu.com)获取帮助。\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/6ba25ed9c727423a9a3e94acc1d38d503972ee9fe735497595373163291a3ca6?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-03-28T10%3A03%3A00Z%2F-1%2F%2F517e8958069e06dfb72db7fcf5f24f030a31a70c5f3e9bda4ba940adf11308cd\" alt=\"2.jpg\" width=\"300\"/>\n\n本次大赛由百度商业主办，全国高等院校计算机基础教育研究会作为指导单位，百度飞桨承办，NVIDIA为技术合作伙伴。 \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 1. 赛题背景\n随着广告行业对个性化和创意内容的需求不断增加，利用大模型生成高质量视频素材已经成为一种创新趋势。然而，现有的大模型视频推理存在严重的性能挑战，如何在保证生成视频质量的同时加速推理，成为多模态视频生成的业内挑战。本次比赛将聚焦于如何提升大模型在广告视频生成任务中的推理效率，参赛者需要在加速推理速度的同时，保持一定的生成精度。\n具体任务是利用大模型生成与广告内容相关的视频，同时优化模型的推理速度，确保其在实时广告生成场景中的应用可行性。\n我们期待通过本次比赛，推动广告创作中的AI技术进步，探索加速大模型推理的新方法，满足日益增长的市场需求。\n\n## 2. 模型和数据集样例\n\n**2.1 模型简介**\n\n本次任务提供百度商业数字人视频生成模型，选手需要在尽量无损的情况下优化模型的生成速度。\n\n**2.2 数据集简介**\n\n本次任务提供百度商业真实的视频数据，因为本次比赛注重推理性能优化，只提供少量数据用于选手测试。\n\nbaseline 代码中提供数据集如下：\n* videos 中包含了骨骼关键点视频\n* images 中包含了首帧图片\n\n\n## 3. 评估指标\n本次赛题从策略效果和推理效率两个维度综合评估模型效果。\n\n**3.1 推理效率评估**\n\n参赛者提交inference脚本后，会通过统计inference脚本的运行时间，来计算在测试集上单条视频的平均生成时间。推理效率打分采用如下公式，如果平均推理时间超过定义的最大平响，则推理效率得分为0。\n\n$$\n\\text{score}_\\mathit{latency} = \\frac{\\text{latency}_{\\mathit{base}} - \\text{latency}_{\\mathit{predict}}}{\\text{latency}_{\\mathit{base}}}\n$$\n\n**3.2 策略效果评估**\n\n采用了余弦相似度指标，将基线模型推理生成的视频和参赛者生成的视频通过提取视频特征得到特征向量$A$和$B$，然后测量向量的夹角的余弦值来度量它们之间的相似性。\n\n$$\n\\text{score}_\\mathit{similarity} = \\frac{\\mathbf{A} \\cdot \\mathbf{B}}{\\|\\mathbf{A}\\| \\times \\|\\mathbf{B}\\|} = \\frac{\\sum_{i=1}^{n} (A_i \\times B_i)}{\\sqrt{\\sum_{i=1}^{n} A_i^2} \\times \\sqrt{\\sum_{i=1}^{n} B_i^2}}\n$$\n\n注意：需要保证策略效果指标在[0.97-1.0]区间！\n\n**3.3 计分规则**\n\n综合考虑推理性能和策略效果两个指标，计分规则如下所示。\n\n注意：策略效果指标控制在[0.97-1.0]，同时，扩散步数`num_inference_steps=30`不可更改，否则给予零分处理。\n\n$$\n\\text{score}_\\mathit{all} = {\\text{score}_{\\mathit{latency}} * 70  + \\text{score}_{\\mathit{similarity}}} * 30 * 100\n$$\n\n## 4. 结果提交\n\n参赛选手需要提交一个命名为submit.zip的压缩包，压缩包内需要包含以下内容:\n\n- 额外的python包环境，选手可以通过将python环境打包放在当前工作目录 \n- 优化过的模型文件，如量化后的模型等\n- 程序入口脚本\n- 其他相关的脚本\n\ndemo 结构如下：\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/126a4ea8399645abb5d5b9dbe4db8991124173d3eb9f449b80ff0ba311ca2e67?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-04-08T09%3A46%3A26Z%2F-1%2F%2Fdbab88e0f6a3e35a284aed85fbaa187a4f53ec9e03056d0de2158b9b5e8b64ad\" alt=\"tree.jpg\" width=\"400\"/>\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "baseline: [https://aistudio.baidu.com/projectdetail/8911000](https://aistudio.baidu.com/projectdetail/8911000)\n\n 测试数据: 详见 baseline 内\n\n测评环境如下：\n\n```\ntorch==2.6.0\ntorchvision==0.21.0\ntorchaudio==2.6.0\ndiffusers==0.32.2\nnumpy==1.26.4\ntransformers==4.50.3\naccelerate==1.5.2\nPillow==10.4.0\nimageio==2.37.0\nimageio-ffmpeg==0.6.0\nopencv_python==4.10.0.84\ntimm==1.0.15\nsentencepiece==0.2.0\nftfy\nregex\ntimm\ndecord\neinops\n```"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 4734,
+      "matchId": 1307,
+      "processName": "复赛",
+      "startTime": "2025-07-04 12:00:00",
+      "endTime": "2025-07-25 12:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-07-04 12:00:00",
+      "signupDeadline": "2025-06-27 12:00:00",
+      "columns": "{\"en\":[\"score\",\"time_score\",\"cos_score\"],\"zh\":[\"score\",\"time_score\",\"cos_score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 4
+    },
+    {
+      "id": 4733,
+      "matchId": 1307,
+      "processName": "初赛",
+      "startTime": "2025-04-15 12:00:00",
+      "endTime": "2025-06-27 12:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2025-04-15 12:00:00",
+      "signupDeadline": "2025-06-27 12:00:00",
+      "columns": "{\"en\":[\"score\",\"time_score\",\"cos_score\"],\"zh\":[\"score\",\"time_score\",\"cos_score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 4
+    }
+  ],
+  "tags": "多模态生成；推理加速",
+  "reward": "三赛道共计: ￥42万",
+  "signupCount": 734,
+  "startTime": "2025/04/15",
+  "endTime": "2025/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/708cb93826014cd0851c62f59f98e7e151a19baa25b94c6ca6695d051a255b8f?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A05Z%2F-1%2F%2Fa3108fa5d9f6652f99c783b8f1acbee0094f04e1577db5b2655b1788a54117cb",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/131cf3dcb47f48159c309cec434db21ed04dd4424d624881bfab42a55fe0f855?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A05Z%2F-1%2F%2Fb799e7f0e09c7f79985b1c7275822a323e83addadd50e0941bdd52bcd8be45a4",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

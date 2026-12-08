@@ -1,0 +1,92 @@
+{
+  "id": 560,
+  "matchName": "南网电网：个贷违约预测",
+  "matchAbs": "本赛题要求选手利用已有的与目标客群稍有差异的另一批信贷数据，辅助目标业务风控模型的创建，希望大家可以利用迁移学习捕捉不同业务中用户基本信息与违约行为之间的关联，帮助实现对新业务的用户违约预测。",
+  "statusCode": 1,
+  "createTime": "2022-09-21 15:24:31",
+  "updateTime": "2022-09-28 10:10:09",
+  "matchKey": "",
+  "processId": 1529,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "  # 赛题背景\n为进一步促进金融普惠的推广落地，金融机构需要服务许多新的客群。银行作为对风险控制要求很高的行业，因为缺乏对新客群的了解，对新的细分客群的风控处理往往成为金融普惠的重要阻碍。如何利用银行现有信贷行为数据来服务新场景、新客群成了一个很有价值的研究方向，迁移学习是其中一个重要手段。       \n         \n# 赛程赛制  \n（1）面向全社会公开报名，直至赛题下线；   \n（2）比赛不设初赛、复赛，以每位参赛选手提交的最优成绩排名；   \n（3）比赛期间选手每天最多可提交 5 次作品（预测结果+原始代码），系统自动选取最高成绩作为榜单记录；    \n（4）鼓励选手报名参加更多飞桨比赛，以赛促学，全方面提升同学们的深度学习能力。    \n\n# 参赛方式  \n## 参赛对象   \n本次比赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等学校、科研机构、企业单位、初创团队等人员均可报名参赛。 \n      \n## 参赛要求         \n（1）仅支持个人参赛（组队功能上线后对本条规则无影响）；   \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效。如发放奖金或礼品时发现选手填写的报名信息与个人身份不相符，组委会将保留停止发放奖金或礼品的权利；       \n（3）本次比赛要求选手使用 **飞桨 PaddlePaddle 2.0 及以上版本** 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；       \n（4）**参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。**         \n          \n## 参赛报名   \n（1）注册百度账号并登录 “百度大脑 AI Studio”—“比赛”—“飞桨常规赛”—“常规赛：遥感影像地块分割” 路径报名。若已有百度账号，只需在线完善相关信息即可完成报名；       \n（2）百度大脑 AI Studio 是基于百度深度学习平台飞桨的一站式 AI 开发实训平台，提供在线编程环境、免费 GPU 算力、海量开源算法和开放数据，帮助开发者快速创建和部署模型。登录[ AI Studio](https://aistudio.baidu.com/aistudio/index) 查看更多内容。       \n         \n## 免费算力    \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：       \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。[点击](https://aistudio.baidu.com/aistudio/projectdetail/1173726)学习后台任务运行教程；     \n（2）完成新手引导获算力。新用户[点击](https://aistudio.baidu.com/aistudio/newbie)完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；      \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n    \n         \n## 参赛交流    \n（1）竞赛技术交流社区：[AI Studio 人工智能竞赛](https://ai.baidu.com/forum/topic/list/195)     \n          \n            \n# 反作弊声明  \n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；    \n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；   \n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；    \n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。    \n\n# 其他    \n（1）百度飞桨常规赛不收取任何报名费用；   \n（2）百度在法律法规许可范围内对本比赛规程享有解释权。     \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛任务\n 本赛题要求利用已有的与目标客群稍有差异的另一批信贷数据，辅助目标业务风控模型的创建，两者数据集之间存在大量相同的字段和极少的共同用户。此处希望大家可以利用迁移学习捕捉不同业务中用户基本信息与违约行为之间的关联，帮助实现对新业务的用户违约预测。  \n\n\n# 数据集介绍   \n**训练数据：**    \n  train_public.csv 个人贷款违约记录数据   \n  train_internet_public.csv 某网络信用贷产品违约记录数据   \n**测试数据：**     \n  test_public.csv 用于测试的数据，获取榜单排名    \n      \n**训练数据说明：**   \ntrain_public.csv 个人贷款违约记录数据         \n| 字段名 | 字段说明 | \n| -------- | -------- | \n| loan_id | 贷款记录唯一标识   |\n| user_id | 借款人唯一标识  | \n|total_loan | 贷款数额  | \n| year_of_loan  | 贷款年份 | \n| interest| 当前贷款利率  |\n| monthly_payment | 分期付款金额  | \n| grade | 贷款级别 | \n| employment_type  | 所在公司类型（世界五百强、国有企业、普通企业…）  | \n| industry | 工作领域（传统工业、商业、互联网、金融…） |\n| work_year | 工作年限 | \n| home_exist | 是否有房 | \n| censor_status | 审核情况 | \n| issue_month | 贷款发放的月份  |\n| use | 贷款用途类别 | \n| post_code  | 贷款人申请时邮政编码  | \n| region  | 地区编码 | \n| debt_loan_ratio | 债务收入比 |\n| del_in_18month | 借款人过去18个月逾期30天以上的违约事件数  | \n|scoring_low | 借款人在贷款评分中所属的下限范围  | \n| scoring_high | 借款人在贷款评分中所属的上限范围 | \n| known_outstanding_loan| 借款人档案中未结信用额度的数量  |\n| known_dero | 贬损公共记录的数量 | \n| pub_dero_bankrup | 公开记录清除的数量  | \n| recircle_bal | 信贷周转余额合计 | \n| recircle_util| 循环额度利用率  |\n| initial_list_status | 贷款的初始列表状态 | \n| app_type| 是否个人申请 | \n| earlies_credit_mon | 借款人最早报告的信用额度开立的月份  | \n| title | 借款人提供的贷款名称 |\n| policy_code | 公开可用的策略_代码=1新产品不公开可用的策略_代码=2 | \n|f系列匿名特征 | 匿名特征f0-f4，为一些贷款人行为计数特征的处理  | \n| early_return | 借款人提前还款次数 | \n| early_return_amount| 贷款人提前还款累积金额 | \n|early_return_amount_3mon | 近3个月内提前还款金额  | \n    \ntrain_internet.csv 某网络信用贷产品违约记录数据    \n| 字段名 | 字段说明 | \n| -------- | -------- | \n| loan_id | 网络贷款记录唯一标识 |\n| user_id | 用户唯一标识| \n|total_loan |网络贷款金额  | \n| year_of_loan  | 网络贷款期限（year） | \n| interest| 网络贷款利率 |\n| monthly_payment | 分期付款金额 | \n|class| 网络贷款等级 | \n| sub_class | 网络贷款等级之子级  | \n| work_type | 工作类型（公务员、企业白领、创业…） |\n| employment_type| 所在公司类型（世界五百强、国有企业、普通企业…）| \n| industry | 工作领域（传统工业、商业、互联网、金融…） | \n| work_year | 就业年限（年） | \n| house_ownership | 是否有房  |\n| house_loan_status | 房屋贷款状况（无房贷、正在还房贷、已经还完房贷） | \n| censor_status  | 验证状态 | \n| marriage | 婚姻状态（未婚、已婚、离异、丧偶） | \n| offsprings | 子女状态(无子女、学前、小学、中学、大学、工作) |\n| issue_date | 网络贷款发放的月份  | \n|use| 贷款用途  | \n|post_code | 借款人邮政编码的前3位 | \n| region| 地区编码  |\n| debt_loan_ratio | 债务收入比 | \n| del_in_18month | 借款人过去18个月信用档案中逾期60天内的违约事件数  | \n| scoring_low | 借款人在信用评分系统所属的下限范围 | \n| scoring_high| 借款人在信用评分系统所属的上限范围 |\n|pub_dero_bankrup |公开记录清除的数量 | \n| early_return| 提前还款次数 | \n| early_return_amount| 提前还款累积金额 | \n| early_return_amount_3mon| 近3个月内提前还款金额 |\n| recircle_bal | 信贷周转余额合计 | \n|recircle_util | 循环额度利用率，或借款人使用的相对于所有可用循环信贷的信贷金额  | \n| initial_list_status| 网络贷款的初始列表状态 | \n| earlies_credit_line| 网络贷款信用额度开立的月份 | \n|title | 借款人提供的网络贷款名称 | \n| policy_code| 公开策略=1不公开策略=2 | \n|f系列匿名特征| 匿名特征f0-f5，为一些网络贷款人行为计数特征的处理  | \n\n# 评价指标\n本次挑战的是经典的预测任务，以AUC作为衡量标准。   \nAUC：即使用ROC曲线下面积AUC（Area Under Curve）作为评价指标。AUC值越大，预测越准确。   \n\n \n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架** 训练的模型；    \n2.结果文件命名：**submission.csv**；  \n3.结果文件格式：csv文件格式，所有提交内容需要放在**1个submission.csv文件**中；   \n4.结果文件内容：submission.csv须包含**2个字段**，每个字段的信息如下：   \n|字段名 |字段说明 | 格式 |\n|--|--|--|\n|id | 文本ID | int |\n|isDefault\t| 贷款违约预测结果 | int/float\t|\n           \n5.结果文件提交示例：  \n|id |isDefault\t|\n|--|--|\n|0\t|0|\n|1\t|0|\n|2\t|1|\n|...|...|\t\n|0|1|\n     \n（说明：isDefault可以是小数）   \n\n# 提交注意事项\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架**训练的模型提交结果。  \n2.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。   \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1529,
+      "matchId": 560,
+      "processName": "1",
+      "startTime": "2022-09-21 15:14:43",
+      "endTime": "2022-09-30 15:14:43",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-23 15:14:43",
+      "signupDeadline": "2022-09-30 15:14:43",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "二分类问题",
+  "reward": "待定",
+  "signupCount": 7,
+  "startTime": "2022/09/21",
+  "endTime": "2022/09/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/b31e850d0e06486590b7bc246d1dff11cab3668bb68b4fb18c3e358983683bae?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A14Z%2F-1%2F%2Fb4f2afe9cb86d77786553f927a7e067751066a991870280b13ea03e47cb97341",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

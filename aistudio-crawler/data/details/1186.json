@@ -1,0 +1,92 @@
+{
+  "id": 1186,
+  "matchName": "文心智能体大赛",
+  "matchAbs": "智能体技术的快速发展带动了用户需求和实际应用场景仍需进一步探索。为激发开发者的创意潜能，探索具有应用价值的智能体，“文心智能体大赛”应运而生。本赛季赛题将采用征集制，鼓励开发者积极提出赛题设想，设计出具有实际应用价值的智能体。大赛还为开发者提供百万奖金池、百亿流量包、与技术大咖深度交流、免费AI课程等支持，诚邀广大开发者积极参与，共同探索无限可能。",
+  "statusCode": 1,
+  "createTime": "2024-05-07 13:54:47",
+  "updateTime": "2024-06-25 20:33:30",
+  "matchKey": "",
+  "processId": 3784,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "智能体技术的快速发展，进一步激发了各行业开发者对其实际应用及用户需求的深入探索。为激发开发者的创意潜能，文心智能体平台（AgentBuilder）发起文心智能体大赛。\n本赛季赛题将采用征集制，鼓励开发者积极提出赛题设想，设计出具有实际应用价值的智能体。大赛还为开发者提供百万奖金池、百亿流量包、与技术大咖深度交流、免费AI课程等支持，诚邀广大开发者积极参与，共同探索无限可能。\n## 比赛时间：\n2024年5月14日——6月25日，每两周一期比赛，共三期。\n* 第一期：5.14-5.27\n* 第二期：5.28-6.11\n* 第三期：6.12-6.25\n\n\n## 参赛流程：\n\n![旅游行程制定时间轴.png](https://bj.bcebos.com/v1/ai-studio-match/file/3a5b8f0b1d74492a9acd61b906e9c3b52b003e709fb34a9b8b770deead83beca?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-09T11%3A43%3A54Z%2F-1%2F%2F3628d49db28ea79c2b5aa3f3560083a5beee222a25c6da112f01bc8c86adcd60)\n\n### 步骤一：报名\n活动报名入口：此页面\n报名成功后，请扫码进入大赛活动群获取更多信息：\n\n![文心智能体大赛-开发者交流群.png](https://bj.bcebos.com/v1/ai-studio-match/file/b8b0f87c3b3d4844ab00a66074a63e08bd45e00429ec49f9b54b290daa954fdc?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-11T07%3A33%3A33Z%2F-1%2F%2F3aa65617ef135011cd2a741fce8de180e590bbad047a25b7b097fdeedf413366)\n\n### 步骤二：赛题征集\n赛题征集环节将于大赛活动群内进行，官方会从提交的赛题中选出一个作为当期比赛题目，提供者将获200元奖励。\n\n注：本环节可选择参与\n\n### 步骤三：创建智能体并上线\n[登录文心智能体平台](https://agents.baidu.com/?from=5)，创建符合赛题要求的智能体并完成上线\n上线智能体后，工作人员会在2个工作日内进行人工审核，审核完的智能体将在[文心智能体平台体验中心](https://https://agents.baidu.com/center)展示\n\n### 步骤四：提交参赛作品\n提交格式：智能体名称-智能体ID\n\n方式一:大赛群内填写链接提交作品信息\n方式二:发送邮件至:agents_kefu@baidu.com\n\n## 评奖说明\n### 比赛评分：本次大赛的总分计算规则采用“评审团得分70%+启动用户数30%”的方式\n* 评审团评选维度：根据智能体效果、创新程度，是否具有应用场景等标准进行评审。\n* 启动用户数指启动过智能体的用户数量，开发者可以在【我的】-【智能体】-选择智能体-【分析】中查看\n* 获奖结果将在赛题截止后 7 个自然日内在社区和社群公布\n\n## 参赛激励\n* top5开发者瓜分万元奖金\n* top6-10开发者参与千元礼品抽奖\n* 所有参赛开发者都可参与公开课打卡获得百度周边、随机抽取百度网盘会员及专项调优指导权益\n![cc07705feaad6acda6e4e4475.png](https://bj.bcebos.com/v1/ai-studio-match/file/6044b1305589483db00a96c276f70a7379b1f6c2450c49b28205dc9c6a6c72ed?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-11T07%3A29%3A09Z%2F-1%2F%2F33b556a9a65b4d75e37696fbe937ccfa21e4128aacaece7c4b93d85ba250db8d)\n\n\n### ❗️第三期比赛报名已启动，开发方向为AI在父亲节，请大家实时关注大赛官网页面以及大赛社群通知\n\n[![1391715664472_.pic.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/061108f5ddbe4ff38533ddf78396c87ed76fbac4c04e4e31a42fa85fe6d85288?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-14T05%3A28%3A33Z%2F-1%2F%2Faefac7dcd41bc51968bfabd739c41afa48667886e012eb8156ab4be107eba2c3)](https://)\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 第三期大赛开发方向：\n![17038072e8c0dfcd4415397b0.png](https://bj.bcebos.com/v1/ai-studio-match/file/8aea32f8b5bc41468db160a4c92125683bb11a496b1d4f5c933e5a860659afdd?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-12T03%3A12%3A20Z%2F-1%2F%2Fb9f7ecb32939e4b876762df4c07ae6ac4c1946e1514e6a97e9425abaee740920)"
+    },
+    {
+      "tabName": "学习资源包",
+      "tabKey": "related-material",
+      "md": "本次大赛为大家准备了免费的学习资料包和开发课程，从小白-入门-进阶，**手把手带大家掌握智能体开发技能**，丝滑完成大赛作品开发！\n\n### 【学习资料包】\n1. 了解什么是 AI Agent（智能体）：[一文读懂Agent](https://actions.baidu.com/lingjing/agents/action/agent-introduce)\n2. 智能体开发入门：[快速上手零代码智能体开发](https://agents.baidu.com/docs/intelligent-agent/zero_code_develop/)\n3. 插件开发：\n* [数据类插件](https://agents.baidu.com/docs/develop/data-plugin/basic/create_plugin/ )\n* [能力类插件](https://agents.baidu.com/docs/develop/ability-plugin/basic/quick_start/)\n4. 知识库创建和调用：\n* [什么是知识库](https://agents.baidu.com/docs/dataset/dataset_docs/) \n*  [知识库分段优化](https://agents.baidu.com/docs/dataset/dataset_docs_example/)\n5. 特殊：[常见问题答疑](https://agents.baidu.com/docs/commonQuestion/question/)\n\n### 【系列开发课程】\n![Snipaste_2024-06-12_10-48-34.png](https://bj.bcebos.com/v1/ai-studio-match/file/b0fc4564932e4f848c04cb06983563f1ec9d909f29c3472b9b41c8a3f67f8ab4?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-12T02%3A48%3A21Z%2F-1%2F%2Fc8075b59357b7d059c4eaf36526fe81f35dcafac8d5c90c74bb7897ffb034f47)\n\n### **观看系列开发课程，获取专家在线指导权益，请进入大赛交流群：**\n![Snipaste_2024-05-14_13-27-11.png](https://bj.bcebos.com/v1/ai-studio-match/file/64f524415b15420bb51de726062b6271aad433f9c2fc4687b94ef736d0bbd2a2?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-14T05%3A27%3A02Z%2F-1%2F%2F7a7b80125c3f8066ed4c72b52210bf1ce2e9bd210b8d60c9129c733919260d82)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "请通过[[表单进行参赛作品提交]](https://docs.qq.com/form/page/DTklrSEFPSFJObkd4)（❗️提交截止：6月25日23:59）\n\n评审及获奖公布：将于赛程结束后 7-10 天内完成评审，并于大赛社群公示获奖信息。请耐心等待，关注大赛社群消息哦~"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3782,
+      "matchId": 1186,
+      "processName": "第一期",
+      "startTime": "2024-05-14 10:00:00",
+      "endTime": "2024-05-27 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-05-14 10:00:00",
+      "signupDeadline": "2024-06-25 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "智能体",
+  "reward": "瓜分百万奖励",
+  "signupCount": 1054,
+  "startTime": "2024/05/14",
+  "endTime": "2024/06/25",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/26f68cfbbecf4fddbbb1896667d9c8b33ac890c6d9514212ad9bd42db9b5b701?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A58Z%2F-1%2F%2F61564e4a8992be5b143cc7325c6ee43724a3c9fd0f3f198a0527978e21affea1",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/57422f1dacfa4c96a047a84e629bd8263e0e4c37b91c4973a582f689dd862494?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A58Z%2F-1%2F%2F80076380cc1be6a6163a74da900b8ec59e8f186f9460d69d0d2dda5be644d2f1",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

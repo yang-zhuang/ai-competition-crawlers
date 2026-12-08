@@ -1,0 +1,97 @@
+{
+  "id": 1097,
+  "matchName": "第二届百度搜索大赛WorkShop-武汉站",
+  "matchAbs": "随着AI技术的飞速发展，我们看到越来越多的创新应用成为可能。在这场专注于可控图像生成的比赛中，我们希望借助AI技术，降低图像设计门槛，满足用户对图像的需求。比赛的目的是提高文生图领域的生成能力，充分理解用户需求，生成相关性高、美观度高、清晰度高和创新性高的图像。",
+  "statusCode": 1,
+  "createTime": "2023-10-19 13:33:01",
+  "updateTime": "2023-10-28 15:54:42",
+  "matchKey": "",
+  "processId": 3197,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题描述：\n\n随着AI技术的飞速发展，我们看到越来越多的创新应用成为可能。在这场专注于可控图像生成的比赛中，我们希望借助AI技术，降低图像设计门槛，满足用户对图像的需求。比赛的目的是提高文生图领域的生成能力，充分理解用户需求，生成相关性高、美观度高、清晰度高和创新性高的图像。\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 题目要求：\n基于LoRA的水墨风微调，生成Clip Score和MS-SSIM Score尽可能优秀的作品"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# 参考项目：[第二届百度搜索大赛WorkShop-武汉站:基于LoRA的水墨风微调体验](https://aistudio.baidu.com/projectdetail/6937996)\n# 训练和测试数据：数据包含在项目里面"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## 将submit.csv压缩提交即可\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3197,
+      "matchId": 1097,
+      "processName": "workshop",
+      "startTime": "2023-10-23 13:30:00",
+      "endTime": "2023-10-28 18:30:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-10-23 13:30:00",
+      "signupDeadline": "2023-10-28 23:32:59",
+      "columns": "{\"en\":[\"score\",\"MSSSIM Score\",\"Clip Score\"],\"zh\":[\"score\",\"MSSSIM Score\",\"Clip Score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "模型微调",
+  "reward": "密室逃脱门票",
+  "signupCount": 34,
+  "startTime": "2023/10/25",
+  "endTime": "2023/10/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/2913f290ab774d26b4051dc1ab509283dd1ea393dfa34c13be7c3c28790eb3a6?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A52Z%2F-1%2F%2Fc2cce1099ee0c1c6a6a0b16b6b691b61b9f7b12cd45980b46b2bb08b829a3b30",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/bbbbeced4931475590ac246cfb93354beba26ff5349848c8adbd5a561f409aed?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A52Z%2F-1%2F%2F19ae324c967760cf8d433f8b19e17d2533598060c751021e63d8737de08ecae6",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,87 @@
+{
+  "id": 1171,
+  "matchName": "LIC·2024 语言与智能技术竞赛",
+  "matchAbs": "2024语言与智能技术竞赛（LIC）与上海少年儿童出版社有限公司合作，围绕“十万个为什么”IP探索面向真实场景的应用建设。",
+  "statusCode": 1,
+  "createTime": "2024-04-15 17:06:56",
+  "updateTime": "2024-05-31 15:13:05",
+  "matchKey": "",
+  "processId": 3705,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 顶尖赛事 x 国民科普文化IP\n语言与智能技术竞赛（LIC）是由中国中文信息学会（CIPS）和中国计算机学会（CCF）联合主办，百度公司、中国中文信息学会评测工作委员会和中国计算机学会自然语言处理专委会承办的中文NLP顶级赛事，迄今已举办五届，已成为中文NLP领域内最权威、最热门的赛事之一。 <br /> \n作为名副其实的国民科普文化品牌——《十万个为什么》涵盖了广泛科学领域知识问答，承载着几代人的科学启蒙。 <br /> \n本次2024语言与智能技术竞赛（LIC）与上海少年儿童出版社有限公司合作，竞赛将由上海少年儿童出版社提供面向真实应用场景的“十万个为什么”系列特色数据集，参赛者需利用文心大模型的强大能力，进行AI原生应用的构思，并将其转化为实际、具有产业价值的大模型原生应用产品。 <br /> \n竞赛将在**第九届语言与智能高峰论坛**举办技术交流和颁奖，论坛由中国中文信息学会、中国计算机学会联合举办。 <br /> \n赛事官网：[http://lic2024.cipsc.org.cn/](http://lic2024.cipsc.org.cn/)\n\n\n# 一、活动介绍\n在我们共有的童年回忆中，是否都有一本《十万个为什么》激发我们的“想象力”？ <br /> \n如今，随着人工智能的深入发展，我们正身处一个崭新的产业落地时代，大模型技术正在不断释放出惊人的“想象力”！ <br /> \n十万分好奇文心大模型与《十万个为什么》会碰撞出什么样的“想象力”火花！<br /> \n竞赛将由少年儿童出版社提供面向真实应用场景的特色数据集，参赛者需利用文心大模型的强大能力，进行AI原生应用的构思，并将其转化为实际、具有产业价值的大模型原生应用产品。诚邀具有AI原生创新思维的开发者、创业者们，结合自身的专业背景与“想象力”，一同挖掘文心大模型的无限应用潜力！共同推动语言理解与交互技术发展！<br /> \n\n## 1.数据简介\n本次少年儿童出版社提供的特色数据集以经典的科普读物《十万个为什么》为基础，精选三大方向共七类数据集，赋能选手进行相关AI原生应用落地开发。\n* 【初赛】初赛开放部分数据权限，用于选手进行应用技术方案构思设计，数据获取链接：[LIC·2024 语言与智能技术竞赛初赛数据集](https://aistudio.baidu.com/datasetdetail/269367)\n* 【复赛】通过初筛的团队获取全量数据集，需签署协议确认数据集仅用于本次赛事。 <br /> \n\n【 数据概览】\n\n| 方向| 名称 |格式|\n| -------- | -------- | -------- |\n|星际探秘   | 《航空与航天》、《天文》图书   |epub格式+excel文本   |\n|生灵百态    | 《动物》、《植物》、《生命》图书   | epub格式+excel文本   |\n|海古遗迹    | 《古生物》、《海洋》图书    | epub格式+excel文本    |\n\n<br />\n\n## 2.赛题任务\n赛事分为RAG应用和多模态创意应用两大方向，参赛者可自由选择方向参与，提交时请注明赛道。\n\n| 赛道       | 应用方向    |参考示例   |\n|------------|------------|------------|\n| 1 | 基于《十万个为什么》的RAG应用  | 基于十万的场景化知识问答、知识检索、知识推荐应用等 |\n| 2 | 《十万个为什么》多模态创意类应用  | 十万科普儿童绘本（漫画插图、有声绘本）、“十万”故事机、十万竞赛游戏等 |\n\n <br /> \n\n \n# 二、参与流程\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/561c8c4e1588455f8986f18e8372485ff6cb1dc5456b4545aea060d77716c1a8?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-04-26T09%3A15%3A16Z%2F-1%2F%2F3f3e41844245191941a945ec38a39c326a449d9889c706217dad09a72c683b8e\" width=\"100%\">\n\t\n\n（一）报名和初赛阶段 <br /> \n1.活动报名：AI Studio报名，填写基本信息。报名成功后，你可以进入微信群，所有活动相关信息都会在群中及时同步。\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/11467950389349dfa3212d636be9851573dd3ee11c8346929e35a1f625a105c9?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-04-16T09%3A05%3A58Z%2F-1%2F%2F134d5ba3986dae1ec10626205a6341d9890866fc12070221c33f9a181d495315\" width=\"30%\">\n</p>\n2.提交技术方案：提交内容必须包含以下几项：团队介绍、项目名称、项目背景、产品说明（需包含解决的实际用户需求）、产品设计图、技术实现路径等，以PDF文档格式提交，命名为【赛道-团队名-作品名称】。可提交个人其他应用作品作为参考，提交内容压缩后以zip文档格式提交。 <br /> \n3.初赛评审&入围复赛公示：入选团队（预计40-50支）由评测委员会（来自中国中文信息学会、中国计算机学会、飞桨&文心大模型官方、少儿社专家）通过评分标准从提交方案中选出。通过初赛筛选的团队会收到邮件回复（注：部分项目需要线上面对面沟通项目细节）。 <br /> \n4.评测标准： <br /> \n创新性—— 考察需求洞察、产品定义能力（30%） <br /> \n实用性与可行性—— 考察对于产品落地的可行性思考（30%） <br /> \n技术实践——对文心大模型能力运用及技术思路&难度（40%） <br /> \n\n <br /> \n（二）复赛阶段 <br /> \n1.应用开发&发布：结合文心大模型能力，持续完善产品demo，并将产品demo发布在飞桨星河社区中（热度为加分项）。飞桨星河社区提供三类应用交互界面形式供开发者选择。\n\n* **文心能力调用**：在大模型应用开发场景中，大家可以首选通过ERNIE Bot SDK（GIthub Repo：https://github.com/PaddlePaddle/ERNIE-Bot-SDK） 调用文心一言的能力；使用ERNIE Bot SDK时首选通过AI Studio令牌的方式使用，AI Studio将为每一位参赛者提供100万token的体验额度，[入口](https://aistudio.baidu.com/account/accessToken)；\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/963bdb1c9cdc400d8d57a4d0c1730270df1b36a90c0f4032a1ab9a26f8e74b28?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-09-25T03%3A22%3A38Z%2F-1%2F%2Fa8ac6b18496c1e303d259223efe48e555bd056be817874d408d6955db977c114\" width=\"50%\">\n<br /> \nPS：token额度需完善信息后领取。\n\n[ERNIE Bot SDK基础使用教程](https://aistudio.baidu.com/datasetdetail/236195)： 讲解 EB SDK快速完成包含文本创作、通用对话、语义向量、AI作图在内的多项任务；<br />\n[ERNIE Bot SDK进阶教程](https://aistudio.baidu.com/projectdetail/6779597)：讲解EB SDK提供的函数调用(Function Calling)功能，用户可以从大模型获取结构化数据，进而利用编程手段将大模型与已有的内外部API结合以构建应用；<br />\n\n* \t**应用形式选择**：两类应用交互界面形式供参赛选手选择，优先推荐静态前端资源。\n\n| 形式 | 特点 | 限制|入口|\n| -------- | -------- | -------- |-------- |\n| 代码创建应用 (Gradio / Streamlit )     | 无需前端基础    | 界面定制化程度不高   |[1.创建入口](https://aistudio.baidu.com/projectoverview)<br />[2.相关开发教程](https://aistudio.baidu.com/projectdetail/5951850)<br /><p align=\"left\"><img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/1d4f21b1568746dbb48c8b4cf53c6d401cba3e50bbfc4849abf11125fe59c15e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-05-11T03%3A45%3A43Z%2F-1%2F%2F9a475a272c89d63dc13408be041df2dd8b6df20f9f891ad91ff4a73c6f746e67\" width=\"30%\"> |\n| 静态前端资源   | 灵活开发，最推荐    | 需要一定前端开发基础  | 项目演示：[宝可梦小镇](https://aistudio.baidu.com/projectdetail/7331718?contributionType=1) 示例展示：[Miku](http://static-geeksavvy.aistudio-app.com/)<br />[静态前端部署说明](https://aistudio.baidu.com/activitydetail/1503019310) |\n\n\n <br /> \n\n2.提交终版作品：在截止时间之前，提交应用链接&演示视频&展示PPT，提交内容压缩后以zip文件，命名为【团队名-作品名称】，将根据提交材料确定入围决赛答辩的名单（预计30支），评测标准： <br /> \n* 完整性—— 考察应用产品开发完整性&是否发布至星河社区（50%） <br />\n* 技术实践——对文心大模型能力运用及技术思路&难度（50%） <br /> \n\n（三）决赛阶段 <br /> \n1.决赛答辩：线上答辩，10minPPT展示+5min Q&A。评审标准：创新性（20%）、实用性与可行性（25%）、完整度（25%）、技术实践（30%），加分项（5%）：应用上线至飞桨星河社区，在打分时增设 “热度”维度，为加分项（数据收集至答辩前一天）。<br />\n2.颁奖：竞赛将在**第九届语言与智能高峰论坛**举办技术交流和颁奖，具体时间待定。 <br /> \n\n\n# 三、资金与资源支持\n### 1.奖金设置（两大赛道，分别评奖，语言与智能高峰论坛”颁奖）\n| 奖项        | 奖金    |数量      |\n|------------|------------|------------|\n| 一等奖 | 30,000  | 2 |\n| 二等奖 | 20,000  |  2 |\n| 三等奖 | 10,000  | 2 |\n| 优胜奖 | 5,000 |  4 |\n\n### 2.更多福利\n所有入围团队将优先享有——\n\n社区合作：产品共创支持 & Token 扶持\n\n创业扶持：投融资机构对接\n\n品牌曝光：媒体宣传与曝光\n\n技术支持：文心&飞桨技术指导\n\n\n# 四、时间安排\n| 活动阶段          | 时间周期       |事项      |\n|------------|------------|------------|\n| 开启报名 | 4/26  | 开启报名 |\n| 初赛阶段 | 4/26-5/26  |  提交技术方案、初赛评审&复赛名单公示 |\n| 复赛阶段 | 5/27-7/19  |  提交应用作品、线上答辩确认获奖名单 |\n| 颁奖仪式 | 待定 |  第九届“语言与智能高峰论坛”颁奖 |\n\n <br /> \n\n\n## 参赛须知补充 <br /> \n（1）公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理； <br /> \n（2）组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利； <br /> \n（3）数据安全： 赛事发布《十万个为什么》系列数据集仅可用于本次赛事应用开发，不可用于其他用途，严禁用于商业用途，违者必究； <br /> \n（4）作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。 <br /> \n\n## 反作弊说明 <br /> \n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理； <br /> \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理； <br /> \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖； <br /> \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。 <br /> \n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3705,
+      "matchId": 1171,
+      "processName": "初赛",
+      "startTime": "2024-04-26 18:00:00",
+      "endTime": "2024-05-26 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-04-26 18:00:00",
+      "signupDeadline": "2024-07-31 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "大模型应用开发",
+  "reward": "¥140,000",
+  "signupCount": 812,
+  "startTime": "2024/04/26",
+  "endTime": "2024/07/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/6cc3ea22713e46c9a24728cdf07e34e52d2d9dd30d81406e9e30317c263ededa?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A57Z%2F-1%2F%2F003bf6736234352dcd60dccf5c17b3aaa94821d73fa2d2aee78645f590de7beb",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/0a4f3d7c78c94205a776d067143555e426d4685a35384b75bfb009f1bf4fa369?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A57Z%2F-1%2F%2F5a35e52123cf7c5eb7f16cd59809a46701a7bbd41c8728a34d848813fccaff10",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

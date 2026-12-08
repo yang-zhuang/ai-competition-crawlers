@@ -1,0 +1,65 @@
+{
+  "id": 1253,
+  "matchName": "飞桨星河社区 Agent Hackathon",
+  "matchAbs": "智能体开发挑战，基于文心大模型结合实际应用场景开发Agent。",
+  "statusCode": 1,
+  "createTime": "2024-10-14 19:18:45",
+  "updateTime": "2024-11-30 14:55:02",
+  "matchKey": "",
+  "processId": 4238,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "本活动为飞桨星河社区六周年系列Hackathon之一，完成全部Hackathon任务，瓜分额外奖金。\n### 一、任务说明\n要求选手依托文心大模型能力，洞察不同场景的实际问题，在飞桨星河社区[项目板块](https://aistudio.baidu.com/projectoverview)，完成具备创新性、实用性的AI Agent智能体搭建。<br /> \n您可以通过OpenAI SDK或 OpenAl兼容的HTTP方式调用文心大模型，体验相关功能，使用手册：[https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns](https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns)。 在配置文件中把调用模型的API接口换成自己的（API_KEY替换为自己AI Studio的Acesstoken），并可以选择更改模型、搜索参数等更多配置。AcessToken获取链接：[https://aistudio.baidu.com/account/accessToken](ttps://aistudio.baidu.com/account/accessToken)。\n\n### 二、Agent方向推荐\n**赛题要求**：完成一个具有垂类场景处理能力的Agent开发，在项目板块中完成即可，可选：在Notebook使用Gradio展示，\n**评分标准**：能够自定义用户场景并完成基本功能搭建。结合PaddleNLP、PaddleMIX等多模态能力，有创新功能、交互体验等为加分项。<br /> \n可选的能力（不限于此，可进一步发挥创意）：<br /> \n* 多模态理解场景：如拍照解题；<br /> \n* 多模态生成能力：通过fuction call调用多模态生成能力；<br /> \n* 垂类场景数据处理能力：如PDF阅读与翻译、Excel数据分析、url总结与摘要、分步骤长文写作、PPT生成等。<br /> \n<br /> \n* 提交内容：在飞桨星河社区[项目板块](https://aistudio.baidu.com/projectoverview)公开发布，可在notebook使用gradio展示，命名为【Agent Hackathon】+项目名称（示例：【Agent Hackathon】舆情热点总结Agent），提交【项目名称+项目简介+项目链接+演示视频】，以zip文件提交至本页面。<br /> \n* 评分标准：实用性与可行性—— 基线标准，能够完成基本功能搭建（70%），结合PaddleNLP、PaddleMIX等套件能力（10%）， 创新性—— 考察功能、交互性创新点（20%）。\n<br /> \n<br /> \n\n### 三、奖金设置\n| 名次 |奖金金额 | 数量 |\n| -------- | -------- | -------- |\n| 一等奖   | 5,000元    | 1  |\n| 二等奖   | 3,000元    | 2   |\n| 三等奖   | 1,000元    | 3   |\n| 加精奖励  | 200京东卡    | 不限人数   |\n\n<br /> \n<br /> \n赛事群：\n<p align=\"left\">\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e0e9c96c3c3c4d95ad3e7f65a86a276547b5cdd06c544ca19031e3713ae6c1d6?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-10-28T05%3A38%3A46Z%2F-1%2F%2Fc77d7a8139e4a5b9d6927f4a6803d7438f8e1cdd885c236738697293f4755a91\" width=\"30%\">\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大模型应用",
+  "reward": "100000",
+  "signupCount": 205,
+  "startTime": "2024/10/22",
+  "endTime": "2024/11/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/e2ea42cf78f645d29d4fc0d927d6cc015e19a5a627d4401aafa080943a812cac?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A02Z%2F-1%2F%2F367509e3b04f032b432dc2c54e71e5689b54c8b97d32402164336270de247fc2",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/9812296e48444f7ba2dfd0df02e0d0930d53845f5fed4562b9d0f9c5c5f64a37?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A03Z%2F-1%2F%2F1d7763777dcc8067dcca83465777b6eb2028dd643d22d00454817d152eac2fb1",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

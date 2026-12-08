@@ -1,0 +1,65 @@
+{
+  "id": 1351,
+  "matchName": "北京航空航天大学∙百度“星河杯”AI大模型创意赛",
+  "matchAbs": "大赛由百度飞桨星河社区提供平台和技术支持，各专业的同学均可组队参赛，无需具备编程基础，关键在创新创意，实现0代码或低代码完成AI大模型项目的设计、开发、运行，体验AI大模型产品从项目开发到项目展示和商业运行的全流程。",
+  "statusCode": 1,
+  "createTime": "2025-06-27 20:31:47",
+  "updateTime": "2025-06-27 22:30:24",
+  "matchKey": "",
+  "processId": 4935,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "**北京航空航天大学“星河杯”AI大模型创意赛\n暨中国高校计算机大赛—人工智能创意赛北京航空航天大学校赛**\n\n# 一、赛事背景\n为贯彻落实国家人工智能发展战略，推动生成式人工智能深度融合，北京航空航天大学联合百度公司举办“中国高校计算机大赛—人工智能创意赛”校内选拔赛（简称“星河杯”）。\n本次校赛依托百度飞桨AI Studio星河社区平台和文心大模型，为北航学子提供大小模型融合的开发环境，鼓励学生围绕北航特色，设计具备落地价值的AI应用。优秀项目将推荐参与全国“C4-AI”国赛，获得进一步展示与孵化的机会。\n\n# 二、组织单位\n* 主办单位：北京航空航天大学人工智能学院\n* 协办单位：百度飞桨\n\n# 三、赛事主题与形式\n* 赛事主题：创意无边，AI在北航\n* 开发形式：支持大小模型混合开发（如PaddleX、文心大模型API、千帆AgentBuilder、Gradio/Streamlit页面搭建）。\n\n# 四、参赛规则与作品要求\n## 1. 参赛条件\n* 参赛对象：北京航空航天大学全日制在校学生（不限专业）\n* 组队要求：1-3人/队，支持跨院系组队；鼓励指导老师参与\n* 每支队伍仅可提交一个作品，每位同学不可重复参赛\n\n## 2. 作品要求（对标国赛）\n参赛作品需聚焦AI在实际场景中的创新应用，具备以下要求：\n\n|类型|要求|\n|----|----|\n|技术平台|必须基于百度飞桨星河社区（AI Studio）完成开发|\n|模型使用|支持文心大模型API、小模型PaddleX产线、Gradio/Streamlit等|\n|部署方式|项目最终产品需部署于星河社区，并生成可公开访问链接|\n|展示资料|提交策划书（Word）、展示PPT、Demo演示视频（≤3分钟）|\n|创意方向|围绕工业、医疗、文化、交通、公益、科研等领域落地|\n\n# 五、评分标准（与国赛一致）\n\n|评分项|细则说明|比例|\n|----|----|----|\n|选题定位|项目切入点是否新颖，是否聚焦真实场景问题|25%|\n|社会价值|是否满足用户需求，是否具备推广潜力|20%|\n|技术能力|模型调用是否合理，技术结构是否扎实|45%|\n|材料规范性|材料是否完整、逻辑清晰、表达准确|10%|\n\n加分项：\n* 部署在星河社区并生成可访问链接；\n* 使用百度文心大模型/飞桨核心组件；\n* 项目具备落地可行性或已有实际用户测试；\n* 项目已在星河社区公开开源。\n\n# 六、赛程安排（时间衔接国赛）\n\n <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/871cf19761104f488d36b0186d0d6abd427b989b8fde4091a9032feb5a83306d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-06-27T14%3A22%3A07Z%2F-1%2F%2Fcb79e26b7f337073a53a4efe932ab2ece5c0ba2c1b17e5e2f541e73fc92c1be6\" alt=\"图\" width=\"500\" height=\"700\"> \n\n# 七、奖励机制\n\n|奖项|奖励内容|\n|----|----|\n|一等奖|奖金+证书|\n|二等奖|奖金+证书|\n|三等奖|奖金+证书|\n|优秀奖|校赛参与证明 |\n|指导教师奖|优秀指导教师荣誉 |\n\n# 八、技术资源支持\n* 飞桨AI Studio平台算力支持、100W Token额度\n* 零代码平台PaddleX / 文心AgentBuilder / Gradio / Streamlit\n* 模板与范例项目支持（提供范例链接与Starter Kits）\n* 飞桨社区交流群、线上技术答疑、开发文档索引\n\n# 九、后续支持与孵化路径\n* 国赛报名对接：推荐优秀项目参与2025年C4-AI人工智能创意赛\n* 项目孵化支持：优质项目可申请百度“潜力项目孵化计划”\n* 企业推荐与实习渠道：部分项目推荐参与百度实训与飞桨领航团实战营\n\n# 十、扫码加入北航专属比赛QQ答疑群\n <img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/19e0ccdbba804254a5b357e0d13eebaeb95507f94260421c83d237ce92467387?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-06-27T14%3A25%3A15Z%2F-1%2F%2F8e9c1d80793ddaa94f2308699973ddcdd2d274b8316de7816b9a579f3a36eedb\" alt=\"图\" width=\"300\" height=\"300\"> \n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "大语言模型",
+  "reward": "万元奖金+证书奖品",
+  "signupCount": 5,
+  "startTime": "2025/06/27",
+  "endTime": "2025/07/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/942977da04ff47c09e089289f6082324baa7c85097ee40d6bd37a6ad94b48d6a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-06-27T11%3A51%3A35Z%2F-1%2F%2F74d6db00c1a6f160bae5700064cc2b2ea2e7afe328dfff85f7b677d35d4f1d91",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b36dd05de1ec4e2b907c31ef87cf8990235ec56dba534cea85446829f1299698?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-06-27T14%3A30%3A14Z%2F-1%2F%2F9686405c204e9578f5c0791f749718f32336e333ce409d72edee5de68af1c9cd",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1689,
+  "teamUserLimit": 3,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1351?activityId=1689",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

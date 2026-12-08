@@ -1,0 +1,218 @@
+{
+  "id": 1012,
+  "title": "首届“神思杯”城市生命线·AI解题挑战赛",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://competition-oss.datafountain.cn/competition-main/dfadminwebsite-production/uploads/images/2024-03-21/%E8%B5%9B%E9%A2%98%E5%9B%BE%EF%BC%88160_120%EF%BC%89%403x-852111.jpg",
+  "rewardType": 1,
+  "reward": "280000",
+  "cmptDescription": "\n## 大赛背景\n“十四五规划”提出，加快数字化发展，建设数字中国。加快推动智慧能源建设应用，促进能源生产、运输、消费等各环节智能化升级，推动能源行业低碳转型。\n供热服务作为最重要的城市民生保障之一，也在进行数字化转型。智慧供热是信息技术、人工智能技术与先进供热技术的深度融合，贯穿于供热设备制造、系统规划设计、系统建造、人才培养、运行维护、供热服务全寿命的各个环节及相应系统的优化集成，用于解决供热行业全过程中的复杂性和不确定性问题，提高资源配置效率，实现资源优化，最大限度地节能环保。\n\n## 大赛主题和目标\n本次大赛主题：神思杯·城市生命线·首届AI解题挑战赛。\n大赛目标：以数字化创新模式为抓手，把握智慧供热发展脉搏、汇聚产学研力量，成为汇聚大数据、人工智能等数据智能相关技术在供热领域的应用创新，面向全国高校优秀人才征募解决方案，推动赛事成果转化，解决社会和行业聚焦的难题。\n\n## 大赛基本情况介绍\n本次大赛围绕新一代人工智能创新主题，引领未来的战略性技术，激发学生创新意识，提高学生创新和实践能力，促进学生就业工作，助力学校结合产学研的课题创新发展，促进学生践行理论实践的研究发展，着力培养创新型、复合型应用型高端人才，为人工智能领域健康发展提供人才支撑。\n2024年“神思杯”城市生命线·首届AI解题挑战赛由济南能源集团有限公司主办，神思电子技术股份有限公司、济南能源投资控股集团有限公司、济南智慧城市运营服务有限公司承办。\n\n## 赛题任务\n\n热源厂通过控制一次管网供水温度以应对气温变化，这里有两个关键考量因素：首先是基于天气预报同步预测每个换热站的热需求，即热负荷预测，其次是标定热水从热源厂沿一次管网流至各换热站的行程时间和温度落差，即时延、热损。本赛题选定区域供热系统（1 个热源厂与 8 个换热站），基于该供热系统的历史数据建模，并且应用此模型计算各换热站的热负荷和时延、热损。具体要求如下：\nQ1：热负荷预测：\n1. 根据 8 个换热站的历史工况数据及同时期的天气数据，建立瞬时热量与气温的关系，即热负荷模型。\n2. 将此模型应用于这 8 个换热站，结合提供的天气预报，计算未来 24 小时内每个换热站每小时的瞬时热量。（每小时的瞬时热量定义为该小时内记录的每分钟热量的平均值。）\nQ2：时延、热损计算：\n1. 根据 8 个换热站的历史工况数据，建立模型计算各换热站对应的时延与热损。\n2. 时延定义为热水自热源厂流至换热站的行程时间 ，单位为分钟。\n3. 热损定义为热水自热源厂流至换热站的温度落差，单位为摄氏度。\n选手使用提供的数据集进行建模，分别计算时延、热损与热负荷预测，并提交时延、热损模型和热负荷预测结果由组委会进行评分。\n\n### 赛程安排\n\n|阶段\t |赛程内容 |\t时间安排 |\n| :--:  | :--:  | :--:  |\n|大赛发布|\t大赛官网上线，赛题发布，开启报名\t|3月15日\n|大赛报名|\t参赛持续组队报名\t|3月31日截止报名\n|大赛报名| 报名资格筛选\t|3月31日\n|初赛安排|\t报名成功后，3月31日后邮件发放赛题数据，参赛队伍4月7日前提交初赛文档\t|3月31日至4月7日\n|初赛评审|\t3天内完成初赛评审\t|4月10日\n|复赛入围|\t公布复赛入围名单\t|4月15日\n|复赛答辩|\t现场复赛\t|4月22日\n|复赛评审|\t现场评选优胜团队\t|4月22日\n|颁奖典礼|\t颁奖仪式及赛事总结\t|暂定4月23日\n\n### 赛制阶段\n\n - 1.比赛方式\n算法赛道需要基于明确需求、客观指标和指定场景（供热相关），形成算法模型、结果文件，由大赛专家评审团意见形成最终评审结果。\n\n - 2.赛道赛题\n本赛道共发布2道赛题，具体见官网赛题板块介绍内容。\n\n - 3.初赛\n报名成功后，2024年3月31日24点大赛组委会将赛题数据以邮件形式发送至各参赛队伍邮箱，请各参赛队于2024年4月7日晚24点前提交初赛文档至指定邮箱hanzd@sdses.com\n\n - 4.入围复赛\n经过初赛评审后，2024年4月15日当天大赛组委会将以电话、短信和邮件的形式通知入围复赛的各参赛队伍，参加在济南进行的复赛活动。\n入围复赛的团队成员将获得主办方招聘人才直通车，其他同学如有兴趣了解神思电子2024年校招事宜，可以直接参与大赛专属面试申请通道https://webapp.zhaopin.com/2023/hd/ssdzj0912ZL68537/#/ \n\n - 5.复赛\n复赛题目在复赛当天现场下发，要求各参赛队伍在指定时间内完成提交。评委将从技术概要、解题思路、完整算法模型、创新要点和潜在实用价值等方面综合评分，决定最终名次。\n复赛现场举行，时间暂定在2024年4月22日，地点在神思电子科技园（济南市高新区舜华西路699号）多功能媒体大厅，复赛为期一天。\n济南市外参赛队伍在复赛期间的差旅食宿安排由承办单位负责。\n\n### 参赛资格\n1.参赛对象：\n正式学籍的在校本科生、研究生\n2.参赛方式：\n单支参赛队伍人数不超过3人，队伍成员可来自不同学校，或者跨专业组队。每支队伍确定1名队长，建议由研究生同学带队参加。\n3.参赛团队成员可以来自不同学校或学院，每个团队可指定1名导师，且每人只能参加一支队伍。每个参赛团队分工负责汇报PPT制作、算法思路、代码编写等工作。\n4.队长责任制：参赛团队队长作为团队的负责人，需自行进行团队内部分工和协调，并承担与大赛组委会会对接沟通（包括但不限于决赛入围、团队信息收集、作品审核、线下活动、奖金发放等）的责任。\n\n### 参赛报名\n1.参赛选手通过大赛官网（http://www.sdses.com）进行报名，报名截止日期为2024年3月31日。 \n2.参赛队在神思官网填写参赛人员信息表，完善报名组队成员及指导老师介绍等信息在线提交报名申请。由神思电子技术团队进行参赛资格审核通过后，办赛工作人员会通过电话和邮件通知的形式告知参赛人员报名结果。\n\n## 奖项设置与奖励办法\n本届大赛将设一等奖、二等奖、三等奖，优秀指导奖等奖项。由大赛组委会向获奖团队或个人颁发证书和奖金。\n一等奖（1组）：80000元+获奖证书\n二等奖（2组）：40000元/组+获奖证书\n三等奖（3组）：30000元/组+获奖证书\n优秀指导老师奖（3名）：10000元/名+证书\n\n## 组织单位\n**指导单位**\n济南市工业和信息化局\n**主办单位**\n济南能源集团有限公司\n**承办单位**\n神思电子技术股份有限公司\n济南能源投资控股集团有限公司\n济南智慧城市运营服务有限公司\n\n\n## 赛事联络\n大赛官网：http://www.sdses.com\n官网联系人：金老师\n联系方式： 18774907102\n电子邮箱： jingang@sdses.com\n通讯地址： 济南市高新区舜华西路699号神思电子技术股份有限公司\n\n## 赛事交流 \n\n参赛选手QQ 交流群号码：819779196  \n群聊二维码：\n![WechatIMG448.jpg](https://competition-oss.datafountain.cn/competition-main/dfadminwebsite-production/uploads/admin/editor/2024-03-21/WechatIMG448-222608.jpg)\n（参赛选手群）\n\n首届神思杯·城市生命线·AI解题挑战赛大赛组委会\n2024年3月\n",
+  "cmptDataDescription": "\n初赛榜单：\n![WechatIMG532.jpg](https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/admin/editor/2024-04-15/WechatIMG532-195365.jpg)\n\n关于赛题内容，请参赛者自行下载PDF文档了解详细内容:\n[智慧供热大赛.pdf](http://notice.sdses.com:50699/sdses-cup-notice/index.files/SmartHeatingCompetition.pdf \"智慧供热大赛.pdf\")\n\n\n\n也可扫码进行报名:\n![WX202403211531282x.png](https://competition-oss.datafountain.cn/competition-main/dfadminwebsite-production/uploads/admin/editor/2024-03-21/WX20240321-153128%402x-947351.png)",
+  "cmptFaq": "1、如何报名\n\n - 可点击赛题详情页 - 数据与下载页面，扫码报名二维码登录\n - 也可直接点击“我要报名”按钮，前往官网进行报名\n\n2、赛题任务是什么\n关于赛题内容，请参赛者自行下载PDF文档了解详细内容:\n[智慧供热大赛.pdf](http://notice.sdses.com:50699/sdses-cup-notice/index.files/SmartHeatingCompetition.pdf \"智慧供热大赛.pdf\")\n\n\n",
+  "typeId": 1,
+  "cmptAgreement": null,
+  "startTime": "2024-03-14T16:00:00.000Z",
+  "endTime": "2024-04-23T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 3,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isSyncData": 0,
+  "raceId": 225,
+  "teams": 1,
+  "users": 1,
+  "submits": 0,
+  "race": {
+    "id": 225,
+    "title": "首届‘神思杯’城市生命线·AI解题挑战赛",
+    "reward": "本次大赛围绕新一代人工智能创新主题，引领未来的战略性技术，激发学生创新意识，提高学生创新和实践能力，促进学生就业工作，助力学校结",
+    "endTime": "2024-04-30T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2323,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-04-10T23:59:59+08:00",
+        "startTime": "2024-03-20T00:00:00+08:00",
+        "scheduleId": 2323,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-04-10T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-03-20T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      },
+      {
+        "id": 2324,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": "2024-04-23T23:59:59+08:00",
+        "startTime": "2024-04-15T00:00:00+08:00",
+        "scheduleId": 2324,
+        "isShowRank": 1,
+        "mustEducation": 0,
+        "mustIdVerify": 1,
+        "listAEndTime": "2024-04-23T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-04-15T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/competition-main/dfadminwebsite-production/uploads/images/2024-03-20/2024031908531449121-690880.jpg",
+    "organizers": [
+      {
+        "id": 263,
+        "name": "神思电子技术股份有限公司",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-03-15T00:00:00+08:00",
+    "description": "本次大赛围绕新一代人工智能创新主题，引领未来的战略性技术，激发学生创新意识，提高学生创新和实践能力，促进学生就业工作，助力学校结",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    }
+  ],
+  "industries": [
+    {
+      "id": 117,
+      "code": "b13",
+      "nameCn": "能源",
+      "nameEn": "Energy"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 263,
+      "from": "race",
+      "name": "神思电子技术股份有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2325,
+      "sort": 0,
+      "title": "初赛报名",
+      "endTime": "2024-03-31T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-03-15T00:00:00+08:00",
+      "scheduleId": 2325,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 0,
+      "listAEndTime": "2024-03-31T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2024-03-15T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2326,
+      "sort": 1,
+      "title": "初赛",
+      "endTime": "2024-04-07T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-04-01T00:00:00+08:00",
+      "scheduleId": 2326,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-04-07T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2024-04-01T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2327,
+      "sort": 2,
+      "title": "公布复赛名单",
+      "endTime": "2024-04-15T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-04-15T00:00:00+08:00",
+      "scheduleId": 2327,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-04-15T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2024-04-15T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    },
+    {
+      "id": 2328,
+      "sort": 3,
+      "title": "复赛",
+      "endTime": "2024-04-22T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-04-22T00:00:00+08:00",
+      "scheduleId": 2328,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-04-22T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 5,
+      "listAStartTime": "2024-04-22T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 5
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": {
+    "id": 316,
+    "cmptId": 1012,
+    "baseInfo": "1,2",
+    "tags": "1,2",
+    "auth": "1,2",
+    "honor": "1",
+    "source": "1",
+    "isOpen": "1",
+    "createdAt": "2024-03-20T07:45:23.000Z"
+  },
+  "avatar": [],
+  "thirdInfo": {
+    "id": 36,
+    "isThird": 1,
+    "cmptId": 1012,
+    "thirdUrl": "http://go.datafountain.cn/1102"
+  },
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

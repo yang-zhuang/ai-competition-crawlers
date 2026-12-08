@@ -1,0 +1,118 @@
+{
+  "id": 91,
+  "matchName": "2021国际大数据竞赛：基于车载影像的实时环境感知",
+  "matchAbs": "2021 IKCEST第三届“一带一路”国际大数据竞赛暨第七届百度&西安交大大数据竞赛",
+  "statusCode": 1,
+  "createTime": "2021-05-28 15:45:20",
+  "updateTime": "2022-09-05 16:19:47",
+  "matchKey": "",
+  "processId": 265,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 2021IKCEST第三届“一带一路”国际大数据竞赛\n# 2021 The 3rd IKCEST “The Belt and Road” International Big Data Competition and The 7th Baidu & Xi’an Jiaotong University BigData Competition\n\n## 竞赛背景 Background\n本届大数据竞赛在中国工程院、教育部高等学校大学计算机课程教学指导委员会及丝绸之路大学联盟的指导下由联合国教科文组织国际工程科技知识中心（IKCEST）、中国工程科技知识中心（CKCEST）、百度公司及西安交通大学共同主办，旨在放眼“一带一路”倡议沿线国家，通过竞赛方式挖掘全球大数据人工智能尖端人才，实现政府—产业—高校合力推动大数据产业研究、应用、发展的目标，进一步夯实赛事的理论基础与实践基础，加快拔尖AI创新人才培养。\n\nThe big data competition has been jointly organized by the International Knowledge Centre for Engineering Sciences and Technology under the auspices of UNESCO (IKCEST), the China Knowledge Centre for Engineering Sciences and Technology (CKCEST), Baidu, and Xi’an Jiaotong University. The contest is under the instruction of the Chinese Academy of Engineering, the Ministry of Education’s Teaching & Learning Advisory Committee for the University Computer Curriculum in Institutions of Higher Education, and the Universities Alliance of the Silk Road. With such contest in the global big data and artificial intelligence sector, we aims at identifying top talent, particularly talented individuals from “The Belt and Road” countries, in an effort to help the government, industry, and higher education institutions jointly drive the research, application, and development of the big data industry, thereby consolidating the contest’s theoretical and practical foundations and accelerating the cultivation of innovative AI talent.\n## 竞赛组织 Organization\n**指导单位 Advisers**\n\n中国工程院\n\n教育部高等学校大学计算机课程教学指导委员会\n\n丝绸之路大学联盟 \n\nChinese Academy of Engineering\n\nUniversity Computer Course Teaching Guidance Committee of Ministry of Education \n\nNational Institute of computer education\n\nSilk Road University Alliance\n\n**主办单位 Sponsors**\n\n联合国教科文组织国际工程科技知识中心（IKCEST）\n\n中国工程科技知识中心（CKCEST）\n\n百度公司\n\n西安交通大学\n\nInternational Knowledge Centre for Engineering Sciences and Technology under the Auspices of UNESCO (IKCEST)\n\nChina Knowledge Centre for Engineering Sciences and Technology (CKCEST)\n\nBaidu\n\nXi’an Jiaotong University\n## 竞赛规则 Rules\n**奖项设置（税前）奖金共计20万元人民币 Prizes (Before-Tax) Prize money amounts to RMB 200,000**\n\n国际特等奖：1支队伍（ 10万元人民币 )；颁发获奖证书\n\n国际一等奖：2支队伍（各3万元人民币)；颁发获奖证书\n\n国际二等奖：3支队伍（各1万元人民币)；颁发获奖证书\n\n国际三等奖：10支队伍（各1千元人民币)；颁发获奖证书\n\n国际优秀奖：取复赛成绩前90%；颁发获奖证书，证书显示国际获奖名次；\n\n优秀指导教师奖：取复赛成绩前90%的所有赛队指导教师，均可获得“优秀指导教师”证书；\n\n百度校招绿色通道：进入决赛选手（限应届生）将有机会直接进入百度校招面试环节（免笔试）；进入复赛选手将有机会获得绿色内推通道（非应届生，可最多保持到第二年内推）。\n\nInternational Special Prize: 1 team (RMB 100,000) and a prize certificate\n\nInternational First Prize: 2 teams (RMB 30,000 each) and a prize certificate\n\nInternational Second Prize: 3 teams (RMB 10,000 each) and a prize certificate\n\nInternational Third Prize: 10 teams (RMB 1,000 each) and a prize certificate\n\nInternational Excellence Prize: The top 90% of ranking teams from the semi-finals will earn a prize certificate showing their international rankings.  \n\nExcellent Instructing Teacher Prize: Instructing teachers of the top 90% ranking teams from the semi-finals will earn an “Excellent Instructing Teacher” certificate.\n\nThe Green Channel of Baidu's Campus Recruitment: Teams entering the finals (fresh graduates only) will gain access to the round of interviews for Baidu's campus recruitment (without a written examination). Teams entering the semi-finals (non-fresh graduates) will gain access to Baidu's green channel for internal recommendations and can hold onto this opportunity for up to two years.\n\n## 赛程设置 Timeline\n**本次大赛分为初赛、复赛和决赛三个阶段。\nThe contest is comprised of the preliminary, semi-final, and final rounds**\n\n**1.初赛（2021年5月28日-2021年7月25日）**\n**Preliminary Round (May 28th, 2021 -July 25th, 2021)**\n\n1）5月28日，开放下载数据，启动预报名；\n\n2）6月10日，发布大赛baseline，大赛正式启动；\n\n3）6月28日，在线评测开放，每支队伍每天有3次在线评测机会，排行榜每日实时更新.\n\n4）7月25日，初赛截止，初赛排名前100名的队伍进入复赛（视实际情况进行适当增加或减少，晋级名单届时由大赛方决定).\n\n5）高性能免费GPU算力支持.\n\n竞赛阶段选用飞桨开源深度学习平台，组委会将免费提供百度大脑AI Studio上100小时Tesla V100 GPU算力卡（价值1000元），选手自行登陆竞赛平台百度大脑AI Studio激活使用。\n\n初赛算力码申请地址（7月15日截止申请）\n\nApplication address for the computing power code：\n\n[https://iwenjuan.baidu.com/?code=4xfvjg](https://iwenjuan.baidu.com/?code=4xfvjg)\n\n1）May 28th – The data is available for download, the pre-registration is available; \n\n2）June 10 th–The baseline is available for download, the competition will be officially launched;\n\n3）June 28th – The online evaluation opens. Each team is allowed 3 online evaluations per day and the rankings will be updated daily in real time.\n\n4）July 25th – The end of the preliminary round. The top 100 ranking teams in the preliminary round will enter the semi-final round (This number will increase or decrease based on the actual situation. The list of semi-finalists shall be determined by the organizers in time). \n\n5）Free high-performance GPU computing power support.\n\nThe PaddlePaddle Open Source Deep Learning Platform will be available in the preliminary round. Contestants can log into Baidu Brain AI studio to activate a 100-hour Tesla V100 GPU computing power card (worth 1,000 RMB) for free provided by the Organizing Committee.\n\n\n**2.\t复赛（2021年8月1日-2021年8月31日）**\n**Semi-Final Round (August 1st, 2021 - August 31st, 2021)**\n\n1）8月1日，开放下载数据；\n\n2）8月3日，在线评测开放，每支队伍每天有2次在线评测机会，排行榜每日实时更新；\n\n3）8月31日，复赛截止，复赛队伍届时需按所给要求提供文档和代码。\n\n4）9月8日，决赛名单公布，复赛成绩排名前16名的队伍进入决赛（视实际情况进行适当增加或减少，晋级名单届时由大赛方决定 ）。\n\n1）August 1st– The data will be available for download;\n\n2）August 3rd – The online evaluation opens. Each team is allowed 2 evaluation opportunities per day and the rankings are updated daily in real time;\n\n3）August 31st – End of the semi-final round. The semi-finalists shall submit their files and codes in time as required;   \n\n4）September 8th – The finalists will be announced. The top 16 ranking teams from the semi-final round will enter the final round (May increase or decrease based on the actual situation. The list of finalists will be determined by the organizers in time). \n\n**3. 决赛+颁奖仪式（预计2021年10月，详见通知）**\n**Final Round and Award Ceremony (October 2021. See the notice for details.)**\n\n决赛将以现场答辩会的形式进行，具体地点另行通知。\n\nThe final round will be held in the form of an on-site defense session, and its location will be determined at a later date.\n## 参赛对象 Qualified Participants\n1）参赛选手：大赛面向全球开放，高等院校、科研单位、企业、创客团队、个人等人员均可报名参赛，每队1-5人，但每队至少一名在校学生，请在竞赛官网报名组队。\n\n2）指导教师：每支赛队可由0-2名指导老师进行指导，请到竞赛官网进行报名组队，选择身份为“教师”。\n\n注：百度赛题组相关人员禁止参赛；最终解释权归大赛组委会所有。\n\n1）Qualified Contestants: the contest is open to all institutes of higher learning, scientific research organizations, businesses, creative teams and individuals around the world. Each team shall have 1-5 members including at least one current student. Please register to form a team on the official website of the contest.\n\n2）Instructing Teacher: each team can be instructed by 0-2 teachers. Please register and form a team on the official website of the contest and register the identity as the team’s \"teacher\".\n\nNote: Individuals affiliated with the Baidu Contest Proposition Team are not allowed to participate in the contest. The ultimate power of interpretation is reserved by the Contest Organizing Committee.\n## 报名方式 Application\n1）报名时间：2021年5月28日-2021年7月25日；\n\n2）竞赛官网：[http://www.ikcest.org/bigdata2021/](http://www.ikcest.org/bigdata2021/)，请竞赛选手及指导教师完成个人信息注册及报名，报名截止日期后无法组队或合并队伍；\n\n3）竞赛官方交流方式： 报名后请加入QQ竞赛交流群：1045750018（请注明参赛队名，由管理员审核通过）；\n\n4）参赛队名自己创意，但不得包含不文明字眼及“Baseline”，“官方”知名企业等带有误导性字眼，请认真填写队名；\n\n5）为确保竞赛公平，每位参赛人员仅限报名一支队伍，每支队伍可指派一名指导教师；\n\n6）保证参赛队员报名信息准确有效，否则取消参赛资格奖励\n\n1）Application Time: May 28th – July 25th, 2021;\n\n2）Official Contest Website: http://www.ikcest.org/bigdata2021  The registration and application of contestants and instructing teachers should be completed before the registration deadline. After the deadline, no teams may be formed or merged; \n\n3）The official contest communication channel: please join the QQ Contest Communication Group after applying:1045750018 (Please indicate the name of your team for evaluation and approval by the administrator);\n\n4）Please create your own team name and ensure it contains no indecent or misleading words, such as \"Baseline\", \"official\", the names of a famous enterprise, etc. Please fill in your team name carefully;\n\n5）To ensure the fairness of the contest, each contestant can only join one team, and an instructing teacher can only be assigned to one team.\n\n6）The information filled out on the application must be accurate and valid, otherwise the team’s qualification or any awards granted will be withdrawn.\n\n## 评审流程 Evaluation Process\n1）时间：从6月28日起，打分系统运行，每支队伍每天最多可以提交3次结果，实时更新排名；\n\n2）评审方式：系统自动打分，评委确认结果；\n\n3）复试成绩占总成绩90%，决赛成绩占总成绩10%。\n\n1）Time: The rating system will be up and running from June 28th. Each team is allowed 3 evaluation opportunities per day and the ranking list will be updated in real time;\n\n2）Evaluation method: All submissions are automatically rated by the system with judges verifying the results;\n\n3）Semi-final and final scores account for 90% and 10% of the total score separately.\n## 顾问委员会 Advisory Committee\n主   席：\n\nRaj Reddy（图灵奖获得者，中国工程院外籍院士，卡耐基梅隆大学教授）\n\n潘云鹤（中国工程院院士）\n\nChairman: \n\nRaj Reddy (Turing Award winner, foreign academician at the Chinese Academy of Engineering, professor of Carnegie Mellon University)\n\nPan Yunhe (Academician from the Chinese Academy of Engineering) \n\n委    员：\n\nOtthein Herzog (德国工程院院士)\n\nNarayanaswamy Balakrishnan(印度科学院院士)\n\n郑南宁（中国工程院院士）\n\nJan Eloff(南非比勒陀利亚大学教授)\n\n王海峰（百度公司 首席技术官）\n\n郑庆华（西安交通大学 副校长）\n\nCommittee Member: \n\nOtthein Herzog (Academician of German National Academy of Engineering Sciences (acatech))\n\nNarayanaswamy Balakrishnan (Academician of the Indian National Science Academy)\n\nZheng Nanning (Academician of the Chinese Academy of Engineering)\n\nJan Eloff (Professor of the University of Pretoria, The Republic of South Africa)\n\nWang Haifeng (Chief technology officer at Baidu, Inc.)\n\nZheng Qinghua (Vice-president of Xi'an Jiaotong University)\n\n## 反作弊说明\n\n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。\n\n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理。\n\n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n\n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n## 竞赛官方交流方式：\n\n**报名后请加入竞赛QQ交流群：1045750018（请注明参赛队名，由管理员审核通过）**\n\nThe official contest communication channel:\n\nplease join the QQ Contest Communication Group after applying:1045750018 (Please indicate the name of your team for evaluation and approval by the administrator);\n\n![截屏2021-05-28 下午2.22.12.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/624483ecfb194acf9eb81214ea2b323dfc098e04698d483e969e3a20c599ed4e?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-05-28T06%3A22%3A23Z%2F-1%2F%2F7d9ca8d715391cd76d0751243541113818d3f7e960812ec615a0e97c9d2500ec)\n\n**注:竞赛组委会有权调整比赛时间并享有竞赛规则的最终解释权**\n\nNote: The Contest Organizing Committee reserves the right to adjust the contest timeline and has the final right of interpretation for the rules."
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 基于车载影像的实时环境感知\n# Real-time Environment Perception Based on On-board Image\n\n## 背景 Background \n\n实时环境感知是智能驾驶系统的重要组成部分。基于车载影像的目标检测和分割具有很高的价值，既能够辅助驾驶系统进行高效的决策，同时结合终端渲染与语音技术，也能够为用户带来更为智能精准的导航体验（比如AR导航）。\n\nReal-time environment perception is an important part of the intelligent driving system. It is critical to detect targets based on on-board image and help the assisted driving system with efficient decision-making and control. Combined with terminal rendering and voice technology, real-time environment perception also provides more intelligent and accurate navigation (such as AR navigation, etc.).\n\n本次比赛数据由百度地图提供，要求在统一的计算资源下，快速识别道路关键可移动目标、交通标识和车道线。希望借助此次竞赛，充分发挥全球选手的聪明才智，共同推进智能驾驶技术的发展。\n\nBaidu map provides the datasets for this competition. Contestants are required to modeling for identifying the key movable targets, traffic signs, and lane lines in real time. We hope to give full play of the talents of global contestants and promote the development of intelligent driving technology through this competition.\n## 任务描述 Task Description\n赛题描述：参赛选手需要基于组委会提供的样本数据集（详见数据集描述），完成对车载影像中重点目标的快速识别。\n\nTask Description: the contestants need to complete the real-time recognition of the key targets in the on-board images based on the sample data set provided by the Organizing Committee (see the data set description for details).\n## 数据集 Data Set\n本次大赛提供10类共计20000张图像数据，其中1~7类采用矩形检测框标注方法，8~10类采用分割连通域标注方法，具体分类标准如下：\n\nThis competition provides 20000 image data of 10 types. Among them, type 1 to 7 should be marked with rectangular bounding box, type 8 to 10 should be marked with segment connected component. The specific classification criteria are as follows:\n\n![截屏2021-05-28 下午12.12.59.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/efe4affe6bc04aeaa9644f7c2b57eab809e70f443d0f4667a9f1f16f5160233c?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-05-28T04%3A13%3A34Z%2F-1%2F%2Ff7a4ed33cc67518fc25ac63f02ce04433ee0bdf215ff372b41318ba6ba23f5b7)\n\n![截屏2021-05-28 下午12.13.18.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/b0a0d639f01940588a3a0f9a11dcb4891d2ea7cab6a644069ec84dbe407686a8?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-05-28T04%3A13%3A42Z%2F-1%2F%2Ff9e3530d0a8be79db3ae4b6ca08065f4836340a012457766751284834c4add0a)\n\n为方便参赛者使用，图片对应的标注文件为json格式，各字段如下表示：\n\nFor the convenience of contestants, the annotation file corresponding to the picture is in json format, and the fields are as follows:\n\n![截屏2021-05-28 下午12.15.44.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/b93cc6be479c49928a9a7253b938f51695cd8a23ff03463d9695ec38e7530cb6?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-05-28T04%3A16%3A06Z%2F-1%2F%2Fa25085c5ef934857ffb0dfec5b53a0c9d75ee1de1364f4804f2ca29e252e4bea)\n\n## 初赛阶段 Primary Contest\n**训练数据 Training data**\n\n初赛阶段共提供10000张图像（训练集、测试集按8:2划分），以及训练对应的标注数据，图像与标注数据依文件名编号对应，组织结构如下：\n\nA total of 10000 images (the dataset is split into the ratio of 8:2 for training and testing respectively) and corresponding annotation data are provided in the preliminary stage. The image and annotation data correspond to the file name and number respectively, and the organization structure is as follows:\n\n```\n| -- train\n| | -- image\n| | |-- 00001.jpg\n| | |-- …\n| | |-- 08000.jpg\n| | -- label\n| | |-- 00001.json\n| | |-- …\n| | | -- 08000.json \n```\n\n**关于AI Studio平台配置环境 About the AI Studio platform configuration environment**\n\n1）预测框架：平台默认配置paddle（v2.1）、tensorflow（v2.1）和pytorch（v1.6）三类框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行；\n\n1）Prediction framework: the default platform have three types of frameworks embedded: paddle (v2.1), TensorFlow (v2.1) and PyTorch (v1.6);\n\n2）Code environment: the platform only configures python3.6 execution environment;\n\n3）Environment library (optional): if contestants need to use libraries or frameworks beyond the platform, they must create the “env” directory to ensure that “predict.py” can be executed on the platform;\n\n**平台预测输出 Platform prediction output**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\nThe AI Studio platform provides a unified prediction machine resource (V100) and runs “predict.py” to output the prediction results. The specific execution commands are as follows:\n\n`predict.py data.txt result.json`\n\n1）predict.py输入：输入data.txt文件平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n“predict.py” input: input the “data.txt” file provided by the platform. The file is recorded in multiple lines, and each line corresponds to a picture path. The sample content is as follows:\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n2）predict.py输出：预测结果需保存到result.json文件，格式要求如下：\n\n“predict.py” output: the prediction result should be saved to the “result.json” file, and the format requirements are as follows:\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"x\": float,\n  \"y\": float,\n  \"width\": float,\n  \"height\": float,\n  \"segmentation\": [polygon] },\n  ...]\n}\n```\n\n\n其中image_id：对应预测图片文件名编号，取值范围00001~20000\n\nimage_id: index of the predicted image file name, ranged from 00001 to 20000.\n\n3）FPS值：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\nFPS value: the platform calculates the FPS value by the running time of “predict.py” and the number of images contained in “data.txt”.\n\n### 复赛阶段 Semi-final Contest\n\n复赛阶段新增8000个训练样本，以及2000个测试样本，其它不变。\n\n8,000 new training samples and 2,000 test samples will be added in the semi-final stage. Others remain unchanged.\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "### 选手需要提交的数据 Data to be submitted\n选手需上传训练模型、预测代码、训练代码及环境库（可选）的zip形式压缩包到AI Studio平台，其中要求model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：    \n\nContestants are required to upload the trained model, prediction codes, training codes and environment library (optional) in zip format to the AI Studio platform. Among them, the “model” directory size shouldn’t exceed 200M (original size), and the total compressed file shouldn’t exceed 1G. The directory structure is organized as follows:\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- xxx.lib\n| |…\n| -- predict.py\n| --train.py\n| -- …\n```\n\n\n\n\n### 评分标准 Criterionof Scoring\n本次比赛要求预测速度不低于20fps（低于门槛评分为零）。达到门槛FPS后，平台根据result.json计算平均F1值（准确率和召回率的调和均值）来评分。\n\nThis competition requires the prediction speed to be greater than 20fps (the score below the threshold is zero). After reaching the threshold FPS, the platform will score according to the calculated average F1 score (harmonic mean value of precision and recall) of “result.json”.\n\n![截屏2021-05-28 下午12.22.20.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/9235d25533d742eca654bb9e64249107fff29d739d834c33bc4935530baebdbe?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-05-28T04%3A22%3A44Z%2F-1%2F%2F69605bd1ff9431b57ec6721af3fb6d52b7209fa7e68f8ed36d11e8955335469f)\n\n### 备注 Remark\n•\tTP 为给出的预测正确的数量，FP为给出的预测错误的数量，FN为漏给出的预测的数量；\n\n•\tTP is the number of correct predictions given, FP is the number of incorrect predictions , and FN is the number of missed predictions;\n\n•\t预测正确要求：预测检测框与真值的IoU> 0.5，分割连通域与真值IoU> 0.5, 且目标类型（type）值一致。\n\n•\tRequirements for correct prediction: IoU> 0.5 between the prediction bounding box and the true value, and IoU> 0.5 between the segment connected component and the true value, and should be consistent with the target type (type) value.\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 265,
+      "matchId": 91,
+      "processName": "复赛",
+      "startTime": "2021-08-01 12:00:00",
+      "endTime": "2021-08-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-08-03 12:00:00",
+      "signupDeadline": "2021-07-25 23:59:59",
+      "columns": "{\"zh\":[\"Average F1\",\"FPS\"],\"en\":[\"Average F1\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 264,
+      "matchId": 91,
+      "processName": "初赛",
+      "startTime": "2021-05-28 15:42:32",
+      "endTime": "2021-07-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-06-28 21:00:00",
+      "signupDeadline": "2021-07-25 23:59:59",
+      "columns": "{\"zh\":[\"Average F1\",\"FPS\"],\"en\":[\"Average F1\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "图像识别",
+  "reward": "￥200,000",
+  "signupCount": 4113,
+  "startTime": "2021/05/28",
+  "endTime": "2021/08/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/fbc4903bc48f44309abfd631d000a8984f8ed56608f84e228f34b079b5f330a3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A42Z%2F-1%2F%2Fd3adc544d5f1e2b003bee96925907f013ec0154599f4368c34d65533182051fe",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=224",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1333,
+  "teamUserLimit": 7,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1333",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

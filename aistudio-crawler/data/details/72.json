@@ -1,0 +1,123 @@
+{
+  "id": 72,
+  "matchName": "AI创造营 · 第一期",
+  "matchAbs": "AI创造营第一期重磅来袭！如果你是喜欢脑洞大开的Python爱好者，就快来制作项目，PaddleHub官方送你出道！",
+  "statusCode": 1,
+  "createTime": "2021-03-01 18:03:00",
+  "updateTime": "2022-09-05 16:19:47",
+  "matchKey": "",
+  "processId": 220,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛简介  \n你是否也曾想要做出科幻片中的宏伟特效，是否也有过大把鬼畜想法不知如何实现？好的项目除了别具一格的创新想法，也要有得手利器帮你实现。PaddleHub提供了260+预训练模型（涵盖了计算机视觉、自然语言处理、视频、语音四大领域），**飞桨邀请广大开发者基于PaddleHub实现AI创意项目，只要你的脑洞够强，飞桨小哥哥亲手pick你出道！** \n\n听起来挺感兴趣但不知道怎么下手？**3月4日晚7点**锁定飞桨[B站直播间](https://live.bilibili.com/21689802)，飞桨小哥哥会为大家带来本次比赛的相关介绍，更有PPDE亲授创意项目创作方法，一个小时带你玩转PaddleHub！\n\n# 关于PaddleHub\nPaddleHub是飞桨深度学习平台下的预训练模型应用管理工具。旨在为开发者提供丰富的、高质量的、直接可用的预训练模型。无需深度学习背景、无需数据与训练过程，可快速使用AI模型。预训练模型涵盖CV、NLP、Audio、Video主流四大品类，支持一键预测、一键服务化部署和快速迁移学习。全部模型均已开源并提供下载，可离线运行。  \n\n来看看其他开发者都做了些什么：  \n**文艺复兴，皮影戏也能跳宅舞**  \n  <img src=\"https://ai.bdstatic.com/file/A7C9FFAB456841BD8EA06DAEA8C23E6F\" alt=\"图\" width=\"300\" height=\"300\" >\n\n**土味情话算什么，AI情话更动人**  \n <img src=\"https://ai.bdstatic.com/file/0023BBC3362A4304AFA12FF54CE2EA01\" alt=\"图\" width=\"500\" height=\"235\" >\n\n**一键换天空，我就是科幻大师**  \n<img src=\"https://ai.bdstatic.com/file/093FD0B19311402D983E85433D5E3A81\" alt=\"图\" width=\"500\" height=\"\" >  \n\n**不会画画？AI教你穿越二次元**  \n<img src=\"https://ai.bdstatic.com/file/D37DF4791701426890BBA0AD3EF52003\" alt=\"图\" width=\"500\" height=\"\" >  \n\n查看更多精彩Demo。请前往：[https://github.com/PaddlePaddle/PaddleHub#visualization-demo](https://github.com/PaddlePaddle/PaddleHub#visualization-demo)  \n\n\n# 奖项设置  \n本次比赛不仅奖项丰富，优胜选手还将获得飞桨官方渠道曝光！参加此次比赛，你将获得：  \n-**飞桨官方宣传位** ：最终榜单前10名项目作者将有机会获得**飞桨官方宣传拉票**机会，向划桨员们介绍你的作品，C位出道！在比赛过程中，选手也可在AI社区[投稿精选项目](https://ai.baidu.com/forum/topic/show/959188)，如通过精选项目评审，则可在比赛期间AI Studio得到更多曝光机会。  \n-**百度工程师1对1项目指导**：优秀项目作者将有机会接受百度资深工程师的1对1技术指导，你的脑洞，我们助力你实现！   \n-**PPDE绿色通道** ：优秀项目作者将获得PPDE申请绿色通道。  \n\n| 名称 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖 | 1名 | 1万元人民币|\n| 二等奖 | 2名 | Switch游戏机+健身环 1套（价值2598元） |\n| 三等奖 | 3名 | 机械键盘 1个（价值500元）|\n| 优胜奖 | 4名 | 小度耳机 1个（价值199元） |    \n\n不仅如此，比赛还为前15名突破300分的选手送上小度熊一只！\n\n# 比赛福利  \n百度大脑AI Studio为参赛选手免费发放100小时 GPU Tesla V100算力卡，报名即可在数据下载页获得算力卡申请地址。  \n\n# 赛程赛制\n\n| 时间 | 赛程 | \n| -------- | -------- |\n| 2021/3/1  | 正式启动注册报名 |\n| 2021/3/5  | 线上评测入口开放 |\n| 2021/3/25 23:59:59 | 线上评测入口关闭，不再接收新项目投稿。已投稿的所有项目均可继续积分，其中榜单前10名队伍获得官方拉票机会。 |\n| 2021/3/26 - 2021/3/28 | 获得官方拉票机会的选手宣传材料准备 |\n| 2021/3/30 | 飞桨官方公众号拉票环节 |\n| 2021/3/31 23:59:59| 评审时间截止，最终榜单公布 |\n\n# 参赛对象及要求  \n**参赛对象：**   \n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。\n      \n**参赛要求：**  \n本次比赛可以个人参加也可以团队参加，团队人数上线为5人。  \n   \n# 参赛方式及规则\n（1）\t所有参赛选手都必须在**百度大脑AI Studio平台**注册报名；     \n（2）\t**参赛者在规定时间内须基于飞桨深度学习平台进行项目制作，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛；**     \n（3）\t参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准，团队参赛的奖金和奖品将发送至团队队长，由团队内部自行决定奖金和奖品的分配；            \n（4）选手名及队伍名的设定不得违反中国法律法规或社会公序良俗，且**参赛队伍命名中不可出现“百度官方”，“飞桨官方”，“paddle官方”，“官方baseline”等字样。若命名违规的队伍在收到比赛主办方警告后仍未修改队伍名称，比赛主办方有权解散该队伍** ；       \n（5）\t赛事交流QQ群：   \n <img height=\"200\" width=\"200\" alt=\"图\" src=\"https://ai.bdstatic.com/file/411562CA8A93434AB8ADFB9D771198F0\">     \n   \n# 参赛须知补充    \n**公平竞技：** 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；   \n**组织声明：** 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；   \n**作品产权：** 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。  \n\n# 反作弊说明  \n（1）\t参与者禁止注册多账户报名，经发现将取消成绩并严肃处理。  \n（2）\t**参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止上传其他项目链接进行积分。经发现将取消成绩并严肃处理。**  \n（3）\t可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。  \n（4）\tAI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。  \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "项目公示",
+      "tabKey": "task-definition",
+      "md": "# AI创造营终评级\n大家期待已久的AI创造营·第一期的最终榜单来啦！虽然比赛已经结束，但是还可以继续pick你喜欢的项目哦～      \n           \n\n| 排名 | 队伍 | 成员 | 最终积分 |项目名称 |项目链接 |\n| -------- | -------- | -------- | -------- |-------- |-------- |\n| 1   | AR cut and paste 剪切板     | opus、Mr_Thinker_    |  5090  | 用AI实现“隔空取人”  |[给我点star](https://github.com/shadowcz007/AR-lab)    |\n| 2   | 硬核脑袋404     | ninetailskim、Mr.郑先生_、sherill   |  3430   | 是极客就坚持100秒（DodgeFace）   | [给我点star](https://github.com/ninetailskim/DodgeFace)    |\n| 3   | 红龙的梦的团队     | 红龙的梦、鲸歌和语、AIStudio704846  |  3090 | 网抑云选手等级鉴定器  | [给我点star](https://github.com/chestnutly/-AI-)    |\n| 4   | 秃鸡队     | 乌拉__----  |  2965  | 鬼畜菩提老祖  | [给我点star](https://github.com/Attackzzw/-AI-emmmm)    |\n| 5   | mixlab虚拟微博用户     |囧木露琪亚、aomuk、Fairy、little_Koi、AIStudio696771  |  1780 | 微博僵尸粉生成器  | [给我点star](https://github.com/sunyuqian1997/ghost-on-web)    |\n| 6   | Dracarys     |璇珠官人  | 1675 | 李云龙二次元风格化  | [给我点star](https://github.com/oukohou/PaddleGAN-develop)    |\n| 7   | 314920465的团队     |314920465  | 1455 | 18IG队员人物素描生成  | [给我点star](https://github.com/Stuyxr/invictus-Gaming-members-portrait-generation)    |\n| 8   | mixlab AI海报生成     |sirsus、sigua、梦洛沉、lovelyxiaoxiong  | 1400 | NASA火星船票生成器 | [给我点star](https://github.com/Siriuscy/MIXLAB_NASA_TICKET)    |\n| 9   | aitrust的团队     | aitrust  |  1335 | 一键生成日系动漫Vlog  | [给我点star](https://github.com/Ryan906k9/AnimeVlog)    |\n| 10   | 才艺展示     |2U、Auroernity、永不白给  | 1305 | AI绿帽  | [给我点star](https://github.com/2U-maker/paddlehub_match)    | \n| 11  | ZengZhuoqi的团队   | ZengZhuoqi  | 1230 | 一键视频动漫化 | [给我点star]( https://github.com/zengzhuoqi/paddle-animegan-video-version)    | \n| 12   | 一只小蒟蒻 |寂寞你快进去 | 995 | 简单的文本生成  | [给我点star]( https://github.com/jm12138/CPM-Generate-Paddle)    | \n| 13   | Mixlab-个性图腾-灵魂使者   | Amasun、Evelynmiao、Elan、1208409841、heartchad  | 865 | Mixlab个性图腾-打破次元壁  | [给我点star]( https://github.com/Evelyn-mao/stand_by_me)    | \n| 14   | yoyotdk的团队  | yoyotdk、HouXin  | 795 | 真人街霸游戏 | [给我点star]( https://github.com/tabsun/FreeFighter)    | \n| 15   | 韩三岁的团队 | 韩三岁 | 670 | 用paddle做个物理小实验 | [给我点star]( https://github.com/Hansansui-cv/AI-creation-camp-finish-a-physics-experiment-with-paddlepaddle)    | \n| 16   | 左三圈右三圈。。。。 | 你魔图自己解决 | 515 | AI 带你走进‘颜如玉’ | [给我点star]( https://github.com/mugithu/AI-yanruyu)    | \n| 17   | 小雷和他的朋友们 | leigangblog | 495 | 智能工具箱AI Tools | [给我点star]( https://github.com/leigangblog/AI_Tools)    | \n| 18   | 郭佳慧Team | 郭佳慧  | 260 | 黄金价格趋势预测 | [给我点star]( https://github.com/guojiahuiEmily/predictgoldprice)    | \n| 19   | 无魂胜有魂的团队  | 无魂胜有魂 | 200 | 挑战灵魂舞者 | [给我点star]( https://www.bilibili.com/video/BV1wy4y1h7Jn/)    | \n| 20   | mixlab-南飞木 | 蔡蔡踩菜菜 | 180 | 交互音乐演奏 | [给我点star]( https://github.com/longlivemerlin/interactive-music-performance)    | \n| 21   | 酱油运输队  | gbsrept  | 65 | 法语电影字幕转换 | [给我点star]( https://aistudio.baidu.com/aistudio/projectdetail/1709934)    |   \n\n\n\n\n\n\n\n\n\n            \n成绩说明：本榜单成绩截止2021年3月31日23:59:59，对所有2021年3月1日之后产生的项目进行排名，并对fork用户数进行去重，以排除同一用户fork多次的情况。    \n\n# AI创造营初评级  \n经过激烈的角逐，AI创造营第一期的初评级已经出炉！快快pick你喜欢的项目送它出道吧～  \n\n## 前十名队伍项目公示  \n\n| 排名 | 队伍 | 成员 | 当前积分 |项目名称 |项目链接 |\n| -------- | -------- | -------- | -------- |-------- |-------- |\n| 1   | AR cut and paste 剪切板     | opus、Mr_Thinker_    |  2970  | 用AI实现“隔空取人”  |[给我点star](https://github.com/shadowcz007/AR-lab)    |\n| 2   | 硬核脑袋404     | ninetailskim、Mr.郑先生_、sherill   |  1865   | 是极客就坚持100秒（DodgeFace）   | [给我点star](https://github.com/ninetailskim/DodgeFace)    |\n| 3   | 秃鸡队     | 乌拉__----  |  1340  | 鬼畜菩提老祖  | [给我点star](https://github.com/Attackzzw/-AI-emmmm)    |\n| 4   | aitrust的团队     | aitrust  |  1265 | 一键生成日系动漫Vlog  | [给我点star](https://github.com/Ryan906k9/AnimeVlog)    |\n| 5   | 红龙的梦的团队     | 红龙的梦、鲸歌和语、AIStudio704846  |  1245 | 网抑云选手等级鉴定器  | [给我点star](https://github.com/chestnutly/-AI-)    |\n| 6   | mixlab虚拟微博用户     |囧木露琪亚、aomuk、Fairy、little_Koi、AIStudio696771  |  1215 | 微博僵尸粉生成器  | [给我点star](https://github.com/sunyuqian1997/ghost-on-web)    |\n| 7   | 314920465的团队     |314920465  |  1175| 18IG队员人物素描生成  | [给我点star](https://github.com/Stuyxr/invictus-Gaming-members-portrait-generation)    |\n| 8   | mixlab AI海报生成     |sirsus、sigua、梦洛沉、lovelyxiaoxiong  |  1140| NASA火星船票生成器 | [给我点star](https://github.com/Siriuscy/MIXLAB_NASA_TICKET)    |\n| 9   | Dracarys     |璇珠官人  |  1120| 李云龙二次元风格化  | [给我点star](https://github.com/oukohou/PaddleGAN-develop)    |\n| 10   | 才艺展示     |2U、Auroernity、永不白给  | 950| AI绿帽  | [给我点star](https://github.com/2U-maker/paddlehub_match)    |\n\n\n成绩说明：本榜单成绩截止2021年3月26日0时，对所有2021年3月1日之后产生的项目进行排名。最终成绩对fork用户数进行去重，以排除同一用户fork多次的情况。其余项目仍可继续积分，最终榜单以2021年3月31日23:59:59成绩为准。   \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# PaddleHub官方资料库\n\n官方代码库地址：[https://github.com/PaddlePaddle/PaddleHub](https://github.com/PaddlePaddle/PaddleHub)    \n官网地址：[https://www.paddlepaddle.org.cn/hub](https://www.paddlepaddle.org.cn/hub)    \n预训练模型列表：[https://www.paddlepaddle.org.cn/hublist](https://www.paddlepaddle.org.cn/hublist)    \n\n# 提交资料库\n如何提交AI创造营的Github Repo模板：[https://github.com/GT-ZhangAcer/PaddleHubCore-Template](https://github.com/GT-ZhangAcer/PaddleHubCore-Template)  \n如何提交AI创造营的Github Repo模板的教学视频：[https://www.bilibili.com/video/BV1di4y1T7F8/](https://www.bilibili.com/video/BV1di4y1T7F8/)  \n\n# 历史比赛优秀项目  \n灵魂诗人二仙桥大爷：[https://aistudio.baidu.com/aistudio/projectdetail/1563838](https://aistudio.baidu.com/aistudio/projectdetail/1563838?channelType=0&channel=0) by [Mr.郑先生_](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/147378)    \n快的男人，就要快出残影，还能一键实现伪3D:[https://aistudio.baidu.com/aistudio/projectdetail/1589291](https://aistudio.baidu.com/aistudio/projectdetail/1589291) by [ninetailskim](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/311006)    \nAI人像抠图及图像合成: [https://aistudio.baidu.com/aistudio/projectdetail/377462](https://aistudio.baidu.com/aistudio/projectdetail/377462) by [hamlinzheng](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/264271)   \nAI 实现皮影戏，传承正在消失的艺术：\n[https://aistudio.baidu.com/aistudio/projectdetail/764130](https://aistudio.baidu.com/aistudio/projectdetail/764130) by [Zohar](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/331031)  \n川剧变脸：[https://aistudio.baidu.com/aistudio/projectdetail/402892](https://aistudio.baidu.com/aistudio/projectdetail/402892) by [飞桨PaddleHub](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/79927)  \n情话生成：[https://aistudio.baidu.com/aistudio/projectdetail/746002](https://aistudio.baidu.com/aistudio/projectdetail/746002) by [飞桨PaddleHub](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/79927)   \n词云跳动：[https://aistudio.baidu.com/aistudio/projectdetail/1592967](https://aistudio.baidu.com/aistudio/projectdetail/1592967) by [飞桨PaddleHub](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/79927)    \n官方项目合集：[https://aistudio.baidu.com/aistudio/personalcenter/thirdview/79927](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/79927)  \n\n# 建议项目运行环境   \nPaddlePaddle版本2.0.0  \nPaddleHub版本2.0.0  \nPython版本3.5+  \n \n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 评审规则\n\n比赛鼓励选手基于PaddleHub制作趣味项目投稿，并投发布至各大平台，**注意：建议选手在各平台的投稿作品中加入【AI创造营】关键字，请提交3月1日之后创作的作品，请勿上传不相关项目链接，一经发现将取消参赛资格。**   \n最终评审将以各平台热度加权进行排名，最终榜单将于3月25日发布，快快发布项目让大家来为你打call吧！  \n\n**评分细则**\n\n**热力值详细说明**  \n\n|  | 基础热力值（提交即获得） | Star | Fork |浏览量 |\n| -------- | -------- | -------- |-------- |-------- |\n| 新建GitHub repo     | 120热力值     | 20热力值/star  |20热力值/fork|/ |\n| 分享B站视频    | 200热力值    | /    | /    |100-1000 100热力值 ；1000-1w 300热力值；1w-10w 600热力值；10w以上1000热力值   |\n| 新建AI Studio项目    | 60热力值     | 5热力值/star     |5热力值/fork |/ |\n| 分享CSDN文章    | 60热力值    | /    | /    |100-1000 50热力值 ；1000-1w 100热力值；1w-10w 200热力值；10w以上500热力值   |\n\n例：小张新建GitHub项目repo，获50star，10fork【获得热力值120+50 * 20+10 * 20=1320】；分享B站视频获得1.2w浏览量【获得热力值200+600=800】；新建AI Studio项目，获得20star，80fork【获得热力值60+20 * 5+80 * 5=560】；分享CSDN文章，获得8000浏览量【获得热力值60+100=160】。  \n总热力值为：1320+800+560+160=2840。  \n\n注：此热力值为比赛项目热力值，与百度AI社区及AI Studio积分无关。 在比赛过程中，选手可在AI社区[投稿精选项目](https://ai.baidu.com/forum/topic/show/959188)，如通过精选项目评审，则可在比赛期间AI Studio得到更多曝光机会。  \n\n\n# 提交内容与格式\n\n## 提交内容  \n本次比赛要求参赛者提交 `*.json` 文本格式的结果，其内容是一个字典，字典中每一行是`项目类型：网址`的键值对，项目类型必须是`github`、`bilibili`、`aistudio`和`csdn`，提交的网址规范如下：  \n     - `github`: https://github.com/{用户名}/{repo名}，如 https://github.com/PaddlePaddle/PaddleHub  \n     - `bilibili`: https://www.bilibili.com/video/{视频bv}  \n     - `aistudio`: https://aistudio.baidu.com/aistudio/projectdetail/{项目id}  \n     - `csdn`: https://blog.csdn.net/Joker_sir5/article/details/{文章id}    \n\n\n- 具体示例如下：\n  ```json\n  {\n      \"github\": \"https://github.com/PaddlePaddle/PaddleHub\",\n      \"bilibili\": \"https://www.bilibili.com/video/BV1VK4y1x7qe\",\n      \"aistudio\": \"https://aistudio.baidu.com/aistudio/projectdetail/1468469\",\n      \"csdn\": \"https://blog.csdn.net/Joker_sir5/article/details/82258368\"\n  }\n  ```\n\n## 注意事项：\n本次比赛全部得分项目是`github`、`bilibili`、`aistudio`和`csdn`，可以提交部分（至少一个）的项目网址，得分按提交时的项目计算。  \n\n选手提交则默认同意大赛主办方收集选手所提交作品相关浏览量、folk数、star数等指标。  "
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 220,
+      "matchId": 72,
+      "processName": "AI创造营榜单",
+      "startTime": "2021-04-01 00:00:00",
+      "endTime": "2021-04-01 16:20:51",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-04-01 16:20:51",
+      "signupDeadline": "2021-03-25 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    },
+    {
+      "id": 206,
+      "matchId": 72,
+      "processName": "AI创造营",
+      "startTime": "2021-03-01 18:05:49",
+      "endTime": "2021-03-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-03-05 12:00:00",
+      "signupDeadline": "2021-03-25 23:59:59",
+      "columns": "{\"zh\":[\"score\",\"aistudio\",\"github\",\"bilibili\",\"csdn\"],\"en\":[\"score\",\"aistudio\",\"github\",\"bilibili\",\"csdn\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "创意赛",
+  "reward": "¥10,000+超级大礼包",
+  "signupCount": 548,
+  "startTime": "2021/03/01",
+  "endTime": "2021/03/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/70564833c85247de8b562e54cb66825a8421c3b3b0e845f5bd0ec60307c1a3d1?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A41Z%2F-1%2F%2F5761a36137e026c1eabba14c91c7af889a453b711ea3967c61d00d72f97aca9d",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=226",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1234,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1234",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

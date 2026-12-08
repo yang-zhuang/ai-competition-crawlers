@@ -1,0 +1,118 @@
+{
+  "id": 1202,
+  "matchName": "国家智慧教育平台数据创新应用活动——题目五用户行为个性化预测",
+  "matchAbs": "本题目旨在通过分析给定用户的属性信息和历史行为数据，推断用户的后续行为。基于主办方提供的脱敏后数据集，从全量的资源中选择指定用户下一次最可能与之发生互动的资源，为个性化推荐提供有力支撑。",
+  "statusCode": 1,
+  "createTime": "2024-06-03 08:43:07",
+  "updateTime": "2024-11-01 18:05:44",
+  "matchKey": "",
+  "processId": 3900,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "活动介绍",
+      "tabKey": "introduction",
+      "md": "# **【活动报名】**\n第一届国家智慧教育平台数据创新应用活动 **官网报名入口**：[https://diaa.ncet.edu.cn](https://diaa.ncet.edu.cn)\n\n参与者需要在活动官网报名且通过审核，方可获得该题目的参与资格；训练数据集下载也请移步活动官网。\n\n# **【活动背景】**\n随着信息技术的飞速发展，大数据已成为各行各业的重要驱动力。在教育领域，大数据的应用为教育改革和发展提供了新的契机。党的第二十次全国代表大会提出了“推进教育数字化，建设全民终身学习的学习型社会、学习型大国”的战略部署。2022年，教育部提出了国家教育数字化战略行动，强调利用数据赋能教育教学改革，实现精准赋能高质量的教与学，并推动数据驱动的教育评价改革。为配合教育数字化战略行动推进实施，利用大数据开展创新研究，挖掘数据作为关键要素的重要潜能，进一步推动国家智慧教育平台深入应用，提升国家智慧教育平台智能化水平，拟于2024年5月至2024年12月举办第一届国家智慧教育平台数据创新应用活动。\n\n# **【活动主题】**\n数字赋能教育 创新引领未来\n\n# **【活动内容】**\n本次活动包含三大方向共计8个题目，如下表所示：\n\n| 方向 | 题目序号 | 题目名称 |\n| :--------: | :--------: | :--------: |\n| 方向一：教育资源智能理解     | 1     | 精品课视频资源分析     |\n| 方向一：教育资源智能理解     | 2     | 多模态试题知识点标签预测     |\n| 方向一：教育资源智能理解     | 3     | 教学课件内容识别与分类     |\n| 方向二：应用数据挖掘与分析     | 4     | 基于用户行为的用户属性理解     |\n|<span style=\"color: red;\">方向二：应用数据挖掘与分析</span>     | <span style=\"color: red;\">5</span>    | <span style=\"color: red;\">用户行为个性化预测（本题目）</span>    |\n| 方向二：应用数据挖掘与分析     | 6     |应用数据可视化分析创意作品     |\n| 方向三：大模型与生成式人工智能     | 7     | 大模型技术与教育应用创新设计     |\n| 方向三：大模型与生成式人工智能     | 8     | 基于生成式人工智能的教学创新应用     |\n\n有关其他题目的更多详情，参见 [活动官网](https://diaa.ncet.edu.cn)\n\n# **【主办单位】**\n本次活动由 [教育部教育技术与资源发展中心（中央电化教育馆）](https://www.ncet.edu.cn/)主办。\n\n# **【参与对象】**\n1. 本次活动面向国内开放，高校、科研机构、教育机构、相关企业均可组队参加，参与者须为年满18周岁的中国公民。\n2. 参与者可以选择组队或单独参加，每队1-5人，每队指导教师不超过2位，每位参与者在每个题目只能参加一支队伍，指导教师在每个题目指导团队原则上不超过2支。\n\n\n# **【<span style=\"color: red;\">活动时间安排\\~更新\\~</span>】**\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/61f7c5c4db244ed49dbd80aec744dea4b9e0b2c31b674c889af33bbdae790c84?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-08-28T14%3A00%3A58Z%2F-1%2F%2F4f2169db3774d6f4304de5dfd7fe36e9e78c4af86b5347d5618b16ea5972dfdb\" alt=\"活动时间安排\" style=\"zoom:80%;\" />\n\n注：有关本题目的详细时间节点，参见**题目说明**页的**关键时间点**。\n\n\n# **【补贴设置】**\n\n1. 活动主办方将根据评测结果给予表现突出的参与者证书和适当补贴。\n2. 题目1至7分设卓越作品1个、杰出作品2个、创新作品3个、特色作品6个；卓越作品补贴2万元，杰出作品补贴1.5万元，创新作品补贴1万元。题目8“基于生成式人工智能的教学创新应用”设卓越作品1个、杰出作品3个、创新作品8个、特色作品12个。\n3. 卓越作品参与成员将有机会获得人工智能电脑（AI PC）。\n\n\n\n# **【支持服务】**\n主办方为参与者提供以下支持服务：\n\n1. 活动咨询服务热线 4001910910 和邮箱 diaa@moe.edu.cn。\n2. 提供活动相关的技术等方面的指导和培训。\n3. 为参与团队提供部分脱敏处理后的数据集支持。\n<br>\n\n更多信息获取，参见：\n1. 活动官网：[diaa.ncet.edu.cn](https://diaa.ncet.edu.cn)\n2. 本题目官方QQ交流群：群号：**343166402**；群名：**国家平台数据活动-题目5用户行为个性化预测**\n3. 官方公众号：**国家智慧教育平台数据创新活动**\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/d270f912a79a41f884873d4a6884a18973dd7d04027d408b9aabfc978526c009?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-13T15%3A45%3A56Z%2F-1%2F%2F8280ce8ef63336803fbea51b6202e9e1b0b71989f35f68bdc3e8e01b2ef27663\" alt=\"2qq\" style=\"zoom:30%;\" />&nbsp;&nbsp;<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/bb2a49cab49e4135acc4799c60e52d91651d339ff4eb4096abe25a7edff4fa4a?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-05T06%3A06%3A43Z%2F-1%2F%2Fa9a0cf93957890a959e9d5191294563c06fe8d5de841c6bb1b74e3f25a4dbac7\" alt=\"公众号二维码\" style=\"zoom:40%;\" />\n\n# **【注意事项】**\n\n1. 报名信息、提交材料须保证准确、真实、有效。一经发现弄虚作假，主办单位将取消其参与资格。参与者不得为失信被执行人，不得存在违法失信行为。\n2. 需遵守国家关于数据安全与资源内容的相关要求。所获取的活动信息和数据仅限于参加本次活动使用，未经授权不得用于他用，未经许可用于他用将追究法律责任。\n3. 所提交作品须保证原创性，不违反任何相关法律法规，不侵犯第三方知识产权或者其他权利。一经发现或权利人提出并查证，主办单位将取消其参与资格。\n4. 活动作品应作脱敏脱密处理，内容不得体现参与团队名称或能反映参与团队名称的相关信息。\n5. 禁止参与者利用规则漏洞或技术漏洞等不良途径提高成绩，一经发现取消成绩并严肃处理。\n6. 对于经查实违反活动规则的参与者，主办单位保留收回或拒绝授予其证书和补贴的权利。\n7. 本届活动最终解释权归主办单位所有。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "题目介绍",
+      "tabKey": "task-definition",
+      "md": "# **【题目简述】**\n本题目旨在通过分析给定用户的属性信息和历史行为数据，推断用户的后续行为。基于主办方提供的脱敏后数据集，从全量的资源中选择指定用户下一次最可能与之发生互动的资源，为个性化推荐提供有力支撑。\n\n\n# <span style=\"color: red;\">【Baseline】</span> \n\n<span style=\"color: red;\">\\~特别更新\\~本题目基线模型和提交示例 </span> ：[https://aistudio.baidu.com/datasetdetail/288256](https://aistudio.baidu.com/datasetdetail/288256)\n\n# **【<span style=\"color: red;\">关键时间点\\~更新\\~</span>】**\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/84e65d4e46744e6995a281f954c45bc96c2742a11af64ad2b094c8f5f094f462?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-08-28T14%3A02%3A26Z%2F-1%2F%2Fc3a80e5641ee953e376347effbad0d2601687ef0d9116b4bd594d69e58062f13\" alt=\"2时间\" style=\"zoom:80%;\" />\n\n# **【数据集介绍】**\n本题目提供训练数据集（公开）和测试数据集（不公开）。\n\n## **【训练数据集】**\n\n训练数据集包括：\n1. 用户数据：csv格式\n字段包括：user_id, gender,age, school_id, area_id, job_title, subject\n2. 行为数据：csv格式\n字段包括：user_id, event_type, event_time, resource_id\n3. 资源数据：csv格式\n字段包括：resource_id, resource_name, resource_duration, resource_type, resource_tags\n\n各字段含义和说明见训练数据集Readme.md文件。\n\n\n## **【测试数据集】**\n\n测试数据集分为初测测试集和复测测试集，二者的数据组织方式完全相同，分别用于初测和复测阶段。因本题目利用自动评测方式（详情可见“评测说明”部分）对模型进行评估，故测试数据集不予公开，仅对其数据格式予以说明。\n测试数据集包括：\n1. 用户数据：csv格式\n字段包括：user_id, gender,age, school_id, area_id, job_title, subject\n2. 行为数据：csv格式\n字段包括：user_id, event_type, event_time, resource_id\n测试数据集字段含义与训练数据集相同。结构示意如下：\n\n```\nsys.argv[1] # 评测系统传递的测试集路径参数\n| -- diaa_5_test_data_1_user.csv  # 用户数据\n| -- diaa_5_test_data_1_action.csv  # 行为数据\n```\n\n# **【评测说明】**\n\n## **【度量指标】**\n\n利用参加团队提交的模型在测试数据集上进行预测，将预测结果与测试数据集的正确结果进行比对，评价指标如下：\n* 平均倒数排名（MRR@50）：正确结果在模型预测列表中排序倒数的均值，计算公式为：<br>\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e8d7d87305774706a78400b8859d5d7477814374740840dd89a176fedac0072e?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-13T15%3A48%3A50Z%2F-1%2F%2F0eccd9f077982f733ed3426dd4ef2e38850c96764e63bf2997391238a2f83ee4\" alt=\"5公式P\" style=\"zoom:60%;\" /><br>\n其中，N为测试数据集中的用户总数，p_i为正确资源在模型为用户 i 推荐的Top-50列表中出现的顺序（若正确资源未出现在Top-50列表中，1/p_i 记为0）。\n\n最终以平均倒数排名作为参考依据并经专家组委会确认后确定成绩。\n\n\n## **【评测过程】**\n本题目分为初测和复测两个阶段，不同阶段的测试数据集不同（初测结果不作为能否进入复测的考量依据）。两个阶段均借助百度AI Studio的自动评测能力对提交模型进行评估。\n\n## **【评测配置环境】**\n1. 评测硬件资源说明：GPU Tesla V100，核数16，内存64G，显存32G\n2. 评测时间限制：2h\n3. cuda版本：10.2，python版本：3.10\n4. 评测框架（环境依赖包列表见“**相关资料**”页）：PyTorch、PaddlePaddle\n5. 第三方依赖库（可选）：选手如需使用超出上述提供的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n\n## **【提交要求】**\n\n具体提交要求参见“**提交结果**”页\n\n\n## **【特别提示】**\n1. 初测阶段会根据反馈视情况对自动评测环境依赖包进行调整，复测阶段则保持初测的最后状态，不再调整。\n2. 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩，一经发现将取消成绩并严肃处理。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# **【PyTorch环境依赖包列表】_0930update**\n\n```\nabsl-py=2.0.0\nattrs=23.1.0\ncachetools=5.3.1\ncertifi=2023.7.22\ncharset-normalizer=3.3.0\ncoloredlogs=15.0.1\ncontourpy=1.1.1\ncycler=0.12.1\nexceptiongroup=1.1.3\nflatbuffers=23.5.26\nfonttools=4.43.1\ngoogle-auth=2.23.2\ngoogle-auth-oauthlib=1.0.0\ngrpcio=1.59.0\nhumanfriendly=10.0\nidna=3.4\nimageio=2.31.5\nimportlib-metadata=6.8.0\niniconfig=2.0.0\njoblib=1.3.2\nkiwisolver=1.4.5\nlazy_loader=0.3\nMarkdown=3.5\nMarkupSafe=2.1.3\nmatplotlib=3.8.0\nmpmath=1.3.0\nnetworkx=3.1\nnumpy=1.26.0\noauthlib=3.2.2\nonnx=1.14.1\nonnxruntime-gpu=1.16.0\nopencv-python=4.8.1.78\npackaging=23.2\npandas=2.1.1\nPillow=10.0.1\npip=23.2.1\npluggy=1.3.0\nprotobuf=4.24.4\npy=1.11.0\npyasn1=0.5.0\npyasn1-modules=0.3.0\npyparsing=3.1.1\npytest=7.4.2\npython-dateutil=2.8.2\npytz=2023.3.post1\nPyWavelets=1.4.1\nrequests=2.31.0\nrequests-oauthlib=1.3.1\nrsa=4.8\nscikit-image=0.22.0\nscipy=1.11.3\nseaborn=0.13.0\nsetuptools=68.0.0\nsix=1.16.0\nsympy=1.12\ntensorboard=2.14.1\ntensorboard-data-server=0.7.1\ntensorboard-plugin-wit=1.8.1\nthreadpoolctl=3.2.0\ntifffile=2023.9.26\ntoml=0.10.2\ntomli=2.0.1\ntorchaudio=0.12.0\ntorchvision=0.13.0\ntyping_extensions=4.8.0\ntzdata=2023.3\nurllib3=2.0.6\nWerkzeug=3.0.0\nwheel=0.41.2\nxgboost=2.0.0\nzipp=3.17.0\ntorch==2.0.0\nscikit-learn==1.0.2\nimgaug==0.4.0\ntransformers==4.37.0\nlightgbm==3.3.5\njieba==0.42\ncatboost==1.2.3\nregex==2024.5.15\ntokenizers==0.15.2\ntensorboard==2.17.1\ntensorboardX==2.6.2.2\ntensorboard-data-server==0.7.2\ntqdm==4.66.4\nhuggingface_hub==0.24.6\nnltk==3.9.1\ndeepctr-torch==0.2.9\npolars==1.5.0\ntorch_geometric==2.5.3\nnose==1.3.7\ntorch-rechub==0.0.2\nimplicit==0.7.2\nfaiss-gpu==1.7.2\nnumba==0.60.0\ngensim==4.3.3\npandarallel==1.6.5\npytorch_lightning==2.3.3\n```\n\n# **【PaddlePaddle环境依赖包列表】_0909update**\n\n```\nastor=0.8.1\nBabel=2.13.0\nbackports.entry-points-selectable=1.2.0\nbce-python-sdk=0.8.90\nblinker=1.6.3\ncertifi=2023.7.22\ncfgv=3.4.0\ncharset-normalizer=3.3.0\nclick=8.1.7\ncontourpy=1.1.1\ncycler=0.12.1\ndecorator=5.1.1\ndistlib=0.3.7\nfilelock=3.12.4\nflake8=6.1.0\nFlask=3.0.0\nflask-babel=4.0.0\nfonttools=4.43.1\nfuture=0.18.3\ngast=0.5.4\nidentify=2.5.30\nidna=3.4\nimageio=2.31.5\nimportlib-metadata=6.8.0\nitsdangerous=2.1.2\nJinja2=3.1.2\njoblib=1.3.2\nkiwisolver=1.4.5\nlazy_loader=0.3\nMarkupSafe=2.1.3\nmatplotlib=3.8.0\nmccabe=0.7.0\nnetworkx=3.1\nnodeenv=1.8.0\nnumpy=1.26.0\nopencv-python=4.8.1.78\nopt-einsum=3.3.0\npackaging=23.2\npaddle-bfloat=0.1.7\npaddlepaddle-gpu=2.3.2\npandas=2.1.1\nPillow=10.0.1\npip=23.2.1\nplatformdirs=3.11.0\npre-commit=3.4.0\nprotobuf=3.20.0\npsutil=5.9.5\npycodestyle=2.11.0\npycryptodome=3.19.0\npyflakes=3.1.0\npyparsing=3.1.1\npython-dateutil=2.8.2\npytz=2023.3.post1\nPyWavelets=1.4.1\nPyYAML=6.0.1\nrarfile=4.1\nrequests=2.31.0\nscikit-image=0.22.0\nscikit-learn=1.3.1\nscipy=1.11.3\nseaborn=0.13.0\nsetuptools=68.0.0\nshellcheck-py=0.9.0.6\nsix=1.16.0\nthreadpoolctl=3.2.0\ntifffile=2023.9.26\ntoml=0.10.2\ntyping_extensions=4.8.0\ntzdata=2023.3\nurllib3=2.0.6\nvirtualenv=20.24.5\nvisualdl=2.5.3\nWerkzeug=3.0.0\nwheel=0.41.2\nzipp=3.17.0\npaddlenlp==2.5.1\npaddleocr==2.6.0\nscikit-learn==1.0.2\nimgaug==0.4.0\nzhconv==1.4.3\nregex==2024.5.15\nemoji==2.12.1\nPaddleClas==2.5.2\nbeautifulsoup4==4.12.3\nnlpcda==2.5.8\npyclipper==1.3.0.post5\nlmdb==1.4.1\nppim==1.1.0\nlangid==1.1.6\ncatboost==1.2.5\npaddleclip==1.0.0\nlightgbm==3.3.5\njieba==0.42\nregex==2024.5.15\ntokenizers==0.15.2\ntensorboard==2.17.1\ntensorboardX==2.6.2.2\ntensorboard-data-server==0.7.2\ntransformers==4.37.0\ntqdm==4.66.4\nhuggingface_hub==0.24.6\nnltk==3.9.1\ndeepctr-torch==0.2.9\npolars==1.5.0\nxgboost==2.0.0\nnose==1.3.7\n```\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **【提交内容及格式】**\n初测和复测阶段，参加团队均需上传训练模型、预测代码及第三方依赖库（可选）的zip形式压缩包，命名为submission.zip进行提交。结构示意如下：\n\n```\nsubmission.zip\n| -- model # 存放训练模型（必选）\n| | -- xxx.pth\n| | -- xxx.pdmodel\n| | -- ...\n| -- env # 存放第三方依赖库（可选）\n| | ...\n| -- predict.py # 预测主脚本（必选）\n| -- ...\n```\n\n复测阶段，参加团队还需另外上传完整可复现的训练代码和解决方案文档的zip形式压缩包，命名为supplementary.zip进行提交。其中训练代码要求支持一键运行；解决方案文档内容要求包括但不限于代码目录结构、软硬件环境配置、输入输出、模型结构、训练方法、超参设置、预测情况、模型优缺点以及参考文献等。结构示意如下：\n\n```\nsupplementary.zip\n| -- model # 用于存放训练生成的模型（必选），训练前为空\n| -- training_data  # 训练集数据存储目录（必选）\n| -- env # 存放第三方依赖库（可选）\n| | ...\n| -- train.py # 训练主脚本（必选）\n| -- Readme.md # 解决方案文档（必选）\n| -- ...\n```\n\n# **【提交方式】**\n本题目借助百度AI Studio平台能力进行模型自动评测，在官网报名该题目并通过审核的选手将获得百度AI Studio平台对应题目的参与资格，选手需要使用报名时登记的UID对应的账号登录该平台（若无该平台账号，需要进行注册），在对应题目的“提交结果”Tab页面进行前述要求内容的提交。\n\n百度AI Studio平台本题目链接（题目二）：[https://aistudio.baidu.com/competition/detail/1202/0/introduction](https://aistudio.baidu.com/competition/detail/1202/0/introduction)\n\n具体提交位置如下图所示：\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/cc657e3f1d79452eb8067fded8497913e96ac4563c1a4019b067b3172bcd2319?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-06-06T09%3A07%3A15Z%2F-1%2F%2Fdcb80784ec34c0ab4429ba043ca6ef286605aec9827a7143cbbf683c27fb728c\" alt=\"2提交\" style=\"zoom:60%;\" />\n\n# **【提交示例】**\n1.预测代码片段示例\n\n提交压缩包submission.zip中必须包含predict.py文件，评测系统会自动调用该脚本，并以命令行参数的形式传递测试集文件夹路径、预测结果存储路径和提交代码的解压路径，请不要随意更改路径，以免出现不必要的报错，示例如下：\n\n```\nif __name__ == '__main__':\n    print(\"Start to predict.\")\n    try :\n        print(\"Start to load test data.\")\n        test_dir_path = sys.argv[1]  # 测试集文件夹路径\n        result_csv = sys.argv[2]  # 预测结果存储路径\n        unzip_path = sys.argv[3]  # 提交代码的解压路径\n        test_data_user = pd.read_csv(test_dir_path + \"/diaa_5_test_data_1_user.csv\", encoding = 'utf-8', engine = 'python', names = [\"user_id\",\"gender\",\"age\",\"school_id\",\"area_id\",\"job_title\",\"subject\"])  # 测试数据读取举例（传递的目录路径末尾不含文件分隔符）\n\n        ##TODO 具体实现需要选手予以完善\n        \n        # 生成预测结果\n        result.to_csv(result_csv)\n\n    except Exception as e:\n        print(\"Error\" +e)\n\n```\n\n2.预测结果生成示例\n\n最终预测结果需保存为csv格式，字段依次为：用户标识、资源标识序列（以空格分割），即[user_id, resource1_id resource2_id … resource50_id]，header=None，其中50个资源id用单个空格连接为一个字符串，示意如下：\n\n```\n00016b9a962a3627d5387faf74370ef0, 000**301 000**302 000**303 … 000**350\n0001967d06f914b1046e6de4735f143c, 0b0**301 0b0**302 0b0**303 … 0b0**350\n```\n\n# **【提交注意事项】**\n\n1. 有关组队：参与者在官网报名并通过审核后，需在百度AI Studio平台按规则进行组队，每队1-5人。初始默认为单人队伍，可加入其他队伍或邀请他人加入。一旦进行结果提交后，则无法加入其他队伍。报名日期截止后，无法变更团队成员。\n2. 提交时间：初测提交时间为：北京时间2024年6月15日0时0分0秒至~~2024年8月31日~~<span style=\"color: red;\">2024年9月30日</span>23时59分59秒；复测提交时间为：北京时间~~2024年9月10日~~<span style=\"color: red;\">2024年10月10日</span>0时0分0秒至2024年11月20日23时59分59秒。请参加队伍注意关键时间点，以免错失提交机会（不建议参与团队在~~2024年8月31日~~<span style=\"color: red;\">2024年9月30日</span>进行报名和初测提交，因为报名后需要通过审核方可进行初测提交，很可能错过提交时间）。\n3. 提交频率：初测阶段每个队伍每日最多可提交3次；复测阶段每个队伍<span style=\"color: red;\">共计可提交30次</span>，务请珍惜每一次提交机会。\n4. 提交反馈：对于参与团队的每一次正常提交，初测阶段显示得分和排名（以得分最高的提交排名）；复测阶段仅显示得分，不显示排名。\n5. 提交文件大小：提交文件的zip压缩包最大不得超过15G，请参与团队注意模型优化。\n6. 提交失败处理：在确保线下环境预测代码可正确运行的条件下，如果遇到线上提交失败，可通过本题目的QQ交流群反馈，请求工作人员查看报错信息。\n7. 请参加团队持续关注官网和QQ交流群有关本题目的后续通知，以免错过重要信息。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3900,
+      "matchId": 1202,
+      "processName": "复测",
+      "startTime": "2024-10-10 00:00:00",
+      "endTime": "2024-11-20 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-10-10 00:00:00",
+      "signupDeadline": "2024-11-02 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 3883,
+      "matchId": 1202,
+      "processName": "初测",
+      "startTime": "2024-06-15 00:00:00",
+      "endTime": "2024-09-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2024-06-15 00:00:00",
+      "signupDeadline": "2024-11-02 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "个性化推荐",
+  "reward": "￥80000（单题目）+证书",
+  "signupCount": 300,
+  "startTime": "2024/06/15",
+  "endTime": "2024/12/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/f661b37e3cbf4527906a903e2a980a961e2b565e575b4ac4931f2fa1b7e3c7bc?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A59Z%2F-1%2F%2Fcc4a691e9658cf2b28d420c06a124821bb6dbaf32b5933e87fbe5fe26ae422f5",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/3844bad0b2614f37ac4007533c0fcc8b10e0b438db3d40728d8427e79c1a6d79?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A59Z%2F-1%2F%2F24e76f262ca3da1ece1f36b12989f19212c12b6c053433fd57e6031b497b0579",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1667,
+  "teamUserLimit": 5,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1202?activityId=1667",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

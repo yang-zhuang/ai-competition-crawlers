@@ -1,0 +1,97 @@
+{
+  "id": 917,
+  "matchName": "第十七届大学生金融知识与应用大赛",
+  "matchAbs": "随着信息科技的快速发展，智能对话机器人的推出，人工智能技术应用不断推动着传统金融业务向数字化转型发展。为了提升大学生的金融知识与智能应用能力，河北经贸大学联合河北日报报业集团、百度飞桨共同举办第十七届大学生金融知识与应用大赛。",
+  "statusCode": 1,
+  "createTime": "2023-04-11 23:01:41",
+  "updateTime": "2023-04-30 23:56:19",
+  "matchKey": "",
+  "processId": 2473,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **赛题介绍**\n随着信息科技的快速发展，智能对话机器人的推出，人工智能技术应用不断推动着传统金融业务向数字化转型发展。为了提升大学生的金融知识与智能应用能力，河北经贸大学联合河北日报报业集团、百度飞桨共同举办第十七届大学生金融知识与应用大赛。\n本环节赛题为“贷款违约预测”，通过将人工智能技术与金融场景相结合，利用人工智能模型与算法，进行贷款违约预测，从而帮助大学生更快上手深度学习，应用人工智能技术赋能于传统贷款业务，助力提升贷款审批效率与贷款质量。\n# **赛程赛制**\n（1）比赛时间为2023年4月21日—2023年4月30日；\n（2） 参赛形式为线上形式，由主办方发布原始数据，各参赛队伍需要在规定时间，完成模型构建、训练、及预测，并上传作品，包括预测结果文件、报告文档及核心代码，由百度飞桨平台系统自动计算出预测得分；\n（3）比赛期间选手每天最多可提交5次作品，系统自动选取最高成绩作为榜单记录。\n\n# **参赛对象**\n本次比赛面向第十七届大学生金融知识与应用大赛参赛高校学生，均可报名参赛。\n参赛要求\n（1）支持个人及组队参赛，组队成员最多不超过8人，成员及组长均可上传作品； \n（2）参赛选手报名必须保证提供的个人信息真实、准确、有效；\n（3）本次比赛要求选手可以使用 飞桨 PaddlePaddle 2.2及以上版本 生成端到端深度学习模型，所有参赛选手可无限使用 AI Studio 平台提供的训练资源；\n（4）参赛队伍命名中不可出现 “飞桨官方”，“Paddle官方”，“官方baseline” 等字样，否则成绩自动取消。\n\n# **免费算力**\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100/A100 GPU算力，每天8小时。\n\n\n# **参赛交流**\n第十七届大学生金融知识与应用大赛QQ群\n\n# **赛事负责人**\n* 河北经贸大学：孙老师\n* 百度飞桨：刘老师\n\n# **反作弊声明**\n（1）参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；\n（2）参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；\n（3）可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；\n（4）AI Studio 将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。\n\n# **比赛任务**\n本赛题要求利用脱敏的信贷数据，创建目标业务风控模型，捕捉信贷业务中用户基本信息与违约行为之间的关联，帮助实现对新业务的用户违约预测。\n\n# **数据集介绍**\n报名后见“数据集”Tap\n\n# **评价指标**\n本次挑战的是经典的预测任务，以AUC作为衡量标准。\nAUC：即使用ROC曲线下面积AUC（Area Under Curve）作为评价指标。AUC值越大，预测越准确。\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 数据集介绍   \n**训练数据：**    \n  train_public.csv 个人贷款违约记录数据 [下载](https://bj.bcebos.com/ai-studio-online/83a6db2edc204fda959ba22875e3254556f0aaca62534b6ca34c3c9f0a82cbf7?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-04T15%3A27%3A19Z%2F-1%2F%2F6bd143a943fcd05b1a4129d1510c0aca76fd9bd5f5f6e05b71b53ebc02fa01ee&responseContentDisposition=attachment%3B%20filename%3Dtrain_public.csv)   \n  train_internet_public.csv 某网络信用贷产品违约记录数据  [下载](https://bj.bcebos.com/ai-studio-online/0563b85ab63645a18f7927fb8a85b200601874c5c35c40e8904bf5b49893bcf6?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-04T15%3A27%3A19Z%2F-1%2F%2Fbc3aab1041ae1f4f05566917bcad6dab6525d8d5a3ea4ea9a8589aaaa2026989&responseContentDisposition=attachment%3B%20filename%3Dtrain_internet.csv)\n\n**测试数据：**     \n  test_public.csv用于测试的数据，以得到榜单排名   [下载](https://bj.bcebos.com/ai-studio-online/039b093e0c4a41e4a810d14dcebb7468910b3efaf486405bbb041a8652fd5c62?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-04T15%3A27%3A19Z%2F-1%2F%2F610f04a9188090c5e2e36ba8b98c6792d8929bb78d2dca1e1d0925f87f269d12&responseContentDisposition=attachment%3B%20filename%3Dtest_public.csv)\n      \n**训练数据说明：**   \ntrain_public.csv 个人贷款违约记录数据         \n| 字段名 | 字段说明 | \n| -------- | -------- | \n| loan_id | 贷款记录唯一标识   |\n| user_id | 借款人唯一标识  | \n|total_loan | 贷款数额  | \n| year_of_loan  | 贷款年份 | \n| interest| 当前贷款利率  |\n| monthly_payment | 分期付款金额  | \n| grade | 贷款级别 | \n| employment_type  | 所在公司类型（世界五百强、国有企业、普通企业…）  | \n| industry | 工作领域（传统工业、商业、互联网、金融…） |\n| work_year | 工作年限 | \n| home_exist | 是否有房 | \n| censor_status | 审核情况 | \n| issue_month | 贷款发放的月份  |\n| use | 贷款用途类别 | \n| post_code  | 贷款人申请时邮政编码  | \n| region  | 地区编码 | \n| debt_loan_ratio | 债务收入比 |\n| del_in_18month | 借款人过去18个月逾期30天以上的违约事件数  | \n|scoring_low | 借款人在贷款评分中所属的下限范围  | \n| scoring_high | 借款人在贷款评分中所属的上限范围 | \n| known_outstanding_loan| 借款人档案中未结信用额度的数量  |\n| known_dero | 贬损公共记录的数量 | \n| pub_dero_bankrup | 公开记录清除的数量  | \n| recircle_bal | 信贷周转余额合计 | \n| recircle_util| 循环额度利用率  |\n| initial_list_status | 贷款的初始列表状态 | \n| app_type| 是否个人申请 | \n| earlies_credit_mon | 借款人最早报告的信用额度开立的月份  | \n| title | 借款人提供的贷款名称 |\n| policy_code | 公开可用的策略_代码=1新产品不公开可用的策略_代码=2 | \n|f系列匿名特征 | 匿名特征f0-f4，为一些贷款人行为计数特征的处理  | \n| early_return | 借款人提前还款次数 | \n| early_return_amount| 贷款人提前还款累积金额 | \n|early_return_amount_3mon | 近3个月内提前还款金额  | \n    \ntrain_internet.csv 某网络信用贷产品违约记录数据    \n| 字段名 | 字段说明 | \n| -------- | -------- | \n| loan_id | 网络贷款记录唯一标识 |\n| user_id | 用户唯一标识| \n|total_loan |网络贷款金额  | \n| year_of_loan  | 网络贷款期限（year） | \n| interest| 网络贷款利率 |\n| monthly_payment | 分期付款金额 | \n|class| 网络贷款等级 | \n| sub_class | 网络贷款等级之子级  | \n| work_type | 工作类型（公务员、企业白领、创业…） |\n| employment_type| 所在公司类型（世界五百强、国有企业、普通企业…）| \n| industry | 工作领域（传统工业、商业、互联网、金融…） | \n| work_year | 就业年限（年） | \n| house_ownership | 是否有房  |\n| house_loan_status | 房屋贷款状况（无房贷、正在还房贷、已经还完房贷） | \n| censor_status  | 验证状态 | \n| marriage | 婚姻状态（未婚、已婚、离异、丧偶） | \n| offsprings | 子女状态(无子女、学前、小学、中学、大学、工作) |\n| issue_date | 网络贷款发放的月份  | \n|use| 贷款用途  | \n|post_code | 借款人邮政编码的前3位 | \n| region| 地区编码  |\n| debt_loan_ratio | 债务收入比 | \n| del_in_18month | 借款人过去18个月信用档案中逾期60天内的违约事件数  | \n| scoring_low | 借款人在信用评分系统所属的下限范围 | \n| scoring_high| 借款人在信用评分系统所属的上限范围 |\n|pub_dero_bankrup |公开记录清除的数量 | \n| early_return| 提前还款次数 | \n| early_return_amount| 提前还款累积金额 | \n| early_return_amount_3mon| 近3个月内提前还款金额 |\n| recircle_bal | 信贷周转余额合计 | \n|recircle_util | 循环额度利用率，或借款人使用的相对于所有可用循环信贷的信贷金额  | \n| initial_list_status| 网络贷款的初始列表状态 | \n| earlies_credit_line| 网络贷款信用额度开立的月份 | \n|title | 借款人提供的网络贷款名称 | \n| policy_code| 公开策略=1不公开策略=2 | \n|f系列匿名特征| 匿名特征f0-f5，为一些网络贷款人行为计数特征的处理  | \n\n# 评价指标\n本次挑战的是经典的预测任务，以AUC作为衡量标准。   \nAUC：即使用ROC曲线下面积AUC（Area Under Curve）作为评价指标。AUC值越大，预测越准确。   \n\n \n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "11"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架** 训练的模型；    \n2.结果文件命名：**submission.csv**；  \n3.结果文件格式：csv文件格式，所有提交内容需要放在**1个submission.csv文件**中；   \n4.结果文件内容：submission.csv须包含**2个字段**，每个字段的信息如下：   \n|字段名 |字段说明 | 格式 |\n|--|--|--|\n|id | 文本ID | int |\n|isDefault\t| 贷款违约预测结果 | int/float\t|\n           \n5.结果文件提交示例：  \n|id |isDefault\t|\n|--|--|\n|0\t|0|\n|1\t|0|\n|2\t|1|\n|...|...|\t\n|0|1|\n     \n（说明：isDefault可以是小数）   \n\n# 提交注意事项\n1.本次比赛要求参赛选手必须使用**飞桨（PaddlePaddle）深度学习框架**训练的模型提交结果。  \n2.自动评审规则：每支队伍每天参与评测的提交次数不超过5次，排行榜将按照评测分数从高到低排序，并且实时更新。排行榜中只显示每支队伍历史提交结果的最高成绩，各支队伍可在提交结果页面的个人成绩中查看历史提交记录。   \n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2473,
+      "matchId": 917,
+      "processName": "算法赛",
+      "startTime": "2023-04-21 00:00:00",
+      "endTime": "2023-04-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-21 00:00:00",
+      "signupDeadline": "2023-04-30 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "时序预测",
+  "reward": "获奖证书+百度礼品",
+  "signupCount": 541,
+  "startTime": "2023/04/21",
+  "endTime": "2023/04/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/da38782a352e43dd8b950c1b147f2b7dc1b4e2cdfc174636b5386dd74c11a77d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A41Z%2F-1%2F%2Feaf5dd31f9a9220df8015aa14de2807d0f32accb1a23b59786d85944747adfec",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/a87afbe64623439d81550aca1b628d06f70064cd26cf4cd389f3a432dabff910?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A42Z%2F-1%2F%2F5e713991b2b3db90c354855775bb6d382b9f2ba61e1b46f91124671d1fbc4d94",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1623,
+  "teamUserLimit": 8,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/917?activityId=1623",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

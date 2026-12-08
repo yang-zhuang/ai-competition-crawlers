@@ -1,0 +1,97 @@
+{
+  "id": 1054,
+  "matchName": "中南财大校内赛",
+  "matchAbs": "中南财大校内赛，本校学生参与",
+  "statusCode": 1,
+  "createTime": "2023-08-08 16:41:46",
+  "updateTime": "2023-09-04 23:31:57",
+  "matchKey": "",
+  "processId": 2951,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 本次赛事简介\nPython提供了高效的高级数据结构，还能简单有效地面向对象编程。Python是一种面向对象、交互式计算机程序设计语言。它的特点是语法简捷而清晰。由于它的易学、易读，并且其模块丰富且语法简单、极易上手对特性而成功出圈。Python的学习与实战有利于同学们更好地进行学术科研以及提高未来职业竞争力。因此，中南财经政法大学飞桨领航团和PyGeek协会各部门合作，面向全校同学组织开展飞桨“GK”挑战赛，以此提供一个Python实战应用平台，让同学将课堂上学习到的Python语言知识转化为实际应用能力\n### MarTech Challenge in Baidu AI Studio\n智能营销工具可以帮助商家预测用户购买的行为，这里我们提供了品牌商家的历史订单数据，请构建一个 预测模型，预估用户人群在规定时间内产生购买行为的概率。\n## 用户购买预测\n智能营销工具可以帮助商家预测用户购买的行为，这里我们提供了品牌商家的历史订单数据，请构建一个 预测模型，预估用户人群在规定时间内产生购买行为的概率。\n特别注意：我们对数据进行了模拟生成，对某些特征含义进行了隐藏，并进行了脱敏处理。\n该模型可应用于各种电商数据分析，以及 百度电商开放平台 ， 不仅可以帮助商家基于平台流量，进行商品售卖、支付，还可以通过MarTech技术更精准地锁定核心用户，对用户的购买行为进行预测。\n## 奖项设置\n奖励机制：各参赛选手编程结果由本社团技术部门人员和飞桨领航团进行审批，根据分数高低评选出前三名。若分数相同，按照提交最早的优先。\n获奖队伍将颁发比赛荣誉证书。另外表现优秀的队伍将会获得由百度飞桨赞助的小度无线耳机、温度显示智能保温杯、虎年度熊等奖品，奖品数量会根据参赛队伍数量进行调整。\n## 其他\n（1）本次比赛不收取任何报名费用；\n（2）中南财经政法大学飞桨领航团，PyGeek协会在法律法规许可范围内对本比赛规程享有解释权； \n（3）联系方式： \n中南财经政法大学飞桨领航团QQ群：454598619\n中南财经政法大学PyGeek协会QQ群：876362838\n\n\n\n特别注意：我们对数据进行了模拟生成，对某些特征含义进行了隐藏，并进行了脱敏处理。\n\n该模型可应用于各种电商数据分析，以及 百度电商开放平台 ， 不仅可以帮助商家基于平台流量，进行商品售卖、支付，还可以通过MarTech技术更精准地锁定核心用户，对用户的购买行为进行预测。"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "选手报名后，可在【数据集】tab获取训练集和测试集。\n\n测试集\n预测下个月用户是否购买，测试集test1.csv = submission.csv\n\n（customer_id顺序一致，result为预测结果）\n\n### train.csv字段说明\n\norder_detail_id\t订单详情id\norder_id\t订单id\norder_total_num\t订单商品总购买数量\norder_amount\t订单商品总金额\norder_total_payment\t订单实付金额\norder_total_discount\t订单优惠金额\norder_pay_time\t付款时间\norder_status\t订单状态： 1表示等待买家付款， 2表示卖家部分发货， 3表示卖家发货， 4表示等待买家确认收货， 5表示买家已签收， 6表示交易成功\norder_count\t订单包含的子订单数量\nis_customer_rate\t用户是否评价，0没有评价，1已经评价\norder_detail_status\t订单详细状态\norder_detail_good_num\t订单中的商品数量\norder_detail_amount\t订单应付总金额\norder_detail_payment\t订单实付金额\norder_detail_discount\t订单优惠金额\nmember_id\t会员id\ncustomer_id\t用户id\ncustomer_gender\t性别：0未知，1男，2女\ncustomer_province\t用户省份所在地\ncustomer_city\t用户城市所在地\nmember_status\t会员状态：1正常，2冻结，3已删除\nis_member_active\t会员是否激活：0没有激活，1已激活\ngoods_id\t商品id\ngoods_class_id\t商品分类id\ngoods_price\t商品原始价格\ngoods_status\t商品库存状态：1出售中，2库中\ngoods_has_discount\t是否支持会员折扣：0不支持，1支持\ngoods_list_time\t商品最新上架时间\n\n### submission.csv 字段说明\n字段\t说明\ncustomer_id\t用户id\nresult\t下个月是否会购买：0 不购买，1购买\n\n\n\ngoods_delist_time\t商品最新下架时间\nsubmission.csv 字段说明\n字段\t说明\ncustomer_id\t用户id\nresult\t下个月是否会购买：0 不购买，1购买"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "# train.csv 训练集\nsubmission.csv 提交数据样例\n数据集下载地址：https://aistudio.baidu.com/aistudio/datasetDetail/19383\n# 基线说明\n基于PaddleRec的官方基线：https://aistudio.baidu.com/aistudio/projectdetail/1189943\n基于PaddlePaddle1.8的官方基线：https://aistudio.baidu.com/aistudio/projectdetail/735599\n# 比赛讲解\nPPDE带你上分: https://www.bilibili.com/video/BV1ap4y1e72V\nPaddleREC官方资料库\n官网链接：https://github.com/PaddlePaddle/models/tree/develop/PaddleRec\n\n精选项目展示\n用户1：PaddleRec\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1189943\n\n用户2：FrFFL\n项目：https://aistudio.baidu.com/aistudio/projectdetail/2138100\n\n用户3：CesareW\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1995767\n\n用户4：深渊上的坑\n项目1：https://aistudio.baidu.com/aistudio/projectdetail/735599\n项目2：https://aistudio.baidu.com/aistudio/projectdetail/438595\n\n用户5：Jhong1996\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1077670\n\n用户6：XiaoHu001\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1995812\n\n用户7：超级暴力哥哥\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1601644\n\n用户8：arch\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1790508?\n\n其他优秀项目展示\n用户1：FLJX\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1540121\n\n用户2：自尊心3\n项目：https://aistudio.baidu.com/aistudio/projectdetail/690857\n\n用户3：xiaomenshen9\n项目：https://aistudio.baidu.com/aistudio/projectdetail/1549135\n\n用户4：cystanford\n项目：https://aistudio.baidu.com/aistudio/projectdetail/289769\n\n用户5：jsdbzcm\n项目：https://aistudio.baidu.com/aistudio/projectdetail/2197202"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "提交方式\n1.需要使用提交命令及token。在AI Studio Notebook项目代码页面最下方模块中将token写入, 并执行该模块代码即可。（了解Notebook项目如何创建并运行, 请点击 [这里](https://ai.baidu.com/ai-doc/AISTUDIO/Dk3e2vxg9#%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%BF%90%E8%A1%8Cnotebook%E9%A1%B9%E7%9B%AE) )\n\n```\n!rm -rf submit.sh\n!wget -O submit.sh http://ai-studio-static.bj.bcebos.com/script/submit.sh\n!sh submit.sh 结果文件路径 token\n```\n样例：\n\n```\n!sh submit.sh /home/aistudio/data/data01/result.csv cabaa03dd98893\n```\n2.如比赛赛程需要, 或工作人员联系您提交比赛代码。在工程代码页最下方模块中写入下方代码并执行即可。（同样会产生成绩）\n\n```\n!rm -rf submit2.sh\n!wget -O submit2.sh http://ai-studio-static.bj.bcebos.com/script/submit2.sh\n!sh submit2.sh 结果文件路径 token 源码文件绝对路径\n```\n样例:\n\n```\n!sh submit2.sh /home/aistudio/data/data01/result.csv  cabaa03dd98893 /home/aistudio/data/data01/sourcecode.zip\n```\n3.毎个参赛队伍每天最多可以提交5次，提交额度用尽后，当日内将无法申请token。\n\n4.历史提交结果将出现在本页下方，排行榜页内仅显示该参赛者最佳成绩。\n\n5.特别注意：选手提交的结果文件大小应不超过30MB，否则无法在Notebook中直接上传。如大小超过30MB，可通过AI Studio数据集上传，或将代码上传至Notebook后运行生成结果文件。\n\n评测指标 AUC\n![~J@H{7ALY5DJPRTT@6K29~E.png](https://bj.bcebos.com/v1/ai-studio-match/file/4fcd17c46b314750b68380f628850a203ee898a6ea614929b6c8124dce715753?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-08-08T09%3A39%3A55Z%2F-1%2F%2Fded20220f1b5736f829314a17c3f9f379c30a87639ede4ea63865d64b4c43107)"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2951,
+      "matchId": 1054,
+      "processName": "a榜",
+      "startTime": "2023-08-08 18:00:00",
+      "endTime": "2023-09-08 18:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-08 18:00:00",
+      "signupDeadline": "2023-09-05 18:00:00",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 72,
+      "evalType": 1
+    }
+  ],
+  "tags": "购买预测",
+  "reward": "证书和大礼包",
+  "signupCount": 16,
+  "startTime": "2023/08/08",
+  "endTime": "2023/09/08",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/ad89ea4d412d4b8b9b5c57634fe2704259a75c8f4606447289c66ccbafa97b49?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A50Z%2F-1%2F%2F6b34b8dd06d10cb390963465e8d12afdfd4419ab79d739ab8b59e8a8d666a7cc",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1640,
+  "teamUserLimit": 3,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/1054?activityId=1640",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

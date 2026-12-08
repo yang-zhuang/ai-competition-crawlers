@@ -1,0 +1,92 @@
+{
+  "id": 1449,
+  "matchName": "百度“飞桨杯”·四川师范大学人工智能挑战赛",
+  "matchAbs": "百度“飞桨杯”·四川师范大学人工智能挑战赛正式启动！",
+  "statusCode": 1,
+  "createTime": "2026-01-13 23:41:59",
+  "updateTime": "2026-01-13 23:41:59",
+  "matchKey": "",
+  "processId": 5502,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 比赛基线代码\n\n目标检测赛道：「守护自然：AI野生动物目标检测挑战赛」\n野生动物目标检测项目[https://aistudio.baidu.com/projectdetail/9495595?sUid=819110&shared=1&ts=1760192362208](https://aistudio.baidu.com/projectdetail/9495595?sUid=819110&shared=1&ts=1760192362208)\n\n# 百度“飞桨杯”·四川师范大学人工智能挑战赛\n\n## 比赛介绍\n\n用AI守护自然！  \n**百度“飞桨杯”·四川师范大学人工智能挑战赛**正式启动！\n\n本次比赛聚焦**野生动物智能识别**，参赛者需基于百度飞桨（PaddlePaddle）深度学习框架，构建高精度的**野生动物目标检测模型**，在统一测试集上进行算法打榜。最终排名**完全依据模型在测试集上的检测精度（如mAP）**，无需提交产品方案或参与答辩，是一场纯粹的技术竞技！\n\n---\n\n## 主办单位 & 承办单位\n\n- **主办单位**：  \n  - 北京百度网讯科技有限公司  \n\n- **承办单位**：  \n  - 四川师范大学\n\n---\n\n## 参赛对象\n\n- 四川师范大学 **2024、2025级本科生**  \n- 每支队伍最多 **不超过三人**  \n- 每队**最多包含一位2024级同学**\n\n---\n\n## 比赛任务\n\n使用 **PaddleDetection** 工具套件，在主办方提供的**野生动物图像数据集**上训练目标检测模型，实现对多种野生动物的准确识别与定位。\n\n- 模型需基于 **百度飞桨（PaddlePaddle）框架**开发  \n- 最终成绩以模型在**隐藏测试集上的mAP（mean Average Precision）** 为准  \n- 比赛为**纯算法打榜赛**，**无需提交产品设计报告，不设答辩环节**\n\n---\n\n## 奖项设置\n\n### 一等奖（3支队伍）  \n- 官方小度熊 × 1（每队）  \n- 百度电子可查认证证书  \n\n### 二等奖（19支队伍）  \n- 领航团纪念版钥匙扣 × 1（每队）  \n- 百度电子可查认证证书  \n\n### 三等奖（20支队伍）  \n- AI豪华版学习地图鼠标垫 × 1（每队）  \n- 百度电子可查认证证书  \n\n> 注：奖项数量根据实际有效参赛队伍数量按比例确定。\n\n---\n\n## 特别权益\n\n- **四川师范大学综合排名前10的队伍成员**，均可额外获得 **“大模型提示词工程师”电子认证证书**（百度官方颁发，可在线查验）。\n\n---\n\n## 比赛流程\n\n- **赛事启动**：1月14日  \n- **开放训练数据 & 提交通道**：1月14日  \n- **作品提交截止**：1月31日 24:00  \n- **榜单冻结 & 评审**：1月14日 – 1月31日  \n- **获奖名单公示**：1月31日起\n\n---\n\n## 重要说明\n\n- 参赛模型必须使用 **PaddlePaddle 框架**开发，提交格式需符合赛事规范。  \n- 严禁抄袭、作弊、使用非授权外部数据或人工标注测试集，违者取消资格。  \n- 主办方对所有提交模型拥有非商业性评测与展示使用权。  \n- 本赛事**最终解释权归主办方所有**。\n\n---\n\n## 联系我们\n\n- **四川师范大学、百度技术支持**  zhangziyu02@baidu.com\n\n> 加入群聊，获取数据集、Baseline代码、飞桨环境配置指南与技术支持！  \n> 专注算法，公平打榜——用精度说话，为野生动物而战！\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# **一、提交方式**\n1.  选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测，得到分数。由官方提供自动评测所需的全部算力。\n\n[https://aistudio.baidu.com/dataset/detail/355863/intro](https://aistudio.baidu.com/dataset/detail/355863/intro)\n\n---\nlicense: CC0\ntechnical_domain:\n  - Object Detection\napplication_domain:\n  - Environment\n  - Wildlife Conservation\n---\n\n## 动物目标检测数据集（Animals Dataset）介绍\n\n本数据集专为野生动物目标检测任务设计，旨在支持环境监测、生态研究及动物行为分析等应用场景。数据采集自野外监控设备，包含常见三类动物的高质量图像及其精确标注，适用于训练和评估目标检测模型（如 YOLO、Faster R-CNN 等），助力生态保护智能化发展。\n\n## 数据集描述\n\n- **数据来源**：图像来自于前软件杯国赛。\n- **内容组成**：每张图像均配有 Pascal VOC 格式的 XML 标注文件，标注内容包括目标边界框（Bounding Box）和类别标签。\n- **数据类型**：纯图像数据 JPG + XML 标注文件。\n- **采集方式**：真实场景拍摄，非合成数据，部分图像包含复杂背景、遮挡、光照变化等挑战性因素。\n- **应用领域**：野生动物监测、自动识别系统、生态调查、AI 教育与科研。\n\n## 数据集构成\n\n### 数据结构\n```\nanimals/\n└── data/\n    ├── image/     # 2476 张图像\n    └── xml/       # 2476 个对应 XML 标注文件\n```\n\n> 注：当前未划分 train/val/test，建议用户按需自行划分（如 7:2:1）。\n\n### 字段说明（XML 标注结构）\n\n标注文件遵循 Pascal VOC 格式，关键字段如下：\n\n| XML 标签名       | 类型   | 描述                     |\n|------------------|--------|--------------------------|\n| `<filename>`     | string | 图像文件名               |\n| `<size>`         | object | 图像尺寸（width, height）|\n| `<object>`       | list   | 检测目标列表             |\n| ` <name>`        | string | 类别名称（共3类）        |\n| ` <bndbox>`      | object | 边界框坐标               |\n| `  <xmin>`       | int    | 左上角 x 坐标            |\n| `  <ymin>`       | int    | 左上角 y 坐标            |\n| `  <xmax>`       | int    | 右下角 x 坐标            |\n| `  <ymax>`       | int    | 右下角 y 坐标            |\n\n### 数据规模\n\n- **总样本数**：2,476 张图像\n- **目标类别数**：3 类\n  - 类别1：猴子（Monkey）\n  - 类别2：熊猫（Panda）\n  - 类别3：狼（wolf）\n\n## 许可协议\n\n本数据集采用 **CC0 1.0 通用公共许可协议**（Public Domain Dedication），即：\n\n✅ 允许自由使用、修改、分发、商用  \n✅ 无需署名（但鼓励引用）  \n✅ 无任何担保，使用风险自担  \n\n## 提交方式\n\n参赛者需要提交一个命名为`submission.zip`的压缩包，至【提交结果tap】，并且压缩包内应包含：\n```\n| -- model # 存放模型，并且大小不超过200M\n| | -- xxx.pdmodel\n| | -- xxx.pdiparams\n| | … \n| -- env # 存放依赖库，如PaddleDetection、PaddleSeg\n| | -- \n| |…\n| -- predict.py # 评估代码\n| -- …\n```\n\n参赛选手在代码提交页面提交压缩包后，测评系统会解压你提交的压缩包，并执行如下命令：\n```\npython predict.py data.txt result.json\n```\n\n其中，`predict.py`用来读取模型，并将模型结果保存至`result.json`。执行完毕后，测评系统会根据`result.json`自动计算最终得分。\n\n具体地，模型预测速度在后台V100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **线上赛提交结果**\n参赛选手需要提交一个命名为`submission.zip`的压缩包，并且压缩包内应包含：\n```\n| -- model # 存放模型，并且大小不超过200M\n| | -- xxx.pdmodel\n| | -- xxx.pdiparams\n| | … \n| -- env # 存放依赖库，如PaddleDetection、PaddleSeg\n| | -- \n| |…\n| -- predict.py # 评估代码\n| -- …\n```\n\n参赛选手在代码提交页面提交压缩包后，测评系统会解压你提交的压缩包，并执行如下命令：\n```\npython predict.py data.txt result.json\n```\n\n其中，`predict.py`用来读取模型，并将模型结果保存至`result.json`。执行完毕后，测评系统会根据`result.json`自动计算最终得分。\n\n具体地，模型预测速度在后台V100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 5502,
+      "matchId": 1449,
+      "processName": "期末测试",
+      "startTime": "2026-01-14 16:00:00",
+      "endTime": "2026-01-31 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2026-01-14 16:00:00",
+      "signupDeadline": "2026-01-31 23:59:59",
+      "columns": "{\"en\":[\"score\",\"F1_scores\",\"FPS\"],\"zh\":[\"score\",\"F1_scores\",\"FPS\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 5
+    }
+  ],
+  "tags": "CV、目标检测",
+  "reward": "星河社区算力时长",
+  "signupCount": 57,
+  "startTime": "2026/01/13",
+  "endTime": "2026/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c1bfa192a39c4781b01a611d9c874aa567558c0c2b2b4582b316d97661911779?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-13T15%3A33%3A02Z%2F-1%2F%2Fc628915507084fc732018120f45a006797d33c92d0d95604c145ec4ae9a5709a",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b538194d31c8438d9a10948a7355c1efeb985f9415bc444092f728217b404574?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-13T15%3A33%3A12Z%2F-1%2F%2F4c3060f799f6982e8f9ea908d2703e0490ef4a748be91bf57bce22ddb8ddda7e",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

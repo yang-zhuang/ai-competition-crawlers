@@ -1,0 +1,92 @@
+{
+  "id": 670,
+  "matchName": "千言数据集-航旅纵横：篇章级答案检索",
+  "matchAbs": "针对民航出行领域中信息动态更新频繁、用户出行问答需求旺盛及大量文本数据使用价值较低等问题，探索基于阅读理解技术实现从民航相关网页的文本数据中精准抽取出的问题和答案对。",
+  "statusCode": 1,
+  "createTime": "2022-10-20 16:16:13",
+  "updateTime": "2025-09-17 11:05:09",
+  "matchKey": "",
+  "processId": 1790,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 背景介绍\n  当前互联网智能问答应用中，基于问题与答案对的检索式问答应用广泛。百度知道、知乎和各类问答平台的智能客服都会收集用户的高频问题和对应答案形成问答对数据库，再通过检索式问答方法来为用户提供准确的问询服务。因此，高效构建高质量的问答对数据库成为该应用的关键问题与难点。同时，互联网上存在着大量的非结构化或半结构化网页文本数据未被充分利用，如果能从这些数据中自动提取出问题和答案对数据，将为检索式问答提供极大助力。               \n\n  在自然语言处理相关技术中，阅读理解可以基于问题和文本数据，从文本数据中找出问题对应答案，得到问题答案对数据。该技术在保障较高的准确率下可实现问答对数据的高效构建，并经由人工简单验证实现高质量问答库构建。                                    \n\n  为此，我们组织本次测评任务，针对民航出行领域中信息动态更新频繁、用户出行问答需求旺盛及大量文本数据使用价值较低等问题，探索基于阅读理解技术实现从民航相关网页的文本数据中精准抽取出的问题和答案对。一方面有助于更好地组织管理民航领域常用知识，为用户提供更好的问询服务；另一方面也为基于阅读理解的问答对生成方法在其他领域的实践应用提供相关思路，探索垂直领域内的问答对构建范式。                 \n        \n评测任务github链接：[https://github.com/BDBC-KG-NLP/CCL2022-DQAB](https://github.com/BDBC-KG-NLP/CCL2022-DQAB)               \n\n# 比赛任务       \n\n基于民航领域相关语料集合S，结合用户问句Q，采用信息检索相关模型与方法，返回与问句Q较相关或检索模型得分较高的N篇文章（Si, Sj, Sk等）。本任务旨在探究模型篇章级信息检索能力，定位满足用户问句的答案所在相应文章。                   \n\n# 数据集\n报名比赛后可查看数据集详情介绍，下载数据集文件。             \n\n# 评价标准\n模型输出结果的TopN（N=1，3，5）包含正确篇章的准确率。TopN的答案中包含正确篇章即可算该问句篇章答案检索正确。                      \n\n# 优秀项目展示\n用户：洪荒流1st                   \n项目：[https://aistudio.baidu.com/aistudio/projectdetail/4356333](https://aistudio.baidu.com/aistudio/projectdetail/4356333)                                  \n\n# 奖励设置 \n\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：                    \n\n每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力（每天最多16h，每周最多112h，当天有效）。点击学习后台任务运行教程；          \n完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力（最多200h，有效期90天），每个ID仅一次机会；          \n分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。                  \n\n# 参赛须知补充  \n公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；                    \n组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；                     \n基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；                        \n作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。                          \n\n# 反作弊声明     \n参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；                    \n参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；             \n可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。                      \n\n# 交流沟通 \n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。                                    \n\t      \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  \n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "篇章级答案检索 task_1.txt中每一行的json字符串格式\n```\n{\n\t\"question\": \"机场转机需要多长时间 \",  # 与测试数据保持一致\n\t\"answer\": [ \"cd0b3ef10ce295a292a9376e\",\"cd0b3ef10ce295a292a9376e\"]  # 答案所在文章唯一key列表\n}\n```"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1790,
+      "matchId": 670,
+      "processName": "篇章级答案检索",
+      "startTime": "2022-10-20 16:15:50",
+      "endTime": "2026-10-22 16:15:50",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-13 16:15:50",
+      "signupDeadline": "2025-10-23 16:15:50",
+      "columns": "{\"en\":[\"P@1\",\"score\",\"P@3\",\"P@5\"],\"zh\":[\"P@1\",\"score\",\"P@3\",\"P@5\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理-问答",
+  "reward": "千言定制大礼包",
+  "signupCount": 111,
+  "startTime": "2022/10/20",
+  "endTime": "2025/10/23",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/279147e5f55c44d99271b8dec6671283a2bcce3b8a944609b68af20798f03e5e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A23Z%2F-1%2F%2F74d4fda74e11da16e3b097c379156fd8f660176f2d921e72a701f8330504097e",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/90738322fdb64545bd5a5af8065b7fd6c3fea0d7ee154bb19426ceeea52e6010?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A27Z%2F-1%2F%2Fc4146af01a937257143f629ba0853acf1c7b06d90e19b8160747d33c77b46c6a",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

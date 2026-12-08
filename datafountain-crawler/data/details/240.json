@@ -1,0 +1,222 @@
+{
+  "id": 240,
+  "title": "自动驾驶场景中的交通标志检测",
+  "titleEn": "",
+  "totalBonus": "总奖金：5万",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/5645f2f4-7de3-489b-b9b7-7d90e3a941ab.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n交通标志的检测是一项非常有挑战的任务，精确的检测对后续识别，辅助定位导航起着决定性的作用。交通标志的种类众多，大小、角度不依，本身就很难做到精确检测，并且在真实的行车环境中，受到天气、光照等因素的影响，使得交通标志的检测更加困难。\n\n#### 赛题名称\n\n自动驾驶场景中的交通标志检测\n\n#### 赛题背景\n\n在自动驾驶场景中，交通标志的检测和识别对行车周围环境的理解起着至关重要的作用。例如通过检测识别限速标志来控制当前车辆的速度等；另一方面，将交通标志嵌入到高精度地图中，对定位导航也起到关键的辅助作用。本题目以计算机视觉中的一个具体检测问题为例，希望能够吸引对具体算法和技术感兴趣的参赛者， 在全国范围内发现和培养大数据技术人才。\n\n#### 赛题任务\n\n我们将提供完全真实场景下的图片数据用于竞赛训练和测试，使得开发出来的算法能够实际应用在自动驾驶中。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项 \n\n奖金：总奖金5万，具体奖项设置待定\n培训：进入复赛的队伍将获得驭势提供的在线技术培训\n岗位：决赛队伍将直接得到驭势实习Offer，实习表现优异可转正\n\n#### 交流QQ群\n\nQQ群：376508386\n\n#### 组织单位\n\n主办方：驭势科技\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "## 数据描述\n\n1、数据集：\n\n行车记录仪记录的数据，训练数据为Train.zip,标注数据为Label.zip，测试数据为Test.zip\n\n2、数据介绍：\n\n该数据记录了大量的出租车行车视频，并根据一定采样频率和人工筛选，共筛选出12000张包含不同场景、光照、角度下的图像，其中4000张我们给出标注的交通标注结果用于训练，剩余8000张用于测试。图片格式为PNG，分辨率为1280*720，训练数据中所有图片均包含有一定数量的交通标志，测试数据中则不一定全部都包含有交通标志，标注文件以csv文件形式给出，具体格式为：\n\n| id | x1|  y1  |x2 | y2 |\n| -------- | :----: | :----:  | :---: | :---: |\n|0|248|408|279|445|\n|0|578|440|631|471|\n|0|672|465|684|482|\n|0|684|465|695|485|\n|0|916|461|928|475|\n|0|951|240|998|331|\n|0|975|350|1006|414|\n|0|1028|370|1058|415|\n|0|1034|427|1051|460|\n|1|205|176|293|258|\n|1|727|272|749|310|\n|1|777|296|835|318|\n|1|553|385|567|400|\n|1|656|390|669|404|\n|1|669|382|684|394|\n|1|706|385|724|400|\n|1|739|378|757|391|\n|1|19|402|34|411|\n|1|53|384|64|402|\n|1|50|402|64|422|\n|2|353|380|388|400|\n|2|400|366|420|388|\n|2|468|361|478|390|\n|2|801|126|995|243|\n|3|596|362|610|389|\n|3|683|377|727|393|\n|3|741|406|752|425|\n|3|737|424|751|456|\n|3|526|449|549|462|\n|3|48|340|68|379|\n\n第一列为图片id，第二列~第五列为交通标志在图片中的位置，分别表示为左上点（x1,y1）,右下点（x2,y2）。\n样本图片：\n![](https://competition-oss.datafountain.cn/wid/img/f45b0259-9a31-4199-85b2-28ca920a196e.png)\n\n![](https://competition-oss.datafountain.cn/wid/img/ccbd6ba3-a669-4442-9de7-3b22c50fbc4f.png)\n\n#### 任务描述\n\n参赛队伍需要在真实场景的图片数据中，检测出所有的交通标志的位置。\n\n#### 评分方式\n\nMean Average Precision\n\n参考文献http://homepages.inf.ed.ac.uk/ckiw/postscript/ijcv_voc09.pdf\n\n召回率(Recall)= 检测到的相关Bounding Box / 所有相关的Bounding Box\n\n准确率(Precision) =  检测到的相关Bounding Box / 检测到的所有的Bounding Box\n\n检测到的bounding box将会和ground truth进行比较，当它们之间的交并比达到50%时，则认为该bounding box是True Positive，认为为相关的bounding box。\n\nmAP是为解决P，R，F-measure的单点值局限性的。为了得到一个能够反映全局性能的指标，根据recall和precision绘制一条曲线，那么AP就是该曲线下的面积，这个值介于0到1之间，且越大越好。\n\n最理想的系统， 其包含的面积应当是1，而所有系统的包含的面积都应当大于0，平均准确率mAP其规范的定义如下:(其中P，R分别为准确率与召回率)\n$$mAP=\\int_{0}^{1}P(R)dR$$\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明(英文逗号\",\"分割)\n\nid, x1, y1, x2, y2, score\n0, 248, 408, 279, 445, 1\n0, 578, 440, 631, 471, 1\n0, 672, 465, 684, 482, 1\n1, 205, 176, 293, 258, 1\n1, 727, 272, 749, 310, 1\n1, 777, 296, 835, 318, 1\n2, 353, 380, 388, 400, 1\n2, 400, 366, 420, 388, 1\n2, 468, 361, 478, 390, 1\n2, 801, 126, 995, 243, 1\n3, 596, 362, 610, 389, 1\n3, 683, 377, 727, 393, 1\n3, 741, 406, 752, 425, 1\n前五列与train.csv中相同，第六列为bounding box得分。",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 58,
+  "teams": 525,
+  "users": 794,
+  "submits": 1898,
+  "race": {
+    "id": 58,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1279,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1279,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1238,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": null,
+        "startTime": "2017-12-04T00:00:00+08:00",
+        "scheduleId": 1238,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": "2017-12-04T00:00:00+08:00",
+        "listBStartTime": "2017-12-04T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/5645f2f4-7de3-489b-b9b7-7d90e3a941ab.png",
+    "organizers": [
+      {
+        "id": 25,
+        "name": "驭势科技",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 3,
+      "code": "a03",
+      "nameCn": "计算机视觉",
+      "nameEn": "Computer vision"
+    },
+    {
+      "id": 20,
+      "code": "a0302",
+      "nameCn": "目标检测",
+      "nameEn": "Target Detection"
+    }
+  ],
+  "industries": [
+    {
+      "id": 111,
+      "code": "b07",
+      "nameCn": "交通",
+      "nameEn": "Traffic"
+    },
+    {
+      "id": 119,
+      "code": "b15",
+      "nameCn": "汽车",
+      "nameEn": "Automobile"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 25,
+      "from": "race",
+      "name": "驭势科技",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1151,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1151,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1207,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1207,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2017-12-04T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 38142,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 240,
+      "userId": 7585303
+    },
+    {
+      "id": 38143,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 240,
+      "userId": 7585329
+    },
+    {
+      "id": 38144,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 240,
+      "userId": 7586619
+    },
+    {
+      "id": 38145,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 240,
+      "userId": 7590976
+    },
+    {
+      "id": 250678,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 240,
+      "userId": 7588289
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

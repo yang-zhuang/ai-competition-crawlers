@@ -1,0 +1,92 @@
+{
+  "id": 447,
+  "matchName": "千言数据集：阅读理解可解释性评测（中文）",
+  "matchAbs": "旨在评估阅读理解模型预测效果的同时，评估模型预测的可解释性",
+  "statusCode": 1,
+  "createTime": "2022-07-27 11:58:55",
+  "updateTime": "2025-07-06 15:17:23",
+  "matchKey": "",
+  "processId": 1256,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍： \n阅读理解可解释性评测任务旨在评估阅读理解模型预测效果的同时，评估模型预测的可解释性。基于给定的输入文本t以及问题q，模型输出其对应的答案，以及答案预测依赖的证据。基于模型预测的答案，评估模型的性能指标F1；基于模型提供的预测依赖证据，评估预测可解释性。                   \n本数据集提供了细粒度人工标注证据和人工构建的扰动数据，从多个维度评估可解释性。数据集详细构建标准和方法参见论文[A Fine-grained Interpretability Evaluation Benchmark for Neural NLP](https://arxiv.org/abs/2205.11097)（以下简称论文），实例参见下方的“数据集介绍”，对应的评估指标见“评估方式介绍”。我们希望该数据集能够推动可解释研究工作进展。                  \n# 数据集介绍       \n本数据集仅为评测数据集，共包含4366条数据，其中2042条为原始输入、2324条为扰动输入。所有原始输入均来公开数据集DuReader_chechlist。通过对原始输入进行词增删改、句式替换等构建了对应的扰动数据（详见论文）。                       \n本评测数据集标注实例如下方所示：\n{\n\"id\": 1, \n\"context\": \"一公里等于两里，可以通过公里和里之间的关系来进行换算，就可以得出最终的结果。一公里等于多少里\", \n\"question\": \"一公里等于多少里\",\n\"sent_token\": [\"一\", \"公\", \"里\", \"等\", \"于\", \"两\", \"里\", \"，\", \"可\", \"以\", \"通\", \"过\", \"公\", \"里\", \"和\", \"里\", \"之\", \"间\", \"的\", \"关\", \"系\", \"来\", \"进\", \"行\", \"换\", \"算\", \"，\",\"就\", \"可\", \"以\", \"得\", \"出\", \"最\", \"终\", \"的\", \"结\", \"果\", \"。\", \"一\", \"公\", \"里\", \"等\", \"于\", \"多\", \"少\", \"里\"],\n\"answer\":\"两里\",\n\"rationale\": [\"一\", \"公\", \"里\", \"等\", \"于\", \"两\", \"里\"],         \n}            \n\n我们提供的测试数据由“id”、“context”、“question”、“sent_token”等4个字段构成，需要参赛者提交模型给出的answer和rationale字段内容。然后，系统会根据选手提供的内容给出其对应的评估结果。                     \n\n# 评估方式介绍\n评估指标包括模型预测答案F1和可解释性，我们基于所有指标加权计算了一个最终指标用于排序，但各选手可重点关注自己关心的指标。            \n预测答案F1：计算模型预测答案和标准答案的字级overlap（见公式一）。        \n可解释性：我们从合理性、忠诚性2个维度来评估可解释性，共包含2个具体指标（详见论文和TrustAI中评估部分）：     \n* Token-F1（见公式二）：评估合理性，衡量模型给出的证据与人工标注证据的拟合程度，即token级的overlap；          \n* MAP（Mean Average Precision）（见公式三）：评估扰动下证据的一致性，作为忠诚性的一个评估指标；其衡量原始输入和扰动输入中词重要度排序的一致性，一致性越高，忠诚性越高；       \n注意：论文中还给出了sufficiency 和comprehensive两个用于评估忠诚性的指标，但这两个指标仅适用于分类任务。如何使这两个指标适用于更多的任务作为未来工作。                     \n\n### 公式一：                  \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/5d88a6e8cb0d87356d30d186d8a5cbbb.png\" alt=\"图\" width=\"312\" height=\"97\">                           \n\n### 公式二：                             \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/c9b77ff488ca513992a7e347e5cfd78e.png\" alt=\"图\" width=\"312\" height=\"97\">                   \n\n### 公式三：             \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/064323dd32f921cbd191762b0e542bbd.png\" alt=\"图\" width=\"340\" height=\"97\">                \n\n注意：我们的榜单展示了预测答案F1、可解释中的token-F1和MAP。榜单总排名指标是基于这3个指标加权计算的，对应的权重分别是0.25，0.5，0.25。\n\n# 奖励设置 \n\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：                    \n\n每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力（每天最多16h，每周最多112h，当天有效）。点击学习后台任务运行教程；          \n完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力（最多200h，有效期90天），每个ID仅一次机会；          \n分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。                  \n\n# 参赛须知补充  \n公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；                    \n组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；                     \n基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型的预测结构；如果提交结构与基线模型预测结果高度相似，则将取消比赛成绩；                        \n作品产权： 参赛者同意授予举办方在全球范围内、无限期、不受限制的免费使用前款成果的权利，包括但不限于用于服务提供、进一步开发服务、用于商业用途及分许可他人使用。为免歧义，基于上述成果使用所产生的新成果，举办方享有完整的知识产权，参赛者同意对新成果不主张任何权益，包括但不限于所有权、以及基于对上述成果享有的所有权而阻碍新成果的实施等。                          \n\n# 反作弊声明     \n参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；                    \n参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；             \n可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。                      \n\n# 交流沟通 \n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。                                    \n\t      \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  \n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交格式介绍\n选手提交命名为mrc_rationale.txt的文件，并将其压缩为zip文件提交，压缩文件名为mrc_rationale.txt.zip，文件内部格式为：                                  \n1、每行为一个输入文本的预测结果                                   \n2、每行包含3列内容，分别为sent_id（必需字段）、predicted answer（必需字段）、rationale list（必需字段），以table键隔开。其中，sent_id（输入的编号）来自测试集文件，predicted answer是模型对于问题Q预测的答案，rationale list是给出的证据（按重要度顺序给出token id序列，按逗号隔开）。请注意，证据的token id要跟输入文件中给出的token id对齐，因为结果评估依赖我们提供的分词结果。                          \n示例：1\\t两里\\t0,1,2,3,4,5,6,7,8,9,10                        \n     \n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1256,
+      "matchId": 447,
+      "processName": "阅读理解可解释性评测榜单（中文）",
+      "startTime": "2022-07-27 11:58:36",
+      "endTime": "2025-07-28 11:58:36",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-12-01 11:58:36",
+      "signupDeadline": "2025-07-28 11:58:36",
+      "columns": "{\"en\":[\"score\",\"F1-Answer\",\"F1-Rationale\",\"MAP\"],\"zh\":[\"score\",\"F1-Answer\",\"F1-Rationale\",\"MAP\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "可信AI",
+  "reward": "千言定制大礼包",
+  "signupCount": 244,
+  "startTime": "2022/12/01",
+  "endTime": "2025/07/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/7c29a442cb754381aafb0c8f7ea718f6d8145ba4b4484a67b7c431a27d64c25b?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A06Z%2F-1%2F%2F79117888c8d1f8242b5875dacf135637f9fe0a131e928e65088c2f78209d0fea",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/show/1777687",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

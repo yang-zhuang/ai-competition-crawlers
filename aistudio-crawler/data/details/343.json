@@ -1,0 +1,102 @@
+{
+  "id": 343,
+  "matchName": "航旅纵横杯-任务3：细粒度文本级答案抽取",
+  "matchAbs": "针对民航出行领域中信息动态更新频繁、用户出行问答需求旺盛及大量文本数据使用价值较低等问题，探索基于阅读理解技术实现从民航相关网页的文本数据中精准抽取出的问题和答案对。",
+  "statusCode": 1,
+  "createTime": "2022-06-14 10:28:15",
+  "updateTime": "2022-09-30 22:16:53",
+  "matchKey": "",
+  "processId": 1064,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 1. 背景介绍\n &emsp;&emsp;当前互联网智能问答应用中，基于问题与答案对的检索式问答应用广泛。百度知道、知乎和各类问答平台的智能客服都会收集用户的高频问题和对应答案形成问答对数据库，再通过检索式问答方法来为用户提供准确的问询服务。因此，高效构建高质量的问答对数据库成为该应用的关键问题与难点。同时，互联网上存在着大量的非结构化或半结构化网页文本数据未被充分利用，如果能从这些数据中自动提取出问题和答案对数据，将为检索式问答提供极大助力。    \n \n&emsp;&emsp;在自然语言处理相关技术中，阅读理解可以基于问题和文本数据，从文本数据中找出问题对应答案，得到问题答案对数据。该技术在保障较高的准确率下可实现问答对数据的高效构建，并经由人工简单验证实现高质量问答库构建。    \n\n&emsp;&emsp;为此，我们组织本次测评任务，针对民航出行领域中信息动态更新频繁、用户出行问答需求旺盛及大量文本数据使用价值较低等问题，探索基于阅读理解技术实现从民航相关网页的文本数据中精准抽取出的问题和答案对。一方面有助于更好地组织管理民航领域常用知识，为用户提供更好的问询服务；另一方面也为基于阅读理解的问答对生成方法在其他领域的实践应用提供相关思路，探索垂直领域内的问答对构建范式。    \n\n评测任务github链接：[https://github.com/BDBC-KG-NLP/CCL2022-DQAB](https://github.com/BDBC-KG-NLP/CCL2022-DQAB)\n# 2. 比赛任务\n## 子任务一：[篇章级答案检索](https://aistudio.baidu.com/aistudio/competition/detail/339/0/introduction)\n&emsp;&emsp;基于民航领域相关语料集合S，结合用户问句Q，采用信息检索相关模型与方法，返回与问句Q较相关或检索模型得分较高的N篇文章（Si, Sj, Sk等）。本任务旨在探究模型篇章级信息检索能力，定位满足用户问句的答案所在相应文章。\n## 子任务二：[段落级答案抽取](https://aistudio.baidu.com/aistudio/competition/detail/341/0/introduction)\n&emsp;&emsp;在给定目标文章的段落集合P中，结合用户问句Q，识别包含问句答案的段落，模型可返回与答案相关或者评分较高的N个段落（Pi, Pj, Pk）。该任务关键在于评判模型对于答案段落精准定位的能力，作为篇章级答案检索的进一步细粒度定位，并为文本级答案抽取提供候选段落集合（P'）。\n## 子任务三：[细粒度文本级答案抽取](https://aistudio.baidu.com/aistudio/competition/detail/343/0/introduction)\n&emsp;&emsp;基于目标文章的段落集合P'，提供一个用户问句Qi，要求模型从段落集合P'中找到一个或者多个连续的片段作为答案，答案可以为词（Word）、短语（Phrase）或句子（Sentence）等，问句对应的答案集合A为不同类型答案的集合。此任务要求模型具有细粒度的文本理解和信息抽取能力。\n\n# 3. 比赛日程安排\n\n| 时间 | 进程 | \n| -------- | -------- | \n| 2022年6月1日     | 评测任务发布    |\n|2022年6月1日-2022年8月2日 | 选手报名 |\n|2022年6月1日 | 训练数据发布 |\n|2022年7月1日 | 测试数据发布 |\n|2022年7月10日 | 测试结果提交开放 |\n|2022年9月30日 | 测评关闭 |\n|2022年10月14日-2022年10月16日 |CCL2022评测研讨会|\n\n# 4. 奖项设置\n&emsp;&emsp;本次比赛每个任务独立进行排名，并根据排名颁发奖项。此外设置三个子任务奖励：\n1. 子任务一：篇章级答案检索\n\t* \t 第一名：5000元\n\t* \t 第二名：3000元\n\t* \t 第三名：2000元\n2. 子任务二：段落级答案抽取\n\t* \t 第一名：10000元\n\t* \t 第二名：5000元\n\t* \t 第三名：3000元\n3. 子任务三：细粒度段落级答案抽取\n\t* \t 第一名：20000元\n\t* \t 第二名：7000元\n\t* \t 第三名：5000元\n\n**同时将由中国中文信息学会为本次评测获奖队伍提供荣誉证书。**\n\n# 5. 比赛交流\n本项测评任务开放两个交流区域，选手可以提出疑问或者交流经验。\n1. 飞桨评论区，[点击进入](https://aistudio.baidu.com/paddle/forum/topic/list?boardId=297)      \n2. QQ群：进群请备注：队伍名称-姓名-单位名称    \n\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/2dfd2e7b0bb54ff99cb448cd35379a903b3ff6d93b1a42f7b9160c28d9de70fc?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fd1b7aa059972f0a40092dd1256be6c03b60a18230044d339a6b885ab5db082d0\" alt=\"图\" width=\"300\" height=\"400\">\n"
+    },
+    {
+      "tabName": "评价标准",
+      "tabKey": "task-definition",
+      "md": "# 评价标准\n## 子任务一：篇章级答案检索\n\n评价标准：模型输出结果的TopN（N=1，3，5）包含正确篇章的准确率。TopN的答案中包含正确篇章即可算该问句篇章答案检索正确。\n\n## 子任务二：段落级答案抽取\n\n评价标准：模型输出结果的TopN（N=1，3，5）包含正确段落的准确率TopN的答案中包含正确段落即可算该问句对应段落抽取正确。\n\n## 子任务三：细粒度文本答案抽取\n\n评价标准：\n\n- 单个完整答案分数： $精确率=预测答案与正确答案公共长度/预测段落长度$,  $召回率= 预测答案与正确答案公共长度/标注段落长度$, $F1=2*精确率*召回率/（精确率+召回率）$\n\n- 多答案分数： 对于部分问句，会有多个完整的答案，每个完整答案由多个答案片段组成。这种情况下每个完整答案单独计算精确率、召回率以及F1，然后取所有答案中最高的F1值作为单个问句的答案分数。总的得分等于所有问句的F1的平均值。"
+    },
+    {
+      "tabName": "基线项目代码",
+      "tabKey": "related-material",
+      "md": "# 优秀参赛者项目展示\n用户：[洪荒流1st](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/227158)   \n项目：[https://aistudio.baidu.com/aistudio/projectdetail/4403775](https://aistudio.baidu.com/aistudio/projectdetail/4403775)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "子任务三：细粒度文本答案抽取 task_3.txt中每一行的json字符串格式\n\n```json\n{\n\t\"question\": \"机场转机需要多长时间？\", # 与测试数据保持一致\n    \"answer\": [{\n\t\t\"content-key\": \"cd0b3ef10ce295a292a9376e9a9a9928\", # 文章的唯一key\n        \"detail\": [\"h1_0\", 0, \"texts\", 0, \"text\"], # 答案片段所在段落在文章中的路径\n\t\t\t\"location\": [0, 6],  # 答案片段在段落中的位置\n            \"detail-type\": \"y-1\", # 答案片段类型\n        }, {\n\t\t\t \"content-key\": \"cd0b3ef10ce295a292a9376e9a9a9928\",\n\t\t\t \"detail\": [\"h1_0\", 0, \"texts\", 1, \"text\"],\n\t\t\t \"location\": [0, 57],\n\t\t\t \"detail-type\": \"y-1\",\n        } ]\n}\n```"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1064,
+      "matchId": 343,
+      "processName": "UMETRIP-QA",
+      "startTime": "2022-06-14 10:28:00",
+      "endTime": "2022-09-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-07-10 00:00:00",
+      "signupDeadline": "2022-09-30 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理-问答",
+  "reward": "¥32,000",
+  "signupCount": 94,
+  "startTime": "2022/06/14",
+  "endTime": "2022/09/30",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/a761fd05ad0240ee9d837805f921da224cec7d1ddde24fc8a657bfbf9f3cc2db?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A00Z%2F-1%2F%2F77fce1349a10f4e53fbc20159f38cf0b934f428304d91b21d1d668c89ba8521f",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/76c44f965ac74250a9b658e93b7347391b59994894d74cac896b26ec173ea4f9?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A08Z%2F-1%2F%2F2a97efcfef8a4e986d5217c51292c742ff6f66b246156029df77fb99ecb62618",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=297",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,80 @@
+{
+  "id": 439,
+  "matchName": "兴智杯 全国人工智能创新应用大赛：百度飞桨论文复现赛",
+  "matchAbs": "为进一步激发创新活力，促进人工智能核心技术突破和产业生态建设，推动人工智能与实体经济深度融合，工业和信息部、科学技术部、深圳市人民政府于2022年8-12月共同主办首届“兴智杯”全国人工智能创新应用大赛。",
+  "statusCode": 1,
+  "createTime": "2022-07-26 11:48:02",
+  "updateTime": "2022-10-19 23:04:27",
+  "matchKey": "",
+  "processId": 1329,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "赛题介绍",
+      "tabKey": "introduction",
+      "md": "## 1.赛题背景及意义\n为进一步激发创新活力，促进人工智能核心技术突破和产业生态建设，推动人工智能与实体经济深度融合，工业和信息部、科学技术部、深圳市人民政府于2022年8-12月共同主办首届“兴智杯”全国人工智能创新应用大赛。\n\n当前，以深度学习为代表的人工智能技术快速迭代创新，世界各大顶级学术会议上的创新算法不断涌现。推动前沿创新模型在产业级深度学习平台复现，对于加快智能算法工程化发展，推动学术创新成果规模化落地应用具有重要意义。\n\n基于国产深度学习框架飞桨的前沿模型复现赛，旨在通过比赛机制，鼓励选手使用国产飞桨深度学习平台实现高水平论文算法，产出高质量的模型代码，支撑学术研究成果向工程化应用落地，推动国产深度学习框架应用与开源生态人才培养。\n \n请前往大赛官网报名：http://www.aiinnovation.com.cn/#/trackDetail?id=20，\n最新赛程安排将通过官网注册手机号/邮箱进行通知。\n      \n\n\n## 2.赛题任务\n\n参赛选手基于飞桨深度学习框架，选择一道赛题论文，完成该篇论文的代码复现工作，首先达到指定精度要求并验收通过的队伍获得该道赛题论文的第一名，该道赛题论文提交队伍均达到相应指标时，以提交验收时间顺序依次排名。每篇赛题论文第一名入围专题赛决赛，其他排名选手是否晋级决赛视决赛名额而定。\n\n专题赛决赛阶段，选手需在初赛复现模型基础上，围绕模型压缩比、加速比、精度损失等指标进一步优化，最终以优化效果决定最终名次。\n\n选择产业落地价值高的顶会论文作为赛题，论文范围包括但不限于图像分类、目标检测、图像分割等细分领域。\n\n赛题如下，共15篇论文：\n\n| 序号 | 论文信息                                                     | 参考                                                         | 难度 |\n| ---- | ------------------------------------------------------------ | ------------------------------------------------------------ | ---- |\n| 兴1 | 论文名称：[Rethinking Bottleneck Structure for Efficient Mobile Network Design](https://arxiv.org/abs/2007.02269) <br>数据集：ImageNet1k <br>验收标准：<br>1. ImageNet1k数据集, MobileNeXt-1.00 top1-acc 74.02%； <br>2. 复现后合入PaddleClas套件，并添加TIPC； | [rethinking_bottleneck_design](https://github.com/zhoudaquan/rethinking_bottleneck_design) |  ⭐️ |\n|兴 2 | 论文名称：[Augmented Geometric Distillation for Data-Free Incremental Person ReID ](https://openaccess.thecvf.com/content/CVPR2022/html/Lu_Augmented_Geometric_Distillation_for_Data-Free_Incremental_Person_ReID_CVPR_2022_paper.html) <br>数据集：MSMT17, Market <br>验收标准：<br>1. MSMT17 mAP: 41.9%, Rank-1: 67.5%; Market mAP: 80.5%, Rank-1: 91.9%； <br>2. 复现后合入PaddleClas套件，并添加TIPC | [Augmented-Geometric-Distillation](https://github.com/eddielyc/Augmented-Geometric-Distillation) |  ⭐️ |\n| 兴3 | 论文名称：[Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation](https://arxiv.org/abs/2105.05537) <br>数据集：nan <br>验收标准：数据集SYNAPSE：联系 jienengchen01@gmail.com 获取处理后数据链接，或者在synapse 官网下载。验收指标：<br>1. Avg Dice = 79.13% 对应论文 Table.1中实现；<br>2. 训练中包含周期性valset的评估结果和损失。<br>3. 复现后合入PaddleSeg 中MedicalSeg，并加入TIPC | [Swin-Unet](https://github.com/HuCaoFighting/Swin-Unet) |  ⭐️ |\n| 兴4 | 论文名称：[KiU-Net: Overcomplete Convolutional Architectures for Biomedical Image and Volumetric Segmentation](https://arxiv.org/pdf/2010.01663v2.pdf) <br>数据集：nan <br>验收标准：数据集 Lits：注册比赛后下载：https://competitions.codalab.org/competitions/17094 验收指标：<br>1. Tumor Dice = 77.50%， Liver Dice=94.23% 对应论文 Table.3中实现；<br>2. 训练中包含周期性 valset 的评估结果和损失 3. 复现后合入PaddleSeg 中MedicalSeg，并加入TIPC | [KiU-Net-pytorch](https://github.com/jeya-maria-jose/KiU-Net-pytorch) |  ⭐️ |\n| 兴5 | 论文名称：[A Late Fusion CNN for Digital Matting](https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhang_A_Late_Fusion_CNN_for_Digital_Matting_CVPR_2019_paper.pdf) <br>数据集： Composition-1k testset 邮件联系Brian Price （bprice@adobe.com） <br>验收标准：<br>1. Refined-25 MSE= 0.020 参考论文Table.2。 <br>2. 日志中包含周期 validation 和损失结果。 <br>3. 复现后合入PaddleSeg/matting | [FusionMatting](https://github.com/yunkezhang/FusionMatting) |  ⭐️ |\n| 兴6 | 论文名称：[FastFlow: Unsupervised Anomaly Detection and Localization via 2D Normalizing Flows](https://arxiv.org/pdf/2111.07677.pdf) <br>数据集：MVTec AD <br>验收标准：1. MVTec AD数据集，ResNet18 , image-level AUC  97.9%，pixel-leval AUC 97.2%；2. 复现后添加TIPC | [fastflow](https://github.com/openvinotoolkit/anomalib/tree/development/anomalib/models/fastflow) |  ⭐️ |\n| 兴7 | 论文名称：[Aggregated Contextual Transformations for High-Resolution Image Inpainting](https://paperswithcode.com/paper/aggregated-contextual-transformations-for) <br>数据集：nan <br>验收标准：Places365-val(20-30% ): PSNR=26.03, SSIM=0.890 <br>复现后合入PaddleGAN套件，并添加TIPC | [AOT-GAN-for-Inpainting](https://github.com/researchmm/AOT-GAN-for-Inpainting) |  ⭐️ |\n| 兴8 | 论文名称：[Simple Baselines for Image Restoration](https://arxiv.org/pdf/2204.04676) <br>数据集：nan <br>验收标准：SIDD PSNR: 40.3045, SSIM:0.9614 <br>复现后合入PaddleGAN套件，并添加TIPC | [NAFNet](https://github.com/megvii-research/NAFNet) |  ⭐️ |\n| 兴9 | 论文名称：[FCFR-Net: Feature Fusion based Coarse-to-Fine Residual Learning forDepth Completion](https://arxiv.org/abs/2012.08270) <br>数据集：KITTI <br>验收标准：KITTI， RMSE：735.81  <br>复现后添加TIPC | [暂无](暂无) |  ⭐️ |\n| 兴10 |论文名称：[CoST: Contrastive Learning of Disentangled Seasonal-Trend Representations for Time Series Forecasting](https://openreview.net/forum?id=PilZY3omXV2) <br>数据集：etth1、ettm1<br>验收标准：复现table8 table9中指标 (etth1、ettm1两份数据集)，复现后合入PaddleTS套件，并添加TIPC| [CoST](https://github.com/salesforce/CoST) |  ⭐️ |  |\n| 兴11| 论文名称：[TS2Vec: Towards Universal Representation of Time Series](https://arxiv.org/abs/2106.10466) <br>数据集：etth1、ettm1<br>验收标准：复现table7 table8 (etth1、ettm1两份数据集)，复现后合入PaddleTS套件，并添加TIPC| [TS2Vec](https://github.com/yuezhihan/ts2vec) |  ⭐️ |  |\n| 兴12 | 论文名称：[Is Pseudo-Lidar needed for Monocular 3D Object detection?](https://paperswithcode.com/paper/is-pseudo-lidar-needed-for-monocular-3d) <br> 数据集：KITTI 3D dataset  下载地址：http://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=3d <br> 验收标准：KITTI test(Car): BEV AP=30.98/22.56/20.03,  3D AP=23.22 16.34 14.20 (tab1) <br> 复现后合入Paddle3D套件，并添加TIPC。| [dd3d](https://github.com/tri-ml/dd3d) |  ⭐️ |   \n| 兴13 | 论文名称：[PAConv: Position Adaptive Convolution with Dynamic Kernel Assembling on Point Clouds](https://paperswithcode.com/paper/paconv-position-adaptive-convolution-with) <br/>数据集：ModelNet40， 下载地址：https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip <br/>验收标准： Classification accuracy (%) on ModelNet40：93.9<br />复现后合入Paddle3D套件，并添加TIPC | [PAConv](https://github.com/CVMI-Lab/PAConv)                 | ⭐️    |\n| 兴14 | 论文名称：[From Two to One: A New Scene Text Recognizer with Visual Language Modeling Network](https://openaccess.thecvf.com/content/ICCV2021/papers/Wang_From_Two_to_One_A_New_Scene_Text_Recognizer_With_ICCV_2021_paper.pdf) <br> 数据集：https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here <br> 验收标准：IIIT5K: 95.8,IC13:95.7,SVT:91.7,IC15:83.7,SVTP:86,CUTE:88.5,avg:90.23 <br> 复现后添加TIPC。| [VisionLAN](https://github.com/wangyuxin87/VisionLAN) |  ⭐️ |   \n| 兴15 | 论文名称：[Scene Text Telescope: Text-Focused Scene Image Super-Resolution](https://openaccess.thecvf.com/content/CVPR2021/papers/Chen_Scene_Text_Telescope_Text-Focused_Scene_Image_Super-Resolution_CVPR_2021_paper.pdf) <br> 数据集：https://pan.baidu.com/s/1P_SCcQG74fiQfTnfidpHEw#list/path=%2F <br> 验收标准：CRNN+tbsrn，easy: 0.5979, medium: 0.4507, hard: 0.3418, avg: 0.4634 <br> 复现后合入PaddleOCR套件，并添加TIPC。| [scene-text-telescope](https://github.com/FudanVI/FudanOCR/tree/main/scene-text-telescope) |  ⭐️|   \n\n## 3.赛程赛制\n\n（一）专题赛初赛：8月-9月底，线上遴选。各赛题遴选出十五支优胜团队，入围专题赛决赛。入围名单将于官网公布。\n- 1、大赛报名：选手需完成在[兴智杯官网](http://www.aiinnovation.com.cn/#/trackDetail?id=20)报名后，提交作品成绩有效。如未在官网报名但提交作品，作品成绩无效，需在报名后，重新提交（提交时间以报名后的有效作品时间为准)；\n- 2、报名成功后，扫码添加兴智杯大赛官方群小助手，加入大赛官方交流群，及时获取最新大赛赛程安排。此外，可加入百度飞桨挑战赛QQ交流群（159157422）交流；\n- 3、**重要：** 选择论文，在github 新建一个repo，并在GitHub实时榜单 [”兴智杯“论文复现赛ISSUE](https://github.com/PaddlePaddle/Paddle/issues/45566) 按格式回复你的信息；【在兴智杯官网报名时使用的团队名称，请注意一致性，如不一致视为无效作品】+【所选论文序号】+【论文名称】+【状态：报名】+【作品repo链接】；\n- 4、为提升对论文的理解，选手需要跑通原论文参考代码（仅需跑通验证/预测即可，不需要完成训练）；\n- 5、（可选步骤）跑通参考代码后，你可以发邮件至aiac@caict.ac.cn联系工作人员，简要描述模型重要信息并给出原论文代码的预测结果，邮件模板见相关资料，群内有资深研发工程师，提供论文复现答疑；\n-  6、参照[《论文复现赛指南》](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/article-implementation/ArticleReproduction_CV.md)、[《TIPC基础链条接入指南 - Linux GPU/CPU 基础训练推理开发文档》](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/tipc/README.md)（仅完成[TIPC - Linux GPU/CPU 基础训练推理](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/tipc/train_infer_python/README.md)即可）进行比赛，并按官方[《REPO 提交规范》](https://github.com/PaddlePaddle/models/blob/release/2.2/community/REPO_TEMPLATE_DESC.md)<font color=red>中的文档和规范，提供数据、模型、基本使用（模型训练、评估、预测）等信息</font>，在文档中体现训练过程的部分日志信息以及预测结果完成比赛；\n- 7、**重要：** 比赛完成后提交结果，（1）在GitHub实时榜单  [”兴智杯“论文复现赛ISSUE](https://github.com/PaddlePaddle/Paddle/issues/45566) ，按【在兴智杯官网报名时使用的团队名称，请注意一致性，如不一致视为无效作品】+【所选论文序号】+【论文名称】+【状态：提交】+【作品repo链接】格式回复提交，最终提交时间以有效作品的提交时间为准；（如在9月3日前已提交的作品，请在后面补充备注大赛官网团队名称）；（2）按邮件模板（见相关资料），发送邮件至 aiac@caict.ac.cn，<font color=red>Repo需要保证总的训练epoch数量不得多于参考代码或者论文，batch size与学习率与参考代码或者论文中比例相同，最终实现精度对齐，并且提供训练日志(train.log)文件，训练日志中需要包含loss、验证集精度（如果训练时开启评估），当前的epoch和iter数量，同时包括少量数据的预测代码与样例（[参考文档](https://github.com/PaddlePaddle/models/blob/release%2F2.2/tutorials/article-implementation/ArticleReproduction_CV.md#311-%E9%A2%84%E6%B5%8B%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91)）</font>，**以此完成结果的正式提交**；\n- 8、提交后3个工作日内，组委会进行验收，如果需要修改，会及时通知选手，选手修改后再次完成提交；\n- 9、最终提交论文的精度、代码规范、Repo文档、PR代码符合要求后，组委会认定论文复现成功并更新比赛信息（最终入围信息以兴智杯官网公布为准）。\n\n（二）专题赛决赛：10月下旬-11月中旬，在专题赛主办地举办。评选出一、二、三等奖，一、二等奖入围总决赛。\n\n（三）大赛总决赛：11月下旬-12月中旬，在深圳市举办。通过现场答辩，评选出一、二、三等和优胜奖。另，在全参赛作品中评选50强高价值应用方案及十佳商业投资潜力项目。\n\n\n## 4.赛事支持\n\n1、大赛组委会为参赛团队提供算力支持，如参赛团队有算力需求，可发送邮件至aiac@caict.ac.cn。邮件命名【算力申请】+赛题名称+队伍名称（与大赛官网报名一致）+队长姓名+队长联系方式。大赛组委会为选手提供算力资源。\n2、【算力加油包】在此页面完成信息填写后（请先于兴智杯大赛官网报名），即可免费领取50点GPU算力（最多可运行100小时），每周一三五发放算力，届时请留意邮件信息。\n\n## 5.赛事交流\n \n（1）赛事官方群\n*  扫码添加兴智杯大赛官方群小助手，加入大赛交流群（如添加时遇繁忙可稍后再进行添加），并备注姓名+单位+赛道名称。\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/30c34e35b8cb46f98a4ff8c7720c50f3bf8bcdf1240b4d23ac264628b1ec4883?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fdaa278c905eb805a30fcbe9e4ca561e479015e45a7ec3eb7d2db5ca75a9bcd0c\"  width=\"500\">\n </div>\n \n（2）百度飞桨挑战赛交流群   \n\n  - 百度飞桨挑战赛QQ交流群：159157422；\n  - VIP答疑群：跑通原论文代码后，进入专属群，资深算法工程师贴身指导答疑；\n<div>\n<img src=\"https://bj.bcebos.com/ai-studio-match/file/bd26d65c2a994941ba833e1c91f32805488eb4bc5d5b48a68d4284bfb27b2632?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe6ebfa06b5462fe95b6494ed2362ca237f904bd27ba83111692dbe104643b3eb\"  width=\"150\">\n </div>\n\n \n## 6.参赛须知\n\n1. 参赛对象为企事业单位开发者团队。\n2. 每个参赛团队人数不限，每个参赛选手同一赛题不得重复参赛。\n3. 参赛报名须保证所提供的信息准确、真实、有效，团队名称不得包含敏感、不文明字样。\n4. 参赛作品必须符合国家相关法律法规和产业政策，不得侵犯他人专利权、著作权、商标权及其他知识产权，并确保提交作品的真实性、准确性、完整性。参赛作品的创意、技术及相关知识产权归参赛团队所有。\n5. 以末次提交作品为准。\n6. 专题赛相关支持单位不得参加本赛题。\n\n赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（大赛网址：http://www.aiinnovation.com.cn/）\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛事激励",
+      "tabKey": "task-definition",
+      "md": "### 专题赛道激励：\n\n1. 奖金：基于国产开发框架的前沿模型复现题赛奖池共计13万元(奖金分配另行[官网通知](http://www.aiinnovation.com.cn/#/trackDetail?id=20)、评选一、二、三等奖并向专题赛优胜团队颁发证书。\n2. 实习及招聘直通车：百度飞桨实习绿色通道，为优秀团队成员提供实习、招聘直通车。\n3. 其他:冠军队伍的每位成员均可获得由飞桨论文复现比赛组委会颁发的官方证书。\n\n### 大赛总决赛激励：\n\n1. 证书奖金：所有赛道共同角逐百万级奖金池(奖金分配另行官网通知)、获奖证书，评选一、二、三等奖及优胜奖；在全参赛作品中评选50强高价值应用方案、最佳商业投资价值奖。\n2. 宣传推广：为优胜团队及项目提供国家级媒体和科技媒体的宣传报道机会。优秀解决方案、算法模型等大赛成果入选《全国人工智能创新应用大赛优秀项目案例集》。\n3. 合作对接：向优秀项目提供与投融资机构、产业园区/孵化器进行深度合作沟通机会，推动投资洽谈。推动项目与行业需求单位对接，促进项目成果转化。择优推荐工业和信息化部、科学技术部及地方部门相关项目、人才评选； 提供检验检测、技术转移、应用推广等服务。\n4. 政策支持：结合各地实际情况，为企业/人才落地提供资金、场地、落户等政策支持；对接提供岗位招聘、实习绿色通道。推荐参与工信部人工智能产业创新任务揭榜工作。\n\n注：赛题详细信息以兴智杯大赛官网信息为准，本页面信息仅作为参考（大赛网址：http://www.aiinnovation.com.cn/）"
+    },
+    {
+      "tabName": "评价标准",
+      "tabKey": "related-material",
+      "md": "参赛选手基于飞桨深度学习框架，选择一道赛题论文，完成该篇论文的代码复现工作，首先达到指标精度要求并验收通过的队伍获得该道赛题论文的第一名，该道赛题论文提交队伍都达到相应指标，以提交验收时间顺序依次排名。每篇赛题论文第一名均有机会参加专题赛决赛，其他排名选手是否晋级决赛视决赛名额而定。\n\n专题赛决赛，选手需要在初赛完成复现模型基础上，在模型大小压缩比，模型加速比，模型精度损失角度进一步优化，最终以优化效果评比决赛结果。\n\n比赛需参照官方[《论文复现赛指南》](https://github.com/PaddlePaddle/models/blob/release/2.3/tutorials/article-implementation/ArticleReproduction_CV.md)与[《模型工程落地赛指南》](https://github.com/PaddlePaddle/models/blob/release%2F2.3/tutorials/pp-series/README.md)创建开源项目Repo，并按[官方《REPO 提交规范》](https://github.com/PaddlePaddle/models/blob/release%2F2.3/community/REPO_TEMPLATE_DESC.md)中的文档和规范 ，提供数据、模型、基本使用等信息，并在GitHub实时榜单  [”兴智杯“论文复现赛ISSUE](https://github.com/PaddlePaddle/Paddle/issues/45566) 按格式回复你的信息。Repo需要保证精度对齐，并且提供训练日志(train.log)文件，训练日志中需要包含loss、验证集精度（如果训练时开启评估），当前的epoch和iter数量，同时包括少量数据的预测代码与样例（参考），以此完成结果的正式提交。最终结果也需要在GitHub实时榜单 [”兴智杯“论文复现赛ISSUE](https://github.com/PaddlePaddle/Paddle/issues/45566) ，按格式回复提交，最终提交时间以此为准。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "请于兴智杯官网报名，并按照大赛官网提交要求提交成果。"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "论文复现",
+  "reward": "￥130,000",
+  "signupCount": 268,
+  "startTime": "2022/08/04",
+  "endTime": "2022/10/19",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/79258762d6754f139e40826feb00056c87e243c702cb49929f9c93ceb99c0cda?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A06Z%2F-1%2F%2F7d879bb1f2d5ddfebd39648e1dc27b7556ef6f28a2e47c52a16c7f617addb19c",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/7950f205aac149499dbf525791f8921f7f156f3a4efa46dab71e168238b9d4d3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A13Z%2F-1%2F%2F992874ab6274a81ec17e6f3bc3ff7769b4eea0f30001585ec79908e1a3554976",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=304",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 3,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

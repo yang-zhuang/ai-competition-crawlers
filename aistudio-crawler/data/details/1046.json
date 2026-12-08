@@ -1,0 +1,118 @@
+{
+  "id": 1046,
+  "matchName": "第2届·百度搜索创新大赛——基于向量交集的TopK搜索",
+  "matchAbs": "第2届·百度搜索创新大赛（简称 STI）是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。",
+  "statusCode": 1,
+  "createTime": "2023-08-02 11:40:17",
+  "updateTime": "2023-10-31 17:14:17",
+  "matchKey": "",
+  "processId": 3064,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "### **赛道二 基于向量交集的TopK搜索**\n\n#### **【比赛介绍】**\n百度搜索创新大赛是由百度搜索发起，联合全国各大高校、社团、科研组织共同举办的一项全国性科技竞赛。第2届大赛以“新搜索·新奇点”为主题，围绕人工智能、检索技术，面向全国企业、高校、科研机构、项目团队及个人广发英雄帖，旨在挖掘和培育搜索AI人才，促进业内交流、产教融合，推动产品、算法和技术应用创新。\n#### **【任务描述】**\n给定**850万条**规模的数据文件，每条数据是**最大128维度**的整型id向量 （称为doc），id**取值范围**是0-50000，给定一个**最大128维**的整型id向量（称为query），求query与doc全集内各数据的交集个数topk（**k=100**）\n####  **【数据集下载链接】**\n[第2届·百度搜索创新大赛——基于向量交集的TopK搜索数据集_数据集-飞桨AI Studio星河社区](https://aistudio.baidu.com/datasetdetail/233988)\n####  **【评分标准（初赛）】机测**\n1. 功能正确性（测试集准确率100%）为前置条件；\n2. 显存占用分在8GB内为50分，8-16GB内为25分，高于16GB为0分；\n3. 时延计算从读数据文件开始，精确到ms，分数按照排名，从第一名50分开始依次递减3分（第一名为50分，第二名为47分，如有平分则共享排名分，后续分数按照位次递延）。\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼\n\n#### **【奖池】**\n●一等奖1名，奖金5万元<br>\n●二等奖1名，奖金2万元<br>\n●三等奖1名，奖金5千元<br>\n●优秀奖7支队伍进入决赛，每支队伍奖金1000元\n\n#### **【参赛对象】**\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导）。团队最多不超过5人，支持个人参赛，每位选手只能参加一支队伍。组委会企业成员可参赛，但无领奖权。\n#### **【报名规则】**\n参赛者注册/登录账号，进行个人信息填写及报名，跳转至算力平台认证及申请免费算力。<br>\n#### **【注意事项】**\n1. 参赛选手须保证报名信息合法、准确、有效，如有不实，主办方有权取消资格\n2. 比赛期间，参赛团队的代码不允许在任何场景提前分享或参赛，如发现代码雷同，全部队伍成员将被取消参赛资格。初赛结束前，需要提交代码，评审组将综合考察开源使用、文档书写、代码设计。\n3. 如您在参赛过程中有任何疑问或有意向投递简历，都可发送邮件至sti01@baidu.com，亦可加入官方报名QQ群：917951828咨询\n*百度对本次比赛拥有最终解释权，具体相关比赛规则及流程设置均以您收到的通知为准。\n\n#### **【组委会嘉宾】**\n* 指导委员会：指导委员会：肖阳（百度集团副总裁）、Thomas He（何涛）（NVIDIA全球副总裁）、殷大伟（百度搜索策略高级总监）、张燕蓟（百度搜索产品部总监）<br>\n* 专家委员会：吴永巍（搜索平台（领域）首席架构师）、辜斯缪（搜索平台（领域）首席架构师）、杨文博（百度搜索平台杰出架构师）、Gems Guo（NVIDIA高性能计算专家团队首席专家）、Yong Wang（NVIDIA GPU加速计算专家）等\n\n#### **【官方交流群】**\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/31a11f21b82741eab06e7169aabc2682fe51bda66cae4d3d9505bad39be8a830?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-09-21T05%3A42%3A50Z%2F-1%2F%2F35bea4af24a8e9d490db9d21ed8ce17194b553c1efcca09973c690dbaf7e1116\" alt=\"图片描述\" width=\"330\" height=\"570\">"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "#### **【任务描述】**\n给定**850万条**规模的数据文件，每条数据是**最大128维度**的整型id向量 （称为doc），id**取值范围**是0-50000，给定一个**最大128维**的整型id向量（称为query），求query与doc全集内各数据的交集个数topk（**k=100**）\n####  **【评分标准（初赛）】机测**\n1. 功能正确性（测试集准确率100%）为前置条件；\n2. 显存占用分在8GB内为50分，8-16GB内为25分，高于16GB为0分；\n3. 时延计算从读数据文件开始，精确到ms，分数按照排名，从第一名50分开始依次递减3分（第一名为50分，第二名为47分，如有平分则共享排名分，后续分数按照位次递延）。\n\n\n#### **【时间轴及对应节点】**\n8月1日开放报名，11月12日初赛截止，11月25日决赛截止，12月1日决赛答辩+颁奖典礼"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "### 大赛学习资料\n[点击](https://sti.baidu.com/155/information)跳转"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "静待后续公布......"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 3064,
+      "matchId": 1046,
+      "processName": "决赛",
+      "startTime": "2023-11-15 00:00:00",
+      "endTime": "2023-11-25 23:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-11-15 00:00:00",
+      "signupDeadline": "2023-11-25 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 4
+    },
+    {
+      "id": 2948,
+      "matchId": 1046,
+      "processName": "初赛",
+      "startTime": "2023-08-02 11:39:30",
+      "endTime": "2023-11-14 20:59:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-08-02 11:39:30",
+      "signupDeadline": "2023-11-25 23:59:59",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 4
+    }
+  ],
+  "tags": "大数据搜索",
+  "reward": "8万2千元",
+  "signupCount": 509,
+  "startTime": "2023/08/02",
+  "endTime": "2023/12/02",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/136c447684624980b4f6ffb5b040affc7a2b6424ee994cbd945eb0f6929325d5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A49Z%2F-1%2F%2Fdfae416329ee304e236f1782ac12fa46a8690b3d44bef7145df486d4b1d7ed8d",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/f6abbb5d75cf40dca96abd931edca9c94265539255ad4034a9b36acfccfd833e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A50Z%2F-1%2F%2F45ee8c77bdfacc172c7ae302df640251d7a4c91301a9baa1360007ae237c6522",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,113 @@
+{
+  "id": 83,
+  "matchName": "千言数据集：实体链指",
+  "matchAbs": "将中文短文本中的实体与给定知识库中对应的实体进行关联，旨在让机器对文本中知识进行理解。",
+  "statusCode": 1,
+  "createTime": "2022-06-06 17:44:54",
+  "updateTime": "2026-01-26 00:33:55",
+  "matchKey": "",
+  "processId": 310,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 整体介绍\n千言是全面的面向自然语言理解和生成任务的中文开源数据集合，目前，千言项目已经针对8个任务，汇集了来自11所高校和企业的23个开源数据集，更多详情查看[首页](https://www.luge.ai/)，旨在为研究人员带来一站式的数据集浏览、整理、下载和评测的科研体验，共同推动中文信息处理技术的进步。  \n# 赛题任务   \n\n面向中文短文本的实体链指，简称 EL（Entity Linking），是自然语言处理和知识图谱领域的基础任务之一，即对于给定的一个中文短文本（如搜索查询、微博、对话内容、文章/视频/图片的标题等），EL将其中的实体与给定知识库中对应的实体进行关联。\n\n传统的实体链指任务主要是针对长文本，长文本拥有丰富的上下文信息能辅助实体的歧义消解并完成链指。相比之下，中文短文本的实体链指存在很大的挑战，主要原因如下：\n\n（1）口语化严重，导致实体歧义消解困难；<br>\n（2）短文本上下文语境不丰富，须对上下文语境进行精准理解；<br>\n（3）相比英文，中文由于语言自身的特点，在短文本的链指问题上更有挑战。<br>\n\n该评测任务旨在借助实体链指技术，拓展其对应的AI智能应用需求，并将技术成果实践于更多的现实场景。\n\n# 任务描述\n任务的输入输出定义如下：  \n**输入：** 中文短文本以及该短文本中的实体集合。  \n**输出：** 中文短文本的实体链指结果。每个结果包含：实体mention、在中文短文本中的位置偏移、其在给定知识库中的id，如果为NIL情况，需要再给出实体的上位概念类型（实体上位概念类型封闭体系详见[附录链接](https://ai.baidu.com/file/83C2109C43624BC692C3A09E1C9E33E5) ）  \n    \n例如：  \n**示例输入：**  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}\n```\n\n**示例输出：**  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"kb_id\":\"2135131\",\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"kb_id\":\"10572965\",\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"kb_id\":\"215143\",\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"kb_id\":\" NIL_Work \",\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}\n```\n\n**备注：** 对于实体有歧义的文本，系统应该有能力来区分知识库中链接的候选实体中哪个实体为正确链指的实体结果。例如，知识库中有8个不同的实体都可能是『琅琊榜』的正确链指结果，因为知识库中的这8个实体都可以通过『琅琊榜』的字面表达查找到，但是我们在给定的上下文（『海燕』、『原创小说』、『权谋小说』），有足够的信息去区分这些候选实体中，哪个才是应该被关联到的结果。此外，关联结果包括所有可关联的命名实体（mention）和概念。\n\n# 数据集\n本次竞赛，基于面向中文短文本的实体链指任务的大规模数据集DuEL2.0，旨在为研究人员和开发者提供学术和技术交流的平台，促进实体链指的技术创新与提升，进而推动知识图谱、自然语言处理等相关技术的发展及应用。 \n\nDuEL2.0数据集详细情况如下：  \n1. **大规模：**  \n* 7万训练集、1万开发集、1万测评集        \n* 32.4万知识库实体，282.6万SPO           \n2. **高质量：**      \n* 所有标注数据通过人工众包    \n* 实体链指及实体类型准确率达95%，知识库实体重复率小于5%    \n3. **面向真实场景：**     \n* 数据来自于互联网网页标题、UGC短视频标题、搜索Query  \n\nDuEL2.0数据集主要由知识库、标注数据集两部分组成，详情如下：\n## 知识库\n该任务知识库来自百度百科知识库。知识库中的每个实体都包含一个subject_id(知识库id)，一个subject名称，实体的别名，对应的概念类型，以及与此实体相关的一系列二元组< predicate，object>（<属性，属性值>）信息形式。知识库中每行代表知识库的一条记录（一个实体信息），每条记录为json数据格式。\n示例如下所示：    \n```\n{\n    \"subject_id\":\"1000131\",\n    \"subject\":\"小王子\",\n    \"alias\":[\n        \"Le Petit Prince\",\n        \"The Little Prince\",\n        \"リトルプリンス 星の王子さまと私\",\n        \"小王子\"\n    ],\n    \"type\":[\n        \"Work\"\n    ],\n    \"data\":[\n        {\n            \"predicate\":\"外文名\",\n            \"object\":\"Le Petit Prince\"\n        },\n        {\n            \"predicate\":\"发行公司\",\n            \"object\":\"派拉蒙影业\"\n        },\n        {\n            \"predicate\":\"类型\",\n            \"object\":\"奇幻\"\n        }\n    ]\n}\n```\n\n## 标注数据集\n标注数据集由训练集、验证集和测试集组成，整体标注数据大约9万条左右，标注数据源主要来自于：互联网网页标题、UGC短视频标题、搜索Query。所有标注数据均通过百度众包标注生成。\n\n标注数据集中每条数据的格式为：\n\n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"kb_id\":\"2135131\",\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"kb_id\":\"10572965\",\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"kb_id\":\"215143\",\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"kb_id\":\" NIL_Work \",\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}   \n``` \n    \n以上数据集的整体情况见下表：  \n\n\n\n|数据集名称|\t训练集大小|\t开发集大小|\t测试集大小|\t实体个数|\tSPO数量|\t实体平均属性数量|\t实体描述平均长度|\n| -------- | -------- | -------- |-------- |-------- |-------- |-------- |-------- |\n|DuEL 2.0|\t69942\t| 9990\t|9993\t|32.4万|\t282.6万|\t8.71|\t39.88|  \n# 奖励设置  \n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：  \n（1）每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力(每天最多16h，每周最多112h，当天有效)。点击学习后台任务运行教程；  \n（2）完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力(最多200h，有效期90天)，每个ID仅一次机会；  \n（3）分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。    \n# 反作弊声明\n* 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；  \n* 参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；  \n* 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖。\n# 交流沟通\n主办方建立了技术讨论群，供选手讨论、沟通，主办方也将安排工作人员定期在群内答疑，且后续的相关活动信息均会在群内发布。  \n<img src=\"https://fanyiapp.cdn.bcebos.com/cms/image/d52dda59ebd4573c6059fdd3a22b6055.png\" alt=\"图\" width=\"200\" height=\"200\">  \n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "#  评估方法： \n对于给定的中文短文本，EL系统输出的结果中包含给定中文短文本中出现的所有命名实体的链接结果。我们通过将输出结果与人工标注的集合进行比较来计算准确率(Precision)，召回率(Recall)和F1分值(F1 score)。 \n     \n具体计算过程如下所示：\n\n对于给定的第 i 条短文本输入（假设golden标注集中共有 I 条中文标注数据），此短文本输入中有 n 个mention：M<sub>i</sub>={m<sub>1</sub>,m<sub>2</sub>,m<sub>3</sub>…m<sub>n</sub>} ，每个mention链接到知识库的实体id为：E<sub>i</sub>={e<sub>1</sub>,e<sub>2</sub>,e<sub>3</sub>…e<sub>n</sub>} ，实体标注系统输出标注结果如下：E'<sub>i</sub>={e'<sub>1</sub>,e'<sub>2</sub>,e'<sub>3</sub>…e'<sub>n</sub>} ，则实体标注的准确率定义如下：\n\n$$ P= \\frac{\\sum_{i\\in I}\\vert E_i\\bigcap E'_i \\vert}{\\sum_{i\\in I}\\vert E'_i \\vert} $$  \n\n实体标注的召回率定义如下：  \n\n$$ R= \\frac{\\sum_{i\\in I}\\vert E_i\\bigcap E'_i \\vert}{\\sum_{i\\in I}\\vert E_i \\vert}$$  \n\n其中，I 表示golden标注集的Text数目。\n实体标注的F1值定义如下：  \n$$ F1= \\frac{2*P*R}{P+R}$$  \n  \n特别注意，在计算评价指标时，对NIL实体的上位概念类型判断结果NIL_Type与实体的关联id等价处理。\n\n# 提交结果格式：\n预测结果文件，用result.txt命名（UTF-8格式）。     \n提交结果格式：  \n```\n{\n    \"text_id\":\"1\",\n    \"text\":\"《琅琊榜》海宴_【原创小说|权谋小说】\",\n    \"mention_data\":[\n        {\n            \"kb_id\":\"2135131\",\n            \"mention\":\"琅琊榜\",\n            \"offset\":\"1\"\n        },\n        {\n            \"kb_id\":\"10572965\",\n            \"mention\":\"海宴\",\n            \"offset\":\"5\"\n        },\n        {\n            \"kb_id\":\"215143\",\n            \"mention\":\"原创小说\",\n            \"offset\":\"9\"\n        },\n        {\n            \"kb_id\":\" NIL_Work \",\n            \"mention\":\"权谋小说\",\n            \"offset\":\"14\"\n        }\n    ]\n}\n```\n注：实体偏移是基于utf8编码的字符偏移，如果实体为起始mention，则偏移为0。\n\n\n\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 310,
+      "matchId": 83,
+      "processName": "千言数据集：实体链指（7.15更新数据集，欢迎继续打榜！）",
+      "startTime": "2021-07-15 19:00:00",
+      "endTime": "2051-07-31 14:30:26",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-07-15 19:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"zh\":[\"F1\",\"Precision\",\"Recall\"],\"en\":[\"F1\",\"Precision\",\"Recall\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 233,
+      "matchId": 83,
+      "processName": "千言数据集：实体链指",
+      "startTime": "2021-04-21 00:00:00",
+      "endTime": "2021-07-15 19:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-04-21 00:00:00",
+      "signupDeadline": "2026-01-31 00:00:00",
+      "columns": "{\"zh\":[\"F1\",\"Precision\",\"Recall\"],\"en\":[\"F1\",\"Precision\",\"Recall\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "实体链指",
+  "reward": "特殊大礼包",
+  "signupCount": 668,
+  "startTime": "2021/04/20",
+  "endTime": "2026/01/31",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/932d3ff7fb4844209b356acf854927d96bf45c3c0de44e479fb24eb1cbf4ba36?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A42Z%2F-1%2F%2Fd8c6169d64443912ca6e173e74df37f232995ac841aa18a69a51f7dddbaf921f",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/d28dcb51c887437fbc1192c38bbfbb450f202b9ff6b640a4b7eec423d2ff579c?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A54Z%2F-1%2F%2F0f4959f93b720c59ff29bd6c4d0dc4a19543ee71cc80adc050bf6976c1d1ec55",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1302,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

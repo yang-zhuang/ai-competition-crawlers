@@ -1,0 +1,102 @@
+{
+  "id": 216,
+  "matchName": "PaddlePaddle Hackathon 飞桨黑客马拉松第二期",
+  "matchAbs": "2022 PaddlePaddle Hackathon 飞桨黑客马拉松第二期正式上线，本次活动是面向全球开发者的深度学习领域编程活动，鼓励开发者了解与参与深度学习开源项目。\n本次飞桨黑客马拉松由飞桨联合深度学习技术及应用国家工程实验室主办，线上任务以线上认领任务的形式进行，根据任务要求完成相应开发，参与项目共建，任务由四个专区组成，并有三个难度梯队，任你选择",
+  "statusCode": 1,
+  "createTime": "2022-04-07 15:26:15",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 627,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "活动介绍",
+      "tabKey": "introduction",
+      "md": "飞桨黑客马拉松PaddlePaddle Hackathon第二期由飞桨与深度学习技术及应用国家工程实验室主办，由OpenI启智社区以及曙光联合主办，以及Taichi、MLflow、FSL-Mate、DeepXDE、DeepMD、Julia、PaddleDTX、AgentMaker、QPT-EIVideo等开源项目共同出品，旨在鼓励开发者了解与参与深度学习开源项目的共建。\n\n## 任务说明\n\n本次活动100+开发任务，包括飞桨框架、飞桨套件等，更有飞桨与曙光（提供相应机器资源哟）、科学计算、区块链等结合任务，以及来自开源社区的项目，给你更丰富的深度学习开发体验。\n\n## 福利说明\n\n<img src=\"https://ai.bdstatic.com/file/78E8A8634EAC4724A5EE6BCF4377564E\" alt=\"图\" width=\"900\" height=\"300\">    \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "任务说明",
+      "tabKey": "task-definition",
+      "md": "## PaddlePaddle 飞桨框架专区\n\n飞桨核心框架方向任务，包含飞桨框架基础 API、曙光OP适配、分布式、单机训练、高性能、推理部署等\n\n[查看全部](https://github.com/PaddlePaddle/Paddle/issues/40234#paddlepaddle)\n\n## Paddle Family 飞桨家族专区\n\n飞桨开放平台方向任务，包含PaddleScience、PaddleNLP、PaddleVideo、Paddle2ONNX、PaddleSpatial等\n\n[查看全部](https://github.com/PaddlePaddle/Paddle/issues/40234#paddlefamily)\n\n## Paddle Friends 飞桨生态专区\n\n飞桨合作伙伴方向任务，包含Taichi、MLflow、FSL-Mate、DeepXDE、DeepMD、Julia、PaddleDTX、AgentMaker、QPT-EIVideo等\n\n[查看全部](https://github.com/PaddlePaddle/Paddle/issues/40234#paddlefriends)\n\n## Paddle Eval 飞桨评估专区\n\n飞桨体验评估方向任务，包含飞桨框架文档体验评估、Paddle Lite文档体验评估等\n\n[查看全部](https://github.com/PaddlePaddle/Paddle/issues/40109)\n\n <img src=\"https://ai.bdstatic.com/file/6403FD9FC82B436197DF48BA3D8BE3F6\" alt=\"图\" width=\"900\" height=\"300\"> \n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "活动奖项",
+      "tabKey": "related-material",
+      "md": "<img src=\"https://ai.bdstatic.com/file/59DADBC9006B4E32848CDF4C6459DE5A\" alt=\"图\" width=\"900\" height=\"450\">    "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 627,
+      "matchId": 216,
+      "processName": "飞桨黑客松第二期任务提交开发者",
+      "startTime": "2022-04-07 14:36:35",
+      "endTime": "2022-04-29 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-04-29 23:59:59",
+      "signupDeadline": "2022-04-22 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "开源开发",
+  "reward": "45万现金奖励",
+  "signupCount": 10,
+  "startTime": "2022/04/07",
+  "endTime": "2022/05/20",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/48aeabf8f5244e62a01b55f4d479628e0c94485ee3aa464dade03271c367893a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A52Z%2F-1%2F%2F15a0882c0171f75a8a1648b2dfecc961f9223fca0e8e5b549ffad74df90a0342",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/97b406ed5a944b42b8f9b4a81a2a0c0a6aa389c0132747cfbcaccda85356a5bc?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A02Z%2F-1%2F%2F81f08c50281121bbe8bb0baa84f3757d062b2feeca011b00cd05d6fa70575ca2",
+  "forumUrl": "https://github.com/PaddlePaddle/Paddle/issues/40234",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 2,
+  "signupLink": "https://www.paddlepaddle.org.cn/PaddlePaddleHackathon-2022-3?fr=aistudio",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

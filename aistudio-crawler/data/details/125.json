@@ -1,0 +1,102 @@
+{
+  "id": 125,
+  "matchName": "AI创意派：百度认知AI创意赛-创意开发组",
+  "matchAbs": "“AI创意派”是百度大脑打造的百度认知AI创意赛，百度将开放自研的ERNIE3.0知识增强大模型能力，让每一位对AI感兴趣的人可以充分发挥创造力，实现关于文字、语言的创意想法。",
+  "statusCode": 1,
+  "createTime": "2021-11-09 12:02:23",
+  "updateTime": "2022-09-05 16:22:43",
+  "matchKey": "",
+  "processId": 406,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 体验ERNIE 3.0，定制属于你的AI大模型\n\n<img src=\"https://ai.bdstatic.com/file/F04289E0E49F47BFA9FE54BEB12B5C2F\" alt=\"图\" width=\"530\" height=\"250\">                      \n\n# 炙手可热的AI大模型\n当今 AI 界最火的话题，“大模型”当仁不让。 GPT-3、Switch-Transformer 等大规模预训练模型，依靠大规模的参数规模，掀起了预训练模型向大规模参数发展的浪潮。               \nAI大模型使得AI更加聪明的同时，也助力着更多创意想法实现落地应用。但参数规模的提升不仅提高了模型训练的难度，也让应用部署变得更加棘手。           \n\n\n# 来AI创意派，定制你的AI大模型\n为了让众多AI开发者们能够在实际开发中亲自体验大模型的魅力，百度大脑发起了“[AI创意派](https://nlp.baidu.com/AIPai)”百度认知AI创意赛。             \n在这里，各行各业的开发者们有机会通过[百度EasyDL零门槛AI开发平台    ](https://ai.baidu.com/easydl/nlp/)免费体验百度文心ERNIE 3.0百亿参数知识增强大模型，实现属于自己的AI大模型创意。                             \n\n提交创意方案并入围复赛后，即可在百度EasyDL平台通过微调得到专属的AI大模型能力，我们将为入围选手提供创新应用开发所需的免费算力和开发指导。            \n    \n我们希望通过此次比赛，开放 ERNIE3.0 大模型的能力，让每一位对 AI 开发者有机会亲自上手使用大模型，并开发出创新应用。                  \n如需试用ERNIE 3.0大模型Demo，请前往赛事官网”玩一玩“：[https://nlp.baidu.com/AIPai](https://nlp.baidu.com/AIPai)。                \n\n\n                                \n# 百度文心ERNIE 3.0知识增强大模型\n从 2019 年起，百度就一直用海量的通识知识在培养 ERNIE。       \n如今，百度 ERNIE 已经升级到 3.0，作为知识增强的百亿参数大模型，刷新了 54 个中文 NLP 任务基准，并登顶 SuperGLUE 全球榜首。         \n\nERNIE 3.0首次在百亿级预训练中引入大规模知识，首次在百亿级预训练模型中引入大规模知识图谱，提出了海量无监督文本与大规模知识图谱的平行预训练方法。            \nERNIE 3.0提出了将通用语义表示与任务语义表示相结合的模型框架。该框架融合自编码和自回归等不同的任务语义表示网络，既可同时处理语言理解和语言生成任务，还能做无标注数据的零样本学习和有标注数据的微调训练。\n\nERNIE 3.0详细介绍请见[《刷新50多个NLP任务基准，并登顶SuperGLUE全球榜首，百度ERNIE 3.0知识增强大模型显威力》](https://mp.weixin.qq.com/s/smNnoRTrs8K2Pm42roW4gw)。   \n\n详细了解文心ERNIE：[文心官网](https://wenxin.baidu.com/)          \n\n\n# 创意开发组必修课\n1、为了让大家更好地了解AI大模型，我们特别邀请到百度研究院首席架构师田浩，以及百度资深研发工程师硕环，为大家带来一场有趣又有料的大模型知识分享会！           \n      点击链接查看：[百度大咖带你轻松解读AI哒哒哒大模型](https://www.bilibili.com/video/BV13F411h7F9?spm_id_from=333.999.0.0)    \n          <img src=\"https://ai.bdstatic.com/file/FEF82A6EB1C94002A6C4B2E0193D638B\" alt=\"图\" width=\"500\" height=\"283\"> \n\t  \n2、EasyDL平台操作演示：[ EasyDL平台ERNIE大模型创作演示](https://www.bilibili.com/video/BV1jU4y1T7UH/ )                \n\n<img src=\"https://ai.bdstatic.com/file/9FB2D7B1AE6D4E968FD978EE3E69013A\" alt=\"图\" width=\"500\" height=\"268\"> \n\t\n3、EasyDL平台大模型创作介绍文档：[https://ai.baidu.com/ai-doc/EASYDL/5kuzg48al](https://ai.baidu.com/ai-doc/EASYDL/5kuzg48al)          \n\n# 赛程赛制\n\n![1.jpg](http://bj.bcebos.com/v1/ai-studio-match-beta/file/13ba001a100d4a53856a1d3ec42ffffb2fe5a88eb24040dc9c84a64bf12505c4?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-11-07T15%3A22%3A11Z%2F-1%2F%2F7f56476d3e6ae797c842f084b7d69a2407c53a3bd46cd23b84f71056eca7f4b1)\n\n| 时间 |赛程 |环节说明 |\n| -------- | -------- | -------- |\n| 11月8日     | 报名启动    | 前往赛事官网完成报名信息填写（官网链接待补充）    |\n| 11月15日     | AI科普课    | 百度自然语言处理首席架构师以直播形式带来大模型知识分享    |\n| **11月29日**    | **初赛：创意方案提交截止**    | **参赛选手在AI Studio完成报名并提交创意方案作品**    |\n| 12月15日     | 入围名单公布   | 初选结束后，选手可登录比赛页面查看入围名单    |\n| 12月16日—1月12日     | 复赛：Demo开发    |初选方案入围团队基于EasyDL平台开发Demo  |\n| 1月26日     | 获奖榜单公布   | 创意开发组作品评选结束后，选手可登录比赛页面查看获奖情况   |\n\n备注：              \n1：报名时间截至11月29日，以上截止时间点均为相应日期的北京时间20:00；      \n2：提交内容和形式请见创意开发组比赛社群公告，每支团队参赛期间有3次提交机会，赛事官方将以最新的版本提交为准；  \n3：参赛方案预评比及决赛阶段，将从创新性、应用性、传播性和社会价值等角度对参赛作品进行评比和打分；     \n4：大模型知识分享已经结束，直播回放请看[《百度AI创意派-百度大咖带你轻松解读AI哒哒哒大模型》](https://www.bilibili.com/video/BV13F411h7F9?spm_id_from=333.999.0.0)。\n\n**参赛对象及组队说明**  \n    \n1、本次竞赛面向全社会开放，不限年龄、身份、国籍，个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛；        \n2、大赛主办单位中，赛事组委会成员不得参加比赛，其他员工可以参与比赛排名，但不可领取任何奖项；                         \n3、允许选手自由组队，每支队伍最多5人，每人仅能参加一支队伍，完成1次结果提交后，不可重新组队；                      \n4、参赛选手报名须保证所提供的个人信息真实、准确、有效。\n\n**Demo开发及提交**\n\n1、选手需要先提交创意方案，提交方式请见「[提交结果](https://aistudio.baidu.com/aistudio/competition/detail/125/0/submit-result)」；         \n2、创意方案入围复赛后，选手可在百度[EasyDL平台](https://ai.baidu.com/easydl/nlp/)完成Demo开发，Demo开发入口将在入围名单公布后于12月16日正式开放；         \n\nEasyDL平台是百度大脑推出的零门槛AI开发平台，支持包括数据管理与数据标注、模型训练、模型部署的一站式AI开发流程。               \n选手可以在准备好训练数据后，通过EasyDL平台基于ERNIE 3.0完成模型训练，得到微调后的Demo并提交。                         \n\n\n# 奖项设置\n| 奖项名称 |奖金奖品 | 获奖名额 |\n| -------- | -------- | -------- |\n| 顶尖派  | ¥30000 | 1 |\n| 实力派  | ¥15000 | 3 |\n| 脑洞派  | ¥6000 | 5 |\n| 行动派  | AI派大礼包 | 30 |\n\n备注：         \n1：奖金数额均为税前金额，获奖团队的奖金、奖品将全部支付、邮寄给队长，经队内成员自行协商，由队长分配给本团队的其他队员；         \n2：同一团队的方案作品可以同时获得创意组和创意开发组两组的奖项，但不可重复获得同组内的奖项。           \n\n# 交流群\n参赛选手需要加入活动交流社群，赛事官方答疑及最新资讯将在群内公布。    \n\n![AI创意派 交流群二维码-活码.jpeg](http://bj.bcebos.com/v1/ai-studio-match-beta/file/e90f7ee152394135afcb2f0262e449d88e6a2d1e315741fa81679adfc286f2cf?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-11-04T06%3A18%3A32Z%2F-1%2F%2F6c2780ab7571830fe34a2cc1ac785ad36cd73e74ea9feea93597fe0fc1553f72)\n\n\n# 评委阵容\n| 姓名 | 个人简介 |\n| -------- | -------- | \n|          [白藕](https://https://baike.baidu.com/item/%E7%99%BD%E8%97%95/58303664?fr=aladdin)               | 中国科学技术协会专家库文化创意产业专家，中央工艺美院工业设计系毕业，中国国家博物馆文化产业发展中心创意设计部总监、副研究馆员。\n| [邬向前](https://http://homepage.hit.edu.cn/wuxiangqian)  | 哈尔滨工业大学计算学部副主任、博导，教育部长江学者，博士，教授，IEEE会员，IAPR会员，中国计算机学会高级会员。\n | [胡清华](https://http://cic.tju.edu.cn/info/1079/1323.htm) | 国家杰青，天津大学北洋讲席教授、天津大学智能与计算学部副主任。\n| [徐迎庆](https://https://baike.baidu.com/item/%E5%BE%90%E8%BF%8E%E5%BA%86)  | 清华大学未来实验室主任、清华大学美术学院教授，中央工艺美院工业设计系毕业，中国国家博物馆文化产业发展中心创意设计部总监、副研究馆员。\n| [袁佛玉](https://baike.baidu.com/item/%E8%A2%81%E4%BD%9B%E7%8E%89/22860452?fr=aladdin)  | 百度集团副总裁。\n| [吴华](https://baike.baidu.com/item/%E5%90%B4%E5%8D%8E/17744227)  | 百度技术委员会主席。\n| 黄松延 |  博士，线性资本董事总经理Deep Tech方向投资负责人。 |\n\n# 主办单位\n深度学习技术及应用国家工程实验室、百度。 \n# 合作伙伴\n 创业邦、哈尔滨工业大学、科创中国、天津大学 、万学教育 。    \n\n# 参赛须知\n1、公平竞赛： 参赛者如多人合作，需征得所有合作者同意并标明所有合作者姓名；评选结果以团队为单位，比赛奖项以团队为单位发放；禁止在比赛中抄袭他人作品，禁止注册多账户报名，经发现将取消比赛成绩并严肃处理  ；    \n2、作品版权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利；        \n3、组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；   \n4、AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项；        \n5、百度在法律法规许可范围内对本比赛规程享有解释权。"
+    },
+    {
+      "tabName": "赛题FAQ",
+      "tabKey": "task-definition",
+      "md": "# 关于报名&组队\n\n**1、如何进行赛事报名？**     \n\n参赛选手需依次**完成以下两步**：     \n          \n1、赛事官网预报名：[报名链接](https://nlp.baidu.com/AIPai)；        \n2、AI Studio平台正式报名：[报名链接](https://aistudio.baidu.com/aistudio/competition/detail/124/0/introduction)。            \n         \n**2、是否允许组队参赛？**    \n选手提交结果前允许组队参赛，每支队伍成员最多为5人，每人仅可参加一支队伍，提交过结果后将不可修改队伍。          \n（组队方式：在AI Studio完成报名后，在比赛页面”我的团队“中复制链接邀请队员加入  ）      \n\n**3、多人团队，奖品、奖金如何分配？**     \n奖金数额均为税前金额，获奖团队的奖金、奖品将全部支付、邮寄给队长，经队内成员自行协商，由队长分配给本团队的其他队员。     \n\n**4、创意组与创意开发组有什么区别？**     \n本赛事分为创意组和创意开发组两个组别：         \n* 创意组的选手需在规定时间内提交基于ERNIE3.0大模型的word版创意方案文档，包括创意生成海报和创意说明，如创意名称、灵感来源和用途。创意方案作品经过预评比、网友投票、评委会评分后，获奖团队名单出炉！详情请见[创意组比赛介绍](http://bx233.bcc-bdbl.baidu.com/aistudio/competition/detail/218/0/introduction)。         \n* 创意开发组的选手也需在规定时间内提交基于ERNIE3.0大模型的word版创意方案文档，包括创意生成海报和创意说明。创意方案入围之后进入复赛阶段，选手需在百度零门槛AI开发平台EasyDL使用ERNIE3.0大模型的能力，完成创意方案的demo开发，并提交demo的演示视频，经评委评选后得出获团队名单！详情请见[创意开发组比赛介绍](http://bx233.bcc-bdbl.baidu.com/aistudio/competition/detail/230/0/introduction)。     \n \n**5、可以同时参加创意组和创意开发组吗？**       \n1）一个人可以同时参加2个组别，在每个组别里有3次提交机会，以最后一次提交为准，大家可以优化自己的方案；       \n2）一个人可以提交多个方案，提交的时候请命名好『队伍名+作品一/二/三+作品名』我们会择优选取；        \n3）同一个创意方案只能参与一个组别的评奖。         \n\n# 关于参赛作品\n\n**1、如何提交参赛作品？**    \n在11月9日-11月29日，创意组和创意开发组参赛选手均可在AIStudio相应页面提交参赛作品，提交格式请见「提交结果」页。     \n[创意组提交页面](https://aistudio.baidu.com/aistudio/competition/detail/124/0/submit-result)    \n[创意组开发组提交页面](https://aistudio.baidu.com/aistudio/competition/detail/125/0/submit-result) \n\n11月30-1月12日，创意开发组还需提交相应创意方案的Demo作品，提交格式请见交流群赛事公告。\n\n**2、作品提交次数有限制吗？**      \n每支团队有3次创意方案的提交机会，创意开发组在复赛阶段有3次Demo提交机会。         \n\n**3、如何看创意组谁做得好呢？**    \n由各领域专家委员会进行评比。\n\n**4、评委标准中的“应用性”，是指可落地性吗？**       \n是的，结果更容易的实现，并且提供给广大用户使用。    \n\n# 关于ERNIE\n\n**1、如何了解ERNIE3.0大模型?**\n为了让大家更好地了解AI大模型，激发更多创意灵感，我们特别准备了“AI科普课”，邀请到百度研究院首席架构师田浩，以及百度资深研发工程师硕环，为大家带来一场有趣又有料的大模型知识分享会！无论你是否会编程，是否了解AI大模型，听完本次的分享一定会有所收获！    \n课程链接：[https://www.bilibili.com/video/BV13F411h7F9?spm_id_from=333.999.0.0](https://www.bilibili.com/video/BV13F411h7F9?spm_id_from=333.999.0.0)\n\n**2、为什么名字叫ERNIE？**    \n因为是知识增强的语义预训练模型，英文是Enhanced Representation through Knowledge Integration，简称是ERNIE。另外一方面，源自一个芝麻街的故事，里面有ERNIE、BERT，它们之间有些互动，我们希望整个预训练模型是一个大家庭的概念，所以在很多相关的名字中最终选择ERNIE这个名字。\n\n**3、ERNIE开放了吗，ERNIE可以开放再开发吗？**    \n首先在github 上已经开源很多经典的中英文模型，比如ERNIE 1.0的中文模型、ERNIE 2.0的英文模型，还有ERNIE-Gram、ERNIE-Doc等等的中英文模型。除此之外，在文心上也已经开源很多最新的ERNIE的模型，可以在BML、EasyDL，以及文心的开发套件上使用这些文心最新的模型。      \n\n**4、数据没有target，用完形填空学习吗？**    \n预训练中，并不是直接针对目标的downstream 的task进行学习的，里面用到了完形填空，是非常重要的，除此之外，还有很多词法级、句法级、篇章级的任务，这些任务也是一起跟着完形填空这样的任务进行持续学习的。\n\n**5、模型支持微调吗？**    \n模型是支持微调的，如果是在创意组，如果是少量的数据可以作为prompt的一部分直接写进去，机器翻译的例子就是类似这种情况；如果需要更多的模型微调，可以参加创意开发组，专门进行Fine-tuning。\n\n**6、请问ERNIE是完全基于统计的还是基于规则的呢？**    \n准确来说是基于预训练模型的，是按照预训练模型这套新的逻辑来构思，比如用来做微调、做prompt的训练，这种模式跟传统的完全基于规则进行设计或者基于统计学方法的，还是有很大不同的。\n\n**7、多模态训练收敛会不会有难度？**    \n目前提供的版本是以文本处理作为主要版本，多模态的版本会另行发布。\n\n**8、ERNIE 3.0的接口和使用问题**    \n对于创意组，直接通过demo的示例可以调用；对于创意开发组，模型训练完之后会提供一个可调用的接口。\n\n**9、能稍微详细讲一下知识图谱的部分吗？如何获得三元组的对应文字？**    \n知识图谱，特别是中文的知识图谱，是来自百度的大规模知识图谱，非常非常丰富；获得知识图谱三元组的文字，把知识图谱提供三元组里的一些关键信息，在训练文本数据中搜索一下，可以找到对应的文字，比较直接。\n\n**10、ERNIE3.0模型推理最低配置是什么？**    \n最低配置如24g、32g这种机器是可以预测的。\n\n**11、多模态的大模型在哪里可以用到吗？**    \n目前不能用，现在主要提供的ERNIE 3.0是文本处理的版本。\n\n**12、ERNIE可以输出解决实际的问题可执行的代码么？**    \n目前ERNIE3.0没有专门为代码生成的应用，GPT-3是有代码生成的应用；但是可以调试一下，看能否用ERNIE3.0做出代码生成的效果。\n\n**13、训练ERNIE需要多久呢？**    \n根据模型的大小，模型越大，参数量越大，训练的时间越长，不同模型训练时间不同。\n\n# 关于赛事官网的DEMO\n\n**1、demo是不是假数据？**    \ndemo结果数据全都是机器真实的在环境下跑出来的，因为是生成模型，每次生成出来的结果都不一样，有很好的多样性，可以多生成几次，对比看。即使偶尔遇到不是非常符合预期的生成结果，但是都基本可以感受到，模型其实是可以理解输入的内容。    \n\n**2、demo创作是否对Prompt做了特殊处理？也是输入的一部分？**    \n没有做特殊处理。demo创作页面右侧下方窗口里面的信息就是整个系统机器看到的信息，现在的prompt是没有自动处理的，把prompt处理的灵活性完全提供给创作者，可以发挥想象去构建prompt，来看什么样的prompt对于最终的效果是最好的，结果是最稳定的。\n\n**3、ERNIE能否做关于图片的复杂描述？**    \n目前开放的模型是文本的模型，但是比如多模态的大模型，也可以通过类似于prompt去挖掘它是否具备对于图像描述的能力，对于之后的多模态的大模型来说，这也是可以解决的一个问题。\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "\n# 了解ERNIE3.0大模型\n\n文心ERNIE官网：   \n[https://wenxin.baidu.com/](https://https://wenxin.baidu.com/)\n\n\nERNIE 1.0 发布：   \n[百度发布知识增强的预训练模型ERNIE，各项中文NLP任务超越BERT](https://https://mp.weixin.qq.com/s/EhsvxOJqhAq7KwuMusb5JA)\n\nERNIE 2.0 发布：   \n[百度ERNIE 2.0强势发布！16项中英文任务表现超越BERT和XLNet](https://https://mp.weixin.qq.com/s/43UBYDpYd4pd3fZXYPJWUw)\n\nERNIE 3.0 发布：   \n[刷新50多个NLP任务基准，并登顶SuperGLUE全球榜首，百度ERNIE 3.0知识增强大模型显威力](https://https://mp.weixin.qq.com/s/smNnoRTrs8K2Pm42roW4gw)\n\nERNIE 获奖：   \n[百度人工智能技术文心（ERNIE）荣获2020世界人工智能大会最高荣誉SAIL奖](https://https://mp.weixin.qq.com/s/HBvGYfGOCv4HIqe5eoUiJQ)     \n[喜报！百度获国家技术发明奖](https://mp.weixin.qq.com/s/_gPswonWhrGMpHIAGN-9VA)\n\n\n# EasyDL平台操作演示\nEasyDL平台ERNIE大模型创作演示：[EasyDL平台-ERNIE大模型创作演示](https://www.bilibili.com/video/BV1jU4y1T7UH/)\n\n# 大模型创作使用文档\nEasyDL平台大模型创作介绍文档：[https://ai.baidu.com/ai-doc/EASYDL/5kuzg48al](https://ai.baidu.com/ai-doc/EASYDL/5kuzg48al)\n\n# ERNIE3.0 Demo体验指引\n1.\t旅行问问：    \n当ERNIE3.0成为你的旅行小助手，只需在左侧『问题』框中输入关于旅行的问题，比如『7月11日去青海服装如何准备？』，点击『开始生成』，ERNIE便可以为你生成青海旅游的贴心建议~     \n<img src=\"https://ai.bdstatic.com/file/65CE247643DD4871B8558E0EC74D68C5\" alt=\"图\" width=\"606\" height=\"314\">           \n\n2.\t剧本生成：       \n当ERNIE化身剧本生成小能手，只需在左侧输入体验文本，点击『开始生成』，ERNIE即可据此续写剧情，给你意想不到的惊喜！（再也不必担心喜欢的小说断更啦）     \n<img src=\"https://ai.bdstatic.com/file/546CA10EDF884591810848EEFF974DB9\" alt=\"图\" width=\"606\" height=\"314\">            \n\n3.\t诗词续写：      \n体验ERNIE的诗歌续写能力，只需要在左侧输入一句诗句/歌词，点击『开始生成』，即可体验到ERNIE神奇的诗歌续写功力~       \n<img src=\"https://ai.bdstatic.com/file/A397F5868B6B4ED18EF3822128D67A78\" alt=\"图\" width=\"606\" height=\"314\">            \n\n赶快前往[比赛页面](https://nlp.baidu.com/AIPai)点击『玩一玩』体验吧！       \n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容\n【创意开发组初赛阶段】请参照以下提交流程提交你的奇思妙想：    \n\n1. 进入创意开发组比赛提交页面：[https://aistudio.baidu.com/aistudio/competition/detail/125/0/introduction](https://aistudio.baidu.com/aistudio/competition/detail/125/0/introduction)     \n\n2. 点击『立即报名』，填写并提交表单，完成创意开发组选手正式报名；     \n\n3. 点击『提交结果』，上传创意作品，格式为word或压缩文件；    \n\n4. 提交内容：\n\n    1）创意文档（必需），具体内容如下：        \n*     创意简介：简单介绍一下你的创意（150字左右）    \n*     创意背景：在什么业务/生活场景中得到的创意（200字左右）    \n*     解决方案：如何使用ERNIE3.0解决该业务/场景中的问题（200字左右）    \n*     预期效果：大概预估一下创意实现的应用价值（200字左右）        \n\n   2）PPT/创意视频（可选）：      \n*    如果觉得用文字不足以充分描述你的创意，还可以通过PPT/视频的方式（mp4格式）       \n\n5. 提交说明： 1）一个人可以同时参加2个组别，在每个组别里有3次提交机会，以最后一次提交为准，大家可以优化自己的方案； 2）一个人可以提交多个方案，提交的时候请命名好『团队名称+作品一/二/三+创意名称』我们会择优选取； 3）同一个创意方案只能参与一个组别的评奖。\n\n6. 提交截止时间【11月29日20：00】，提交的文件名称应为【参赛组别（创意组/创意开发组）-团队名称-创意名称】，如“创意开发组-开心咸鱼队-旅行问问”，文件大小应在1G以内。       \n\n注：参赛过程中，每支队伍有3次提交机会。      \n\n  初赛中入围的创意方案将入围复赛Demo开发环节，入围名单将于12月15日公布。复赛选手可以在百度EasyDL平台上基于ERNIE 3.0进行模型微调，并进行Demo开发。     \n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 406,
+      "matchId": 125,
+      "processName": "创意开发组参赛作品提交",
+      "startTime": "2021-11-09 11:55:19",
+      "endTime": "2021-11-29 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2021-11-09 11:55:19",
+      "signupDeadline": "2021-11-29 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言处理",
+  "reward": "¥105,000+AI派大礼包",
+  "signupCount": 248,
+  "startTime": "2021/11/09",
+  "endTime": "2022/01/05",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/ef54e9ff348841e2adfe531d83efb2a8c23e967b8b304070afc8f1785596bc4d?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A46Z%2F-1%2F%2F21541942b297da90dac0b103d5a4699c7f8a3b1f1468d4604eb854e6e475a785",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://aistudio.baidu.com/paddle/forum/topic/list?boardId=277",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1440,
+  "teamUserLimit": 10,
+  "signupType": 0,
+  "signupLink": "/aistudio/questionnaire?activityId=1440",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

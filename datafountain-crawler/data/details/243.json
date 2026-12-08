@@ -1,0 +1,216 @@
+{
+  "id": 243,
+  "title": "FutureData大数据大赛：基于多源数据的青藏高原湖泊面积预测",
+  "titleEn": "",
+  "totalBonus": "50000",
+  "icon": "https://competition-oss.datafountain.cn/wid/img/cb748ab3-8abc-4872-84ef-de2f82cf397e.png",
+  "rewardType": 1,
+  "reward": "1500000",
+  "cmptDescription": "#### 大赛介绍\n\n本赛题希望通过研究青藏高原湖泊面积变化的多种影响因素，构建青藏高原湖泊面积预测模型。\n\n#### 赛题名称\n\n基于多源数据的青藏高原湖泊面积预测\n\n#### 赛题背景\n\n全球气候变化对青藏高原的湖泊水储量有很大影响，因此精确的估计青藏高原湖泊面积变化对于研究气候变化变得很重要。\n\n海量多源异构数据和大数据处理与挖掘技术给湖泊面积变化研究带来新的解决思路；如何通过多源数据对青藏高原的湖泊面积进行预测，将大数据技术应用到全球气候变化研究中来成为一项新的挑战。\n\n#### 赛题任务\n\n本赛题希望通过研究青藏高原湖泊面积变化的多种影响因素，构建青藏高原湖泊面积预测模型。\n\n如通过研究2000年-2015年期间的降水总量、温度变化趋势、地形起伏度、海拔、2000年、2005年和2010年青藏高原湖泊面积和分布数据，分析各个因素对湖泊面积变化的影响，并对2015年的湖泊面积进行预测。\n\n注：该赛题由FutureData大数据大赛提供，FutureData大数据大赛创意初赛优胜赛队，可以晋级本赛题复赛，名额另计（不影响现有参赛赛队晋级复赛名额）。\n\n#### 大赛赛程\n\n开始时间：2016年12月17日\n\n结束时间：2016年12月23日\n\n#### 奖池奖项\n| 奖项 | 数量 |  奖金（¥）  |\n| :--------: | :----:  | :----:  |\n| 一等奖 | 1支 | 2万元/队 |\n| 二等奖 | 3支 | 1万元/队 |\n\n#### 交流QQ群\n\nQQ群：212355847\n\n#### 组织单位\n\n主办方：网络中心\n\n承办单位：数联众创\n\n官方竞赛平台：DataFountain\n\n#### 基本规则\n\n单支队伍人数上限: 5人\n\n单支队伍每日提交次数上限: 200次\n\n#### 附加规则\n\n1）数据使用：本赛题数据仅允许用于本次竞赛相关活动，禁止参赛者用做他用。\n\n2）外部数据：本赛题仅允许使用“竞赛数据”中提供的数据，不允许使用任何外部数据。 \n\n#### 反作弊机制\n\n1. 参赛者禁止注册多账户报名比赛，经发现将取消比赛成绩并严肃处理；\n\n2. 参赛者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消比赛成绩并严肃处理；\n\n3. 参赛者禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；\n\n4. 可以接触到赛题相关数据的人员的比赛作品将不计入最终排行榜参与评奖。\n\n5. 组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权；\n\n6. 组委会拥有比赛作弊行为的判定权利和处置权利；\n\n7. 组委会保留修改比赛作品的提交截止日期的权利，组委会有权在特殊条件下暂停或终止比赛；\n\n8. 若出现不可控因素，组委会保留调整比赛奖项设置的权利；\n\n9. 对影响比赛组织及比赛公平性的参赛团队，组委会保留收回或拒绝授予其奖项的权利；\n\n10. 若因故出现数据更新、评审代码更新、作弊检查等原因组委会有权对参赛结果进行重新测评；\n\n11. 组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；\n\n12. 参赛团队在比赛过程中若被要求提交个人身份信息，组委会承诺个人信息仅用于赛事数据授权与颁奖，对其中所有涉及个人隐私的内容予以保密。",
+  "cmptDataDescription": "#### 数据描述\n\n1、数据集：\n\n本赛题的数据集，由中科院计算机网络信息中心所提供。\n\n| 数据文件 | 数据内容 | \n| -------- | :----: | \n| TRMM_3B43 | 降水数据 |\n| MODIS_LST | 温度数据 |\n| ASTER_DEM | 高程数据 |\n| QTP_LAKES | 青藏高原湖泊分布数据 |\n| OPENSTREETMAP | Opensteetmap数据 |\n\n青藏高原湖泊分布数据包括2000年，2005年，2010年三期数据。\n\n2、数据介绍：\n\n数据来源于遥感卫星数据和基于众包协作采集、处理得到的数据。数据信息如下表所示：\n| 数据名称 | 类型 |  格式  | 单位 | 时间范围 | 备注 |\n| :--------: | :----:  | :----:  | :----: | :----: | :----: |\n|青藏高原湖泊数据|矢量|Shapefile|-|2000年，2005年，2010年|-|\n|降水数据|栅格|HDF4|毫米/时|2000年1月-至今|月平均降水量|\n|温度数据|栅格|GeoTIFF|摄氏度|2000年3月-至今|月均温|\n|高程数据|栅格|GeoTIFF|米|-|-|\n|Openstreetmap数据|矢量|Shapefile|-|2016年|-|\n\n1）青藏高原湖泊数据\n\n青藏高原湖泊数据是通过Landsat遥感影像解译获得，所选取的影像为每年9-11月的数据。属性字段FID(序号), Shape（形状类型，湖泊为面状）, area（湖泊面积，单位为km2）, year（年份）, lake_id（湖泊id）。\n\n> Shapefile文件说明\n\n> *.shp文件： 由固定长度的文件头和接着的变长度空间数据记录组成，文件头由100字节的空间数据元数据组成， 主要说明文件的长度，Shape类型，整个Shape的范围等；空间数据记录中的每条记录描述构成一个地理特征（即feature）的所有顶点 （vertices）的坐标值。\n\n> *.shx文件： 每条记录包含对应的主文件.shp记录距离主文件开始的偏移量。\n\n> *.dbf文件： dBASE表(.dbf)表包含Shapefile文件中每一个feature（如湖泊）的特征属性，表中的属性记录和主文件中的顺序相同，通过索引建立一一对应关系。\n\n> *.prj文件： 空间参考文件。\n\n> *.sbn与*.sbx文件： 空间索引文件，它能加速空间数据的读取；是在对数据进行操作、浏览或连接后才产生的。\n\n> *.shp.xml文件： 以xml格式保存元数据。\n\nShapefile文件可使用QGIS（http://qgis.org/）、GRASS GIS（http://grass.osgeo.cn）、ArcGIS等软件读取。\n\n2）降水数据\n\n热带降雨卫星Tropical Rainfall Measuring Mission（TRMM）计划是由日本国家空间发展署（NASDA）和美国国家航空航天局（NAS）地球科学办公室共同主持的一项为研究热带降水而专门研制的国际联合计划。TRMM多卫星降水数据（TRMM Multi-satellite Precipitation Analysis, TMPA; 3B43 V.7）是一种新的能进行精确尺度估测降水分布的数据集。该数据集是TRMM卫星与其他卫星以及地面观测联合反演的降水产品，最大限度地利用了已有的探测资料，提供了每个标准观测时次每个网格降水的最优估值，该数据集的空间分辨率为0.25。*0.25。，时间周期为月，数值为月平均降水量，单位为mm/hr。\n\n3）温度数据\n\nMODIS中国合成温度数据是通过对源数据 MOD11A1进行拼接、投影转换、格式转换和矢量切割得到的，单位为摄氏度，数值为每月的日间温度的平均值，空间分辨率仍为1km( 实际为0.93km)，投影方式为WGS84地理投影。\n数据集名称如下：MODLT1M.20141201.CN.LTN.AVG.V2.TIF\n\n4）高程数据\nASTER GDEM数据由日本METI和美国NASA联合研制并免费面向公众分发。ASTER GDEM数据产品基于“先进星载热发射和反辐射计(ASTER)”数据计算生成，是目前唯一覆盖全球陆地表面的高分辨率高程影像数据，其空间分辨率为30米，投影为WGS84地理投影。\n\n5）OpenstreetmMap数据\nOpenStreetMap最早是由伦敦大学学院的Steve Coast在2004年夏天发起的，目的便是创建世界的众包街道地图,之后有很多人加入来改进技术，并协助收集数据。目前openstreetmap的数据类型包括点、线、面数据，其中点数据为感兴趣区；线数据包括道路、水系、铁路等；面数据包括土地利用数据、自然地物、居民区等。本赛题所提供的openstreetmap数据是从http://www.openstreetmap.org/网站获得。\n\n#### 任务描述\n\n通过分析所提供的2000年-2015年的温度和降水数据，高程数据，以及2000年,2005年和2010年三期青藏高原湖泊面积数据，OpenstreetMap数据，建立湖泊面积预测模型，对2015年的青藏高原湖泊面积情况作出预测。\n\n#### 评分方式\n\n本赛题采用2015年湖泊面积数据作为测试数据对所构建的模型进行评价，选取的评价指标为均方根误差。\n$$\\rm RMSE=\\sqrt{\\frac{\\sum_{i=1}^{n}(A_{obs,i}-A_{model,i})^2}{n}}$$\n\n#### 作品要求\n\n1、决赛方案说明文档提交要求\n\n1) 完整代码、代码说明文档、算法说明文档；\n\n2) 决赛答辩PPT；\n\n3) 1min团队风采展示视频；\n\n4) 压缩后总大小不超过100M；\n\n2、复赛线上提交结果文件格式说明\n\n1) 提交2015年青藏高原湖泊面积预测结果，以csv形式提交，包括文件头和字段内容：\n\nID, Area\n1, 2.34\n2, 30.323\n",
+  "cmptFaq": "#### 平台使用\n\nQ：关于提交数据后无法计算得分给出的异常提示？\n\n>A：选手提交结果文件后，评测系统会首先对所提交的结果文件作必要的合法性检查，通过后才能计算并给出得分。对于没有通过合法性检查的结果文件，系统会给出如下的错误类型提示：\n>* 大小错误，是指文件大小超出限制；\n>* 格式错误，是指结果中的字段数不对、字段分隔符、换行符不对，请按照比赛说明中要求的格式编写结果文件；\n>* 编码错误，是指结果为非文本格式或包含非法字符、字符集错误等，推荐使用UTF-8无BOM编码的文本格式；\n>* 逻辑错误，是指结果文件的内容在逻辑上不符合比赛要求；\n>* 计算超时，针对本赛题，提交结果必须是[0,1] 之间的小数，结果文件以\\t 分割，需包含header；\n\nQ：非大陆用户如何实名认证？\n\n>A：非大陆用户可以通过“海外实名认证”渠道人工完成实名认证。\n\n#### 赛事疑问\n\n待补充，有任何问题可反馈QQ群中管理员",
+  "typeId": 1,
+  "cmptAgreement": "1、参赛者报名时需通过实名认证，并按平台要求提供个人真实基本信息。\r\n\r\n2、参赛者报名时需符合赛题参赛条件，大赛合作和技术支持单位能接触到相关数据的人员禁止参赛。\r\n\r\n3、参赛选手以组队方式进行报名，每队1-5人，参赛者可自行调整队伍信息，但报名截止之后，不允许再变更队伍成员或团队名。\r\n\r\n4、参赛者禁止注册多账户参加比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中出现影响比赛公平性的行为，经发现将取消比赛成绩并严肃处理。\r\n\r\n5、参赛作品及开发过程遵守国家法律及有关规定，禁止侵犯任何他人的专利权、著作权、商标权及其他知识产权，若有抄袭将取消参赛资格。\r\n\r\n6、组委会保留对大赛赛程进行调整的权利、对规则进行修改的权利、对数据及信息进行调整的权利、对比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项及奖金的权利。",
+  "startTime": "2016-12-17T13:00:00.000Z",
+  "endTime": "2016-12-23T06:00:00.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 0,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": "\n- 参赛人群：未曾参与正式赛的用户，可开放报名本赛题，下载数据、提交作品并自动评测；\n\n- 作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测；\n\n- 赛题信息：本赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金；\n\n- 数据使用：赛题数据仅可用于本比赛。\n\n- 赛题疑问：有关本次赛题更多疑问，请通过DF运营（微信：dfxzl01）与我们进行交流反馈。 ",
+  "isOpenDailyRank": 0,
+  "isShowRank": null,
+  "isSyncData": 0,
+  "raceId": 61,
+  "teams": 438,
+  "users": 629,
+  "submits": 692,
+  "race": {
+    "id": 61,
+    "title": "2016 CCF大数据与计算智能大赛",
+    "reward": " ",
+    "endTime": "2016-12-23T14:00:00+08:00",
+    "schedules": [
+      {
+        "id": 1282,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": null,
+        "startTime": null,
+        "scheduleId": 1282,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": null,
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 0
+      },
+      {
+        "id": 1241,
+        "sort": 1,
+        "title": "复赛",
+        "endTime": null,
+        "startTime": "2017-12-04T00:00:00+08:00",
+        "scheduleId": 1241,
+        "isShowRank": 0,
+        "mustEducation": 1,
+        "mustIdVerify": 1,
+        "listAEndTime": null,
+        "listBEndTime": null,
+        "maxSubmitCount": 20,
+        "listAStartTime": "2017-12-04T00:00:00+08:00",
+        "listBStartTime": "2017-12-04T00:00:00+08:00",
+        "maxErrorSubmitCount": 0
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/wid/img/cb748ab3-8abc-4872-84ef-de2f82cf397e.png",
+    "organizers": [
+      {
+        "id": 27,
+        "name": "网络中心",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      },
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2016-12-17T21:00:00+08:00",
+    "description": " ",
+    "rewardType": 1,
+    "maxTeamSize": 1
+  },
+  "tags": [
+    {
+      "id": 1,
+      "code": "a01",
+      "nameCn": "数据挖掘",
+      "nameEn": "Data mining"
+    },
+    {
+      "id": 7,
+      "code": "a0104",
+      "nameCn": "回归预测",
+      "nameEn": "Regression prediction"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 27,
+      "from": "race",
+      "name": "网络中心",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    },
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1154,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2016-11-14T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-10-02T00:00:00+08:00",
+      "scheduleId": 1154,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    },
+    {
+      "id": 1210,
+      "sort": 1,
+      "title": "复赛",
+      "endTime": "2016-12-23T00:00:00+08:00",
+      "subRank": null,
+      "startTime": "2016-11-15T00:00:00+08:00",
+      "scheduleId": 1210,
+      "isShowRank": 1,
+      "mustEducation": 1,
+      "mustIdVerify": 1,
+      "listAEndTime": "2016-12-23T14:00:00+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 20,
+      "listAStartTime": "2016-12-17T21:00:00+08:00",
+      "listBStartTime": "2017-12-04T00:00:00+08:00",
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 0
+    }
+  ],
+  "isNotebook": false,
+  "signupSetting": false,
+  "avatar": [
+    {
+      "id": 41207,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 243,
+      "userId": 7585612
+    },
+    {
+      "id": 41208,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 243,
+      "userId": 7586084
+    },
+    {
+      "id": 41209,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 243,
+      "userId": 7586207
+    },
+    {
+      "id": 41210,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 243,
+      "userId": 7586080
+    },
+    {
+      "id": 41211,
+      "avatar": "https://competition-oss.datafountain.cn/wid/img/user/120.png",
+      "cmptId": 243,
+      "userId": 7590976
+    }
+  ],
+  "teamJoinUndisposedCount": 0,
+  "attachedTeam": null,
+  "signupState": 1,
+  "tab": [],
+  "invite": false
+}

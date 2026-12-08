@@ -1,0 +1,212 @@
+{
+  "id": 1067,
+  "title": "千言-问题匹配鲁棒性评测",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/6440b7df52ae4b9c2fdb294452f374e8e586311a.jpg",
+  "icon2": null,
+  "rewardType": 2,
+  "reward": "CCF权威证书",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n\n## 赛题介绍\n\n**• 赛题背景**\n\n问题匹配（Question Matching）任务旨在判断两个自然问句之间的语义是否等价，是自然语言处理领域的一个重要研究方向。问题匹配同时也具有很高的商业价值，在信息检索、智能客服等领域发挥着重要作用。\n近年来，虽然基于深度神经网络的模型已经在一些问题匹配评测集上取得了与人类相仿甚至超越人类的效果，但在处理真实应用场景中的问题时仍面临鲁棒性不足等问题。当存在微小的字面变化时，模型将无法做出正确判断（如下图），在影响产品体验的同时也会造成相应的经济损失。\n|问题1|问题2|标签(Label)|Model|\n|:-:|:-:|:-:|:-:|\n|婴儿吃什么蔬菜好|婴儿吃什么<font color=\"#2932e1\">绿色</font>蔬菜好|0|1|\n|关于<font color=\"#2932e1\">牢房</font>的电视剧|关于<font color=\"#2932e1\">监狱</font>的电视剧|1|0|\n|心率过<font color=\"#2932e1\">快</font>有什么问题|心率过<font color=\"#2932e1\">慢</font>有什么问题|0|1|\n|黑色<font color=\"#2932e1\">裤子</font>配什么<font color=\"#2932e1\">上衣</font>|黑色<font color=\"#2932e1\">上衣</font>配什么<font color=\"#2932e1\">裤子</font>|0|1|\n\n\n\n**• 赛题任务**\n\n给定一组问题对，判断问题对在语义上是否匹配(等价)，例如：\n|类型|问题1|问题2|标签(label)|\n|:-:|:-:|:-:|:-:|\n|匹配|<font color=\"#2932e1\">胎儿</font>什么时候入盆|<font color=\"#2932e1\">胚胎</font>什么时候入盆|1|\n|不匹配|<font color=\"#2932e1\">人民币</font>怎么换<font color=\"#2932e1\">港币</font>|<font color=\"#2932e1\">港币</font>怎么换<font color=\"#2932e1\">人民币</font>|0|\n\n\n\n## 赛程规划\n\n该赛题为训练赛，具体赛程安排如下：\n\n> ▪ 2024/10/18，发布大赛赛题，选手可登录大赛官网报名；\n> ▪ 2024/10/18，开启初赛线上评测，选手可在线提交结果文件至竞赛平台，每日每队最多可提交3次，测评系统将自动评测得分并同步更新至排行榜。排行榜上将记录选手的最高成绩，相关团队必须自行保存最高成绩作品的源代码以备审核；\n> ▪ 2024/12/09（12:00），截止报名组队；\n> ▪ 2024/12/09（24:00），截止作品提交；\n> ▪ 2024/12/20，获奖名单公示。\n\n\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|证书/奖杯|\n|:----:|:----:|:----:|\n|一等奖|最终排行榜前5%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|二等奖|最终排行榜前5%（不含）-10%（含）队伍|由CCF颁发的训练赛获奖证书 |\n|三等奖|最终排行榜前10%（不含）-20%（含）队伍|由CCF颁发的训练赛获奖证书 |\n\n\n\n## 获奖名单\n|奖项|获奖团队|\n|:----:|:----:|\n|训练赛一等奖|AIMIR（ID:351802）|\n|训练赛二等奖|Cloud_Lab（ID:350526）|\n|训练赛三等奖|BIT队队队（ID:347775）|\n\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n",
+  "cmptDataDescription": "## 数据背景\n\n\n**训练集**：哈尔滨工业大学（深圳）的 LCQMC和 BQ Corpus数据集、OPPO的小布对话短文本数据集；\n**测试集**：百度DuQM鲁棒性数据集、OPPO小布对话短文本数据集。\n\n本次比赛使用的问题匹配数据集旨在衡量问题匹配模型的鲁棒性，通过建立细粒度的评测体系，系统地评估模型能力的不足之处。评测体系包含词汇理解、句法结构、错别字、口语化、对话理解五个维度（具体分类体系如下图），数据集来自搜索和对话场景的真实问题，所有评测样本均经过人工筛选和语义匹配标注，赛题难度大，考察点丰富，覆盖了真实应用场景中诸多难以解决的问题。\n\n表: 评测集细粒度评测体系。备注：Conversational Semantics数据采样自对话场景，其他维度数据采样自搜索场景。\n<table>\n <tr>\n     <th>Coarse-grained Category</th>\n     <th> Fine-grained Category</th>\n     <th>Operation</th>  \n   <th>Example</th> \n   <th>Label</th> \n </tr>\n <tr >\n     <td rowspan=\"25\">Lexical Semantics</td>\n     <td rowspan=\"11\">Word & Phrase</td>\n     <td>insert n.</td>\n  <td>高血压吃什么好 / 高血压<font color=#0000FF>孕妇</font>吃什么好 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>insert v.</td>\n  <td>  贵州旅游景点 / 贵州旅游景点<font color=#0000FF>预约</font>  </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>insert adj.</td>\n  <td>   吃芒果上火吗 / 吃<font color=#0000FF>青</font>芒果上火吗 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>insert adv.</td>\n  <td>   为什么打嗝 / 为什么<font color=#0000FF>一直</font>打嗝     </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace n.</td>\n  <td> 脂肪肝能吃<font color=#DC143C>猪肝</font>吗 / 脂肪肝能吃<font color=#0000FF>猪肉</font>吗 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace v.</td>\n  <td> <font color=#DC143C>下蹲</font>膝盖疼 / <font color=#0000FF>下跪</font>膝盖疼    </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace adj.</td>\n  <td>  喉咙<font color=#DC143C>哑</font>怎么办 / 喉咙<font color=#0000FF>疼</font>怎么办 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace adv.</td>\n  <td>  <font color=#DC143C>总是</font>胸闷喘不上气 / <font color=#0000FF>偶尔</font>胸闷喘不上气     </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace num.</td>\n  <td>  血压<font color=#DC143C>130/100</font>高吗 / 血压<font color=#0000FF>120/110</font>高吗  </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace quantifier</td>\n  <td>  一<font color=#DC143C>枝</font>花多少钱 / 一<font color=#0000FF>束</font>花多少钱  </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace phrase</td>\n  <td>如何<font color=#DC143C>提高自己的记忆力</font> / 如何<font color=#0000FF>增加自己的实力</font>    </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td rowspan=\"4\">Named Entity</td>\n     <td>replace loc.</td>\n  <td>  <font color=#DC143C>山西</font>春节习俗 /  <font color=#0000FF>陕西</font>春节习俗 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace org.</td>\n  <td>   <font color=#DC143C>暨南大学</font>分数线 /  <font color=#0000FF>济南大学</font>分数线  </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace person</td>\n  <td> <font color=#DC143C>王健林</font>哪里人 /  <font color=#0000FF>王福林</font>哪里人 </td>\n  <td>N</td>\n </tr>\n <tr>\n     <td>replace product</td>\n  <td> <font color=#DC143C>iphone 6</font>多少钱 /  <font color=#0000FF>iphone6x</font>多少钱 </td>\n  <td>N</td>\n </tr>\n <tr>\n   <td rowspan=\"4\">Synonym</td>\n    <td>replace n.</td>\n  <td> 吃<font color=#DC143C>猕猴桃</font>有什么功效 / 吃<font color=#0000FF>奇异果</font>有什么功效   </td>\n  <td>Y</td>\n</tr>\n<tr>\n     <td>replace v.</td>\n  <td>   如何<font color=#DC143C>预防</font>冻疮 / 如何<font color=#0000FF>防止</font>冻疮  </td>\n  <td>Y</td>\n</tr>\n<tr>\n     <td>replace adj.</td>\n  <td> 膝盖<font color=#DC143C>冷</font>什么原因 / 膝盖<font color=#0000FF>冰凉</font>什么原因 </td>\n  <td>Y</td>\n</tr>\n<tr>\n     <td>replace adv.</td>\n  <td>  虾不能和什么<font color=#DC143C>一起</font>吃 / 虾不能和什么<font color=#0000FF>同时</font>吃 </td>\n  <td>Y</td>\n</tr>\n<tr>\n   <td>Antonym</td>\n     <td>replace adj.</td>\n  <td> 只吃蔬菜会让皮肤变<font color=#DC143C>好</font>吗 / 只吃蔬菜会让皮肤变<font color=#0000FF>差</font>吗    </td>\n  <td>N</td>\n</tr>\n<tr>\n   <td rowspan=\"3\">Negation</td>\n     <td>negate v.</td>\n  <td>  为什么宝宝哭 / 为什么宝宝<font color=#0000FF>不</font>哭  </td>\n  <td>N</td>\n</tr>\n<tr>\n     <td>negate adj.</td>\n  <td>    为什么苹果是红的 / 为什么苹果<font color=#0000FF>不是</font>红的   </td>\n  <td>N</td>\n</tr>\n<tr>\n     <td>double neg.</td>\n  <td> <font color=#DC143C>激动</font>怎么办 / <font color=#0000FF>无法平静</font>怎么办 </td>\n  <td>Y</td>\n</tr>\n<tr>\n   <td rowspan=\"2\">Temporal</td>\n     <td>insert</td>\n  <td>  2007年的修仙小说 / 2007年<font color=#0000FF>以前的</font>修仙小说   </td>\n  <td>N</td>\n</tr>\n<tr>\n     <td>replace</td>\n  <td> 我<font color=#DC143C>在</font>吃饭 / 我<font color=#0000FF>刚刚在</font>吃饭</td>\n  <td>N</td>\n</tr>\n<tr>\n     <td rowspan=\"5\">Syntactic Structure</td>\n     <td>Symmetry</td>\n     <td>-</th>\n  <td><font color=#DC143C>鱼</font>和<font color=#DC143C>鸡蛋</font>能一起吃吗 / <font color=#0000FF>鸡蛋</font>和<font color=#0000FF>鱼</font>能一起吃吗 </td>\n  <td>Y</td>\n</tr>\n <tr>\n  <td rowspan=\"1\">Asymmetry</td>\n     <td>-</td>\n  <td> <font color=#DC143C>北京</font>飞<font color=#DC143C>上海</font>航班 / <font color=#0000FF>上海</font>飞<font color=#0000FF>北京</font>航班  </td>\n  <td>N</td>\n </tr>\n <tr>\n      <td rowspan=\"1\">Negative Asymmetry</td>\n     <td>-</td>\n  <td> <font color=#DC143C>男人</font>比<font color=#DC143C>女人</font>更<font color=#DC143C>高</font>吗 / <font color=#0000FF>女人</font>比<font color=#0000FF>男人</font>更<font color=#0000FF>矮</font>吗  </td>\n  <td>Y</td>\n </tr>\n <tr>\n     <td rowspan=\"2\">Active/Passive</td>\n       <td>-</td>\n  <td> 我撞了别人怎么办 / 我<font color=#0000FF>被</font>别人撞了怎么办  </td>\n  <td>N</td>\n </tr>\n <tr>\n       <td>-</td>\n  <td> <font color=#DC143C>被</font>蜜蜂蛰了怎么处理 / 密蜂蛰了怎么处理   </td>\n  <td>Y</td>\n </tr>\n <tr>\n     <td >Misspelling</td>\n <td>-</td>\n <td>-</td>\n  <td>小孩上吐下<font color=#DC143C>泻</font> / 小孩上吐下<font color=#0000FF>泄</font>  </td>\n  <td>Y</td>\n </tr>\n <tr>\n     <td >Speech Filler</td>\n      <td>-</td>\n   <td>-</td>\n  <td> 明孝陵景区怎么走 / <font color=#0000FF>嗨 你知道</font>明孝陵风景区怎么走吗 </td>\n  <td>Y</td>\n </tr>\n  <tr>\n     <td  rowspan=\"2\" >Conversational Semantics</td>\n      <td>-</td>\n   <td>-</td>\n  <td>是先生还是小姐猜一猜我 / 猜猜我是女生还是男生   </td>\n  <td>Y</td>\n </tr>\n <tr>\n       <td>-</td>\n       <td>-</td>\n  <td> 怎么截图发送不了 / 这微信怎么截图截不了啊   </td>\n  <td>N</td>\n </tr>\n</table>\n\n## 文件清单和使用说明\n\n**训练集**\n\n包含哈尔滨工业大学（深圳）LCQMC和 BQ Corpus训练集、OPPO小布对话短文本训练集。\n\n三个数据集的任务一致，都为判断两段文本在语义上是否匹配的二分类任务，数据集详细信息如下：\n1.LCQMC训练集：从百度知道不同领域的用户问题中抽取构建数据；\n2.BQ Corpus训练集：银行金融领域的问题匹配数据，包括了从一年的线上银行系统日志里抽取的问题对，是目前最大的银行领域问题匹配数据集；\n3.OPPO小布对话短文本训练集：采样自OPPO语音助手小布的真实对话场景数据。通过对闲聊、智能客服、影音娱乐等多个领域的真实用户交互语料进行用户信息脱敏和相似度筛选得到初步数据，对于其中文本内容高度相似而语义不同的难例，再进行人工筛选和语义匹配标注，得到最终的训练集。\n\n**测试集**\n\n包含百度DuQM测试集和OPPO小布对话短文本测试集，数据集详细信息如下：\n\n1.百度DuQM测试集：对搜索问答场景中的原始问题进行替换、插入，并过滤掉真实场景中未出现过的问题，保证扰动后问题的自然性和流畅性，然后进行人工筛选和语义匹配标注，得到最终的评测集。\n2.OPPO小布对话短文本测试集：采样自OPPO语音助手小布的真实对话场景数据。通过对闲聊、智能客服、影音娱乐等多个领域的真实用户交互语料进行用户信息脱敏和相似度筛选得到初步数据，对于其中文本内容高度相似而语义不同的难例，再进行人工筛选和语义匹配标注，得到最终的评测集。\n\n**数据说明**\n\n| 数据用途      | 数据集名称                 | 内容           | 训练集大小 | 开发集大小 | 测试集大小 |\n| ------------- | -------------------------- | -------------- | ---------- | ---------- | ---------- |\n| 训练集(train) | LCQMC                      | (问题对, 标签) | 238,766    | 8,802      | 12,500     |\n| 训练集(train) | BQ Corpus                  | (问题对, 标签) | 100,000    | 10,000     | 10,000     |\n| 训练集(train) | OPPO小布助手短文本对话     | (问题对, 标签) | 167,174    | 10,000     |     -   |\n| 测试集(test)  | test_A  | (问题对)       |   -         |    -        | 50,000     |\n\n- **问题对**：问题以中文为主，可能带有少量英文单词，采用UTF-8编码，未分词，两个问题之间使用\\t分割；\n- **标签**: 标签为0或1，其中1代表问题对语义相匹配，0则代表不匹配，标签与问题对之间也用\\t分割；\n- **备注**：训练集数据可以用于模型训练和调优，参赛选手可以自由下载并划分使用(可以不全部使用)。\n\n\n\n\n## 提交要求\n\n**1、结果文件命名**： \nccf_qianyan_qm_result_A.csv；\n编码格式：输出文件编码为无BOM的UTF8。\n\n**2、结果文件提交示例**（结果文件中每行对应原始测试数据的预测标签）：\n|0|\n|:-|\n|1|\n|1|\n|0|\n注：评审期，参赛选手将评审所需要的各类文档(系统报告、论文等)、源代码、数据、模型等压缩打包，通过比赛平台提交，主办方进行下载及评审，或者通过平台分发给各位专家进行评审。\n\n## 提交格式\n参赛者请以csv文件格式提交结果，所有提交内容需要放在1个csv文件中，结果文件中每行对应原始测试数据的预测标签。\n\n## 提交注意事项\n参赛选手可使用额外数据、资源，也可使用多模型融合系统，但需要在截止前到交流评论区中发布；\n\n## 评分方式\n本次评测采用的评价指标为宏平均准确率（Macro-Accuracy），即先求得每个维度（词汇理解、句法结构、错别字、口语化、对话理解）的准确率（Accuracy），然后对所有维度的准确率求平均(Macro-Averaging)，详细评分如下:\n$$\nA c c_{m a c r o}=\\frac{\\sum_{i=1}^{N} A c c_{i}}{N}\n$$\n其中，\n$$\nA c c_{i}=\\frac{T P_{i}+T N_{i}}{T P_{i}+T N_{i}+F P_{i}+F N_{i}}\n$$\n\nTP=True positive, TN=True negative, FP=False positive, FN=False negative。\n\n",
+  "cmptFaq": "## 平台使用\n\n> **非大陆用户如何实名认证？**\n> 非大陆用户可以通过“海外实名认证”渠道人工完成实名认证\n\n> **如何组队？组队需要注意什么？**\n> 所有报名参加同一赛题的参赛者，可进行组队操作；每队1-5人，不可重复组队；报名之后，默认自己为一队。\n在“参赛队伍”一栏中，可查看我的队伍、参赛队伍、组队申请：\n ▪ 我的队伍：可查看及编辑队伍名，查看队友信息；\n ▪ 参赛队伍：可查看及搜索本赛题下所有的参赛队伍，并发送组队申请；\n ▪ 组队申请：可以查看并处理其它队伍发送给本队伍的组队申请。\n ▪ 每队1-5人，不可重复组队，一旦组队不可撤销，加入别的队伍则成为别的队伍成员，本队消失。\n\n",
+  "typeId": 11,
+  "cmptAgreement": "",
+  "startTime": "2024-10-17T16:00:00.000Z",
+  "subTitle": "本次评测关注问题匹配模型在真实应用场景中的鲁棒性，从词汇理解、句法结构、错别字、口语化、对话理解五个维度检测模型的鲁棒性，推动语义匹配技术的发展。",
+  "endTime": "2024-12-09T15:59:59.000Z",
+  "isOpenWeeklyRank": 0,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 0,
+  "raceId": 235,
+  "teams": 405,
+  "users": 428,
+  "submits": 204,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 12,
+      "code": "a0204",
+      "nameCn": "文本分类",
+      "nameEn": "Text Categorization"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    },
+    {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2471,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-12-09T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-10-18T00:00:00+08:00",
+      "scheduleId": 2471,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-12-09T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-10-18T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": null,
+      "maxErrorSubmitCount": 10
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

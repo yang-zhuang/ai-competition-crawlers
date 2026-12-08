@@ -1,0 +1,102 @@
+{
+  "id": 41,
+  "matchName": "睿聚杯2020全国高校法律科技创新大赛",
+  "matchAbs": "利用飞桨模型和算法对输入的文本、要素及人名进行匹配判断，判断在当前输入文本中，与要素相对应的人名。",
+  "statusCode": 1,
+  "createTime": "2020-07-09 18:33:48",
+  "updateTime": "2022-09-14 14:51:59",
+  "matchKey": "match",
+  "processId": 132,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛简介\r\n为加强法律科技领域沟通与协作，搭建法律科技领域思想、技术、应用的交流实践平台，助力高校推动法律科技相关学科的深化发展，助推法律科技产业人才培养，由北京华宇软件股份有限公司、清华大学智能法治研究院联合发起\"'睿聚杯'2020全国高校法律科技创新大赛\"。  \r\n\r\n大赛面向全国高校开展，聚焦法律科技领域前沿创新成果，展开一场高水平的科创竞赛。与高校院所、科研机构和科技企业共同探索未来法律科技领域的创新发展方向。与此同时，发掘和输送法律科创人才，为法律科技领域持续发展储能蓄力。\r\n\r\n# 参赛对象\r\n\r\n本次比赛面向高校在校学生，包括本科、研究生等。  \r\n1.参赛团队可由1-5人组成  \r\n2.每位选手只能参加1支队伍  \r\n3.每个团队可有1位指导老师（指导老师不计入团队人数）  \r\n\r\n# 参赛要求  \r\n1.参赛团队必须完全基于大赛提供的数据完成竞赛作品。  \r\n2.参赛作品应为未经发表的原创作品，具有一定的创新性和独特性。  \r\n3.所有参赛相关的提交材料均不予退还。主办方有权将参赛作品及相关信息用于制作纸质、音频、视频等形式的宣传品和出版物（传播途径包括互联网），以及举办展览展示活动（展览展示途径包括互联网）等。\r\n\r\n# 赛程安排\r\n\r\n|时间|进程|\r\n|---|---|\r\n|7月9日|正式发布赛题，启动注册报名，发放训练数据集和baseline model|\r\n|8月3日 21:00 GMT+8|开放评测入口和排行榜|\r\n|8月22日 23:59 GMT+8|报名入口关闭|\r\n|9月3日 23:59 GMT+8|提交入口关闭|\r\n|9月13日|颁奖典礼|\r\n\r\n# 报名方式\r\n1.2020年7月3日至2020年8月22日，登陆AI Studio比赛页面报名，参赛团队使用已有百度账号或新注册百度账号报名，在线完善相关信息，即可报名参赛、在线组队。若以团队形式参赛，须指定其中一人为队长，队长作为团队发言人与通讯联络人。参赛期间登录百度的平台均需保持与该账号一致。  \r\n\r\n2.百度大脑AI Studio作为官方指定唯一竞赛日常训练平台，集开放数据、开源算法、免费算力为一体，帮助开发者提供高效的学习和开发环境。  \r\n\r\n3.官方交流QQ群：1135854564  \r\n\r\n4.本次竞赛不收取任何报名费用。\r\n\r\n# 奖项设置\r\n|奖项|数量|金额|\r\n|---|---|---|\r\n|一等奖|1名|￥15,000|\r\n|二等奖|2名|￥10,000|\r\n|三等奖|3名|￥5,000|\r\n\r\n### 注意事项\r\n1.以上所有提及金额均为税前金额。  \r\n2.获奖评定需选手提供系统报告（包括方法说明、系统代码和数据、参考文献和引用开源工具等）及团队成员名单。  \r\n\r\n# 其他激励措施\r\n1.校招绿色通道  \r\n决赛队伍获奖者均有机会获得华宇和百度校园招聘/实习生招聘绿色通道。  \r\n\r\n2.招录推荐  \r\n符合条件的获奖选手推荐其参加2021年清华大学计算法学主题夏令营、相关研究项目。  \r\n\r\n3.计算资源  \r\n参赛选手填写算力[申请问卷](https://aistudio.baidu.com/aistudio/questionnaire?activityid=934)，组委会将以周为单位发放AI Studio 100小时免费GPU算力。  \r\n\r\n4.技术课程  \r\nAI Studio提供一系列丰富的课程，包含CV、NLP、强化学习等方向 ，帮助选手快速掌握深度学习知识。  \r\n\r\n# 反作弊声明\r\n1.参与者禁止注册多账户报名，经发现将取消成绩并严肃处理  \r\n2.参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理  \r\n3.可以接触到赛题相关数据的人员的提交作品将不计入最终排行榜参与评奖"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 比赛题目\r\n法律要素与当事人关联性分析\r\n\r\n# 赛题任务\r\n多人多罪在司法行业中是一种比较常见的现象，且在司法行业需要对每个人的不同罪名进行判断。本题目需要利用模型和算法对输入的文本、要素与当事人进行匹配判断，判断在当前输入文本中，要素与当事人之间的对应关系。\r\n\r\n# 数据来源\r\n公开法律文书\r\n\r\n# 数据说明\r\n\r\n```\r\n{\r\n    \"⽂号\": \"（2015）东刑初字第574号\",\r\n    \"段落内容\": \" 本院认为，被告人杨世凯以营利为目的，组织他人卖淫，其行为已触犯刑律，构成组织卖淫罪；被告人黄某、孙某明知他人从事组织卖淫活动，仍予以协助，其行为已触犯刑律，构成协助组织卖淫罪。公诉机关指控的罪名成立，依法应予支持。本案被告人杨世凯为非法牟利，自己或雇佣人员散发招嫖卡片，招募多名卖淫女，对卖淫女的卖淫活动进行调度、安排，进行相对统一的定价、收费，被告人杨世凯的行为已不仅仅是为卖淫女和嫖客牵线搭桥的介绍卖淫行为，其行为已具备组织卖淫罪犯罪构成。故被告人杨世凯提出他的行为应认定为介绍卖淫罪的辩解，与法律规定不符，本院不予采纳。被告人杨世凯、黄某、孙某归案后能如实供述自己的罪行，依法可以从轻处罚；三被告人在庭审中能自愿认罪，可酌情从轻处罚。辩护人蒋瑶、熊砚芳、陈琰据上所提辩护意见，理由成立，本院予以采纳。为维护社会治安管理秩序和良好的道德风尚，惩罚犯罪，依照《中华人民共和国刑法》第三百五十八条第一款、第三款、第二十五条第一款、第六十七条第三款、第五十二条、第五十三条之规定，判决如下\",\r\n    \"被告⼈集合\": [\r\n        \"杨世凯\",\r\n        \"黄某\",\r\n        \"孙某\"\r\n    ],\r\n    \"sentence\": \"被告人黄某、孙某明知他人从事组织卖淫活动，仍予以协助，其行为已触犯刑律，构成协助组织卖淫罪\",\r\n    \"要素名称\": \"协助组织他人卖淫行为\",\r\n    \"ovalue\": \"明知他人从事组织卖淫活动，仍予以协助\",\r\n    \"被告⼈\": [\r\n        \"黄某\",\r\n        \"孙某\"\r\n    ]\r\n}\r\n```\r\n\r\n- 文号：裁判文书案号；\r\n- 段落内容：需要分析的整段内容；\r\n- 被告人集合：本段内容中涉及的全部当事人；\r\n- sentence：分析的句子，本句子是段落的一部分；\r\n- 要素名称：本句子中出现的案情要素，由法律人员总结得出；\r\n- ovalue：与要素名称相对应，本节点为句子中的原始表达方式；\r\n- 被告人：分析出与要素名称相对应的人名（该项为需要模型预测的信息项，其他为已知）；"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 评分方式\r\n\r\n本次比赛采用计算宏平均F1值作为评测标准，F1=(2*Pi*Ri)/(Pi+Ri))，其中：\r\n\r\n- 人名与要素关系相关识别正确为TP；人名与要素关系相关识别错误为FP；  \r\n- 人名与要素关系无关识别正确为TN；人名与要素关系无关识别错误为FN；  \r\n- 计算每个要素的精确率P=TP/(TP+FP)与召回率R=TP/(TP+FN)  \r\n- 计算全部要素的宏平均Pi和Ri：P累加求平均和R累加求平均。  \r\n\r\n# 提交结果\r\n\r\n## 文件格式\r\n\r\n- 需要将所有的代码压缩为一个zip文件进行提交。\r\n- 该zip文件内部顶层应该只包含一个predictor文件夹。\r\n- 文件夹内必须包含 `__init__.py` 和 `predictor.py` 这两个文件。\r\n\r\npredictor.py文件内容如下：\r\n```\r\nclass Predictor:\r\n    def __init__(self):\r\n\r\n    def predict(self, records):\r\n        result = []\r\n        for record in records:\r\n            result.append(['张三','李四'])\r\n        return result\r\n```\r\n\r\n## 说明\r\n\r\n- records参数为list，每一项都是json\r\n- 返回值为与records对应的每一个句子涉及要素的人员列表\r\n\r\n本次比赛已经将 baseline对应的提交zip包已经放到了 baseline_sample 中，供参赛选手参考。\r\n\r\n## 比赛评测环境\r\n- 支持GPU环境评测\r\n- python 3.7\r\n- paddlepaddle 1.7.1\r\n- jieba 0.42.1\r\n- gensim 3.8.3\r\n- scikit-learn 0.23.1\r\n- sklearn 0.0\r\n- paddle-ernie==0.0.4.dev1"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team"
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard"
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion"
+    }
+  ],
+  "processList": [
+    {
+      "id": 132,
+      "matchId": 41,
+      "processName": "睿聚杯2020全国高校法律科技创新大赛榜单",
+      "startTime": "2020-07-09 19:00:11",
+      "endTime": "2020-09-03 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2020-08-03 21:00:00",
+      "signupDeadline": "2020-08-22 23:59:59",
+      "columns": "{\"zh\":[\"Score\",\"P\",\"R\",\"F1\"],\"en\":[\"Score\",\"P\",\"R\",\"F1\"]}",
+      "submitText1": "1.请上传结果文件",
+      "btnSubmitText1": "结果文件",
+      "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+      "btnSubmitText2": "源代码",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "文本匹配",
+  "reward": "￥50,000",
+  "signupCount": 267,
+  "startTime": "2020/07/09",
+  "endTime": "2020/09/13",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-static-online.cdn.bcebos.com//match/7df2d75e-8d87-4801-8cde-149863a52d93.jpg",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum/topic/list/195",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 933,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "submitText1": "1.请上传结果文件",
+  "btnSubmitText1": "结果文件",
+  "submitText2": "2.若有工作人员联系您上传源文件，才需上传",
+  "btnSubmitText2": "源代码",
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

@@ -1,0 +1,231 @@
+{
+  "id": 1041,
+  "title": "基于Intel Gaudi AI加速器的大语言模型微调与推理优化",
+  "titleEn": "",
+  "totalBonus": null,
+  "icon": "https://minio.xir.cn/competitions/uploads/images/optimized/20260526/ae201f72558c504d4efa804f7e7e296ab0b53fca.jpg",
+  "icon2": null,
+  "rewardType": 1,
+  "reward": "50000",
+  "cmptDescription": "## 大赛介绍\n\nCCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。\n\n大赛迄今已成功举办十一届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的20万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。\n\n2024年，我们迎来第十二届CCF BDCI，历经十余年深耕细作，我们持续挖掘数据潜能，构建健康数据生态。本届盛会聚焦数字经济前沿技术与人才培育，携手业界精英，共推大数据技术及产业蓬勃发展，开启智能新篇章。\n\n\n\n## 赛题介绍\n\n**• 赛题简介**\n\nIntel Gaudi AI加速器是一款高性能、可编程的人工智能处理器，它整合了多项技术创新，拥有高内存带宽及容量，以及强大的扩展能力。Gaudi不仅能够为广泛的深度学习任务提供加速，还能赋予用户按需进行优化和创新的灵活性。\n本次大赛中，参赛者将在东方国信幕僚智算云平台上使用Intel Gaudi AI加速卡，编写LoRA微调和推理脚本。具体任务包括使用ChatGLM3-6B模型和给定的数据集进行微调，并在微调后的模型上执行推理任务。通过这项比赛，参赛者将深入理解如何利用Gaudi AI加速器来优化和加速AI模型的微调与推理过程。\n\n**• 赛题背景**\n\n随着人工智能技术的发展，各行各业都在探索如何利用AI技术提升效率、降低成本并创造新的商业价值。AI技术已成为推动技术创新和产业升级的核心驱动力。大语言模型规模不断增大，计算资源的需求也日益增长，给数据中心带来了巨大的挑战。\nIntel Gaudi AI加速器不仅提供了高性能的计算能力，还具备灵活的可编程性，可支持多种AI工作负载，推动了AI模型训练和推理的加速与创新。在实际应用领域，需要解决如下几方面的问题：\n• **模型适配**：如何将现有的模型高效地移植到Intel Gaudi AI加速器上，并实现模型的训练、微调和推理。\n• **性能优化**：如何充分发挥Intel Gaudi AI加速器的硬件特性，实现最佳性能。\n• **资源调度**：如何按需扩展配有Intel Gaudi AI加速器的AI服务器集群，并有效管理、合理分配资源，满足不同场景下的需求。\n完成该赛题，将有助于参赛者更深入了解Intel Gaudi AI加速器如何应用于实际AI场景，为AI领域技术专家和科研工作者提供更丰富的工具，为基于AI技术的解决方案提供更完善更强大的基础架构。 \n\n**• 赛题任务**\n\n参赛者使用基于东方国信幕僚智算云平台上带有1块Intel Gaudi AI加速卡的虚拟机，编写Lora微调和推理脚本，使用ChatGLM3-6B模型和给定的数据集进行微调，并在微调后的模型上进行推理。虚拟机用于脚本的开发与测试。\n\n## 赛题合作\n\n**• 北京东方国信科技股份有限公司**\n\n北京东方国信科技股份有限公司成立于1997年，是一家专注大数据、云计算等领域核心技术的高科技软件企业。经过20余年的发展，东方国信已形成横向跨行业、纵向全产业链的战略布局。打造了基于大数据、云计算、移动互联，全链条、全自主知识产权的技术研发体系，实现了大数据端到端全产业链的自主研发，并以丰富的大数据软件产品和解决方案服务于通信、金融、工业、政府、城市、农业、医疗、新零售等多个业务领域。\n\n## 赛程规划\n\n该赛题采用初赛、决赛的“二级赛制”，具体赛程安排如下：\n\n> **2024/09/14-11/27，初赛阶段**\n ▪ 2024/09/14（12:00），发布大赛赛题，选手可登录大赛官网报名；\n ▪ 2024/09/19，开启初赛线上评测，选手可登录东方国信幕僚智算云平台，使用Intel Gaudi AI加速卡，写LoRA微调和推理脚本，并将最终调试的脚本提交至竞赛平台，每日每队最多可提交3次。\n ▪ 2024/11/08（12:00），截止报名组队；\n ▪ 2024/11/30（24:00），截止初赛作品提交；\n ▪ 2024/12/01-12/09，出题方使用初赛期间选手提交的最后一次脚本文件进行审核及统一跑榜，并将跑榜结果公布至赛题页面-排行榜中。请所有团队自行保存作品源代码以备审核。\n\n> **2024/12/09-12/29，决赛阶段**\n ▪ 2024/12/09-12/13（具体时间待定），各赛题线上决赛评审；\n ▪ 2024/12/28-12/29，大赛总决赛线下评审、颁奖典礼。\n\n\n\n## 获奖名单\n\n|奖项|获奖团队|团队成员|\n|:----:|:----:|:----:|\n|一等奖|VegetableBird（ID:345773）<br>拟入围总决赛|虞枫毅|\n|二等奖|HUST-ISEC（ID:336600）|高杉、薛涛、杨彦武（指导老师）|\n|二等奖|汪汪立大功队（ID:336798）|林联辉|\n|三等奖|NJU_PASA（ID:336664）|谷莘、朱光辉（指导老师）|\n|三等奖|我们是CFF-A（ID:336438）|吴宣龙、王浩伟、高鹏、郭嘉杨、王可欣、杜磊（指导老师）|\n\n## 奖项设置\n\n**• 赛题奖项**\n\n|奖项|数量|奖金（税前）|证书/奖杯|\n|:----:|:----:|:----:|:----:|\n|一等奖|本赛题1支团队|人民币20,000元|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|二等奖|本赛题2支团队|人民币10,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n|三等奖|本赛题2支团队|人民币5,000元/获奖队伍|由CCF颁发的权威证书 & 大赛荣誉奖杯|\n\n ▪ 比赛中获得有效成绩的参赛者，比赛结束后可获得电子证书。\n\n\n\n**• 赛事奖项**\n\n|奖项|详情|说明|\n|:----:|:----:|:----:|\n|CCF BDCI综合奖项|综合特等奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）<br>最佳算法能力奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳商业价值奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）<br>最佳创新探索奖1支（奖金人民币5,000元 & 由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>可参与该奖项的评审|\n|CCF BDCI优秀指导老师|CCF BDCI优秀指导老师奖（由CCF颁发的权威证书）|本赛题一等奖获奖团队<br>指导老师可获得该奖项|\n|参赛特别奖|参赛过程中将根据参赛团队周榜、邀请等活动可获得特别奖项。|/|\n|落地与孵化机会|创业孵化：优秀团队可获得由政府、投资机构投提供的融资、孵化支持；<br/>落地应用：优秀团队可获得由大赛各合作单位提供的项目成果应用、试点机会。|/|\n|特别贡献奖|在大赛组织工作中做出突出贡献的个人或单位可获得。|/|\n|优秀合作伙伴奖|对大赛组织做出重要支持的合作单位可获得。|/|\n\n\n## 组织结构\n\n**• 主办单位**\n中国计算机学会\n\n**• 承办单位**\nCCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、易班网、LandInn清研兰亭\n\n**• 金牌赛题合作**\n蚂蚁技术研究院、联通数据智能有限公司、昇思MindSpore开源社区、中国人民大学高瓴人工智能学院\n\n**• 银牌赛题合作**\n吉林农业大学-中农阳光数智化农业新质生产力研发中心、北京算能科技有限公司、北京东方国信科技股份有限公司、英特尔(中国)有限公司\n\n\n",
+  "cmptDataDescription": "## 赛题任务\n\n参赛者使用基于东方国信幕僚智算云平台上带有1块Intel Gaudi AI加速卡的虚拟机，编写Lora微调和推理脚本，使用ChatGLM3-6B模型和给定的数据集进行微调， 并在微调后的模型上进行推理。虚拟机用于脚本的开发与测试。\n\n\n\n## 数据简介\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           \nAdvertiseGen数据集用于对ChatGLM3-6B模型进行微调。AdvertiseGen 是电商广告文案生成数据集。\nAdvertiseGen以商品网页的标签与文案的信息对应关系为基础构造，是典型的开放式生成任务，在模型基于 key-value 输入生成开放式文案时，与输入信息的事实一致性需要得到重点关注。\n• **任务描述**：给定商品信息的关键词和属性列表kv-list，生成适合该商品的广告文案adv；\n• **数据规模**：训练集114k，验证集1k，测试集3k；\n• **数据来源**：清华大学CoAI小组；\n\n\n## 数据说明\n\nAdvertiseGen 是电商广告文案生成数据集。该数据集中的数据为中文。包含train.json和dev.json两个文件。\"dev.json\" 的一个示例如下所示：\n\n```\n{\n  \"content\": \"类型#上衣*材质#牛仔布*颜色#白色*风格#简约*图案#刺绣*衣样式#外套*衣款式#破洞\",\n  \"summary\": \"简约而不简单的牛仔外套，白色的衣身十分百搭。衣身多处有做旧破洞设计，打破单调乏味，增加一丝造型看点。衣身后背处有趣味刺绣装饰，丰富层次感，彰显别样时尚。\"\n}\n```\n\n## 提交要求\n\n参赛者在赛程结束前，需提交Python语言编写的ChatGLM3-6B模型的微调脚本和推理脚本。参赛者通过本赛题页面提交脚本，初赛截止提交后，出题方下载各队伍最后一次提交结果进行评审。\n\n## 提交示例\n\n参赛者提交的脚本用Python语言编写，为*.py格式。脚本可自行命名，并在文件名中注明\n• **微调脚本**：文件名包含finetune, 且不包含inference字样。\n• **推理脚本**：文件名包含inference, 且不包含finetune字样。\n\n\n## 评测标准\n\n参赛者交付微调脚本和推理脚本。主办方将综合考虑脚本质量、该脚本在Intel Gaudi AI加速器上的实际运行性能，以及提交时间，进行评估。\n1.**脚本质量**：主办方专家进行代码评估。\n2.**性能**：主办方专家使用参赛者提交的脚本，在Intel Gaudi AI加速器上运行脚本并得出性能数据。其中：\n• 微调脚本根据该脚本在Gaudi上运行的微调性能，即每秒的sample数进行评价。\n• 推理脚本根据该脚本在Gaudi上运行的推理性能(Token/second) 进行评价。\n3.**提交时间**：在脚本质量和性能相同的前提下，提交时间较早的参赛者获得更高的评分。\n\n",
+  "cmptFaq": "## 赛题相关\n\n> **是否可以自行训练好模型，放到Gaudi中跑？**\n> 可以，赛题评测以最终结果为准。\n\n> **1000元算力券的报销方式是充值到平台账号中还是发放费用？**\n> 是以直接发放费用的形式报销。\n\n\n",
+  "typeId": 1,
+  "cmptAgreement": "",
+  "startTime": "2024-09-13T16:00:00.000Z",
+  "subTitle": "参赛者将在东方国信幕僚智算云平台上使用Intel Gaudi AI加速卡，编写LoRA微调和推理脚本。具体任务包括使用ChatGLM3-6B模型和给定的数据集进行微调，并在微调后的模型上执行推理任务。",
+  "endTime": "2024-12-29T15:59:59.000Z",
+  "isOpenWeeklyRank": 1,
+  "isOpenSignup": 0,
+  "isTeamOpsFrozen": 1,
+  "maxTeamSize": 5,
+  "isRedance": 0,
+  "resurgenceAgreement": null,
+  "isOpenDailyRank": 0,
+  "isShowRank": 0,
+  "isTeamOpenExit": 1,
+  "isCredOpen": 0,
+  "raceId": 235,
+  "teams": 942,
+  "users": 975,
+  "submits": 32,
+  "race": {
+    "id": 235,
+    "title": "2024 CCF大数据与计算智能大赛",
+    "reward": "2024 CCF大数据与计算智能大赛",
+    "endTime": "2024-12-31T23:59:59+08:00",
+    "schedules": [
+      {
+        "id": 2407,
+        "sort": 0,
+        "title": "初赛",
+        "endTime": "2024-11-15T23:59:59+08:00",
+        "startTime": "2024-09-10T00:00:00+08:00",
+        "scheduleId": 2407,
+        "isShowRank": 0,
+        "mustEducation": 0,
+        "mustIdVerify": 0,
+        "listAEndTime": "2024-11-15T23:59:59+08:00",
+        "listBEndTime": null,
+        "maxSubmitCount": 5,
+        "listAStartTime": "2024-09-10T00:00:00+08:00",
+        "listBStartTime": null,
+        "maxErrorSubmitCount": 5
+      }
+    ],
+    "bannerUrl": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-14/%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%A8%E6%96%87%E5%B0%81%E9%9D%A2%EF%BC%88900_383%EF%BC%89-219734.jpg",
+    "organizers": [
+      {
+        "id": 4,
+        "name": "中国计算机学会",
+        "role": 1,
+        "roleName": "主办单位",
+        "roleNameEn": "sponsing organizer"
+      }
+    ],
+    "startTime": "2024-09-14T00:00:00+08:00",
+    "description": "2024 CCF大数据与计算智能大赛",
+    "rewardType": 2,
+    "maxTeamSize": 2
+  },
+  "tags": [
+    {
+      "id": 445,
+      "code": "a0216",
+      "nameCn": "大语言模型",
+      "nameEn": "Large Language Model"
+    }
+  ],
+  "industries": [
+    {
+      "id": 107,
+      "code": "b03",
+      "nameCn": "互联网",
+      "nameEn": "Internet"
+    },
+    {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+    }
+  ],
+  "datasetsProtocol": {
+    "id": 3,
+    "status": 0,
+    "content": ""
+  },
+  "organizers": [
+    {
+      "id": 4,
+      "from": "race",
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 2421,
+      "sort": 0,
+      "title": "初赛",
+      "endTime": "2024-11-30T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-09-14T00:00:00+08:00",
+      "scheduleId": 2421,
+      "isShowRank": 1,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-11-30T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-09-14T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 20
+    },
+    {
+      "id": 2434,
+      "sort": 1,
+      "title": "决赛",
+      "endTime": "2024-12-29T23:59:59+08:00",
+      "subRank": [],
+      "startTime": "2024-12-09T00:00:00+08:00",
+      "scheduleId": 2434,
+      "isShowRank": 0,
+      "mustEducation": 0,
+      "mustIdVerify": 1,
+      "listAEndTime": "2024-12-29T23:59:59+08:00",
+      "listBEndTime": null,
+      "maxSubmitCount": 3,
+      "listAStartTime": "2024-12-09T00:00:00+08:00",
+      "listBStartTime": null,
+      "isShowMaxSubScore": 0,
+      "maxErrorSubmitCount": 20
+    }
+  ],
+  "signupSetting": {
+    "isOpen": true,
+    "fields": {
+      "birthday": {
+        "visible": true,
+        "required": true
+      },
+      "location": {
+        "visible": true,
+        "required": true
+      },
+      "school": {
+        "visible": true,
+        "required": true
+      },
+      "degree": {
+        "visible": true,
+        "required": true
+      },
+      "subjectCategory": {
+        "visible": true,
+        "required": true
+      },
+      "major": {
+        "visible": true,
+        "required": true
+      },
+      "educationTime": {
+        "visible": true,
+        "required": true
+      },
+      "company": {
+        "visible": true,
+        "required": false
+      },
+      "department": {
+        "visible": true,
+        "required": false
+      },
+      "job": {
+        "visible": true,
+        "required": false
+      },
+      "workTime": {
+        "visible": true,
+        "required": false
+      },
+      "authentication": {
+        "visible": true,
+        "required": true
+      }
+    },
+    "isConfigured": false
+  },
+  "signupState": 1,
+  "invite": {
+    "route": "BDCI2024",
+    "id": 16,
+    "contestId": 65,
+    "isOpen": 1,
+    "contestBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "contestIntro": null,
+    "startTime": "2024-10-14T16:00:00.000Z",
+    "endTime": "2024-11-04T15:59:59.000Z",
+    "deletedAt": "2025-07-18T07:27:53.000Z",
+    "rule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "posterTitle": "2024CCFBDCI",
+    "posterReward": "250000",
+    "posterDescribe": "点击一下，立即报名参赛！加入DF，成为数据科学家",
+    "posterSponsor": "中国计算机学会",
+    "posterSponsorId": 4,
+    "posterSignupStartTime": "2024-09-13T16:00:00.000Z",
+    "posterSignupEndTime": "2024-11-12T16:00:00.000Z",
+    "posterJoinStartTime": "2024-09-13T16:00:00.000Z",
+    "posterJoinEndTime": "2024-11-12T16:00:00.000Z",
+    "createdAt": "2024-09-25T09:16:34.000Z",
+    "updatedAt": "2025-07-18T07:27:53.000Z",
+    "wxBanner": "https://wid.s3.cn-north-1.amazonaws.com.cn/uploads/images/2021-08-17/header-428314.png",
+    "pcRule": "**参与方式**\n**活动期间，已经报名赛题**的选手可在2024 CCF BDCI赛事专题页面“邀请有礼”页卡参加活动，复制邀请链接、生成邀请海报，并分享给好友，其他用户通过该链接注册报名本赛事下任意赛题即邀请成功。成功邀请报名人数达到相应标准即可赢取奖励。活动页面可随时查看已邀请用户数量。\n<table>\n    <tr>\n        <th><center> 活动周期 <center></td>\n        <th><center> 奖励条件 <center></td>\n        <th><center> 奖励内容 <center></td>\n        <th><center> 备注 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第一期<br/>9月26日0:00:00-10月13日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> Redmi Pad PRO 6G+128G <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td bgcolor=\"yellow\"><center> 邀请人数排行榜第3-5名 <center></td>\n        <td bgcolor=\"yellow\"><center> 米家口袋照片打印机1S+相纸50张 <center></td>\n        <td bgcolor=\"yellow\"><center> 限量爆款 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> Redmi Buds 5耳机 <center></td>\n        <td><center> 颜色随机 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n    <tr>\n        <td rowspan=\"4\"><center> 第二期<br/>10月15日0:00:00-11月04日23:59:59 <center></td>\n        <td><center> 邀请人数排行榜第1-2名 <center></td>\n        <td><center> 小米Redmi 投影仪3+500元算力券 <center></td>\n        <td rowspan=\"3\"><center> 实物颜色随机，算力券通过兑换码形式发放 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第3-5名 <center></td>\n        <td><center> 小米手环 9 Pro+300元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请人数排行榜第6-10名 <center></td>\n        <td><center> 小米自带线充电宝 20000mAh+100元算力券 <center></td>\n    </tr>\n    <tr>\n        <td><center> 邀请3人以上报名 <center></td>\n        <td><center> 往届赛事成果汇编电子版（2019-2023） <center></td>\n        <td><center> 达成条件可联系运营实时领取 <center></td>\n    </tr>\n</table>\n\n**备注说明**\n●各项奖品具体样式、型号以奖品实际发放为准，除“赛事成果汇编”外，单期各档次奖励不可重复获得，但在第一期获奖的选手可继续参与和获得第二期的奖励；\n●邀请人和被邀请人需完成实名认证并报名大赛方可被记录为有效数据，活动页面“邀请排行”以系统记录的“邀请报名人数”为排行依据，最终排名将以工作人员复核为准，请关注后续动态；如邀请已经报名本次竞赛任意赛题的用户，不计入有效邀请数量。\n●平台会对所有邀请数据进行复核，恶意使用不正当工具及方式刷数据的行为不被认可，平台有权终止此类用户的奖励发放，本活动最终解释权归DataFountain所有。\n",
+    "pcTagline": "2024 CCF大数据与计算智能挑战赛开启报名，赛题升级、全新挑战、奖励丰富、荣誉加冕！邀请好友一起参赛组队、冲刺好礼吧~",
+    "pcBanner": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2024-09-26/%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E8%83%B6%E5%9B%8A%E5%9B%BE-721586.jpg",
+    "pcInviteUrl": "https://www.datafountain.cn/special/BDCI2024?target=${userId}&special=BDCI2024"
+  }
+}

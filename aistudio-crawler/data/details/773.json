@@ -1,0 +1,97 @@
+{
+  "id": 773,
+  "matchName": "海南科技职业大学“飞桨”杯人工智能创新大赛",
+  "matchAbs": "待写",
+  "statusCode": 1,
+  "createTime": "2023-02-14 13:40:49",
+  "updateTime": "2023-03-09 19:39:04",
+  "matchKey": "",
+  "processId": 2117,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "待写"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "待写"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "待写"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "待写"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2117,
+      "matchId": 773,
+      "processName": "待写",
+      "startTime": "2023-02-16 13:37:59",
+      "endTime": "2023-05-31 13:37:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-04-01 13:37:59",
+      "signupDeadline": "2023-05-01 13:37:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "深度学习",
+  "reward": "待写",
+  "signupCount": 2,
+  "startTime": "2023/02/16",
+  "endTime": "2023/05/01",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://ai-studio-match.bj.bcebos.com/img/bg_logo.png",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/2fa83452cfc241718fd056cd67e6925f57137392d42a4589b8ffe92c5597c75e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A32Z%2F-1%2F%2F93040df677b2c1d8df308755b5c43b6ab808c87acbe8bae4f11bf6e565ea658a",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1596,
+  "teamUserLimit": 5,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/773?activityId=1596",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

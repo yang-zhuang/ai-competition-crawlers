@@ -1,0 +1,92 @@
+{
+  "id": 554,
+  "matchName": "千言数据集：任务型对话自然语言理解评测",
+  "matchAbs": "本比赛重要关注任务型对话系统中的自然语言理解能力，包括意图、槽位和槽值的检测。",
+  "statusCode": 1,
+  "createTime": "2022-09-21 15:04:23",
+  "updateTime": "2025-07-15 13:30:07",
+  "matchKey": "",
+  "processId": 1781,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 赛题介绍\n在任务型对话系统中，自然语言理解（NLU）模块主要负责从用户输入的语句中获取与任务有关的信息，例如预订出租车服务时所需要的出发地和目的地等槽位的槽值，其性能对任务型对话系统的整体表现有重大影响。在涉及多领域的场景下，NLU模块的输出一般以四元组 (intent, domain, slot, value) 的集合表示。                             \n本次评测使用中文多领域任务型对话数据集RiSAWOZ，其领域覆盖较广、数据规模较大，旨在为广大自然语言处理领域研究人员和从业者提供高质量数据，以进一步提升中文任务型对话的研究水平，推动自然语言理解和人工智能领域技术的应用和发展。                \n# 数据简介\nRiSAWOZ是一个具有丰富语义信息标注的大规模中文多领域任务型对话数据集，它包含1.12万个已标注的人-人多轮对话，总对话轮数超过15万轮，覆盖12个领域。其中，单领域和多领域的对话分别占数据集的65%和35%。每个对话都进行了广泛的对话信息标注，包括以自然语言描述的对话目标、所属领域、对话状态以及用户和系统双方的对话动作信息。除了以上的对话标注信息之外，RiSAWOZ还提供了关于对话语篇现象（省略和共指）的语言学标注，该标注信息对解决对话中的省略和共指问题具有重要价值。                \n\n报名比赛后可下载数据集文件。               \n# 数据说明\n数据格式与说明如下：     \n```\n[\n    [\n        // 用户语句，以字符为单位进行分隔，每段对话的第一句均从用户侧开始，第二句为系统侧回复，以此类推。最后一句均以系统侧回复结束。\n        // 注意本评测中只需要对用户语句（即列表中偶数index的语句，从0开始）进行理解，不需要理解系统侧（即列表中奇数index的语句，从1开始）语句，参赛者输出的文件中也只需要用户侧语句的理解结果。\n        [\n            \"我\", \"是\", \"苏\", \"州\", \"人\", \"，\", \"但\", \"不\", \"怎\", \"么\", \"出\", \"去\", \"玩\", \"，\", \"朋\", \"友\", \"来\", \"苏\", \"州\", \"找\", \"我\", \"，\", \"准\", \"备\", \"带\", \"她\", \"逛\", \"逛\", \"水\", \"乡\", \"古\", \"镇\", \"。\"\n        ],\n        // 用户语句中各字符对应的序列标注，其中O表示非槽值，B表示槽值的开始，I表示槽值的其余部分。B和I后面的字符表示意图，格式为B/I+意图+领域+槽位。\n        [\n            \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"O\", \"B+Inform+旅游景点+景点类型\", \"I+Inform+旅游景点+景点类型\", \"I+Inform+旅游景点+景点类型\", \"I+Inform+旅游景点+景点类型\", \"O\"\n        ],\n        // 该列表中的元素为无法进行序列标注的意图信息（即无法准确定位到用户语句中的某个字符序列），格式为意图+领域+槽位+槽值，其中槽位和槽值可为空，如\"Greeting+通用++\"或\"Request+旅游景点+区域+\"。\n        [],\n        // 该列表为最终的理解结果，即最终需要预测的信息。\n        [\n            [\n                \"Inform\", \"旅游景点\", \"景点类型\", \"水乡古镇\"\n            ]\n        ],\n        // 对话历史，由于第一句话没有历史，因此为空。\n        []\n    ],\n    [\n        // 系统语句，以字符为单位进行分隔，每段对话的第一句均从用户侧开始，随后由系统进行回复，以此类推，最后一句均以系统侧回复结束。\n        // 注意本评测中只需要对用户语句（即列表中偶数index的语句，从0开始）进行理解，不需要理解系统侧（即列表中奇数index的语句，从1开始）语句。\n        [\n            \"这\", \"里\", \"的\", \"周\", \"庄\", \"古\", \"镇\", \"不\", \"错\", \"。\"\n        ],\n        // 以下信息的含义见用户语句中的字段说明\n        [\n            \"O\", \"O\", \"O\", \"B+Recommend+旅游景点+名称\", \"I+Recommend+旅游景点+名称\", \"I+Recommend+旅游景点+名称\", \"I+Recommend+旅游景点+名称\", \"O\", \"O\", \"O\"\n        ],\n        [],\n        [\n            [\n                \"Recommend\", \"旅游景点\", \"名称\", \"周庄古镇\"\n            ]\n        ],\n        [\n            \"我是苏州人，但不怎么出去玩，朋友来苏州找我，准备带她逛逛水乡古镇。\"\n        ]\n    ],\n    ...\n]\n```\n# 基线系统\n链接: [https://pan.baidu.com/s/1SxJe94ZNxpWurPk0Leq3CA](https://pan.baidu.com/s/1SxJe94ZNxpWurPk0Leq3CA) 提取码: f6ja       \n# 评价指标\n采用F1值作为评价指标，对每个句子包含的[intent, domain, slot, value]计算F1值。                   \n\n# 参考资料\nRiSAWOZ论文：[https://aclanthology.org/2020.emnlp-main.67.pdf ](https://aclanthology.org/2020.emnlp-main.67.pdf )                       \n \n# 奖励设置\n百度飞桨 AI Studio 为选手提供了免费的Tesla V100 GPU算力：                  \n\n每日登录送算力。每天登录 AI Studio 并运行 Notebook 项目，当天即送8点GPU算力（每天最多16h，每周最多112h，当天有效）。点击学习后台任务运行教程；                \n完成新手引导获算力。新用户点击完成简单四步操作，即可领取 100 点 GPU 算力（最多200h，有效期90天），每个ID仅一次机会；            \n分享好友赢算力。点击 “个人主页”—“算力卡管理”—“分享赢算力”，即可通过邀请好友获得10点GPU算力(最多20h)。                \n\n# 参赛须知补充      \n（1）公平竞技： 参赛者禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理；       \n（2）组织声明： 组委会保留对比赛规则、赛事安排进行调整和修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利；      \n（3）基线模型： 基线模型供参赛选手参考，可以选择在其基础上改进。参赛选手不能直接提交基线模型结果；如果提交文件与基线模型结果高度相似，则将取消比赛成绩；        \n（4）作品产权： 参赛作品(包含但不限于算法、模型等)知识产权归参赛选手所有，组委会有权将参赛作品、作品相关、参赛团队信息用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目，大赛组织单位享有优先合作权利。             \n\n# 反作弊说明          \n（1） 参与者禁止注册多账户报名，经发现将取消成绩并严肃处理；        \n（2） 参与者禁止在考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，经发现将取消成绩并严肃处理；                     \n（3） 可以接触到赛题相关数据的人员，其提交作品将不计入排行榜及评奖；      \n（4） AI Studio将收集选手信息以及代码、模型、系统报告用于成绩评定、比赛通知等相关比赛事项。       \n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 提交内容及格式\n提交的文件格式为json，包含所有句子的预测结果，由三层嵌套列表组成，最内层的是句子对应的一个dialogue act：[intent, domain, slot, value]           \n# 提交方式\n参赛者以json文件格式，提交模型结果到AI Studio，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。       \n\n# 提交示例\n每一轮次的预测结果为[intent, domain, slot, value]四元组组成的列表：\n```\n[\n    [\n        [\n            \"Inform\",\n            \"旅游景点\",\n            \"区域\",\n            \"昆山\"\n        ],\n    ],\n    ...\n]\n```\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1781,
+      "matchId": 554,
+      "processName": "自然语言理解",
+      "startTime": "2022-09-21 14:54:45",
+      "endTime": "2025-09-24 14:54:45",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-09-21 14:54:45",
+      "signupDeadline": "2025-09-24 14:54:45",
+      "columns": "{\"en\":[\"score\"],\"zh\":[\"score\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "自然语言理解",
+  "reward": "千言定制大礼包",
+  "signupCount": 119,
+  "startTime": "2022/09/21",
+  "endTime": "2025/09/24",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/08347ca5bd1d4881811e0ee8266e865177938ea37add449f8239df1ac64c8a0e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A14Z%2F-1%2F%2F71c4cabdd0980b2c135991b38165c08fb0bbde314bac46b7fced9325f47f17a2",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/85136e6e595a4d0a9e252cdc5b317171db685732d6c441edbf1a316a6aa681ac?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A19Z%2F-1%2F%2F13941a9c5a21f8d06686c2264002f049de311c0da73976dc0fdc3c824642d2cd",
+  "forumUrl": "https://aistudio.baidu.com/aistudio/forum/topiclist?boardId=235",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

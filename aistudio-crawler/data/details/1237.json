@@ -1,0 +1,65 @@
+{
+  "id": 1237,
+  "matchName": "CIKM2024: AI辅助的先进空气动力学-优化汽车设计以实现最佳性能",
+  "matchAbs": "【请在开放原子开源基金会官网报名和提交】\n开放原子开源基金会与百度公司、阿尔特汽车、CIKM联合发起\"AI辅助的先进空气动力学-优化汽车设计以实现最佳性能\"竞赛，旨在探索AI在汽车空气动力学领域的前沿应用，推动技术突破，解决实际的工业难题。\n你将收获\n1.  在2024 CIKM会议上发表论文并享有更高的论文录取机会\n2.  受邀参加2024 CIKM大会",
+  "statusCode": 1,
+  "createTime": "2024-08-20 18:09:03",
+  "updateTime": "2024-09-13 22:23:03",
+  "matchKey": "",
+  "processId": 4068,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛名称：\nCIKM 2024：AI辅助的先进空气动力学-优化汽车设计以实现最佳性能\n\n## **【请在开放原子开源基金会官网报名和提交】：**\n## 报名和提交地址为https://competition.atomgit.com/competitionInfo?id=cda4e961b0c25858ca0fd2a4bdf87520\n\n# 赛题目的和简要概述：\n该赛题旨在利用机器学习技术快速准确地预测汽车空气动力学阻力，以提高汽车设计效率、缩短新车型上市周期，并节约计算资源。这将带来经济和环境双重效益，推动汽车行业实现碳中和目标。\n\n传统上，空气动力学阻力预测依赖于耗时且计算密集的CFD模拟，限制了快速设计迭代。AI4Science通过利用大量模拟数据，提出了一种新方法来快速预测风阻系数。机器学习模型在训练后，可以在极短时间内预测新设计的空气动力学阻力，但模型的泛化能力是关键挑战。\n\n本赛题强调提升ML模型的泛化能力，以应对不同几何形状变化，实现准确预测。赛题成果将显著提高汽车设计效率，缩短新车型上市周期，不仅对汽车和航空航天行业有重要影响，还将广泛应用于风能、建筑设计和运动器材开发等领域。\n\n# 比赛技术交流群：\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e0c61dde322a4407954cc093f2ffc441daa07c5c4de54908b2a301dd368c7e0a?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-03T11%3A11%3A18Z%2F-1%2F%2F16f66711b82956806a8ebafc02c683f98622e6625f0134fc668e5604f65610db\"  style=\"width: 400px;\" />\n<br />\n​"
+    },
+    {
+      "tabName": "时间",
+      "tabKey": "task-definition",
+      "md": "# 【请在开放原子开源基金会官网报名和提交】\n\n## 时间线\n6月24日，赛题发布，开放报名\n\n7月1日，初始数据发布。参与者将使用初始WPF数据进行练习，以熟悉问题。\n\n7月20日，A榜提交开始。所有团队可以尝试演示提交运行结果，以确保最终测试提交顺利进行。\n\n8月23日，B榜提交通道开放。每个团队提交其最终可运行的代码，这将在整个测试数 据上进行评估。\n\n**9月15日，北京时间20:00** （AOE时间8月30日23:59）最终提交截止日期。每个团队提交其最终测试预测和报告，这将在整个测试数据上进行评估。\n\n# 比赛技术交流群：\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/e0c61dde322a4407954cc093f2ffc441daa07c5c4de54908b2a301dd368c7e0a?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2024-09-03T11%3A11%3A18Z%2F-1%2F%2F16f66711b82956806a8ebafc02c683f98622e6625f0134fc668e5604f65610db\"  style=\"width: 400px;\" />\n\n\n"
+    },
+    {
+      "tabName": "评奖规则",
+      "tabKey": "related-material",
+      "md": "# 【请在开放原子开源基金会官网报名和提交】\n\n## 评奖规则\n在测试数据上，使用预测表面压力的L2平均值作为主要评估分数。同时，还将考虑额外的效率指标和内存消耗成本，以确保模型可以作为在线服务部署，部署失败的模型将无法参加评奖。\n此外，还需要提交不超过6页的文档进行评审。该文档用于描述模型的实现与性能以及其可解释性，参赛者使用我们鼓励的方案解决问题将得到额外的加分。最终得分是模型L2得分和评审委员会评分的组合。\n\n## 奖项设置\n奖金总额不少于10,000美元。具体设置如下:\n• 第一名：3,000美元\n\n• 第二名：2,000美元\n\n• 第三名：1,000美元\n\n• 第四至第十名：每人500美元\n\n前3名作为比赛的Winner，开放原子开源基金会将为每个愿意前往现场汇报的Winner团队的一名队员缴纳注册费。\n\nIAT和百度公司鼓励参与者使用飞桨框架构建模型，我们将单独设置一个排行榜来对使用飞桨框架的参与者进行排名，前10名将获得额外的奖励，不限于算力卡。\n\n其他特殊奖项将根据实施、解决方案、方法论和效率的要求设置，奖金不超过500美元。\n\n除了金钱奖励外：所有获奖团队成员将获得开放原子开源基金会的直接面试推荐，无需笔试。"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 【请在开放原子开源基金会官网报名和提交】\n# 报名和提交地址为https://competition.atomgit.com/competitionInfo?id=cda4e961b0c25858ca0fd2a4bdf87520\n\n## 1.注册和提交\n注册仅对团队开放，不针对个人。每个团队成员数不得超过5人。禁止重复注册。为了避免通过枚举测试数据的所有可能结果来提升成绩，每个团队每天只有3次提交CSV/ZIP文件的机会。\n所有团队必须在AtomGit代码库中提交完整、可在Colab运行的Jupyter Notebook以供审查。如需要加载模型和安装库，则需要通过wget和pip命令下载。\n此外每个赛道排名前15的参赛者还需要在**9月15日北京时间20:00之前** ，提交一份不超过6页的英文技术报告以便组委会确认最终排名，没有提交技术报告者算作弃权。选手需要将技术报告提交到wangguan12@baidu.com，并抄送邮箱hliu2490@uni.sydney.edu.au，zhengda@iat-auto.com。\n所有提交的解决方案默认同意开源。\n比赛允许使用外部数据，但外部数据必须是公开可访问的。参赛者需在论坛上发布如何访问外部数据的详细信息，并提供Python示例代码。\n\n\n## 2.排行榜\n本赛题排行榜链接如下：\nhttps://rank-competition.atomgit.com/?id=cda4e961b0c25858ca0fd2a4bdf87520\n**所有时间采取Anywhere on Earth。**\n\n注：Anywhere on Earth(AoE) 用于表示最晚的全球时间。当一个截止日期或时间标记为AoE时，这意味着该截止时间在地球上的任何地方都有效直到当天结束，这个时区位于UTC-12:00。\nAoE常用于全球活动的截止日期，如学术论文提交、项目申请、竞赛参与等，以确保全球参与者都有相同的提交机会，直到最后一个时区的那一天结束。这种方式特别有利于处理涉及多个时区的国际事务，使截止时间更为公平和一致。"
+    }
+  ],
+  "processList": [],
+  "tags": "AI+流体力学",
+  "reward": "1w美元",
+  "signupCount": 11,
+  "startTime": "2024/08/20",
+  "endTime": "2024/09/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/aa530d58228346e3a321c48180dec5bfc18c963a387c4d99ad931a4157d74d86?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A33%3A01Z%2F-1%2F%2F712304b5c303885d08ad6dcb2f2f04f6cf16cf3fd68c3b114b2c47bc3c1ef881",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/dfb68477d57e4853bb93a04787985900b95812b170ac4f709727d5e19aeb2a61?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A07%3A01Z%2F-1%2F%2Ff736a3e3b711b122fdfa84231c1e22e79b716993a5e6006666bc8a539bd75665",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

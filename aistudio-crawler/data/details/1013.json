@@ -1,0 +1,87 @@
+{
+  "id": 1013,
+  "matchName": "北京邮电大学主题双创周-百度工作坊",
+  "matchAbs": "“WIN精彩·邮你创”系列双创主题活动之百度飞桨AI技术工训坊。",
+  "statusCode": 1,
+  "createTime": "2023-05-23 15:43:52",
+  "updateTime": "2023-05-23 15:45:22",
+  "matchKey": "",
+  "processId": 2671,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **工作坊背景**\n为营造创新创业良好氛围，加强创新创业文化建设，提高学生创新创业实践能力，叶培大创新创业学院面向全校本科生，举办2023年“WIN精彩·邮你创”创新创业系列活动。其中创新创业工程训练坊继第一期FPGA技术工训坊之后，本期学校将邀请百度工程师，面向本科生开展百度飞桨AI技术工训坊活动。\n\n# **工作坊作业**\n\n## 作业方案1：\n1. 完成《零基础实践深度学习》（第二版）全部[课后作业](https://aistudio.baidu.com/aistudio/education/group/info/25302)（客观题+实战题），完成并截图；\n2. 作业提交方式为：截作业完成页面图并放到文件夹中，命名为“本人姓名”如“张三”，在28日内提交。\n\n## 作业方案2：\n1. 完成《零基础实践深度学习》（第二版）[课后作业](https://aistudio.baidu.com/aistudio/education/group/info/25302)（仅客观题），完成并截图；\n2. 完成广州市人民政府联合百度公司举办的[目标检测算法竞赛](https://aistudio.baidu.com/aistudio/competition/detail/952/0/introduction)结果提交到榜单，并截图榜单的成绩排名；\n3. 作业提交方式为：截图放到文件夹中，命名为“本人姓名”如“张三”，在28日内提交。\n\n## 作业方案3：\n1. 完成《零基础实践深度学习》（第二版）[课后作业](https://aistudio.baidu.com/aistudio/education/group/info/25302)（仅客观题），完成并截图；\n2. 完成工信部、教育部和江苏省人民政府联合百度公司举办的[风电功率预测竞赛](https://aistudio.baidu.com/aistudio/competition/detail/887/0/introduction)结果提交到榜单，并截图榜单的成绩排名；\n3. 作业提交方式为：截图放到文件夹中，命名为“本人姓名”如“张三”，在28日内提交。\n\n## 超级套餐：\n1. 完成《零基础实践深度学习》（第二版）[课后作业](https://aistudio.baidu.com/aistudio/education/group/info/25302)（仅客观题），完成并截图；\n2. 完成工信部、教育部和江苏省人民政府联合百度公司举办的[风电功率预测竞赛](https://aistudio.baidu.com/aistudio/competition/detail/887/0/introduction)结果提交到榜单，并截图榜单的成绩排名；\n3. 完成广州市人民政府联合百度公司举办的[目标检测算法竞赛](https://aistudio.baidu.com/aistudio/competition/detail/952/0/introduction)结果提交到榜单，并截图榜单的成绩排名；\n4. 作业提交方式为：群内加百度Jungle老师微信。\n\n\n# **作业要求**\n## 完成任意作业方案均可；\n## 完成超级套餐的同学，奖励《零基础实践深度学习》书籍、《神经网络与深度学习：案例与实践》书籍和百度文创产品等礼品套餐。第一位完成的同学，奖励现金500元。\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2671,
+      "matchId": 1013,
+      "processName": "28日提交",
+      "startTime": "2023-05-25 23:00:00",
+      "endTime": "2023-05-28 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-25 23:59:59",
+      "signupDeadline": "2023-05-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "深度学习",
+  "reward": "人工智能书籍和文创礼品",
+  "signupCount": 133,
+  "startTime": "2023/05/23",
+  "endTime": "2023/05/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c71bc0a302ee48988ba6692ee6603e4f43b0faeaf9f149d0b3aee16e50735e8a?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A48Z%2F-1%2F%2Fdf6648709d0d1114b36fa21a2e8bd3ed4b664c5a22413a05d372c6d418288761",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/36f9e616620b4562973bc565b1e56861761a5a83520c419d8ccb1a1a1c691954?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A48Z%2F-1%2F%2F4ba51abdbe756867748895aed42c369e9ee4c3f1338a7d0026bac7db8e4eda98",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

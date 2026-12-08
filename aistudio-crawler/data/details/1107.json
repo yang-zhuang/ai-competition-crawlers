@@ -1,0 +1,70 @@
+{
+  "id": 1107,
+  "matchName": "零代码Prompt应用大赛·星河社区五周年",
+  "matchAbs": "星河社区零代码工具链，轻松实现灵感落地、场景化落地，助力每个人实现工作与生活的效能提升，邀你与我们一同实现「大模型改变世界」的未来。",
+  "statusCode": 1,
+  "createTime": "2023-11-07 22:01:25",
+  "updateTime": "2023-12-04 23:32:54",
+  "matchKey": "",
+  "processId": 3279,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "![1150_240(prompt）-0.png](https://bj.bcebos.com/v1/ai-studio-match/file/b469d1a3c3d749ec99a78dddc1ebf4e4fbb9422551184bd7b8640405cd17faed?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-13T11%3A02%3A47Z%2F-1%2F%2Fc6b43227d88d544623f5467f7e6e6b28f1e4bee8164b4f98a46a5b9e2b341a58)\n# 大赛介绍\n在大模型时代，星河社区立志于**让人人都成为大模型开发者！**</br>\n**星河社区零代码工具链，**</br>\n**轻松实现灵感落地、场景化落地，助力每个人实现工作与生活的效能提升，**</br>\n邀你与我们一同实现「大模型改变世界」的未来。\n# 大赛时间\n* 11月10日 大赛开始\n* 12月04日 提交截止\n* 12月11日 数据截止\n* 12月下旬 颁奖仪式\n# 大赛定向命题\n**大赛为定向命题设置**\n* 仅支持提交求职招聘、营销大师、商业经营、学习助手、全能写作、代码编程、法律专家、财经专家、生活健康9个类型应用。\n*  可提交多类型、多个应用作品，参赛应用作品要求请查看大赛细则，为充分指导大家高效高质量提交参赛作品，将邀请专业讲师讲解零代码Prompt应用创作技巧。\n\n以下为9个命题方向与方向应用举例：</br>\n![1a5ecb7b963737e561a8bd29a_W_750px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/75645f049c48439aa17fdf27627b4dc328c5202e7aa34fd9b240121839009b9d?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-10T03%3A59%3A03Z%2F-1%2F%2Fb47d7d4314d3fe5b84112e7b2d9f2ceef83773f893b4389cbd0bb9f151216ce5)\n# 大赛评选机制\n所有命题进行统一评选，由应用热度与专业评分两部分组成，根据综合得分进行排名。\n\n![757167068532466119dc1f530_W_500px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/845716cc83754c7ca0fa04b0d4ce8e6311c45774c07f40a98718bab7f2e7fcca?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-08T04%3A51%3A12Z%2F-1%2F%2F84c392756d0e27ed7000411888185156ecf0de53b285256fc1e8f64c21d4d89b)\n# 大赛奖项\n![prompt奖品_W_750px.jpg](https://bj.bcebos.com/v1/ai-studio-match/file/8aa502e47f2244678472256b5c85dce09237ab011ad84371ac7a587847e48946?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-08T04%3A48%3A51Z%2F-1%2F%2Fd9955c239c1e43da6693b2eccafe6f55a40e7f3593bab74a5a5ca829f5343395)\n# 参赛流程\n1.  大赛报名，支持个人参赛与团队参赛，团队参赛为队长报名大赛，再通过邀请链接使队员加入队伍\n2.  选择大赛命题方向进行创作\n3.  观看大赛专属「Prompt应用技巧直播课」，提升创作技巧\n4.  应用创作完成后进行提交，在大赛「提交结果」处，点击链接跳转问卷进行提交\n5.  分享参赛作品，提升作品热度分数\n6.  等待公布最终获奖名单\n\n# 作品要求\n强烈建议观看大赛直播课获取详细Prompt应用创作技巧\n1.  应用必须符合大赛命题\n2.  应用为平台内原创应用，不可抄袭平台内其他应用\n3.  应用必须为封装Prompt的简单可用应用\n4.  应用必须给到使用用户“输入模版”，仅输入简单指令、或按照模版修改关键词，即可获得生成内容\n5.  应用名称、应用图片、应用介绍与使用指南必须完善，详情查看应用创建流程\n# 参赛要求\n1.  参赛人员可以为独立参赛、团队参赛，若为团队参赛，则每个团队不超过5人。\n2.  参赛角色不设限，不限年龄、身份、国籍，相关领域的个人、高校、科研机构、企业单位、初创团队等人员均可报名参赛。\n3.  每个参赛队伍可以提交多个应用、多个类型应用，最终以应用为单位进行评选。\n4.  参与者禁止注册多账户报名，一经发现取消获奖资格。\n5.  参与者禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径参与活动，一经发现取消获奖资格。\n6.  可以接触到任务的相关人员，其提交作品不计入奖励范围。\n\n# [点击进入活动答疑交流、查看应用排名榜单](https://aistudio.baidu.com/community/channel/105)\n# 扫码加入活动福利抽奖社群\n![分组 1.png](https://bj.bcebos.com/v1/ai-studio-match/file/a606929213634990b5788bdc3641bfa8eb6c6ab7578e4a37a586af53fad64caa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-09T03%3A00%3A10Z%2F-1%2F%2F1b783b735e9b41c10754d6e6d09c7efa6379047850e00521b1c974b08623a76e)"
+    },
+    {
+      "tabName": "零代码教程",
+      "tabKey": "task-definition",
+      "md": "![教程.png](https://bj.bcebos.com/v1/ai-studio-match/file/22f8f1e39010477ba548fe1658f6c84b2c8df41ad52c4ce6abe99044a621f193?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-10T03%3A45%3A00Z%2F-1%2F%2F360cf9440e1c2bf985520c414c2fdc6cfb4c874ffcae165d033d3c7eba819868)"
+    },
+    {
+      "tabName": "Prompt教程",
+      "tabKey": "related-material",
+      "md": "## [点击查看直播回放](https://aistudio.baidu.com/course/introduce/30173)\n# Prompt干货教程直播\n| 时间 | 主题 | 讲师 |\n| -------- | -------- | -------- |\n| 11月14日</br> 19:00-20:00      | 手把手带你零代码创建文心一言Prompt应用     | 许文豪</br> AI产品经理、Datawhale社区AIGC板块负责人</br> 公众号Prompt Expert 主理人 、AI 产品案例严选知识库作者、浙江大学飞桨团团长   |\n| 11月16日</br> 19:00-20:00     | LangGPT作者教你编写高质量提示词     | 云中江树</br> 中国科普作家协会会员，AI 算法工程师</br> 10k+star开源项目作者： ChatGPT 中文指南作者、 结构化提示词 LangGPT 、 EmbraceAGI 开源社区创始人     |\n\n# 11月14日19:00 Prompt工程新手入门\n\n## 手把手带你零代码创建文心一言Prompt应用\n## 特邀讲师：许文豪\n* AI 产品经理\n* 浙江大学飞桨团团长\n* Datawhale社区AIGC板块负责人\n* 公众号Prompt Expert 主理人\n* AI 产品案例严选知识库作者\n\n# 11月16日19:00  Prompt工程进阶掌握\n## LangGPT作者教你编写高质量提示词\n## 特邀讲师：云中江树\n* 中国科普作家协会会员\n* 2021年全国科普科幻青年之星荣誉获得者\n* AI 算法工程师\n* 开源项目作者：\n   -ChatGPT 中文指南作者 （GitHub 全球趋势榜热门项目， 8k+ star）\n  -结构化提示词 LangGPT 作者 （GitHub 全球趋势榜热门项目， 2k+ star）\n\n![分组 2.png](https://bj.bcebos.com/v1/ai-studio-match/file/55a7e5acc72044eea8500e3397002e2d98159c8ea00a4d41a59fb29bfa1349e4?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-10T06%3A04%3A18Z%2F-1%2F%2Fa0d126c91a1bb6e709b11ac635eda1b458e4907727c1c348fdac6193d4da5086)"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# 请点击链接提交应用作品[https://paddle.wjx.cn/vm/tUwGCoa.aspx# ](https://paddle.wjx.cn/vm/tUwGCoa.aspx# )\n# 请点击链接查看参赛应用作品热度[https://aistudio.baidu.com/application/center?tag=prompt](https://aistudio.baidu.com/application/center?tag=prompt)\n# [点击进入活动答疑交流、查看应用排名榜单](https://aistudio.baidu.com/community/channel/105)\n# 扫码加入活动福利抽奖社群\n![分组 1.png](https://bj.bcebos.com/v1/ai-studio-match/file/a606929213634990b5788bdc3641bfa8eb6c6ab7578e4a37a586af53fad64caa?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-11-09T03%3A00%3A10Z%2F-1%2F%2F1b783b735e9b41c10754d6e6d09c7efa6379047850e00521b1c974b08623a76e)\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    }
+  ],
+  "processList": [],
+  "tags": "零代码应用开发",
+  "reward": "索尼PS5最新版等",
+  "signupCount": 672,
+  "startTime": "2023/11/09",
+  "endTime": "2023/12/11",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/1f655f21cf18444685a24f04e5625ec01b5730ca70314b63ab8eccd6be4e922e?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A53Z%2F-1%2F%2F2b0b069c2a651740def469d235974711097b81b4a840a51a28f9448923b68bca",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/10d68126bc5743d090410d6aad7a019a7622983edf3140c2a3f4b42e5ddbc1bf?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A53Z%2F-1%2F%2Fa2e3843fe1f62f15e0ffe57c03143542534f588722034f31e19965976a363924",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

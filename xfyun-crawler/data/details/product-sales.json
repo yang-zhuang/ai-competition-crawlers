@@ -1,0 +1,27 @@
+{
+  "flag": "product-sales",
+  "intro": "# 请本赛题排行榜前3位的队伍通过作品说明提交源代码、模型以及说明文档，截止时间为09/01 23:59:59，若文件过大可发送至官网邮箱：AICompetition@iflytek.com，若截止时间内未提交，官方会通过电话联系相关选手，若未接通和接通后5日内未提交，则视为弃权。具体提交规范请点击下载：[科大讯飞-代码审核规范](https://ai-contest-static.xfyun.cn/2021/%E7%A7%91%E5%A4%A7%E8%AE%AF%E9%A3%9E-%E4%BB%A3%E7%A0%81%E5%AE%A1%E6%A0%B8%E8%A7%84%E8%8C%83.pdf)\n\n# 一、赛事背景\n\n随着企业持续产生的商品销量，其数据对于自身营销规划、市场分析、物流规划都有重要意义。但是销量预测的影响因素繁多，传统的基于统计的计量模型，比如时间序列模型等由于对现实的假设情况过多，导致预测结果较差。因此需要更加优秀的智能AI算法，以提高预测的准确性，从而助力企业降低库存成本、缩短交货周期、提高企业抗风险能力。\n\n# 二、赛事任务\n\n本次大赛提供了商品销量历史数据作为训练样本，参赛选手需基于提供的样本构建模型，预测商品未来三个月的销售量。\n\n# 三、评审规则\n\n## 1.数据说明\n\n本次比赛为参赛选手提供了2类数据：商品历史销量数据和商品月订单数据。商品历史需求销量数据提供了商品编码、日期、是否促销、商品销售量。商品月订单数据提供了商品编码、商品类型、月份、订单数量、商品月初和月末库存量。（label空值的含义表示该商品当天无销量）\n\n初赛提供了2018年2月1日至2020年12月31日的若干商品历史销量数据和订单数据，预测其2021年1月至3月的销量数据。\n\n决赛提供了2018年2月1日至2021年3月31日的若干商品历史销量数据和订单数据，预测其2021年4月至6月的销量数据。\n\n![](https://ai-contest-static.xfyun.cn/2022/picture/8.jpg)\n\n## 2.评估指标\n\n本模型依据提交的结果文件，采用评价指标为![](https://ai-contest-static.xfyun.cn/2022/picture/9.jpg)：\n\n（1）计算每个月商品预测准确率![](https://ai-contest-static.xfyun.cn/2022/picture/10.jpg)、![](https://ai-contest-static.xfyun.cn/2022/picture/11.jpg)、![](https://ai-contest-static.xfyun.cn/2022/picture/12.jpg)，其中![](https://ai-contest-static.xfyun.cn/2022/picture/11.jpg)、![](https://ai-contest-static.xfyun.cn/2022/picture/12.jpg)的计算公式和![](https://ai-contest-static.xfyun.cn/2022/picture/10.jpg)一样：\n\n![](https://ai-contest-static.xfyun.cn/2022/picture/13.jpg)\n\n其中：![](https://ai-contest-static.xfyun.cn/2022/picture/14.jpg)是商品i销量预测值，![](https://ai-contest-static.xfyun.cn/2022/picture/15.jpg)是商品i销量真实值\n\n（2）计算累计所有预测月份的商品平均准确率：\n\n![](https://ai-contest-static.xfyun.cn/2022/picture/16.jpg)\n\n## 3.评测及排行\n\n1、本赛题均提供下载数据，选手在本地进行算法调试，在比赛页面提交结果。\n\n2、每支团队每天最多提交2次。\n\n3、排行按照得分从高到低排序，排行榜将选择团队的历史最优成绩进行排名。\n\n# 四、作品提交要求\n\n1、文件格式：按照csv格式提交\n\n2、文件大小：无要求\n\n3、提交次数限制：每支队伍每天最多2次\n\n4、文件详细说明：\n\n1) 编码为UTF-8，第一行为表头\n\n2) 提交格式见样例\n\n5、不需要上传其他文件\n\n# 五、赛程规则\n\n本赛题实行二轮赛制\n\n## 初赛 6月9日——8月9日\n\n1、初赛截止成绩以团队在初赛时间段内最优成绩为准。\n\n2、初赛作品提交截止日期为8月9日17:00；初赛名次公布日期为8月10日10:00。\n\n## 复赛 8月10日——8月25日\n\n1、排名前20%的团队晋级复赛，大赛官网将公示团队信息。选手通过大赛官网下载新增的训练集和开发集，本地调试算法，在线提交结果。\n\n2、复赛成绩以参赛团队在复赛时间段内最优成绩为准。\n\n3、复赛作品提交截止日期为8月25日17:00。\n\n# 六、奖项设置\n\n+ 入围复赛\n\n   - 复赛入围证书\n\n   - 大赛专属Geek礼包\n\n   - 大赛限量文化衫\n\n+ 入围决赛\n\n   - 科大讯飞1024开发者节全场通票\n\n   - 决赛入围证书\n\n   - 科大讯飞创孵基地绿色入驻通道\n\n   - A.I.服务市场入驻特权\n+ 决赛胜出\n\n   - 决赛奖金，各赛道TOP3选手将阶梯获得赛道奖金，第一名5000元、第二名3000元、第三名2000元\n\n   - 参与1024全球开发者节颁奖盛典，现场授予奖金、证书与定制奖杯\n\n   - A.I.全链创业扶持\n\n   - 绿色就业通道&讯飞Offer",
+  "faq": "1、数据使用有哪些要求？\n\n本次大赛提供的全部数据、信息等，视为科大讯飞的保密信息。未经允许，任何人不可以任何形式使用、传播、披露、授权他人使用。\n\n2、限制原则是什么？\n\n作品必须健康、合法、无任何不良信息及商业宣传行为，不违反任何中华人民共和国有关法律。须保证原创性，不侵犯任何第三方知识产权或其他权利；一经发现或经权利人指出，主办方将直接取消其参赛资格，科大讯飞保留赛事解释权。\n\n3、可以使用外部数据吗？\n\n可以，但所用的数据必须是无违法、敏感等信息的可公开数据。此外，前十名的参赛选手需要在项目文件中将外部数据一并提供。\n\n4、可以使用预训练模型吗？\n\n不可以。\n\n5、是否允许选手将数据集用于科研、论文使用？\n\n不允许。\n\n6、作弊行为界定及处罚。\n\n一旦发现任何利用平台或规则漏洞进行作弊的行为，以及其他一切使用不良手段影响竞赛公平、公正的行为，赛事组委会有权取消该选手成绩。赛事组委会保留最终解释权。",
+  "meta": {
+    "name_basic_problem": "商品销量智能预测挑战赛",
+    "type_basic_problem": "algorithem",
+    "cover_basic_problem": "https://fdfs.xfyun.cn/group1/M00/09/6B/rBWhC2KEsAOAUwENAACcNdv9iWI311.jpg",
+    "sponsorName_basic_problem": "科大讯飞股份有限公司",
+    "registerBegin_basic_problem": "2022-06-09",
+    "registerEnd_basic_problem": "2022-08-09",
+    "prelimBegin_basic_problem": "2022-06-09",
+    "prelimEnd_basic_problem": "2022-08-09",
+    "semiFinalBegin_basic_problem": "2022-08-10",
+    "semiFinalEnd_basic_problem": "2022-08-25",
+    "finalBegin_basic_problem": "2022-10-24",
+    "finalEnd_basic_problem": "2022-10-24",
+    "bonus_basic_problem": "1",
+    "desc_basic_problem": "随着企业持续产生的商品销量数据，其数据对于自身营销规划、市场分析、物流规划都有重要意义。但是销量预测的影响因素繁多，传统的基于统计的计量模型，比如时间序列模型等由于对现实的假设情况过多，导致预测结果较差。因此需要更加优秀的智能AI算法，以提高预测的准确性，从而助力企业降低库存成本、缩短交货周期、提高企业抗风险能力。",
+    "week_match": null,
+    "long_match": "1",
+    "prelim_second_time": null,
+    "semi_second_time": null,
+    "roadshow_replay_status": null
+  },
+  "page_style": "1"
+}

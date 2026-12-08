@@ -1,0 +1,97 @@
+{
+  "id": 93,
+  "matchName": "全球开放数据应用创新大赛：道路路面病害智能分析算法",
+  "matchAbs": "本赛题来自2021全球开放数据应用创新大赛算法赛道，报名人数以大赛官网（https://www.sodic.com.cn/）数据为准。本页面中的“提交结果、我的团队、排行榜、讨论区”页签不提供相应服务，请移步大赛官网注册、登录后，在大赛官网进行相关操作。",
+  "statusCode": 1,
+  "createTime": "2021-06-04 16:49:04",
+  "updateTime": "2022-09-13 12:56:33",
+  "matchKey": "",
+  "processId": 283,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "## 赛题背景\n2021全球开放数据应用创新大赛在4月至8月期间举行，以“未来城市、智慧湾区”为主题，立足湾区、面向全球，围绕“我为群众办实事”，聚焦社区、城区和湾区发展中普遍存在的痛点、难点问题，聚焦城市发展和乡村振兴、民生服务和营商环境优化等各方需要，邀请全国乃至全球人士参与数据资源开发利用，广泛征集未来城市以及城市间协同发展的场景开发创意和解决方案，推动湾区城市群协同发展，向中国共产党建党100周年献礼。\n\n本赛题是2021全球开放数据应用创新大赛算法赛道中的“道路路面病害智能分析算法”赛题。\n\n城市道路系统是城市功能正常运转的重要保障，路政管理、道路养护等相关部门和单位，投入了大量人力、物力对城市道路系统进行日常巡检与养护。目前，城市道路日常巡检主要靠巡查员在路上巡视，针对发现的道路病害，通过填报纸质表格、PDA、智能手机APP等方式进行上报。该方式存在较强的主观性，不同巡检员对同一病害的类型、危害程度的认知难以保持一致。此外，巡检员每天巡查的道路长度一般在30-40km之间，效率较低。因此，使用技术手段对道路路面病害进行智能分析，具有重要的现实意义。\n\n## 参赛对象及要求\n\n**参赛对象**\n\n本次竞赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等院校、科研机构、企业单位、初创团队等均可报名参赛。直接参与大赛策划、组织、技术服务的工作人员、专家等相关人士禁止参赛，禁止委托他人参赛或违规指导参赛团队。\n\n**参赛要求**\n\n支持以个人或团队形式参赛，每个参赛队伍人数最多不超过5人，允许跨单位自由组队，但每人只能参加一支队伍。\n\n## 赛程赛制\n\n\n| 时间 | 日程 |\n| -------- | -------- | \n| 2021/04/20     | 大赛正式启动，选手可登陆大赛官网报名     | \n| 2021/04/20-06/28    | 报名、组队、提交初赛A榜作品     | \n| 2021/06/28      | 截止提交初赛A榜作品     | \n| 2021/06/30     | 开放初赛B榜，提交初赛B榜作品     | \n| 2021/07/01-07/15     | 初赛作品代码审查     | \n| 2021/07/16    | 公布决赛入围名单     | \n| 2021/07/17-08/05     | 决赛答辩材料准备     | \n| 2021/08/06-08/07     | 决赛答辩评审     | \n| 2021/08/08     | 公布决赛获奖名单     | \n| 2021/08/28     | 大赛成果分享会     | \n| 2021/09     | 赛后系列活动     | \n\n（以上赛程安排均以北京时间为准。）\n\n## 奖项设置\n\n\n| 名称 | 数量 | 奖金 |\n| -------- | -------- | -------- |\n| 一等奖    | 1支    | 10万元     |\n| 二等奖    | 1支    | 5万元     |\n| 三等奖    | 1支    | 2万元     |\n\n\n## 参赛方式及规则\n\n1. 经大赛组织者审核通过后，**您将获得百度飞桨为本赛题提供的部分算力支持**，助您获得更优训练结果。**请注意，正式的比赛报名和结果提交均需在大赛官网赛题页面（[https://www.sodic.com.cn/competitions/900013](https://www.sodic.com.cn/competitions/900013)） 完成**；\n2. 参赛选手需确保注册时提交信息准确有效，所有的比赛资格及奖金支付均以提交信息为准；\n3. 每支队伍需指定一名队长，队伍成员总数最多不超过5人；注意：报名截止日期之后不允许更改队伍成员名单，请谨慎选择队员组队；\n4. 赛事交流QQ群：925446138\n\n![交流群.png](http://bj.bcebos.com/v1/ai-studio-match-beta/file/dc0f7f8f3698484f825443be25f369e3ba644db0638a4d93999767fe55ba3123?authorization=bce-auth-v1%2Fcd81ae57d4d64104869494a265978319%2F2021-06-01T07%3A39%3A06Z%2F-1%2F%2Fd0f38cab0a2d7407811e5fc1ad4b994fa02bd6d80d72b3c2f4500fc94265fd98)\n\n说明：详细规则见大赛官网（[https://www.sodic.com.cn/](https://www.sodic.com.cn/)）\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "## 赛题介绍\n城市道路系统是城市功能正常运转的重要保障，路政管理、道路养护等相关部门和单位，投入了大量人力、物力对城市道路系统进行日常巡检与养护。目前，城市道路日常巡检主要靠巡查员在路上巡视，针对发现的道路病害，通过填报纸质表格、PDA、智能手机APP等方式进行上报。该方式存在较强的主观性，不同巡检员对同一病害的类型、危害程度的认知难以保持一致。此外，巡检员每天巡查的道路长度一般在30-40km之间，效率较低。因此，使用技术手段对道路路面病害进行智能分析，具有重要的现实意义。\n## 数据简介\n本赛题提供车载摄像头拍摄数据，共14000张道路病害图像样本，其中训练集提供标注标签（病害类别及目标框位置），测试集不提供标注标签。\n## 数据说明/数据描述\n图像数据为三通道JPG图像，尺寸为1600×1184，标签COCO格式的json文件，使用utf-8编码。训练集6000张图片，测试集A榜2000张图片，测试集B榜6000张图片。\n## 数据下载\n请移步大赛官网赛题页面，点击“赛题数据”：[https://www.sodic.com.cn/competitions/900013/datasets](https://www.sodic.com.cn/competitions/900013/datasets)\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "# **提交结果请移步大赛官网赛题页面**，提交要求、评测标准、评审流程及标准等详见“评审规则”板块：\n[https://www.sodic.com.cn/competitions/900013/evaluation ](https://www.sodic.com.cn/competitions/900013/evaluation)\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    },
+    {
+      "tabName": "讨论区",
+      "tabKey": "discussion",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 283,
+      "matchId": 93,
+      "processName": "初赛",
+      "startTime": "2021-09-30 00:00:00",
+      "endTime": "2021-10-30 23:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 0,
+      "tokenStartTime": "2021-09-30 00:00:00",
+      "signupDeadline": "2021-06-28 23:59:59",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 0
+    }
+  ],
+  "tags": "图像识别",
+  "reward": "￥170,000",
+  "signupCount": 0,
+  "startTime": "2021/06/04",
+  "endTime": "2021/08/28",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/9b635d4c767f429894dc1d1841331a853a2f5c201b7d4f71aba31e618f99f3d3?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A43Z%2F-1%2F%2F13b000ecf6d8d49817c302d861cdeb1493aeafd606779cba0c0da018eeda72e6",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/4237d3bedfcd40e3a80b40327d7cde434b695b7762f24057b543ec20c10f1211?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A55Z%2F-1%2F%2F21f5aceb160962358e92825d4ddfb46ab5c1c81c8e19842b366c2266132a1887",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 5,
+  "signupType": 2,
+  "signupLink": "https://www.sodic.com.cn/competitions/900013",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

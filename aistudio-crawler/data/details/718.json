@@ -1,0 +1,87 @@
+{
+  "id": 718,
+  "matchName": "视频精彩片段公开榜",
+  "matchAbs": "在这个数据集中，百度提供了超过1470个完整的综艺节目及其播放链接和包含提取特征的文件。精彩片段的时间戳被准确地标注在每个视频上。研究人员可以利用训练数据集中的这些视频和标注的片段来设计算法和训练模型。对模型或算法的评估是根据提交的结果中的时间戳与我们的地面真相中的时间戳之间的偏差来进行的。",
+  "statusCode": 1,
+  "createTime": "2022-11-17 20:50:57",
+  "updateTime": "2022-11-18 11:43:57",
+  "matchKey": "",
+  "processId": 1803,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "在这个数据集中，百度提供了超过1470个完整的综艺节目及其播放链接和包含提取特征的文件。精彩片段的时间戳被准确地标注在每个视频上。研究人员可以利用训练数据集中的这些视频和标注的片段来设计算法和训练模型。对模型或算法的评估是根据提交的结果中的时间戳与我们的地面真相中的时间戳之间的偏差来进行的。    \n   \n我们的数据集只包含相应视频帧的特征序列。原始视频不包括在数据集中。   \n视频特征文件   \n每个文件包含一个视频的特征序列。使用Pickle格式，视频ID作为文件名（例如：164161500.pkl，其中164161500是视频ID）   \n该文件可以作为一个二维numpy数组加载，其中第一维代表视频帧，第二维代表图像特征。   "
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 1803,
+      "matchId": 718,
+      "processName": "视频精彩片段公开榜",
+      "startTime": "2022-11-17 20:45:39",
+      "endTime": "2022-11-18 13:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-11-17 20:45:39",
+      "signupDeadline": "2022-11-17 20:45:39",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "计算机视觉",
+  "reward": "特别礼包",
+  "signupCount": 0,
+  "startTime": "2022/11/17",
+  "endTime": "2022/11/18",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/231f00b7f13147dfb7c836956dd5cbb7cf5cc4208efb48d392c574bdea84bed5?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A27Z%2F-1%2F%2Fd310e81206f251179ca60acd1151d81ad7be3f168fc910697464749e2e7e62d4",
+  "sponsorLogo": "https://ai-studio-match.bj.bcebos.com/img/baiduLogo.png",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 0,
+  "teamUserLimit": 1,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

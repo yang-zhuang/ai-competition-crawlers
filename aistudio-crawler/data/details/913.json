@@ -1,0 +1,118 @@
+{
+  "id": 913,
+  "matchName": "百度商业AI 技术创新大赛赛道二：AIGC推理性能优化",
+  "matchAbs": "近年来，基于transformer模型结构的大规模预训练语言模型技术快速发展，百度商业引擎利用AIGC技术优势，推出Ernie文心模型，显著提升了营销效果。然而，在工业化部署实践中，高性能推理优化对于保障客户营销投放体验和控制算力成本至关重要。GPU加速技术成为重要手段。本任务提供了一个典型的Ernie生成模型，旨在帮助参赛者挑战最优的模型推理性能。",
+  "statusCode": 1,
+  "createTime": "2023-04-11 18:51:16",
+  "updateTime": "2023-07-18 13:01:40",
+  "matchKey": "",
+  "processId": 2508,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# 竞赛背景\n百度商业AI技术创新大赛（简称CTI），是一项面向全社会开放，高等院校、科研单位、互联网企业等人员均可参与的全国性技术创新大赛，旨在探索商业前沿技术，挖掘和培育优秀的人才。本次大赛聚焦“商业转化行为预测”与“AIGC推理性能优化”两大热点议题，为参赛团队提供海量百度商业脱敏业务数据进行训练及测试，促进业内交流、产教融合，推动算法和技术应用创新。 </br>\n本次大赛的获奖团队不仅可获得丰厚奖金，也将有机会获得百度校招直通机会。 </br>\n本次大赛由中国人工智能学会与百度商业联合主办，百度飞桨承办，[NVIDIA](https://www.nvidia.cn)提供战略支持。 </br>\n\n**大赛官网**：[http://cti.baidu.com/](http://cti.baidu.com)\n\n# 参赛阶段\n本届大赛分为区域赛、复赛、决赛三个阶段，区域赛将由四大赛区独立排名及颁奖，复赛及决赛将依据总排名进行选拔和评比\n\n## 各赛段时间安排：\n区域赛：5月18日官网上线起-7月13日11:59:59 </br>\n复赛：7月18日12:00:00-8月3日11:59:59 </br>\n总决赛：8月14日、8月15日 \n\n## 各赛段评分机制\n### 区域赛\n区域赛阶段，各参赛队每天（北京时间中午 12 点开始的 24 小时内）限提交 3 次结果，AI Studio 将实时计算得到此次结果的评分。\n最终成绩排行榜将以各参赛队伍的历史最好成绩进行排名。最终结果提交时间为北京时间 7 月 13日 11:59:59。\n区域赛结束时，区域赛成绩排名前12强的队伍进入复赛。（大赛举办方有权根据报名等情况确定最终晋级队伍数量）。\n\n### 复赛\n复赛阶段，大赛会更换测试数据集。各参赛队每天 （北京时间中午 12 点开始的 24小时 内）限提交 3 次结果。\n最终成绩排行榜将以各参赛队伍的复赛阶段最好成绩进行排名。最终结果提交时间为北京时间8月 3 日11：59：59。\n复赛结束时，按照 AI Studio 成绩排名顺序向参赛队伍发起代码提交请求，对代码进行检查和复现后，确认进入决赛的队伍。\n\n### 总决赛\n赛道一与赛道二成绩排名在各自赛道复赛前6强的队伍，（大赛举办方有权根据复赛情况等确定最终数量）进入总决赛，参与最终现场答辩环节（需准备PPT，答辩时间15min）。\n评委将对复赛阶段成绩、答辩成绩和代码质量进行综合评估，作为最终的比赛成绩。\n最终成绩在决赛活动中公布，如不能参加决赛活动的队伍成绩将取消。\n\n## 参赛方式\n### 参赛对象\n面向全社会开放，高等院校、科研单位、互联网企业等人员均可报名参赛，高校团队建议邀请指导老师作为项目成员共同参与（同一位指导老师可参与多个项目指导，每位选手只能参加一支队伍，每位参赛者仅可选择一条赛道）。</br>\n为鼓励在校生参加，社会人员获奖占比不超过20%（决赛每赛道不超过1支社会队伍获奖，区域赛每赛道不超过2支社会队伍获奖）。\n\n### 报名规则：\n使用参赛者拥有合法使用权并实名认证的百度 PaddlePaddle账号登入官网，完成个人信息注册、签署参赛协议、实名认证流程后即可参赛。</br>\n注：保证报名信息合法、准确、有效、及时、唯一，不得使用小号，否则会被取消参赛资格及获得的奖项。\n\n### 组队规则：\n所有选手皆可自由组建团队，未组建团队的，默认以个人参赛，每个参赛者只可参加一支队伍，每位参赛者仅可选择一条赛道：\n* 团队规模：团队最多不超过 5 人；\n* 队长职责：团队组建及管理，作品进度把控，提交比赛结果；\n* 队伍成绩：队员在队期间提交的成绩属于队伍成绩，加入队伍之前的成绩不会计入队伍成绩；如果某位队员中途退出队伍，该队员在队期间的成绩仍然有效并属于队伍成绩；\n* 队伍变更截止：北京时间 7月 13 日 11:59 前，之后将不能加入、变更、退出队伍，修改队名。\n</br>\n\n### 其他\n如您在参赛过程中有任何疑问，可发送邮件至 cti@baidu.com获取帮助。或扫码进入大赛交流群咨询。\n\n<img src=\"https://bj.bcebos.com/v1/ai-studio-match/file/b71ea65a82e24183b82fa1765cd6dec6041d8c49dfd54b53af69de72ae2f80b7?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2023-05-05T02%3A44%3A34Z%2F-1%2F%2F4dc43e7f25ff15f198600dddbdffe85f21e34864416ec43e7813cfe75403e443\" width = \"250\" height = \"250\" alt=\"二维码\" align=left />\n\n\n\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "##  赛题背景\n近年来，基于transformer模型结构的大规模预训练语言模型技术快速发展，并在 NLP生成领域取得了巨大成功。22年底，ChatGPT火爆全网，在短时间内获得了1亿以上的月活用户，对话生成质量接近甚至超过人类水平，成为了最为热门的技术之一。 在此背景下，百度商业引擎依托深厚的aigc技术积累，通过落地Ernie文心模型，为客户带来了显著的营销效果提升。然而，在商业Ernie模型的工业化部署实践中，针对复杂生成模型的高性能推理优化，对于保障客户营销投放体验、控制算力成本至关重要。为此，GPU加速技术成为了推理性能提升的重要手段。在业界中，有多种优秀的技术方案不断涌现。 本任务提供了一个典型的Ernie生成模型，旨在帮助参赛者通过各种优化技术，挑战最优的模型推理性能。\n\n\n## 数据集介绍\n### 简介\n训练数据集使用的是，百度商业物料数据，使用PaddleNLP提供的load_dataset API，即可完成数据集加载，也可自行实现数据解析加载。\n其中，测试集数据约2000条左右，区域赛验证集1万左右，复赛验证集5万左右，验证集数据无summary字段\n\n### 测试集数据样列\n样本输入：每条样本数据一行，其中数据格式为json主要分两部分输入内容为content，答案为summary\n```\n{\n\t\"content\": \"类型#上衣*材质#牛仔布*颜色#白色*风格#简约*图案#刺绣*衣样式#外套*衣款式#破洞\", \n\t\"summary\": \"简约而不简单的牛仔外套，白色的衣身十分百搭。衣身多处有做旧破洞设计，打破单调乏味，增加一丝造型看点。衣身后背处有趣味刺绣装饰，丰富层次感，彰显别样时尚。\"\n}\n{\n\t\"content\": \"类型#裙*材质#针织*颜色#纯色*风格#复古*风格#文艺*风格#简约*图案#格子*图案#纯色*图案#复古*裙型#背带裙*裙长#连衣裙*裙领型#半高领\", \n\t\"summary\": \"这款BRAND针织两件套连衣裙，简约的纯色半高领针织上衣，修饰着颈部线，尽显优雅气质。同时搭配叠穿起一条背带式的复古格纹裙，整体散发着一股怀旧的时髦魅力，很是文艺范。\"\n}\n```\n### 验证集数据样列\n样本输入：每条样本数据一行，其中数据格式为json输入内容只有content\n```\n {\"content\": \"类型#上衣*材质#牛仔布*颜色#白色*风格#简约*图案#刺绣*衣样式#外套*衣款式#破洞\"}\n```\n\t\n## 评价指标\n评估模型精度指标：\n* 模型效果：模型效果以效果指标评估损失3%以内，可通过BLEU评估模型的效果指标\n* 模型性能：测试集完成推理的耗时评估考虑真实应用场景，本赛题对于离线推理GPU资源占用不能超过V100单卡32G限制，所有优化都是基于单卡为基础。\n\n</br></br>\n\n## 数据集及相关demo\n[项目链接](https://aistudio.baidu.com/aistudio/projectdetail/5988054)\n\n## 结果提交\n目录格式，环境会自动准备默认的模型文件，如果使用标准模型，不需要上传，路径通过参数传入run.sh\n```\n| bin 存放二进制文件\n| src 存放cpp文件或者python代码\n| lib  存放依赖的库文件\n| build.sh 构建环境依赖脚本，参数传入模型路径\n| run.sh   执行脚本，参数三个，模型、评估文件、输出结果\n\n具体执行方式如下：\nsh build.sh 【模型路径】\nsh run.sh 【模型路径】 【评估文件】 【输出结果】 \n```\n注： 验证环境不能访问外网，不支持在线安装软件，所有依赖需要打包上传编译安装\n\n"
+    },
+    {
+      "tabName": "相关资料",
+      "tabKey": "related-material",
+      "md": "## 通用技术\n* 模型推理优化任务为了方便使用AI Studio，建议使用飞桨PaddlePaddle模型推理框架，更容易结合本赛题调优性能。\n* 参赛者可以运用并优化现有的技术方案，如FP16精度训练、TensorRT加速库、分布式并行计算等，进一步提升模型推理性能。同时，参赛者也可以创新性地提出新的加速方案，探索更加高效的推理加速方式。最终，我们期待参赛者可以在此基础上创造出更加高效的生成模型推理方案，为实际应用场景提供更优质的服务。\n* TensorRT 是一个由 [NVIDIA](https://www.nvidia.cn) 开发的用于推理的高性能 SDK，包含深度学习推理优化器和运行时环境，在NVIDIA高性能GPU部署上，可以为深度学习推理应用提供低延迟和高吞吐量，是目前被广泛应用的GPU推理应用基础软件\n* 参赛者请使用百度飞桨AI Studio配置的[NVIDIA](https://www.nvidia.cn) V100 32G完成参赛作品。本项目样例依赖于 PaddlePaddle 2.3 及以上版本，环境默认为PaddlePaddle 2.4.2\n* 安装指南： https://www.paddlepaddle.org.cn/documentation/docs/zh/install/pip/linux-pip.html\n\n</br>\n\n## 相关软硬件环境\n* 评测机器默认不可联网，如果使用方有安装软件需求，需要打包上传通过build.sh自定义编译安装\n\n</br>\n\n### 系统环境\n* 操作系统：Ubuntu 18.04.6 LTS\n* GPU\n  * Tesla V100\n  * CUDA：11.2.1\n  * cudnn：8\n\n</br>\n\n### GCC环境\n```\nUsing built-in specs.\nCOLLECT_GCC=gcc\nCOLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/7/lto-wrapper\nOFFLOAD_TARGET_NAMES=nvptx-none\nOFFLOAD_TARGET_DEFAULT=1\nTarget: x86_64-linux-gnu\nConfigured with: ../src/configure -v --with-pkgversion='Ubuntu 7.5.0-3ubuntu1~18.04' --with-bugurl=file:///usr/share/doc/gcc-7/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++ --prefix=/usr --with-gcc-major-version-only --program-suffix=-7 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-libmpx --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu\nThread model: posix\ngcc version 7.5.0 (Ubuntu 7.5.0-3ubuntu1~18.04)\n```\n\n### Python环境\n* Python版本：Python 3.7.13\n* 安装路径：\n```\nPYTHON_HOME=/usr/local/bin/conda/envs/paddlepaddle-env\nexport PATH=$PYTHON_HOME/bin:$PATH\nexport LD_LIBRARY_PATH=$PYTHON_HOME/lib/:${LD_LIBRARY_PATH}\n```\n\n#### pip默认安装软件\n```\nPackage                           Version\n--------------------------------- ---------\nastor                             0.8.1\nBabel                             2.10.1\nbackports.entry-points-selectable 1.1.1\nbce-python-sdk                    0.8.64\ncertifi                           2021.10.8\ncfgv                              3.3.1\ncharset-normalizer                2.0.12\nclick                             8.1.3\ncycler                            0.11.0\ndecorator                         5.1.1\ndistlib                           0.3.4\nfilelock                          3.6.0\nflake8                            4.0.1\nFlask                             2.1.2\nFlask-Babel                       2.0.0\nfonttools                         4.33.3\nfuture                            0.18.2\ngast                              0.5.3\nidentify                          2.5.0\nidna                              3.3\nimageio                           2.19.1\nimportlib-metadata                4.2.0\nitsdangerous                      2.1.2\nJinja2                            3.1.2\njoblib                            1.1.0\nkiwisolver                        1.4.2\nlightgbm                          3.3.2\nMarkupSafe                        2.1.1\nmatplotlib                        3.5.2\nmccabe                            0.6.1\nnetworkx                          2.6.3\nnodeenv                           1.6.0\nnumpy                             1.21.6\nopencv-python                     4.5.5.64\nopt-einsum                        3.3.0\npackaging                         21.3\npaddle-bfloat                     0.1.2\npaddlepaddle-gpu                  2.4.2\npaddlenlp                         2.5.2\npaddle2onnx                       1.0.0\npaddleslim                        2.4.1\npandas                            1.3.5\nPillow                            9.1.0\npip                               21.2.2\nplatformdirs                      2.5.2\npre-commit                        2.19.0\nprotobuf                          3.20.1\npycodestyle                       2.8.0\npycryptodome                      3.14.1\npyflakes                          2.4.0\npyparsing                         3.0.9\npython-dateutil                   2.8.2\npytz                              2022.1\nPyWavelets                        1.3.0\nPyYAML                            6.0\nrequests                          2.27.1\nscikit-image                      0.19.2\nscikit-learn                      1.0.2\nscipy                             1.7.3\nseaborn                           0.11.2\nsetuptools                        61.2.0\nshellcheck-py                     0.8.0.4\nsix                               1.16.0\nthreadpoolctl                     3.1.0\ntifffile                          2021.11.2\ntoml                              0.10.2\ntyping_extensions                 4.2.0\nurllib3                           1.26.9\nvirtualenv                        20.14.1\nvisualdl                          2.2.3\nWerkzeug                          2.1.2\nwheel                             0.37.1\nxgboost                           1.6.1\nzipp                              3.8.0\n```\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": ""
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 2508,
+      "matchId": 913,
+      "processName": "复赛",
+      "startTime": "2023-07-18 12:00:00",
+      "endTime": "2023-08-03 11:59:59",
+      "projectId": 0,
+      "selfSignup": 0,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-07-18 12:00:00",
+      "signupDeadline": "2023-07-13 11:59:59",
+      "columns": "{\"en\":[\"score\",\"Speed\",\"BLEU\"],\"zh\":[\"score\",\"Speed\",\"BLEU\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 2471,
+      "matchId": 913,
+      "processName": "区域赛",
+      "startTime": "2023-05-18 00:00:00",
+      "endTime": "2023-07-13 11:59:59",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2023-05-18 00:00:00",
+      "signupDeadline": "2023-07-13 11:59:59",
+      "columns": "{\"en\":[\"score\",\"Speed\",\"BLEU\"],\"zh\":[\"score\",\"Speed\",\"BLEU\"]}",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "人工智能创意",
+  "reward": "大赛63万元  本赛道21万元",
+  "signupCount": 802,
+  "startTime": "2023/05/18",
+  "endTime": "2023/08/15",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/0b3864a395634437bc38c9d3d76700bfc6a67f4c6ce342bab101a2a6070e9d25?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A32%3A41Z%2F-1%2F%2F4464ff7de9be5e9756d111be3ba996fa8699d158321cb15481ebc9159f191dbd",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/2289d19f31c34c3a8d464b0a0a35b460913d6793c2954070a390e91a74cc1d83?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A06%3A42Z%2F-1%2F%2F7812aa03a95f96d32265c0f01089aaa02d7759f6c14209488917eb7f8bbc1635",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1621,
+  "teamUserLimit": 5,
+  "signupType": 0,
+  "signupLink": "",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}

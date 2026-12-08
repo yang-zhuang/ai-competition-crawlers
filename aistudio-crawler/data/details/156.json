@@ -1,0 +1,113 @@
+{
+  "id": 156,
+  "matchName": "第十五届中国计算机设计大赛—智慧导盲组",
+  "matchAbs": "2022年飞桨承办了”中国计算机设计大赛“两个赛道。智慧导盲组引导参赛队将飞桨与四足仿生机器人相结合，聚焦城市导盲的现实场景，打造融技术、人文和竞技于一体的高水平赛事。晋级国赛即可获得机器狗的免费借用权。",
+  "statusCode": 1,
+  "createTime": "2022-03-30 19:26:56",
+  "updateTime": "2023-03-09 18:13:44",
+  "matchKey": "",
+  "processId": 914,
+  "projectId": 0,
+  "matchContent": [
+    {
+      "tabName": "比赛介绍",
+      "tabKey": "introduction",
+      "md": "# **大赛介绍**\n\n中国大学生计算机设计大赛（下面简称“大赛”）是由教育部高等学校计算机类专业教学指导委员会、教育部高等学校软件工程专业教学指导委员会、教育部高等学校大学计算机课程教学指导委员会、教育部高等学校文科计算机基础教学指导分委员会、中国教育电视台联合主办。2022年，飞桨承办了大赛人工智能赛项的两个赛道，请在中国计算机设计大赛官网报名[”智慧导盲组“](https://ai.jsjds.cn/2022/Default_C.aspx?id2=6)。\n\n\n# **Q&A总文档**\n\n[《2022中国计算机设计大赛-智慧导盲组-#20220417》](https://shimo.im/docs/IkAI4lGjgfUZACI9/ )\n\n\n\n# **赛道介绍**\n\n一只导盲犬能够给盲人带来许多生活上的便利，但是导盲犬的培训周期长，费用高昂，因此，不是所有盲人能够拥有导盲犬，如果有机器狗代替导盲犬，将极大的造福盲人，此项比赛为智能导盲机器狗比赛，通过比赛来考评智能导盲机器狗的智能感知能力及综合运动性能，要求智能四足仿生机器人沿布置好的城市人行道场景走完全程并完成指定任务。\n\n官方QQ交流群：\n\n <img src=\"https://bj.bcebos.com/ai-studio-match/file/5291738acc4847518760fe78fc44a1bec384a5fbc27148a8a5303846e1418935?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2F9f0c00e613c9f8e6ce7d06625258edb3d4d531b4eb2cc5c2abd0ed2c77f7822f\" alt=\"图\" width=\"200\" height=\"200\"> \n \n \n\n# **比赛平台**\n\n赛事唯一指定平台：搭载PaddlePaddle框架的宇树科技机器狗Go 1赛事定制版与宇树科技Go 1机械臂K1赛事定制版。\n\n\n# **校赛**\n\n## 校赛与预选赛合并！校赛不卡队伍！\n\n\n## 校赛晋级方式\n\n**校赛晋级方式**：每一所学校都一位大赛管理员，或组织赛事的老师，请联系学校管理老师参赛。\n\n**注：**\n北京地区同学由学校推荐，通过北京市市赛，晋级国赛；\n其他地区同学由学校推荐，通过直报赛区参加国赛预选赛，晋级决赛。\n\n\n# **预选赛（省赛）**\n\n**时间**：5月。\n\n**内容**：参赛队伍需要在规定时间完成基于盲道定位及识别、 交通标志与指示牌的检测和识别、目标物检测与识别等多种人工智能技术和自动化控制技术。\n\n\n**预选赛成绩中校赛成绩占20%**\n**预选赛证书为省级获奖。**\n\n\n| 奖项 | 比例 |\n| -------------- | -------- |\n| 预选赛一等奖  | 约10%     |\n| 预选赛二等奖  | 约20%     |\n| 预选赛三等奖  | 约30% ~ 40%     |\n\n\n\n# **国赛**\n\n**时间**：6-7-8月。\n\n**内容**：参赛队伍需要在规定时间完成基于盲道定位及识别、 交通标志与指示牌的检测和识别、目标物检测与识别和机械臂操作等多种人工智能技术和自动化控制技术。\n\n\n| 奖项 | 比例 |\n| -------------- | -------- |\n| 一等奖  | 不超过5%   |\n| 二等奖  | 不超过20% |\n| 三等奖  | 不超过55% |\n\n"
+    },
+    {
+      "tabName": "赛题说明",
+      "tabKey": "task-definition",
+      "md": "# 当前赛段-预选赛\n\n要求参赛者利用提供的训练数据，在统一的计算资源下，实现一个能够识别盲道、红绿灯（红灯状态）、红绿灯（绿灯状态）、红绿灯（不亮灯状态）、障碍物的深度学习模型，不限制深度学习任务。 \n\n\n## **数据集描述**\n\n本届赛题数据集包括1万张左右可以直接用于训练的影像数据，官方采用矩形检测框标注方法，对这些图片数据标注了盲道、红绿灯（红灯状态）、红绿灯（绿灯状态）、红绿灯（不亮灯状态）、障碍物的区域和类别，其中标注数据以json的方式存储。选手报名之后，可在「数据集介绍」tab中下载数据集。\n\n数据已经转化为coco格式，训练集与验证集8：2，组织结构如下：\n\n```\n| -- data_coco\n| | -- annotations\n| | |-- eval.json\n| | |-- train.json\n| | -- annotations\n| | --eval\n| | |-- 000XX.png\n| | | -- 0XXXX.png \n| | -- train\n| | |-- 0000X.png\n| | |-- …\n| | | -- 0XXXX.png \n```\n\n\n## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- \n| |…\n| -- predict.py\n| -- …\n```\n\n\n## **评分规则**\n\n**FPS**：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n**F1-score**：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n\n![5.png](https://bj.bcebos.com/ai-studio-match/file/34109341dbf5480c8996bec01d0059b49802a7399fc54840a8add3f345a33c66?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe477bffb25a84643b5382f5219a5d5a362c09913d9dda45302621576044b55c5)\n\n\n\n## **提交后平台评测说明**\n\n### 平台已开放评测！\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"x\": float,\n  \"y\": float,\n  \"width\": float,\n  \"height\": float },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n"
+    },
+    {
+      "tabName": "提交结果",
+      "tabKey": "submit-result",
+      "md": "## **提交要求**\n\n本次比赛要求选手使用飞桨PaddlePaddle2.2及以上版本生成端到端深度学习模型。\n选手需上传训练模型、预测代码及环境库（可选）的zip形式压缩包到AI Studio平台进行自动评测。其中，预测代码需命名为predict.py，model目录不超过200M（不压缩），整体压缩包不超过1G，目录结构约定如下：\n\n```\n| -- model\n| | -- xxx.pb\n| | … \n| -- env\n| | -- \n| |…\n| -- predict.py\n| -- …\n```\n\n\n## **评分规则**\n\n**FPS**：模型预测速度在v100显卡需达到20 FPS及以上（预测时间包括前处理和后处理用时），视为有效，在满足速度基础上，按照精度高低进行排名。\n**F1-score**：我们采用平均F1-score来评估结果，针对每一个类别F1-score 计算公式如下：\n\n![5.png](https://bj.bcebos.com/ai-studio-match/file/34109341dbf5480c8996bec01d0059b49802a7399fc54840a8add3f345a33c66?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2022-09-13T12%3A47%3A58Z%2F-1%2F%2Fe477bffb25a84643b5382f5219a5d5a362c09913d9dda45302621576044b55c5)\n\n\n\n## **提交后平台评测说明**\n\n### 平台已开放评测！\n\n### **平台评测配置环境**\n\n1）预测框架：平台默认配置paddle（v2.2）框架；\n\n2）代码环境：平台仅配置python3.7执行环境；\n\n3）环境库（可选）：选手如需使用超出平台的代码依赖库或框架，即要求定义好env目录，确保predict.py在平台能正常执行。\n\n### **平台自动评测过程**\n\nAI Studio平台提供统一的预测机器资源（V100），并运行predict.py输出预测结果，具体执行命令如下：\n\n`predict.py data.txt result.json`\n\n**1）predict.py输入**：输入的data.txt文件由平台提供，文件分多行记录，每行对应一张图片路径，示例内容如下：\n\n```\nxx\\xx\\08001.jpg\n…\nxx\\xx\\10000.jpg\n```\n\n**2）predict.py输出**：预测结果需保存到result.json文件，格式要求如下：\n\n```\n{\n  \"result\": [{\n  \"image_id\": int\n  \"type\": int,\n  \"x\": float,\n  \"y\": float,\n  \"width\": float,\n  \"height\": float },\n  ...]\n}\n```\n\n其中image_id：对应预测图片文件名编号，取值范围00001~08000\n\n**3）FPS值**：平台根据predict.py运行时间及data.txt包含图片数，计算FPS值。\n\n"
+    },
+    {
+      "tabName": "我的团队",
+      "tabKey": "my-team",
+      "md": ""
+    },
+    {
+      "tabName": "排行榜",
+      "tabKey": "leaderboard",
+      "md": ""
+    }
+  ],
+  "processList": [
+    {
+      "id": 914,
+      "matchId": 156,
+      "processName": "练习赛",
+      "startTime": "2022-05-23 13:00:00",
+      "endTime": "2022-08-01 12:03:41",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-05-26 16:00:00",
+      "signupDeadline": "2022-08-01 00:00:00",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    },
+    {
+      "id": 519,
+      "matchId": 156,
+      "processName": "预选赛",
+      "startTime": "2022-03-31 21:00:00",
+      "endTime": "2022-05-23 00:00:00",
+      "projectId": 0,
+      "selfSignup": 1,
+      "hasLeaderboard": 1,
+      "tokenStartTime": "2022-04-15 21:00:00",
+      "signupDeadline": "2022-08-01 00:00:00",
+      "columns": "",
+      "enSubmitText1": "1.Please upload result file",
+      "enBtnSubmitText1": "Result File",
+      "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+      "enBtnSubmitText2": "Source Code",
+      "submitTeamCount": 0,
+      "submitUserCount": 0,
+      "evalTimeout": 7200,
+      "evalType": 1
+    }
+  ],
+  "tags": "计算机视觉",
+  "reward": "教育部榜单赛事",
+  "signupCount": 648,
+  "startTime": "2022/03/30",
+  "endTime": "2022/08/01",
+  "processCode": 4,
+  "processText": "已结束",
+  "logo": "https://bj.bcebos.com/v1/ai-studio-match/file/c758f7d641864d68b695bda9f4628aedb11dec34b72b4f47972ef2a4f2ca9bff?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T02%3A31%3A49Z%2F-1%2F%2F17a8d73ea6876e656237994e12c92aaf3fd4d5e3c23ce5a8a4b011330c7bba10",
+  "sponsorLogo": "https://bj.bcebos.com/v1/ai-studio-match/file/b4175214f9354130876d3f64f9851aa37a9a9af68ee84e1bbe09e4a1f39a84ec?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2025-11-06T03%3A05%3A59Z%2F-1%2F%2Fb75f56d27a61c88c7a427050601214219872038e71fc8fc48da2d9cbb43bb5bf",
+  "forumUrl": "https://ai.baidu.com/forum",
+  "processName": "已结束",
+  "tokenObtain": 0,
+  "tokenReason": "比赛已结束",
+  "routine": 0,
+  "userSignup": 0,
+  "activityId": 1549,
+  "teamUserLimit": 5,
+  "signupType": 1,
+  "signupLink": "/aistudio/technology/156?activityId=1549",
+  "btnSignupText": "已结束",
+  "btnSignupStatus": 1,
+  "btnJoinText": "",
+  "btnJoinStatus": 2,
+  "btnInviteText": "",
+  "btnInviteStatus": 2,
+  "submitSwitch": 2,
+  "enSubmitText1": "1.Please upload result file",
+  "enBtnSubmitText1": "Result File",
+  "enSubmitText2": "2.Please upload source code when required by AI Studio staff",
+  "enBtnSubmitText2": "Source Code",
+  "previewCode": ""
+}
