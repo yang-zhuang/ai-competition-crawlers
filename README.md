@@ -6,21 +6,22 @@
 
 ```
 AI比赛/
-├── README.md            本说明
-├── aggregate.py         汇总脚本：读取六个子项目的 data/，生成 output/
-├── output/              汇总产物
-│   ├── 全部比赛.csv      统一字段总表（六平台合一）
-│   ├── 比赛总索引.html   可点击索引（官网外链 + 本地正文）
-│   └── 汇总.json         各平台场次数
-├── tianchi-crawler/     天池大赛
-├── kaggle-crawler/      Kaggle
-├── datafountain-crawler/ DataFountain
-├── xfyun-crawler/       讯飞 AI 开发者大赛
-├── xir-crawler/         中科息壤（CCF BDCI）
-└── aistudio-crawler/    百度 AI Studio
+├── README.md                 本说明
+├── aggregate.py              汇总脚本：读取 competition-crawlers/ 的 data/，生成 aggregated-data/
+├── competition-crawlers/     数据源：六个平台爬虫（输入）
+│   ├── tianchi-crawler/      天池大赛
+│   ├── kaggle-crawler/       Kaggle
+│   ├── datafountain-crawler/ DataFountain
+│   ├── xfyun-crawler/        讯飞 AI 开发者大赛
+│   ├── xir-crawler/          中科息壤（CCF BDCI）
+│   └── aistudio-crawler/     百度 AI Studio
+└── aggregated-data/          汇总产物（输出）
+    ├── 全部比赛.csv          统一字段总表（六平台合一）
+    ├── 比赛总索引.html       可点击索引（官网外链 + 本地正文）
+    └── 汇总.json             各平台场次数
 ```
 
-六个子项目是从 `D:\Code\` 顶层**复制**进来的副本，原件仍在原处。子项目内部不依赖绝对路径，副本可独立运行。
+根目录是总控，两个子目录分别是输入（爬虫）和输出（汇总结果）。六个子项目是从 `D:\Code\` 顶层**复制**进来的副本，原件仍在原处。子项目内部不依赖绝对路径，副本可独立运行。
 
 ## 六个平台一览
 
@@ -61,7 +62,7 @@ python main.py --mode all
 python aggregate.py
 ```
 
-会读六个子项目的 `data/competitions.csv`，覆盖生成 `output/` 下三个文件。零依赖，只用标准库。
+会读 competition-crawlers/ 下六个子项目的 data/competitions.csv，覆盖生成 aggregated-data/ 下三个文件。零依赖，只用标准库。
 
 也可以用脚本：
 
@@ -71,7 +72,7 @@ sh scripts/汇总全部平台.sh
 
 ## 汇总总表字段
 
-`output/全部比赛.csv` 统一为 12 列：
+`aggregated-data/全部比赛.csv` 统一为 12 列：
 
 | 列 | 说明 |
 |---|---|

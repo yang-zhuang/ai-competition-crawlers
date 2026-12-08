@@ -10,13 +10,13 @@ import json
 import os
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-OUTPUT = os.path.join(BASE, "output")
+OUTPUT = os.path.join(BASE, "aggregated-data")
 
 # 每个平台：目录名 / 显示名 / 字段映射（统一列 -> 源 CSV 列）
 # 源列为 None 表示该平台没有该字段，留空。
 PLATFORMS = [
     {
-        "dir": "tianchi-crawler",
+        "dir": "competition-crawlers/tianchi-crawler",
         "name": "天池",
         "map": {
             "比赛名称": "比赛名称",
@@ -34,7 +34,7 @@ PLATFORMS = [
         "奖金后缀列": "币种",
     },
     {
-        "dir": "kaggle-crawler",
+        "dir": "competition-crawlers/kaggle-crawler",
         "name": "Kaggle",
         "map": {
             "比赛名称": "比赛名称",
@@ -52,7 +52,7 @@ PLATFORMS = [
         "奖金后缀列": None,
     },
     {
-        "dir": "datafountain-crawler",
+        "dir": "competition-crawlers/datafountain-crawler",
         "name": "DataFountain",
         "map": {
             "比赛名称": "比赛名称",
@@ -70,7 +70,7 @@ PLATFORMS = [
         "奖金后缀列": None,
     },
     {
-        "dir": "xfyun-crawler",
+        "dir": "competition-crawlers/xfyun-crawler",
         "name": "讯飞",
         "map": {
             "比赛名称": "比赛名称",
@@ -88,7 +88,7 @@ PLATFORMS = [
         "奖金后缀列": None,
     },
     {
-        "dir": "xir-crawler",
+        "dir": "competition-crawlers/xir-crawler",
         "name": "中科息壤(CCF-BDCI)",
         "map": {
             "比赛名称": "比赛名称",
@@ -106,7 +106,7 @@ PLATFORMS = [
         "奖金后缀列": None,
     },
     {
-        "dir": "aistudio-crawler",
+        "dir": "competition-crawlers/aistudio-crawler",
         "name": "百度AI Studio",
         "map": {
             "比赛名称": "比赛名称",
